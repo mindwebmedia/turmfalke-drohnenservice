@@ -32,7 +32,7 @@ Alle Preise netto für Unternehmen. Privatkunden bekommen Bruttopreise angezeigt
 
 | Leistung | Seite | Paket und Richtpreis |
 |---|---|---|
-| PV Thermografie | /leistungen/pv-thermografie | PV Check Gewerbe 690 € (bis 100 kWp). PV Check Groß 2.500 € je Einsatztag (Parks, ab 1 MWp). Dazwischen 690 € plus 1,50 € je kWp über 100 kWp* |
+| PV Thermografie | /leistungen/pv-thermografie | PV Check Privat 335,29 € (399 € brutto, Anlagen bis 30 kWp: Wärmebild plus Sichtbild, Kurzbericht mit Prioritätenliste, Anfahrt bis 50 km inklusive, Entscheidung Joel 06.12.2026). PV Check Gewerbe 690 € (über 30 bis 100 kWp). PV Check Groß 2.500 € je Einsatztag (Parks, ab 1 MWp). Dazwischen 690 € plus 1,50 € je kWp über 100 kWp* |
 | Inspektion von Dach und Fassade | /leistungen/dachinspektion | Dach und Fassaden Check 590 € (Gebäude bis 500 m² Dachfläche), größere Flächen plus 0,40 € je m²*, Wärmebild dazu plus 150 €* |
 | Gebäudethermografie | /leistungen/gebaeudethermografie | Wärme Check Gebäude 590 € (nur in der Heizperiode sinnvoll, früh morgens) |
 | Vermessung und Aufmaß | /leistungen/drohnenvermessung | Aufmaß und 3D Modell 790 € (ein Gebäude oder bis 1 Hektar, Volumenberechnung inklusive), jeder weitere Hektar plus 120 €* |
@@ -42,7 +42,7 @@ Alle Preise netto für Unternehmen. Privatkunden bekommen Bruttopreise angezeigt
 | Luftaufnahmen für Unternehmen | /leistungen/luftaufnahmen | Fotopaket ab 390 €*, Film ab 890 €* |
 | Industrieinspektion | /leistungen/industrieinspektion | je Einsatz ab 890 €*, Einsatztag 1.900 €* |
 | Wild und Landwirtschaft | /leistungen/wild-und-landwirtschaft | Wildschaden Doku 390 € (bis 5 Hektar), Kitzrettung kostenlos (Ehrenamt, nach Verfügbarkeit) |
-| Partnerprogramm (Dachdecker, Solarteure, Verwalter) | /partner | Partner Abo Basis 890 € im Monat, Partner Abo Plus 1.690 € im Monat |
+| Partnerprogramm (Dachdecker, Solarteure, Verwalter) | /partner | Partner Abo Basis 890 € im Monat, Partner Abo Plus 1.690 € im Monat. Partnerpreis für Solarteure: Inbetriebnahme Check 290 € je Anlage, beauftragt über den Solarteur, mehrere Anlagen am Tag, nur auf /partner und /branchen/solar, nicht im öffentlichen Rechner (Entscheidung Joel 06.12.2026) |
 
 Anfahrt (Vorschlag*): bis 50 km ab Ottweiler inklusive, 50 bis 100 km plus 60 €, 100 bis 150 km plus 120 €.
 

@@ -69,6 +69,7 @@
     },
     {
       "type": "benefits",
+      "band": "einsatzgebiet-anfahrt",
       "tone": "muted",
       "title": "Was an jedem Standort gleich bleibt",
       "items": [

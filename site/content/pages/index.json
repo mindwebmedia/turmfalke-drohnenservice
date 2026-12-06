@@ -225,7 +225,7 @@
         {
           "name": "PV Check Gewerbe",
           "priceId": "pv-check-gewerbe",
-          "description": "Für PV Anlagen bis 100 kWp.",
+          "description": "Für PV Anlagen über 30 bis 100 kWp.",
           "features": [
             "Wärmebild und Sichtprüfung der Anlage",
             "Flugbefund mit Prioritätenliste",
@@ -295,7 +295,7 @@
       "items": [
         {
           "question": "Was kostet ein Drohneneinsatz?",
-          "answer": "Ein Drohneneinsatz kostet je nach Leistung ab {preis:luftaufnahmen-foto} für ein Fotopaket. Der PV Check Gewerbe kostet {preis:pv-check-gewerbe}, der Dach und Fassaden Check {preis:dach-check}, das Paket Aufmaß und 3D Modell {preis:aufmass-3d}.\n\nPrivatkunden sehen über den Umschalter die Preise inklusive 19 % USt. Alle Pakete, Zuschläge und die Kosten der Anfahrt stehen auf der Seite [Preise](/preise)."
+          "answer": "Ein Drohneneinsatz kostet je nach Leistung ab {preis:pv-check-privat} für den PV Check Privat bis 30 kWp. Das Fotopaket kostet ab {preis:luftaufnahmen-foto}, der PV Check Gewerbe {preis:pv-check-gewerbe}, der Dach und Fassaden Check {preis:dach-check}, das Paket Aufmaß und 3D Modell {preis:aufmass-3d}.\n\nPrivatkunden sehen über den Umschalter die Preise inklusive 19 % USt. Alle Pakete, Zuschläge und die Kosten der Anfahrt stehen auf der Seite [Preise](/preise)."
         },
         {
           "question": "Ersetzt der Bericht ein Gutachten?",
@@ -306,12 +306,16 @@
           "answer": "Nein, nicht überall. Über Wohngrundstücken braucht es die Zustimmung des Eigentümers. In der Nähe von Flugplätzen, Bahnanlagen, Bundesfernstraßen und Industrieanlagen gelten Abstände oder Auflagen. Vor jedem Einsatz prüfen wir, ob und unter welchen Auflagen am Standort geflogen werden darf. Die Einzelheiten stehen im [Ratgeber zu den Regeln für Drohnenflüge](/ratgeber/drohnenflug-regeln-saarland-rheinland-pfalz)."
         },
         {
+          "question": "Darf die Drohne im Wohngebiet über Nachbarhäuser fliegen?",
+          "answer": "Nein, über fremde Wohngrundstücke fliegen wir nur mit Zustimmung des Eigentümers oder Nutzungsberechtigten. So regelt es § 21h der Luftverkehrs Ordnung. Mit einer Drohne der Klasse C2 gilt in der Unterkategorie A2 ein Abstand von 30 m zu Unbeteiligten, im Langsamflug 5 m. Wir nehmen das beauftragte Objekt auf. Sobald Personen erkennbar im Bild sind, gilt die Datenschutz Grundverordnung. Mehr im [Ratgeber Drohne im Wohngebiet und Datenschutz](/ratgeber/drohne-wohngebiet-datenschutz)."
+        },
+        {
           "question": "Was passiert bei schlechtem Wetter?",
           "answer": "Bei Regen, Nebel oder starkem Wind fliegen wir nicht, weil Bilder und Wärmebilder dann nicht verlässlich sind. Wir stimmen einen neuen Termin mit Ihnen ab. Wärmebilder brauchen zusätzlich die passende Lage: PV Anlagen kräftige Sonne, Gebäude einen kalten Morgen in der Heizperiode."
         },
         {
           "question": "Fliegen Sie auch für Privatkunden?",
-          "answer": "Ja. Die meisten Leistungen richten sich an Unternehmen, Verwaltungen und Kommunen. Für Hausbesitzer sind vor allem der Dach und Fassaden Check und der Wärme Check Gebäude gedacht. Privatkunden sehen über den Umschalter alle Preise inklusive 19 % USt."
+          "answer": "Ja. Die meisten Leistungen richten sich an Unternehmen, Verwaltungen und Kommunen. Für Hausbesitzer sind vor allem der Dach und Fassaden Check, der Wärme Check Gebäude und der PV Check Privat für Anlagen bis 30 kWp gedacht. Privatkunden sehen über den Umschalter alle Preise inklusive 19 % USt."
         }
       ]
     },

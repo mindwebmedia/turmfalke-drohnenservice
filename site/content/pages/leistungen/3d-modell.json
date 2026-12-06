@@ -122,6 +122,7 @@
     },
     {
       "type": "compare",
+      "band": "zwischen-3d-modell",
       "id": "vergleich",
       "title": "3D Scan vom Gebäude: Drohne oder Laserscanner am Boden",
       "intro": "Beide Wege liefern eine Punktwolke, aber aus anderem Blickwinkel und mit anderer Genauigkeit.",

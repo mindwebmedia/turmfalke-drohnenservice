@@ -7,19 +7,41 @@
     "title": "Dachinspektion Drohne Kosten | {marke}",
     "description": "Eine Dachinspektion mit Drohne kostet am Markt rund 150 bis 500 Euro für ein Einfamilienhaus. Ablauf, Grenzen und Vergleich mit Gerüst und Hubsteiger.",
     "primaryKeyword": "dachinspektion drohne kosten",
-    "secondaryKeywords": ["dachinspektion kosten", "dachinspektion drohne", "dachinspektion", "dachcheck", "dachwartung", "sturmschaden dach"]
+    "secondaryKeywords": [
+      "dachinspektion kosten",
+      "dachinspektion drohne",
+      "dachinspektion",
+      "dachcheck",
+      "dachwartung",
+      "sturmschaden dach"
+    ]
   },
   "hero": {
     "eyebrow": "Ratgeber",
     "h1": "Dachinspektion mit Drohne: Kosten, Ablauf und Grenzen",
     "sub": "Was die Inspektion aus der Luft am Markt kostet, was sie zeigt und wann trotzdem jemand aufs Dach muss. Mit Vergleich zu Begehung, Gerüst und Hubsteiger.",
-    "bullets": ["Marktpreise als Spanne mit Quelle", "Vier Verfahren im Vergleich", "Quellenliste, Stand 03.12.2026"],
-    "primaryCta": { "label": "Preis berechnen", "href": "/anfrage?leistung=dachinspektion", "intent": "calculator" },
-    "secondaryCta": { "label": "Beispielbericht ansehen", "href": "/projekte#beispielbericht", "intent": "sample" },
+    "bullets": [
+      "Marktpreise als Spanne mit Quelle",
+      "Vier Verfahren im Vergleich",
+      "Quellenliste, Stand 03.12.2026"
+    ],
+    "primaryCta": {
+      "label": "Preis berechnen",
+      "href": "/anfrage?leistung=dachinspektion",
+      "intent": "calculator"
+    },
+    "secondaryCta": {
+      "label": "Beispielbericht ansehen",
+      "href": "/projekte#beispielbericht",
+      "intent": "sample"
+    },
     "visual": "hero-ratgeber-dachinspektion-drohne-kosten",
     "note": "Richtpreis in einer Minute. Kontaktdaten erst am Ende."
   },
-  "meta": { "publishedAt": "2026-12-03", "readingMinutes": 6 },
+  "meta": {
+    "publishedAt": "2026-12-03",
+    "readingMinutes": 6
+  },
   "sections": [
     {
       "type": "articleBody",
@@ -71,7 +93,10 @@
           "id": "ablauf",
           "title": "Wie läuft eine Dachinspektion mit Drohne ab?",
           "content": [
-            { "type": "p", "text": "Eine Dachinspektion mit Drohne läuft in vier Schritten ab. Für die Inspektion eines Einfamilienhauses nennt ein Branchenportal rund 1 Stunde." },
+            {
+              "type": "p",
+              "text": "Eine Dachinspektion mit Drohne läuft in vier Schritten ab. Für die Inspektion eines Einfamilienhauses nennt ein Branchenportal rund 1 Stunde."
+            },
             {
               "type": "ol",
               "items": [
@@ -80,6 +105,10 @@
                 "Flug vor Ort: Erst entsteht die Übersicht. Dann folgen Zoomaufnahmen von First, Kehlen, Anschlüssen, Durchdringungen und Rinnen.",
                 "Flugbefund erhalten: Jeder Befund steht mit Bild und Lage im Bericht, sortiert nach drei Stufen: Zuerst prüfen, Beobachten, Unauffällig."
               ]
+            },
+            {
+              "type": "visual",
+              "visual": "zwischen-ratgeber-dachinspektion-drohne-kosten"
             }
           ]
         },
@@ -94,12 +123,37 @@
             {
               "type": "table",
               "caption": "Vier Wege aufs Dach im Vergleich, Marktpreise mit Quelle",
-              "head": ["Verfahren", "Preis am Markt", "Stärke", "Grenze"],
+              "head": [
+                "Verfahren",
+                "Preis am Markt",
+                "Stärke",
+                "Grenze"
+              ],
               "rows": [
-                ["Drohne", "150 bis 500 Euro für ein Einfamilienhaus (drohnen.de, clean-invoice.com)", "Ganze Dachfläche in Bildern, niemand steigt aufs Dach", "Kein Anfassen, keine Reparatur, kein Blick unter die Deckung"],
-                ["Begehung durch den Dachdecker", "150 bis 350 Euro für Sichtprüfung mit Protokoll (clean-invoice.com)", "Prüfung mit Hand und Auge, kleine Reparaturen sofort", "Absturzsicherung nötig, steile und brüchige Dächer nur mit Aufwand"],
-                ["Gerüst", "6 bis 9 Euro je m² Gerüstfläche, oft mindestens rund 1.200 Euro (sanier.de, meister-job.de)", "Sicherer Arbeitsplatz für Reparatur und Sanierung", "Für eine reine Sichtprüfung viel Aufwand"],
-                ["Hubsteiger", "Miete rund 155 bis 280 Euro netto je Tag, dazu Transport und Versicherung (Vermieter Biberger)", "Kommt nah heran, Reparatur an einzelnen Stellen möglich", "Braucht Zufahrt und Stellfläche, Reichweite begrenzt"]
+                [
+                  "Drohne",
+                  "150 bis 500 Euro für ein Einfamilienhaus (drohnen.de, clean-invoice.com)",
+                  "Ganze Dachfläche in Bildern, niemand steigt aufs Dach",
+                  "Kein Anfassen, keine Reparatur, kein Blick unter die Deckung"
+                ],
+                [
+                  "Begehung durch den Dachdecker",
+                  "150 bis 350 Euro für Sichtprüfung mit Protokoll (clean-invoice.com)",
+                  "Prüfung mit Hand und Auge, kleine Reparaturen sofort",
+                  "Absturzsicherung nötig, steile und brüchige Dächer nur mit Aufwand"
+                ],
+                [
+                  "Gerüst",
+                  "6 bis 9 Euro je m² Gerüstfläche, oft mindestens rund 1.200 Euro (sanier.de, meister-job.de)",
+                  "Sicherer Arbeitsplatz für Reparatur und Sanierung",
+                  "Für eine reine Sichtprüfung viel Aufwand"
+                ],
+                [
+                  "Hubsteiger",
+                  "Miete rund 155 bis 280 Euro netto je Tag, dazu Transport und Versicherung (Vermieter Biberger)",
+                  "Kommt nah heran, Reparatur an einzelnen Stellen möglich",
+                  "Braucht Zufahrt und Stellfläche, Reichweite begrenzt"
+                ]
               ]
             },
             {
@@ -116,7 +170,10 @@
               "type": "p",
               "text": "Die Drohne reicht, wenn Sie wissen wollen, in welchem Zustand das Dach ist. Sie reicht nicht, wenn etwas geprüft werden muss, das im Bild nicht zu sehen ist."
             },
-            { "type": "h3", "text": "Dafür reicht die Drohne" },
+            {
+              "type": "h3",
+              "text": "Dafür reicht die Drohne"
+            },
             {
               "type": "ul",
               "items": [
@@ -126,7 +183,10 @@
                 "Dächer, die schwer oder nur mit Risiko zu begehen sind"
               ]
             },
-            { "type": "h3", "text": "Dafür muss jemand aufs Dach" },
+            {
+              "type": "h3",
+              "text": "Dafür muss jemand aufs Dach"
+            },
             {
               "type": "ul",
               "items": [
@@ -160,17 +220,72 @@
         }
       ],
       "sources": [
-        { "label": "Drohne für Dach und PV Inspektion 2026: Lohnt sich der Einstieg? (Preisangaben)", "url": "https://www.drohnen.de/86794/drohne-fuer-dach-pv-inspektion-2026-lohnt-sich-der-einstieg/", "publisher": "drohnen.de, 14.07.2026", "accessed": "2026-12-03" },
-        { "label": "Dachwartung: Protokoll, Kosten und Checkliste 2026", "url": "https://www.clean-invoice.com/wissen/dachdecker/dachwartung-protokoll-vorteile", "publisher": "Clean Invoice, 05.03.2026", "accessed": "2026-12-03" },
-        { "label": "Gerüstbau: Preise und Kosten", "url": "https://www.sanier.de/geruestbau/preise-und-kosten", "publisher": "sanier.de, 27.10.2025", "accessed": "2026-12-03" },
-        { "label": "Dachdecker Kosten: Stundensatz und Gerüst", "url": "https://meister-job.de/was-kosten-dachdecker/", "publisher": "Meister-Job, 02.09.2026", "accessed": "2026-12-03" },
-        { "label": "Mietkosten für Arbeitsbühnen (Anhängerbühne 13 m, LKW Bühne 20 m)", "url": "https://biberger.de/en/pages/mietkosten", "publisher": "Biberger, Concept-B GmbH", "accessed": "2026-12-03" },
-        { "label": "Arbeitsschutzprämie Drohnen: Anforderungen (Informationsblatt)", "url": "https://www.bgbau.de/fileadmin/Produkte/Arbeitsschutzpraemie/Drohnen_Anforderungen.pdf", "publisher": "BG BAU, 09.11.2026", "accessed": "2026-12-03" },
-        { "label": "Dach über dem Kopf: regelmäßige Überprüfung (mit dem Zentralverband des Deutschen Dachdeckerhandwerks)", "url": "https://web.de/magazine/ratgeber/haus-garten/dach-kopf-regelmaessige-ueberpruefung-34541550", "publisher": "dpa/tmn bei WEB.DE, 11.05.2020", "accessed": "2026-12-03" },
-        { "label": "Wer bei Sturmschäden haftet und zahlt", "url": "https://www.haufe.de/immobilien/verwaltung/sturmschaeden-das-muessen-immobilienverwalter-beachten_258_510194.html", "publisher": "Haufe, 26.10.2026", "accessed": "2026-12-03" },
-        { "label": "Dachwartung mit System", "url": "https://vdiv.de/publikationen/magazine/detail/dachwartung-mit-system", "publisher": "VDIV Deutschland", "accessed": "2026-12-03" },
-        { "label": "Dachinspektion per Drohne: Luftbilder unterstützen Wartung und Schadensfrüherkennung", "url": "https://www.baulinks.de/webplugin/2026/1083.php4", "publisher": "Baulinks, 28.07.2026", "accessed": "2026-12-03" },
-        { "label": "§ 21h Luftverkehrs Ordnung: Betrieb in geografischen Gebieten", "url": "https://www.gesetze-im-internet.de/luftvo_2015/__21h.html", "publisher": "Bundesministerium der Justiz", "accessed": "2026-12-03" }
+        {
+          "label": "Drohne für Dach und PV Inspektion 2026: Lohnt sich der Einstieg? (Preisangaben)",
+          "url": "https://www.drohnen.de/86794/drohne-fuer-dach-pv-inspektion-2026-lohnt-sich-der-einstieg/",
+          "publisher": "drohnen.de, 14.07.2026",
+          "accessed": "2026-12-03"
+        },
+        {
+          "label": "Dachwartung: Protokoll, Kosten und Checkliste 2026",
+          "url": "https://www.clean-invoice.com/wissen/dachdecker/dachwartung-protokoll-vorteile",
+          "publisher": "Clean Invoice, 05.03.2026",
+          "accessed": "2026-12-03"
+        },
+        {
+          "label": "Gerüstbau: Preise und Kosten",
+          "url": "https://www.sanier.de/geruestbau/preise-und-kosten",
+          "publisher": "sanier.de, 27.10.2025",
+          "accessed": "2026-12-03"
+        },
+        {
+          "label": "Dachdecker Kosten: Stundensatz und Gerüst",
+          "url": "https://meister-job.de/was-kosten-dachdecker/",
+          "publisher": "Meister-Job, 02.09.2026",
+          "accessed": "2026-12-03"
+        },
+        {
+          "label": "Mietkosten für Arbeitsbühnen (Anhängerbühne 13 m, LKW Bühne 20 m)",
+          "url": "https://biberger.de/en/pages/mietkosten",
+          "publisher": "Biberger, Concept-B GmbH",
+          "accessed": "2026-12-03"
+        },
+        {
+          "label": "Arbeitsschutzprämie Drohnen: Anforderungen (Informationsblatt)",
+          "url": "https://www.bgbau.de/fileadmin/Produkte/Arbeitsschutzpraemie/Drohnen_Anforderungen.pdf",
+          "publisher": "BG BAU, 09.11.2026",
+          "accessed": "2026-12-03"
+        },
+        {
+          "label": "Dach über dem Kopf: regelmäßige Überprüfung (mit dem Zentralverband des Deutschen Dachdeckerhandwerks)",
+          "url": "https://web.de/magazine/ratgeber/haus-garten/dach-kopf-regelmaessige-ueberpruefung-34541550",
+          "publisher": "dpa/tmn bei WEB.DE, 11.05.2020",
+          "accessed": "2026-12-03"
+        },
+        {
+          "label": "Wer bei Sturmschäden haftet und zahlt",
+          "url": "https://www.haufe.de/immobilien/verwaltung/sturmschaeden-das-muessen-immobilienverwalter-beachten_258_510194.html",
+          "publisher": "Haufe, 26.10.2026",
+          "accessed": "2026-12-03"
+        },
+        {
+          "label": "Dachwartung mit System",
+          "url": "https://vdiv.de/publikationen/magazine/detail/dachwartung-mit-system",
+          "publisher": "VDIV Deutschland",
+          "accessed": "2026-12-03"
+        },
+        {
+          "label": "Dachinspektion per Drohne: Luftbilder unterstützen Wartung und Schadensfrüherkennung",
+          "url": "https://www.baulinks.de/webplugin/2026/1083.php4",
+          "publisher": "Baulinks, 28.07.2026",
+          "accessed": "2026-12-03"
+        },
+        {
+          "label": "§ 21h Luftverkehrs Ordnung: Betrieb in geografischen Gebieten",
+          "url": "https://www.gesetze-im-internet.de/luftvo_2015/__21h.html",
+          "publisher": "Bundesministerium der Justiz",
+          "accessed": "2026-12-03"
+        }
       ]
     },
     {
@@ -199,26 +314,62 @@
           "answer": "Ja, Wärmebilder vom Dach kosten {preis:dach-waermebild} zusätzlich. Sinnvoll sind sie nur in der Heizperiode und früh am Morgen, wenn es außen deutlich kälter ist als innen. Viele Dachflächen lassen sich von außen aber nicht sicher beurteilen. Was Wärmebilder zeigen, erklärt der [Ratgeber zur Wärmebildkamera](/ratgeber/waermebildkamera-leihen-oder-beauftragen)."
         }
       ],
-      "cta": { "label": "Preis berechnen", "href": "/anfrage?leistung=dachinspektion", "intent": "calculator" },
-      "secondaryCta": { "label": "Beispielbericht ansehen", "href": "/projekte#beispielbericht", "intent": "sample" }
+      "cta": {
+        "label": "Preis berechnen",
+        "href": "/anfrage?leistung=dachinspektion",
+        "intent": "calculator"
+      },
+      "secondaryCta": {
+        "label": "Beispielbericht ansehen",
+        "href": "/projekte#beispielbericht",
+        "intent": "sample"
+      }
     },
     {
       "type": "links",
       "title": "Weiterlesen: Leistung, Branchen und Preise",
       "items": [
-        { "label": "Dachinspektion mit der Drohne", "href": "/leistungen/dachinspektion", "text": "Ablauf, Ergebnis und Paket der Leistung." },
-        { "label": "Drohnenservice für Dachdecker und Zimmerer", "href": "/branchen/dachdecker", "text": "Aufmaß und Zustand vor dem Angebot." },
-        { "label": "Drohnenservice für Hausverwaltungen", "href": "/branchen/hausverwaltung", "text": "Grundlage für den Beschluss der Eigentümer." },
-        { "label": "Alle Preise und Rechner", "href": "/preise", "text": "Pakete, Zuschläge und Kosten der Anfahrt." }
+        {
+          "label": "Dachinspektion mit der Drohne",
+          "href": "/leistungen/dachinspektion",
+          "text": "Ablauf, Ergebnis und Paket der Leistung."
+        },
+        {
+          "label": "Drohnenservice für Dachdecker und Zimmerer",
+          "href": "/branchen/dachdecker",
+          "text": "Aufmaß und Zustand vor dem Angebot."
+        },
+        {
+          "label": "Drohnenservice für Hausverwaltungen",
+          "href": "/branchen/hausverwaltung",
+          "text": "Grundlage für den Beschluss der Eigentümer."
+        },
+        {
+          "label": "Alle Preise und Rechner",
+          "href": "/preise",
+          "text": "Pakete, Zuschläge und Kosten der Anfahrt."
+        }
       ]
     },
     {
       "type": "cta",
       "title": "In einer Minute zum Richtpreis für Ihr Dach",
       "text": "Nennen Sie Dachfläche und Ort. Den Festpreis erhalten Sie schriftlich, bevor wir fliegen.",
-      "bullets": ["Festpreis vor dem Flug", "Bericht mit Prioritätenliste", "Antwort am selben Werktag"],
-      "primary": { "label": "Preis berechnen", "href": "/anfrage?leistung=dachinspektion", "intent": "calculator" },
-      "secondary": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" }
+      "bullets": [
+        "Festpreis vor dem Flug",
+        "Bericht mit Prioritätenliste",
+        "Antwort am selben Werktag"
+      ],
+      "primary": {
+        "label": "Preis berechnen",
+        "href": "/anfrage?leistung=dachinspektion",
+        "intent": "calculator"
+      },
+      "secondary": {
+        "label": "Rückruf anfordern",
+        "href": "/kontakt#rueckruf",
+        "intent": "callback"
+      }
     }
   ]
 }

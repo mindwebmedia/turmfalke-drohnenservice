@@ -49,11 +49,11 @@ JOBS = [
     ('wohnhaus-sturm', 'hero-branche-versicherungen', None,
      'Ziegeldach eines Wohnhauses nach einem Sturm aus der Luft, fehlende Ziegel, freiliegende Lattung und graue Plane'),
     # Regionen (Landschaft, kein Stadtbild, kein bestimmter Ort)
-    ('wiese-hoch', 'hero-region-saarland', (0.25, 0.0, 1.0, 0.75),
+    ('wiese-hoch', 'hero-region-saarland', (0.0, 0.0, 0.75, 0.75),
      'Hügelland mit Mischwald, Feldern und einem Dorf am Hang aus der Luft, kein bestimmter Ort'),
     ('wiese-schraeg', 'hero-region-st-wendel', (0.25, 0.0, 1.0, 0.75),
      'Waldrand mit Hochsitz über einer hohen Wiese im Morgendunst aus der Luft, kein bestimmter Ort'),
-    ('wiese-hoch', 'hero-region-kaiserslautern', (0.0, 0.1, 0.75, 0.85),
+    ('wiese-hoch', 'hero-region-kaiserslautern', (0.25, 0.12, 1.0, 0.87),
      'Mischwald, Felder und Wiesen mit einer Landstraße im Hügelland aus der Luft, kein bestimmter Ort'),
     # Seiten
     ('wiese-hoch', 'hero-einsatzgebiet', None,
@@ -68,7 +68,7 @@ JOBS = [
     ('detail-marke', 'hero-ratgeber-drohnenvermessung-genauigkeit-kosten', None,
      'Messmarke mit schwarz weißem Schachmuster auf Schotter, dahinter unscharf ein Baufeld mit Bagger und Erdhaufen'),
     ('wohnhaus-frostnah', 'hero-ratgeber-waermebildkamera-leihen-oder-beauftragen', None,
-     'Wohnhäuser an einer Straße an einem frostigen Morgen aus der Luft, auf einigen Dächern liegt Raureif'),
+     'Wohnhäuser an einer Straße in der kalten Morgendämmerung aus der Luft, Gärten und Wiesen mit Raureif'),
     ('detail-vorbereitung', 'hero-ratgeber-drohnenflug-regeln-saarland-rheinland-pfalz', (0.0, 0.1, 0.75, 0.85),
      'Vereinfachte Drohne auf einer runden Startmatte am Rand eines Feldwegs senkrecht von oben'),
     ('wiese-kitz', 'hero-ratgeber-kitzrettung-drohne-ablauf', None,

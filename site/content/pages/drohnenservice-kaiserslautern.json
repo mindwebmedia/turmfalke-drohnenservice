@@ -33,7 +33,7 @@
       "title": "Drohnenservice in Kaiserslautern: Leistungen und Preise",
       "intro": "Zu jedem Preis kommt in Kaiserslautern die Anfahrt der zweiten Zone dazu.",
       "items": [
-        { "icon": "solar", "title": "PV Thermografie", "text": "Sie sehen, welche Module auffällig sind und welche zuerst geprüft werden sollten. Ab {preis:pv-check-gewerbe} für Anlagen bis 100 kWp.", "href": "/leistungen/pv-thermografie", "linkLabel": "Zur PV Thermografie" },
+        { "icon": "solar", "title": "PV Thermografie", "text": "Sie sehen, welche Module auffällig sind und welche zuerst geprüft werden sollten. Ab {preis:pv-check-privat} für Anlagen bis 30 kWp, {preis:pv-check-gewerbe} bis 100 kWp.", "href": "/leistungen/pv-thermografie", "linkLabel": "Zur PV Thermografie" },
         { "icon": "roof", "title": "Dachinspektion", "text": "Ein Bericht mit Bildern und Prioritäten für Eigentümer und Verwalter. Ab {preis:dach-check} für Gebäude bis 500 m² Dachfläche.", "href": "/leistungen/dachinspektion", "linkLabel": "Zur Dachinspektion" },
         { "icon": "ruler", "title": "Drohnenvermessung", "text": "Bestand als maßhaltiges 3D Modell für Architekten und Planer. Ab {preis:aufmass-3d} für ein Gebäude oder bis 1 Hektar.", "href": "/leistungen/drohnenvermessung", "linkLabel": "Zur Drohnenvermessung" }
       ],

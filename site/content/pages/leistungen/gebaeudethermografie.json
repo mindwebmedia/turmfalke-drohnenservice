@@ -1,5 +1,5 @@
 {
-  "_note": "Leistungsseite Gebäudethermografie, Copy Agent Leistungen A. Aufbau wie PV Thermografie, ohne eigenen Rechnerblock (der Rechner hat bei dieser Leistung keine Eingabe, der Einstieg läuft über die Buttons der Pakete). Keine Preiszahl in Title und Description (Leitfaden 8.3). Schritt 3 trägt statt einer Dauer die Tageszeit „vor Sonnenaufgang“ (F13). Quellen über die Faktenliste hinaus: Blick vom Boden und aus der Luft, Detail an Fenstern, Dachflächen (Karlsruher Institut für Technologie, Remote Sensing 2023, https://publikationen.bibliothek.kit.edu/1000154253/150038188). Vorbereitung des Hauses: 24 Stunden heizen, Nachtabsenkung aus, Fenster zu, Rollläden oben (Zukunft Altbau, https://www.energie-fachberater.de/news/roentgenblick-fuers-haus-wann-sich-eine-thermografie-lohnt.php). Warnung vor bunten Bildern (Verbraucherzentrale Rheinland-Pfalz, 27.02.2024). Vollständig in 03_content/research-leistungen-a.md Abschnitt 3. Annahmen in 03_content/FAKTEN_OFFEN-leistungen-a.md, vor allem: Preis gilt je Gebäude, Messbedingungen stehen im Bericht, Abgrenzung zum Zuschlag Wärmebild der Dachinspektion. Die Demo trägt keine markierten Befunde, weil das Bild noch nicht vorliegt.",
+  "_note": "Leistungsseite Gebäudethermografie, Copy Agent Leistungen A. Aufbau wie PV Thermografie, ohne eigenen Rechnerblock (der Rechner hat bei dieser Leistung keine Eingabe, der Einstieg läuft über die Buttons der Pakete). Keine Preiszahl in Title und Description (Leitfaden 8.3). Schritt 3 trägt statt einer Dauer die Tageszeit „vor Sonnenaufgang“ (F13). Quellen über die Faktenliste hinaus: Blick vom Boden und aus der Luft, Detail an Fenstern, Dachflächen (Karlsruher Institut für Technologie, Remote Sensing 2023, https://publikationen.bibliothek.kit.edu/1000154253/150038188). Vorbereitung des Hauses: 24 Stunden heizen, Nachtabsenkung aus, Fenster zu, Rollläden oben (Zukunft Altbau, https://www.energie-fachberater.de/news/roentgenblick-fuers-haus-wann-sich-eine-thermografie-lohnt.php). Warnung vor bunten Bildern (Verbraucherzentrale Rheinland-Pfalz, 27.02.2024). Vollständig in 03_content/research-leistungen-a.md Abschnitt 3. Annahmen in 03_content/FAKTEN_OFFEN-leistungen-a.md, vor allem: Preis gilt je Gebäude, Messbedingungen stehen im Bericht, Abgrenzung zum Zuschlag Wärmebild der Dachinspektion. Die Demo trägt keine markierten Befunde, weil das Bild noch nicht vorliegt. Ergänzt am 06.12.2026: innen oder außen (Deutsche Handwerks Zeitung, research-leistungen-a.md G7, R4.5), Steildach (energie-fachberater.de laut research-foren-2026-12.md, G6 KIT Studie), 24 Stunden heizen und 5 °C (G3).",
   "type": "service",
   "teaser": "Wärmebilder von Dach und Fassade in der Heizperiode. Der Bericht zeigt auffällige Stellen als Hinweis für die Energieberatung.",
   "seo": {
@@ -112,6 +112,7 @@
     },
     {
       "type": "compare",
+      "band": "zwischen-gebaeudethermografie",
       "id": "vergleich",
       "title": "Drohne oder Handkamera vom Boden: was welcher Weg zeigt",
       "intro": "Beide Wege brauchen dieselben Bedingungen. Sie unterscheiden sich im Blickwinkel.",
@@ -174,7 +175,15 @@
         },
         {
           "question": "Wann ist eine Thermografie am Haus möglich?",
-          "answer": "Eine Thermografie am Haus ist nur in der Heizperiode möglich. Zwischen innen und außen braucht es mindestens 10 Kelvin Unterschied, besser 15 Kelvin. Aufgenommen wird früh morgens vor Sonnenaufgang, bei trockenem Wetter und wenig Wind. Passt das Wetter nicht, stimmen wir einen neuen Termin ab."
+          "answer": "Eine Thermografie am Haus ist nur in der Heizperiode möglich. Zwischen innen und außen braucht es mindestens 10 Kelvin Unterschied, besser 15 Kelvin. Das Haus sollte etwa 24 Stunden vorher durchgehend beheizt sein, draußen sollte es nicht wärmer als etwa 5 °C sein. Aufgenommen wird früh morgens vor Sonnenaufgang, bei trockenem Wetter und wenig Wind. Passt das Wetter nicht, stimmen wir einen neuen Termin ab."
+        },
+        {
+          "question": "Ist die Thermografie von innen oder von außen besser?",
+          "answer": "Am meisten zeigt die Verbindung von beidem. Zu einer fachgerechten Untersuchung gehören nach Angaben eines Thermografen bis zu 30 Aufnahmen, die meisten von innen. Von außen und von oben sehen Sie Hülle und Dach im Zusammenhang. Der Wärme Check Gebäude nimmt von außen und von oben auf, Aufnahmen von innen kommen von Ihrem Energieberater. Mehr im [Ratgeber Thermografie am Haus: innen oder außen](/ratgeber/gebaeudethermografie-innen-oder-aussen)."
+        },
+        {
+          "question": "Warum lässt sich ein Steildach schwer thermografieren?",
+          "answer": "Steildächer lassen sich laut einem Fachportal für Energieberatung kaum sinnvoll thermografieren. Die meisten Dachflächen und hinterlüftete Fassaden lassen sich von außen nicht sicher beurteilen. In klaren Nächten spiegelt sich zudem der Himmel auf den Dachflächen und senkt den Kontrast. Das Wärmebild von oben liefert dort Hinweise, keine Aussage über die Dämmung."
         },
         {
           "question": "Was zeigt das Wärmebild vom Haus und was nicht?",

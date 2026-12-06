@@ -8,7 +8,7 @@ import type { CalcQuantity } from '@config';
  * Stufen des Reglers. Die Bereiche sind groß (10 bis 20.000 kWp), ein gleichmäßiger Regler wäre unten zu grob.
  * Deshalb wächst die Schrittweite mit der Größe: bis zum Zehnfachen der Grundstufe in Grundstufen,
  * danach je Zehnerpotenz in halben Potenzen (100, 150, 200 ... 1.000, 1.500 ...).
- * Die enthaltene Menge, die Schwelle zum Tagessatz, der Startwert und die Schnellwahl sind immer eine Stufe.
+ * Die enthaltene Menge, die Grenze des Einstiegspakets, die Schwelle zum Tagessatz, der Startwert und die Schnellwahl sind immer eine Stufe.
  */
 export function buildTicks(quantity: CalcQuantity): number[] {
   const { min, max, step } = quantity;
@@ -22,7 +22,7 @@ export function buildTicks(quantity: CalcQuantity): number[] {
     guard += 1;
   }
   ticks.add(max);
-  for (const extra of [quantity.included, quantity.default, quantity.dayRate?.from, ...(quantity.presets ?? []).map((preset) => preset.value)]) {
+  for (const extra of [quantity.included, quantity.default, quantity.dayRate?.from, quantity.entry?.upTo, ...(quantity.presets ?? []).map((preset) => preset.value)]) {
     if (extra !== undefined && extra >= min && extra <= max) ticks.add(extra);
   }
   return [...ticks].sort((a, b) => a - b);

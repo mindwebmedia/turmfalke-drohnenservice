@@ -1,5 +1,5 @@
 {
-  "_note": "Branchenseite Solar (Copy Agent Branchen). Recherche und Quellen: 03_content/research-branchen.md, Abschnitt 1. Belege außerhalb der Faktenliste: Leitfaden VdS 3145:2025-06 der Versicherer, Abschnitte 4.6 und 4.7.1 (Sichtprüfung jährlich, wiederkehrende Prüfung mindestens alle 4 Jahre, Sichtkontrolle nach Sturm, Thermografie ersetzt die Prüfung nicht): https://shop.vds.de/download/vds-3145. Wetterwerte F02, Zeitvergleich F08 (Internationale Energieagentur), Grenzen F06 und F07. Rechenbeispiel: Die Anlagengröße ist ein Beispielwert, der Rechenweg (bis 100 kWp Paket, darüber Zuschlag je kWp) folgt site.config.ts. Die Seite nennt bewusst keine Summe, weil Preise dem Umschalter folgen. Der Button nach dem Rechenbeispiel übergibt 250 kWp an den Rechner. Annahmen stehen in 03_content/FAKTEN_OFFEN-branchen.md.",
+  "_note": "Branchenseite Solar (Copy Agent Branchen). Recherche und Quellen: 03_content/research-branchen.md, Abschnitt 1. Belege außerhalb der Faktenliste: Leitfaden VdS 3145:2025-06 der Versicherer, Abschnitte 4.6 und 4.7.1 (Sichtprüfung jährlich, wiederkehrende Prüfung mindestens alle 4 Jahre, Sichtkontrolle nach Sturm, Thermografie ersetzt die Prüfung nicht): https://shop.vds.de/download/vds-3145. Wetterwerte F02, Zeitvergleich F08 (Internationale Energieagentur), Grenzen F06 und F07. Rechenbeispiel: Die Anlagengröße ist ein Beispielwert, der Rechenweg (bis 100 kWp Paket, darüber Zuschlag je kWp) folgt site.config.ts. Die Seite nennt bewusst keine Summe, weil Preise dem Umschalter folgen. Der Button nach dem Rechenbeispiel übergibt 250 kWp an den Rechner. Annahmen stehen in 03_content/FAKTEN_OFFEN-branchen.md. Ergänzt am 06.12.2026: PV Check Privat bis 30 kWp und Partnerpreis Inbetriebnahme Check 290 € netto je Anlage (Entscheidung von Joel vom 06.12.2026). DGS Gutachter laut pv magazine vom 17.07.2026 und jährliche Prüfung großer Anlagen (haustechnikdialog.de): 03_content/research-foren-2026-12.md.",
   "type": "industry",
   "teaser": "Für Betreiber von PV Anlagen und Solarteure: auffällige Module finden, Dach aufmessen, Übergabe dokumentieren. Mit Rechenbeispiel.",
   "seo": {
@@ -12,11 +12,11 @@
     "eyebrow": "Für Betreiber und Solarteure",
     "h1": "PV Anlage prüfen mit der Drohne: für Betreiber und Solarteure",
     "sub": "Der Ertrag stimmt nicht, und niemand weiß, wie es den Modulen geht. Wir prüfen Ihre PV Anlage aus der Luft und nennen die Module, die zuerst geprüft werden sollten.",
-    "bullets": ["PV Check Gewerbe bis 100 kWp", "Bericht mit Prioritätenliste", "Im Saarland und in Rheinland-Pfalz"],
+    "bullets": ["PV Check Privat und Gewerbe zum Festpreis", "Bericht mit Prioritätenliste", "Im Saarland und in Rheinland-Pfalz"],
     "primaryCta": { "label": "Preis berechnen", "href": "/anfrage?leistung=pv-thermografie", "intent": "calculator" },
     "secondaryCta": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" },
     "visual": "hero-branche-solar",
-    "priceFrom": "pv-check-gewerbe",
+    "priceFrom": "pv-check-privat",
     "note": "Richtpreis in einer Minute. Kontaktdaten erst am Ende."
   },
   "sections": [
@@ -80,7 +80,7 @@
       "id": "partner",
       "tone": "muted",
       "title": "Für Solarbetriebe mit Wartungsverträgen: das Partner Abo",
-      "text": "Im Partner Abo fliegen wir 2 oder 4 Einsätze im Monat für Ihren Betrieb, zum festen Monatspreis. Zu jedem Einsatz gehören der Flugbefund und ein kurzer Film für Ihre Kanäle.",
+      "text": "Im Partner Abo fliegen wir 2 oder 4 Einsätze im Monat zum festen Monatspreis. Den Inbetriebnahme Check buchen Solarteure für {preis:pv-inbetriebnahme-partner} je Anlage.",
       "primary": { "label": "Zum Partner Abo", "href": "/partner", "intent": "link" },
       "showPhone": false
     },
@@ -104,6 +104,14 @@
         {
           "question": "Muss die Anlage für den Flug abgeschaltet werden?",
           "answer": "Nein, die Anlage muss laufen. PV Thermografie wird bei Sonne im laufenden Betrieb gemacht. Die Spezifikation IEC TS 62446-3 nennt mindestens 600 W/m² Einstrahlung, Wind unter 28 km/h und wenig Bewölkung. Passt das Wetter nicht, stimmen wir einen neuen Termin ab."
+        },
+        {
+          "question": "Was kostet der Check bei der Inbetriebnahme für Solarteure?",
+          "answer": "Für Solarteure kostet der Inbetriebnahme Check {preis:pv-inbetriebnahme-partner} je Anlage, als Partnerpreis über das [Partnerprogramm](/partner). Sie beauftragen über Ihren Betrieb, wir fliegen mehrere Anlagen an einem Tag. Betreiber, die selbst beauftragen, zahlen bis 30 kWp den PV Check Privat und bis 100 kWp den PV Check Gewerbe. Eine Thermografie bei Inbetriebnahme nennt ein Gutachter der Deutschen Gesellschaft für Sonnenenergie als Mindestforderung."
+        },
+        {
+          "question": "Wann sollte die zweite Prüfung nach der Inbetriebnahme folgen?",
+          "answer": "Die zweite Prüfung sollte spätestens ein Jahr nach der Inbetriebnahme folgen. Das nennt ein Gutachter der Deutschen Gesellschaft für Sonnenenergie laut pv magazine vom 17.07.2026. Große Anlagen, etwa auf Freiflächen, sollten mindestens einmal im Jahr geprüft werden. Die elektrische Prüfung nach dem Leitfaden VdS 3145 bleibt davon unberührt: Sichtprüfung jedes Jahr, wiederkehrende Prüfung mindestens alle 4 Jahre."
         },
         {
           "question": "Lohnt sich eine eigene Wärmebilddrohne für unseren Betrieb?",

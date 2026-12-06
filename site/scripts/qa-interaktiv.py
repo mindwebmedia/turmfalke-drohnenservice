@@ -150,6 +150,15 @@ def run_calculator(page: Page, label: str) -> None:
     check("690" in result.inner_text(), f"{label}/rechner/startwert-pv", result.inner_text().replace("\n", " ")[:80])
     shot(page, f"{label}-rechner-preise-start", calc)
 
+    # PV Check Privat bis 30 kWp (Entscheidung von Joel vom 06.12.2026): Einfamilienhaus mit 10 kWp, 399 € brutto.
+    calc.locator("[data-preset='einfamilienhaus']").click()
+    page.wait_for_timeout(200)
+    check("335,29" in result.inner_text(), f"{label}/rechner/pv-privat-netto", result.inner_text().replace("\n", " ")[:80])
+    calc.get_by_role("button", name="Privat").click()
+    page.wait_for_timeout(200)
+    check("399" in result.inner_text() and "inkl. USt." in result.inner_text(), f"{label}/rechner/pv-privat-brutto", result.inner_text().replace("\n", " ")[:80])
+    calc.get_by_role("button", name="Unternehmen").click()
+
     # Dachinspektion mit Schnellwahl, Wärmebild und Postleitzahl in Zone 2.
     calc.locator("label", has_text="Dachinspektion").click()
     calc.locator("[data-preset='halle']").click()

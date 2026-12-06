@@ -1,0 +1,418 @@
+{
+  "_note": "Ratgeber vom Content und SEO Redakteur, 06.12.2026. Grundlage: 03_content/research-foren-2026-12.md (Abschnitt PV) und research-ratgeber.md Abschnitt 1. Hauptkeyword „pv anlage wartung“, weil „pv anlage prüfen“ das Hauptkeyword von /branchen/solar ist. Die Termine der DGS stammen aus einem Bericht von pv magazine vom 17.07.2026, zitiert beim Vergleichsportal reduco.ai. Das Preisband von reduco.ai ist eine Marktorientierung in brutto. Eigene Preise nur über Platzhalter, PV Check Privat nach der Entscheidung von Joel vom 06.12.2026. Die Forumsfrage zur eigenen Drohne stammt aus energiesparhaus.at, Thread 71160.",
+  "type": "article",
+  "label": "PV Anlage prüfen: wann und wie oft",
+  "teaser": "Wann eine PV Anlage geprüft werden sollte: Inbetriebnahme, erstes Jahr, Sichtprüfung jedes Jahr und Thermografie bei großen Anlagen.",
+  "seo": {
+    "title": "PV Anlage Wartung: wann, wie oft | {marke}",
+    "description": "PV Anlage Wartung: erste Thermografie zur Inbetriebnahme, zweite spätestens nach einem Jahr, Sichtprüfung jedes Jahr. Termine, Kosten und Grenzen.",
+    "primaryKeyword": "pv anlage wartung",
+    "secondaryKeywords": [
+      "pv anlage prüfen",
+      "photovoltaik wartung",
+      "solaranlage wartung",
+      "pv thermografie",
+      "pv anlage mit drohne prüfen"
+    ]
+  },
+  "hero": {
+    "eyebrow": "Ratgeber",
+    "h1": "PV Anlage prüfen und Wartung planen: wann und wie oft?",
+    "sub": "Die Termine für Thermografie, Sichtprüfung und elektrische Prüfung im Überblick, mit Quellen. Für Betreiber von Hausdächern, Gewerbedächern und Solarparks.",
+    "bullets": [
+      "Termine in einer Tabelle",
+      "Marktpreise als Spanne mit Quelle",
+      "Quellenliste, Stand 06.12.2026"
+    ],
+    "primaryCta": {
+      "label": "Preis berechnen",
+      "href": "/anfrage?leistung=pv-thermografie",
+      "intent": "calculator"
+    },
+    "secondaryCta": {
+      "label": "Beispielbericht ansehen",
+      "href": "/projekte#beispielbericht",
+      "intent": "sample"
+    },
+    "visual": "hero-ratgeber-pv-anlage-pruefen-wann-wie-oft",
+    "note": "Richtpreis in einer Minute. Kontaktdaten erst am Ende."
+  },
+  "meta": {
+    "publishedAt": "2026-12-06",
+    "readingMinutes": 6
+  },
+  "sections": [
+    {
+      "type": "articleBody",
+      "summary": {
+        "title": "Kurz gesagt",
+        "text": "Eine PV Anlage sollte zur Inbetriebnahme mit Wärmebild geprüft werden und spätestens nach einem Jahr ein zweites Mal. Danach sieht der Leitfaden der Versicherer jedes Jahr eine Sichtprüfung und mindestens alle 4 Jahre eine wiederkehrende Prüfung vor. Große Anlagen sollten mindestens einmal im Jahr geprüft werden."
+      },
+      "toc": true,
+      "sections": [
+        {
+          "id": "termine",
+          "title": "Wann sollte eine PV Anlage geprüft werden?",
+          "content": [
+            {
+              "type": "p",
+              "text": "Die wichtigsten Termine sind die Inbetriebnahme und das Ende des ersten Betriebsjahres. Ein Gutachter der Deutschen Gesellschaft für Sonnenenergie nennt eine stichprobenhafte Thermografie bei der Inbetriebnahme als Mindestforderung. Eine zweite Prüfung soll spätestens nach einem Jahr folgen. So gibt es das Vergleichsportal reduco.ai nach einem Bericht von pv magazine vom 17.07.2026 wieder."
+            },
+            {
+              "type": "table",
+              "caption": "Termine für Prüfung und Wartung einer PV Anlage",
+              "head": [
+                "Anlass",
+                "Was ansteht",
+                "Quelle"
+              ],
+              "rows": [
+                [
+                  "Inbetriebnahme",
+                  "Stichprobenhafte Thermografie als Mindestforderung",
+                  "Gutachter der DGS laut pv magazine, 17.07.2026"
+                ],
+                [
+                  "Spätestens nach einem Jahr",
+                  "Zweite Prüfung",
+                  "Gutachter der DGS laut pv magazine, 17.07.2026"
+                ],
+                [
+                  "Jedes Jahr",
+                  "Sichtprüfung durch eine Elektrofachkraft",
+                  "Leitfaden VdS 3145 der Versicherer"
+                ],
+                [
+                  "Mindestens alle 4 Jahre",
+                  "Wiederkehrende elektrische Prüfung",
+                  "Leitfaden VdS 3145 der Versicherer"
+                ],
+                [
+                  "Nach Sturm oder Gewitter",
+                  "Sichtkontrolle",
+                  "Leitfaden VdS 3145 der Versicherer"
+                ],
+                [
+                  "Vor Ablauf der ersten zwei Jahre",
+                  "Prüfen, ob die Anlage ihre volle Leistung bringt",
+                  "Verbraucherzentrale, Stand 05.11.2024"
+                ],
+                [
+                  "Plötzlicher Ertragsrückgang",
+                  "Ursache suchen, Thermografie als Hilfe",
+                  "Anbieter im Interview mit top agrar, 01.04.2024"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "wie-oft",
+          "title": "Wie oft sollte eine PV Anlage gewartet werden?",
+          "content": [
+            {
+              "type": "p",
+              "text": "Für die elektrische Wartung nennen die Quellen feste Abstände. Der Leitfaden VdS 3145 der Versicherer sieht jedes Jahr eine Sichtprüfung durch eine Elektrofachkraft vor und mindestens alle 4 Jahre eine wiederkehrende Prüfung. Die Verbraucherzentrale nennt spätestens alle 5 Jahre. Das Fachmagazin top agrar empfiehlt eine Prüfung durch den Fachbetrieb alle 2 bis 4 Jahre, bei Bedarf mit Thermografie."
+            },
+            {
+              "type": "p",
+              "text": "Für die Thermografie gibt es kein allgemeines Intervall. Größere Anlagen, etwa auf Freiflächen, sollten laut dem Fachportal haustechnikdialog mindestens einmal im Jahr geprüft werden. Für PV auf Dächern von Gewerbe und Industrie nennt ein Versicherer eine jährliche Thermografie (schadenprisma 1/2024). Viele Versicherer schreiben Sichtprüfung und wiederkehrende Prüfung vor, so co2online."
+            }
+          ]
+        },
+        {
+          "id": "einfamilienhaus",
+          "title": "Lohnt sich die Prüfung auf dem Einfamilienhaus?",
+          "content": [
+            {
+              "type": "p",
+              "text": "Auf dem Einfamilienhaus lohnt sich die Thermografie vor allem bei einem Anlass: nach der Installation, vor Ende der Gewährleistung oder wenn der Ertrag sinkt. Ein Anbieter nennt im Interview mit top agrar wegen der festen Grundkosten eine Schwelle von etwa 50 kW. Das Monitoring zeigt, dass Ertrag fehlt, aber nicht, an welchem Modul es liegt."
+            },
+            {
+              "type": "table",
+              "caption": "Marktpreise für die Prüfung einer Anlage auf dem Einfamilienhaus mit 5 bis 15 kWp, brutto",
+              "head": [
+                "Leistung",
+                "Preis am Markt",
+                "Quelle"
+              ],
+              "rows": [
+                [
+                  "Sichtprüfung",
+                  "120 bis 250 Euro",
+                  "Vergleichsportal reduco.ai"
+                ],
+                [
+                  "Messprotokoll",
+                  "200 bis 450 Euro",
+                  "Vergleichsportal reduco.ai"
+                ],
+                [
+                  "Thermografie",
+                  "150 bis 350 Euro",
+                  "Vergleichsportal reduco.ai"
+                ],
+                [
+                  "Thermografie per Drohne",
+                  "250 bis 600 Euro",
+                  "Vergleichsportal reduco.ai"
+                ],
+                [
+                  "Komplettpaket",
+                  "350 bis 700 Euro",
+                  "Vergleichsportal reduco.ai"
+                ],
+                [
+                  "Wartung für Ein und Zweifamilienhäuser",
+                  "200 bis 300 Euro",
+                  "co2online, 14.05.2019"
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "Die Spannen sind Orientierungswerte. Ob sie netto oder brutto gelten, sagt co2online nicht."
+            }
+          ]
+        },
+        {
+          "id": "selbst-pruefen",
+          "title": "Kann ich die PV Anlage selbst mit einer Drohne prüfen?",
+          "content": [
+            {
+              "type": "p",
+              "text": "Sichtbare Schäden wie Glasbruch, Schmutz oder lose Halterungen zeigt auch eine Drohne mit normaler Kamera. Ob eine eigene kleine Drohne reicht, fragen Hausbesitzer in Foren regelmäßig. Für die Thermografie braucht es eine Wärmebildkamera und Sonne mit mindestens 600 W/m² Einstrahlung. Empfohlen sind höchstens 3 cm je Bildpunkt, eine Zelle soll mit etwa 5 × 5 Bildpunkten abgebildet sein."
+            },
+            {
+              "type": "p",
+              "text": "Wer selbst fliegt, braucht eine Registrierung beim Luftfahrt Bundesamt, sobald die Drohne 250 g wiegt oder eine Kamera trägt, und eine Haftpflichtversicherung. Über die Wohngrundstücke der Nachbarn darf eine Kameradrohne nur mit deren Zustimmung fliegen. Was dabei gilt, erklärt der Ratgeber [Drohne im Wohngebiet und Datenschutz](/ratgeber/drohne-wohngebiet-datenschutz)."
+            },
+            {
+              "type": "p",
+              "text": "Aufs Dach steigen sollte dafür niemand. Wo eine Tätigkeit vom Boden aus sicher möglich ist, soll das Dach laut BG BAU nicht betreten werden."
+            }
+          ]
+        },
+        {
+          "id": "sonne",
+          "title": "Warum geht die PV Thermografie nur bei Sonne?",
+          "content": [
+            {
+              "type": "p",
+              "text": "Die PV Thermografie zeigt Auffälligkeiten nur an der laufenden Anlage. Unter Last werden auffällige Zellen, Zellstränge oder Module wärmer als ihre Nachbarn. Die technische Spezifikation IEC TS 62446-3 nennt mindestens 600 W/m² Einstrahlung, Wind unter 28 km/h und wenig Bewölkung."
+            },
+            {
+              "type": "p",
+              "text": "Die Bedingungen müssen einige Minuten stabil sein. Ein Modul braucht 5 bis 15 Minuten, bis sich seine Temperatur eingestellt hat. Bei zu wenig Einstrahlung können Auffälligkeiten unentdeckt bleiben. Fachleute raten deshalb zu den warmen Monaten mit ausreichender Einstrahlung."
+            }
+          ]
+        },
+        {
+          "id": "eigener-preis",
+          "title": "Was kostet die Prüfung der PV Anlage bei {marke}?",
+          "content": [
+            {
+              "type": "p",
+              "text": "Bei {marke} kostet der PV Check Privat {preis:pv-check-privat} für Anlagen bis 30 kWp. Er enthält Wärmebild, Sichtbild, einen Kurzbericht mit Prioritätenliste und die Anfahrt bis 50 km ab {ort}. Der PV Check Gewerbe kostet {preis:pv-check-gewerbe} für Anlagen über 30 bis 100 kWp, darüber kommen {preis:pv-kwp-zuschlag} je kWp dazu. Solarparks ab 1 MWp fliegen wir für {preis:pv-check-gross} je Einsatztag."
+            },
+            {
+              "type": "callout",
+              "variant": "tip",
+              "title": "Richtpreis für Ihre Anlage",
+              "text": "Der Rechner nennt in einer Minute den Richtpreis für Ihre Anlage: [Preis berechnen](/anfrage?leistung=pv-thermografie). Unternehmen sehen Nettopreise zzgl. USt. Privatkunden sehen über den Umschalter die Preise inklusive 19 % USt."
+            },
+            {
+              "type": "p",
+              "text": "Ablauf und Ergebnis beschreibt die Seite [PV Thermografie](/leistungen/pv-thermografie). Marktpreise im Vergleich nennt der Ratgeber [PV Thermografie Kosten](/ratgeber/pv-thermografie-kosten). Solarteure buchen den Inbetriebnahme Check über das [Partnerprogramm](/partner)."
+            },
+            {
+              "type": "callout",
+              "variant": "warning",
+              "title": "Grenzen der Prüfung aus der Luft",
+              "text": "Die Thermografie ersetzt weder die Sichtprüfung noch die elektrische Prüfung der Elektrofachkraft. Nicht jede warme Stelle ist ein Defekt, Verschattung und Schmutz erzeugen ähnliche Bilder. Das Wärmebild zeigt Auffälligkeiten. Ursache und Leistungsverlust klärt Ihr Fachbetrieb mit einer elektrischen Messung. Der Bericht ist kein Sachverständigengutachten."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "PV Anlage prüfen lassen: Kosten (Preisband Einfamilienhaus und Termine der DGS nach pv magazine vom 17.07.2026)",
+          "url": "https://reduco.ai/blog/solar/pv-anlage-pruefen-lassen-kosten",
+          "publisher": "reduco.ai",
+          "accessed": "2026-12-06"
+        },
+        {
+          "label": "Drohnenprüfung an PV Anlagen",
+          "url": "https://www.haustechnikdialog.de/SHKwissen/3478/Drohnenpruefung-an-PV-Anlagen",
+          "publisher": "haustechnikdialog",
+          "accessed": "2026-12-06"
+        },
+        {
+          "label": "Mit der Drohne erkennen wir früh viele Fehler bei Photovoltaikanlagen (Interview)",
+          "url": "https://www.topagrar.com/energie/news/mit-der-drohne-erkennen-wir-frueh-viele-fehler-bei-photovoltaikanlagen-20001824.html",
+          "publisher": "top agrar, 01.04.2024",
+          "accessed": "2026-12-06"
+        },
+        {
+          "label": "PV Anlage warten: Thermografie erkennt Brandrisiken und Ertragsverluste",
+          "url": "https://www.topagrar.com/energie/news/pv-anlage-warten-thermografie-erkennt-brandrisiken-und-ertragsverluste-20028180.html",
+          "publisher": "top agrar, 13.08.2026",
+          "accessed": "2026-12-06"
+        },
+        {
+          "label": "PV Control: So schützt eine Wärmebildanalyse Ihre Investition in Solarstrom",
+          "url": "https://profil.at/cm/pv-control-so-schuetzt-eine-waermebildanalyse-ihre-investition-in-solarstrom/403150536",
+          "publisher": "profil",
+          "accessed": "2026-12-06"
+        },
+        {
+          "label": "Forum: Eigene Drohne für Dach und PV Kontrolle?",
+          "url": "https://www.energiesparhaus.at/forum/71160",
+          "publisher": "energiesparhaus.at",
+          "accessed": "2026-12-06"
+        },
+        {
+          "label": "VdS 3145: Photovoltaikanlagen, Leitfaden der Versicherer, Ausgabe 2025-06",
+          "url": "https://shop.vds.de/download/vds-3145",
+          "publisher": "Gesamtverband der Deutschen Versicherungswirtschaft",
+          "accessed": "2026-12-03"
+        },
+        {
+          "label": "Brandschutztechnische Bewertung von PV Anlagen auf Dächern von Gewerbe und Industrie",
+          "url": "https://www.schadenprisma.de/wp-content/uploads/pdf/1/sp_1_2024_art1.pdf",
+          "publisher": "schadenprisma 1/2024, VGH Versicherungen",
+          "accessed": "2026-12-03"
+        },
+        {
+          "label": "Photovoltaik: Was bei der Planung einer Solaranlage wichtig ist",
+          "url": "https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/photovoltaik-was-bei-der-planung-einer-solaranlage-wichtig-ist-5574",
+          "publisher": "Verbraucherzentrale, Stand 26.08.2026",
+          "accessed": "2026-12-03"
+        },
+        {
+          "label": "Photovoltaik: Bedingungen zu Garantie und Versicherung genau lesen",
+          "url": "https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/solarstromanlage-garantie-und-versicherungsbedingungen-genau-lesen-6700",
+          "publisher": "Verbraucherzentrale, Stand 05.11.2024",
+          "accessed": "2026-12-03"
+        },
+        {
+          "label": "Photovoltaik: Wartung und Entsorgung von Solarmodulen",
+          "url": "https://www.co2online.de/modernisieren-und-bauen/photovoltaik/pflichten-wartung-entsorgung",
+          "publisher": "co2online, 14.05.2019",
+          "accessed": "2026-12-03"
+        },
+        {
+          "label": "IEC TS 62446-3:2017, Photovoltaic (PV) systems, Part 3: Outdoor infrared thermography",
+          "url": "https://webstore.iec.ch/publication/28628",
+          "publisher": "IEC",
+          "accessed": "2026-12-03"
+        },
+        {
+          "label": "Report T13-10:2018, Review on Infrared and Electroluminescence Imaging for PV Field Applications",
+          "url": "https://iea-pvps.org/wp-content/uploads/2020/01/Review_on_IR_and_EL_Imaging_for_PV_Field_Applications_by_Task_13.pdf",
+          "publisher": "IEA PVPS",
+          "accessed": "2026-12-03"
+        },
+        {
+          "label": "Checkliste PV Inspektion mit der Wärmebildkamera",
+          "url": "https://static.testo.com/image/upload/v1710332740/HQ/pv-inspection-2024-checklist-de.pdf",
+          "publisher": "Testo",
+          "accessed": "2026-12-03"
+        },
+        {
+          "label": "Dacharbeiten: Absturzgefahren erkennen und vermeiden (BG BAU)",
+          "url": "https://www.handwerksblatt.de/betriebsfuehrung/dacharbeiten-absturzgefahren-erkennen-und-vermeiden",
+          "publisher": "Handwerksblatt, 01.10.2026",
+          "accessed": "2026-12-03"
+        },
+        {
+          "label": "Betreiberregistrierung",
+          "url": "https://www.lba.de/DE/Drohnen/UAS_Betreiberregistrierung/UAS_Betreiberregistrierung_node.html",
+          "publisher": "Luftfahrt Bundesamt",
+          "accessed": "2026-12-03"
+        },
+        {
+          "label": "Mindestalter und Versicherungspflicht",
+          "url": "https://www.dipul.bund.de/homepage/en/information/general/minimum-age-and-mandatory-insurance",
+          "publisher": "Digitale Plattform Unbemannte Luftfahrt",
+          "accessed": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "title": "Häufige Fragen zu Prüfung und Wartung der PV Anlage",
+      "items": [
+        {
+          "question": "Muss eine PV Anlage jedes Jahr geprüft werden?",
+          "answer": "Eine Sichtprüfung durch die Elektrofachkraft sieht der Leitfaden VdS 3145 der Versicherer jedes Jahr vor, die wiederkehrende elektrische Prüfung mindestens alle 4 Jahre. Viele Versicherer schreiben beides vor. Für die Thermografie nennen die Quellen kein festes Intervall. Für große Anlagen, etwa auf Freiflächen, empfiehlt das Fachportal haustechnikdialog mindestens eine Prüfung im Jahr."
+        },
+        {
+          "question": "Was kostet die Wartung einer PV Anlage auf dem Einfamilienhaus?",
+          "answer": "Die Wartung einer PV Anlage auf dem Ein oder Zweifamilienhaus kostet laut co2online 200 bis 300 Euro (Stand 2019). Das Vergleichsportal reduco.ai nennt brutto für eine Sichtprüfung 120 bis 250 Euro, für ein Messprotokoll 200 bis 450 Euro und für ein Komplettpaket 350 bis 700 Euro. Die Thermografie per Drohne liegt dort bei 250 bis 600 Euro."
+        },
+        {
+          "question": "Zu welcher Jahreszeit sollte die Thermografie stattfinden?",
+          "answer": "Die Thermografie der PV Anlage braucht sonnige Tage mit kräftiger Einstrahlung, Fachleute raten zu den warmen Monaten. Die Spezifikation IEC TS 62446-3 nennt mindestens 600 W/m² Einstrahlung, Wind unter 28 km/h und wenig Bewölkung. Bei bedecktem Himmel, Regen oder starkem Wind verschieben wir den Termin."
+        }
+      ],
+      "cta": {
+        "label": "Preis berechnen",
+        "href": "/anfrage?leistung=pv-thermografie",
+        "intent": "calculator"
+      },
+      "secondaryCta": {
+        "label": "Beispielbericht ansehen",
+        "href": "/projekte#beispielbericht",
+        "intent": "sample"
+      }
+    },
+    {
+      "type": "links",
+      "title": "Weiterlesen: Leistung, Kosten und Partnerprogramm",
+      "items": [
+        {
+          "label": "PV Thermografie per Drohne",
+          "href": "/leistungen/pv-thermografie",
+          "text": "Ablauf, Ergebnis und Pakete der Leistung."
+        },
+        {
+          "label": "PV Thermografie Kosten",
+          "href": "/ratgeber/pv-thermografie-kosten",
+          "text": "Marktpreise und Abgrenzung zu Wartung und Reinigung."
+        },
+        {
+          "label": "Drohnenservice für Solar und PV",
+          "href": "/branchen/solar",
+          "text": "Für Betreiber von PV Anlagen und Solarteure."
+        },
+        {
+          "label": "Partnerprogramm für Solarteure",
+          "href": "/partner",
+          "text": "Inbetriebnahme Check je Anlage und Abos."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "In einer Minute zum Richtpreis für Ihre PV Anlage",
+      "text": "Nennen Sie Größe und Standort der Anlage. Den Festpreis erhalten Sie schriftlich, bevor wir fliegen.",
+      "bullets": [
+        "Festpreis vor dem Flug",
+        "Bericht in 3 Werktagen",
+        "Antwort am selben Werktag"
+      ],
+      "primary": {
+        "label": "Preis berechnen",
+        "href": "/anfrage?leistung=pv-thermografie",
+        "intent": "calculator"
+      },
+      "secondary": {
+        "label": "Rückruf anfordern",
+        "href": "/kontakt#rueckruf",
+        "intent": "callback"
+      }
+    }
+  ]
+}

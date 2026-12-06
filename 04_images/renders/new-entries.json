@@ -16,6 +16,14 @@
   "label": "Symbolbild, 3D Rendering"
  },
  {
+  "slot": "hero-wild-und-landwirtschaft",
+  "file": "/images/hero-wild-und-landwirtschaft.webp",
+  "width": 1800,
+  "height": 1200,
+  "alt": "Hohe Wiese mit Fahrspuren und Waldrand im Morgendunst senkrecht von oben",
+  "label": "Symbolbild, 3D Rendering"
+ },
+ {
   "slot": "hero-luftaufnahmen",
   "file": "/images/hero-luftaufnahmen.webp",
   "width": 1800,
@@ -24,11 +32,75 @@
   "label": "Symbolbild, 3D Rendering"
  },
  {
+  "slot": "hero-branche-solar",
+  "file": "/images/hero-branche-solar.webp",
+  "width": 1800,
+  "height": 1200,
+  "alt": "Reihen von Solarmodulen auf dem Flachdach einer Gewerbehalle schräg von oben im Vormittagslicht",
+  "label": "Symbolbild, 3D Rendering"
+ },
+ {
+  "slot": "hero-branche-landwirtschaft-jagd",
+  "file": "/images/hero-branche-landwirtschaft-jagd.webp",
+  "width": 1800,
+  "height": 1200,
+  "alt": "Feldrand im Morgendunst aus der Luft mit hoher Wiese, Fahrspuren, Hochsitz am Waldrand und Maisfeld",
+  "label": "Symbolbild, 3D Rendering"
+ },
+ {
+  "slot": "hero-branche-versicherungen",
+  "file": "/images/hero-branche-versicherungen.webp",
+  "width": 1800,
+  "height": 1200,
+  "alt": "Ziegeldach eines Wohnhauses nach einem Sturm aus der Luft, fehlende Ziegel, freiliegende Lattung und graue Plane",
+  "label": "Symbolbild, 3D Rendering"
+ },
+ {
+  "slot": "hero-region-saarland",
+  "file": "/images/hero-region-saarland.webp",
+  "width": 1800,
+  "height": 1200,
+  "alt": "Hügelland mit Mischwald, Feldern und einem Dorf am Hang aus der Luft, kein bestimmter Ort",
+  "label": "Symbolbild, 3D Rendering"
+ },
+ {
+  "slot": "hero-region-st-wendel",
+  "file": "/images/hero-region-st-wendel.webp",
+  "width": 1800,
+  "height": 1200,
+  "alt": "Waldrand mit Hochsitz über einer hohen Wiese im Morgendunst aus der Luft, kein bestimmter Ort",
+  "label": "Symbolbild, 3D Rendering"
+ },
+ {
+  "slot": "hero-region-kaiserslautern",
+  "file": "/images/hero-region-kaiserslautern.webp",
+  "width": 1800,
+  "height": 1200,
+  "alt": "Mischwald, Felder und Wiesen mit einer Landstraße im Hügelland aus der Luft, kein bestimmter Ort",
+  "label": "Symbolbild, 3D Rendering"
+ },
+ {
+  "slot": "hero-einsatzgebiet",
+  "file": "/images/hero-einsatzgebiet.webp",
+  "width": 1800,
+  "height": 1200,
+  "alt": "Hügellandschaft mit Wald, Feldern, einem kleinen Dorf und einer Landstraße im Morgenlicht aus großer Höhe",
+  "label": "Symbolbild, 3D Rendering"
+ },
+ {
   "slot": "hero-ratgeber",
   "file": "/images/hero-ratgeber.webp",
   "width": 1800,
   "height": 1200,
   "alt": "Schreibtisch von oben mit aufgeklapptem Laptop, Notizbuch mit leeren Seiten, Stift, Kaffeetasse und Akku",
+  "label": "Symbolbild, 3D Rendering"
+ },
+ {
+  "slot": "hero-ueber-uns",
+  "file": "/images/hero-ueber-uns.webp",
+  "width": 1800,
+  "height": 1200,
+  "alt": "Startplatz am Feldweg aus der Luft: Transporter mit offenen Hecktüren, Ausrüstungskoffer und Drohne auf Startmatte",
   "label": "Symbolbild, 3D Rendering"
  },
  {
@@ -48,11 +120,27 @@
   "label": "Symbolbild, 3D Rendering"
  },
  {
+  "slot": "hero-ratgeber-waermebildkamera-leihen-oder-beauftragen",
+  "file": "/images/hero-ratgeber-waermebildkamera-leihen-oder-beauftragen.webp",
+  "width": 1800,
+  "height": 1200,
+  "alt": "Wohnhäuser an einer Straße in der kalten Morgendämmerung aus der Luft, Gärten und Wiesen mit Raureif",
+  "label": "Symbolbild, 3D Rendering"
+ },
+ {
   "slot": "hero-ratgeber-drohnenflug-regeln-saarland-rheinland-pfalz",
   "file": "/images/hero-ratgeber-drohnenflug-regeln-saarland-rheinland-pfalz.webp",
   "width": 1800,
   "height": 1200,
   "alt": "Vereinfachte Drohne auf einer runden Startmatte am Rand eines Feldwegs senkrecht von oben",
+  "label": "Symbolbild, 3D Rendering"
+ },
+ {
+  "slot": "hero-ratgeber-kitzrettung-drohne-ablauf",
+  "file": "/images/hero-ratgeber-kitzrettung-drohne-ablauf.webp",
+  "width": 1800,
+  "height": 1200,
+  "alt": "Hohe Wiese im ersten Morgenlicht aus der Luft, am Feldweg steht ein Traktor mit Mähwerk",
   "label": "Symbolbild, 3D Rendering"
  },
  {
@@ -88,11 +176,59 @@
   "label": "Symbolbild, 3D Rendering"
  },
  {
+  "slot": "zwischen-ratgeber-pv-thermografie-kosten",
+  "file": "/images/zwischen-ratgeber-pv-thermografie-kosten.webp",
+  "width": 1800,
+  "height": 1200,
+  "alt": "Modulreihen einer Solaranlage auf einem Hallendach, dahinter eine zweite Halle, schräg von oben",
+  "label": "Symbolbild, 3D Rendering"
+ },
+ {
   "slot": "zwischen-industrieinspektion",
   "file": "/images/zwischen-industrieinspektion.webp",
   "width": 1800,
   "height": 1200,
   "alt": "Flachdach in Nahaufnahme mit Blasen in der Dachbahn, Pfütze und offener Naht an einer Lichtkuppel",
+  "label": "Symbolbild, 3D Rendering"
+ },
+ {
+  "slot": "zwischen-wild-und-landwirtschaft",
+  "file": "/images/zwischen-wild-und-landwirtschaft.webp",
+  "width": 1800,
+  "height": 1200,
+  "alt": "Maisfeld senkrecht von oben mit einer großen Fläche niedergedrückter Pflanzen nach Wildschaden",
+  "label": "Symbolbild, 3D Rendering"
+ },
+ {
+  "slot": "zwischen-ratgeber-kitzrettung-drohne-ablauf",
+  "file": "/images/zwischen-ratgeber-kitzrettung-drohne-ablauf.webp",
+  "width": 1800,
+  "height": 1200,
+  "alt": "Hohe Wiese mit Fahrspuren im Morgendunst aus der Luft, am Rand ein Waldsaum",
+  "label": "Symbolbild, 3D Rendering"
+ },
+ {
+  "slot": "zwischen-luftaufnahmen",
+  "file": "/images/zwischen-luftaufnahmen.webp",
+  "width": 1800,
+  "height": 1200,
+  "alt": "Weingut mit Innenhof, Wohnhaus aus Sandstein und Nebengebäuden unter Weinbergen im Abendlicht aus der Luft",
+  "label": "Symbolbild, 3D Rendering"
+ },
+ {
+  "slot": "zwischen-3d-modell",
+  "file": "/images/zwischen-3d-modell.webp",
+  "width": 1800,
+  "height": 1200,
+  "alt": "Hof mit Wohnhaus und zwei Nebengebäuden unter langen Schieferdächern aus der Luft",
+  "label": "Symbolbild, 3D Rendering"
+ },
+ {
+  "slot": "zwischen-baudokumentation",
+  "file": "/images/zwischen-baudokumentation.webp",
+  "width": 1800,
+  "height": 1200,
+  "alt": "Bewehrung, Leerrohre und Schalung einer Betondecke im Rohbau senkrecht von oben",
   "label": "Symbolbild, 3D Rendering"
  },
  {
@@ -109,6 +245,14 @@
   "width": 1800,
   "height": 1200,
   "alt": "Offener Transportkoffer mit Akkus, Fernsteuerung und Ersatzpropellern von oben am Feldweg",
+  "label": "Symbolbild, 3D Rendering"
+ },
+ {
+  "slot": "einsatzgebiet-anfahrt",
+  "file": "/images/einsatzgebiet-anfahrt.webp",
+  "width": 1800,
+  "height": 1200,
+  "alt": "Landstraße zwischen Feldern und Hecken aus der Luft, darauf klein ein weißer Transporter",
   "label": "Symbolbild, 3D Rendering"
  }
 ]

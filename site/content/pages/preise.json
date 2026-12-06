@@ -1,5 +1,5 @@
 {
-  "_note": "Preisseite vom Lead Copywriter. Preistabelle und Rechner lesen ihre Zahlen aus site.config.ts. Achtung: Die Konfiguration führt noch den Zuschlag Volumenberechnung (aufmass-volumen, 190 €). Laut Briefing Abschnitt 4 ist die Volumenberechnung im Paket Aufmaß und 3D Modell enthalten. Wunsch steht in 03_content/SCHEMA_WUENSCHE.md. Preise mit Stern im Briefing sind Vorschläge (FAKTEN_OFFEN.md Z14).",
+  "_note": "Preisseite vom Lead Copywriter. Preistabelle und Rechner lesen ihre Zahlen aus site.config.ts. Achtung: Die Konfiguration führt noch den Zuschlag Volumenberechnung (aufmass-volumen, 190 €). Laut Briefing Abschnitt 4 ist die Volumenberechnung im Paket Aufmaß und 3D Modell enthalten. Wunsch steht in 03_content/SCHEMA_WUENSCHE.md. Preise mit Stern im Briefing sind Vorschläge (FAKTEN_OFFEN.md Z14). Ergänzt am 06.12.2026: PV Check Privat bis 30 kWp (Entscheidung von Joel vom 06.12.2026, 399 € brutto). Frage zum Wohngebiet: § 21h Abs. 3 Nr. 7 LuftVO (F36), Datenschutz F45, Arbeitsweise nach Leitfaden 13.5. Die Liste „in jedem Festpreis enthalten“ nennt den Online Viewer. Ob er im PV Check Privat enthalten ist, steht in OFFENE_PUNKTE.md.",
   "type": "pricing",
   "label": "Preise",
   "teaser": "Alle Pakete mit Festpreis, der Rechner für den Richtpreis und die Kosten der Anfahrt.",
@@ -48,7 +48,7 @@
         {
           "type": "ul",
           "items": [
-            "PV Thermografie: {preis:pv-check-gewerbe} für Anlagen bis 100 kWp. Darüber kommen {preis:pv-kwp-zuschlag} je kWp dazu. Parks ab 1 MWp rechnen wir mit {preis:pv-check-gross} je Einsatztag.",
+            "PV Thermografie: {preis:pv-check-privat} für Anlagen bis 30 kWp (PV Check Privat), {preis:pv-check-gewerbe} bis 100 kWp (PV Check Gewerbe). Darüber kommen {preis:pv-kwp-zuschlag} je kWp dazu. Parks ab 1 MWp rechnen wir mit {preis:pv-check-gross} je Einsatztag.",
             "Dachinspektion: {preis:dach-check} für Gebäude bis 500 m² Dachfläche. Darüber kommen {preis:dach-m2-zuschlag} je m² dazu. Das Wärmebild zum Dach kostet {preis:dach-waermebild} zusätzlich.",
             "Gebäudethermografie: {preis:waerme-check} für den Wärme Check Gebäude, nur in der Heizperiode.",
             "Vermessung und 3D Modell: {preis:aufmass-3d} für ein Gebäude oder bis 1 Hektar, Volumenberechnung inklusive. Jeder weitere Hektar kostet {preis:aufmass-hektar-zuschlag}.",
@@ -100,6 +100,14 @@
         {
           "question": "Was kostet die Anfahrt?",
           "answer": "Die Anfahrt bis 50 km ab {ort} ist im Preis enthalten. Von 50 bis 100 km kommen {preis:anfahrt-zone-2} dazu, von 100 bis 150 km {preis:anfahrt-zone-3}. Die Zone ergibt sich aus der Strecke auf der Straße von {ort} bis zu Ihrem Objekt. Liegt es weiter entfernt, nennen wir die Anfahrt im Festpreis."
+        },
+        {
+          "question": "Was kostet die Prüfung der PV Anlage auf dem Einfamilienhaus?",
+          "answer": "Für PV Anlagen bis 30 kWp kostet der PV Check Privat {preis:pv-check-privat} mit Wärmebild, Sichtbild und Kurzbericht mit Prioritätenliste. Die Anfahrt bis 50 km ab {ort} ist enthalten. Privatkunden sehen über den Umschalter den Preis inklusive 19 % USt. Über 30 kWp gilt der PV Check Gewerbe, alle Stufen nennt die Seite [PV Thermografie](/leistungen/pv-thermografie)."
+        },
+        {
+          "question": "Kostet ein Flug im Wohngebiet mehr?",
+          "answer": "Nein, für Wohngebiete gibt es keinen Zuschlag. Die Prüfung von Standort und Luftraum ist in jedem Festpreis enthalten. Über Wohngrundstücken fliegen wir nur mit Zustimmung des Eigentümers oder Nutzungsberechtigten, Nachbargrundstücke überfliegen wir nur mit deren Zustimmung. Sobald Personen erkennbar im Bild sind, gilt die Datenschutz Grundverordnung. Was Sie vorab klären, steht im [Ratgeber Drohne im Wohngebiet und Datenschutz](/ratgeber/drohne-wohngebiet-datenschutz)."
         },
         {
           "question": "Was ist der Unterschied zwischen Richtpreis und Festpreis?",

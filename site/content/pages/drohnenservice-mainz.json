@@ -35,7 +35,7 @@
       "items": [
         { "icon": "construction", "title": "Baudokumentation", "text": "Für Bauunternehmen und Bauträger in neuen Quartieren: der Bautenstand mit Datum belegt. Baustellen Abo ab {preis:baustellen-abo-monatlich} im Monat.", "href": "/leistungen/baudokumentation", "linkLabel": "Zur Baudokumentation" },
         { "icon": "roof", "title": "Dachinspektion", "text": "Für Hausverwaltungen: Zustand von Dach und Fassade als Grundlage für den Beschluss der Eigentümer. Ab {preis:dach-check} für Gebäude bis 500 m² Dachfläche.", "href": "/leistungen/dachinspektion", "linkLabel": "Zur Dachinspektion" },
-        { "icon": "solar", "title": "PV Thermografie", "text": "Für Betreiber und Solarteure: Wärmebild der Anlage mit Flugbefund. Ab {preis:pv-check-gewerbe} für Anlagen bis 100 kWp.", "href": "/leistungen/pv-thermografie", "linkLabel": "Zur PV Thermografie" }
+        { "icon": "solar", "title": "PV Thermografie", "text": "Für Betreiber und Solarteure: Wärmebild der Anlage mit Flugbefund. Ab {preis:pv-check-privat} für Anlagen bis 30 kWp, {preis:pv-check-gewerbe} bis 100 kWp.", "href": "/leistungen/pv-thermografie", "linkLabel": "Zur PV Thermografie" }
       ],
       "cta": { "label": "Preis berechnen", "href": "/anfrage?ort=Mainz", "intent": "calculator" },
       "secondaryCta": { "label": "Alle Preise ansehen", "href": "/preise", "intent": "link" }

@@ -1,0 +1,389 @@
+{
+  "_note": "Ratgeber vom Content und SEO Redakteur, 06.12.2026. Keine Rechtsberatung, fester Satz im Kasten am Ende. Quellen: 03_content/research-foren-2026-12.md (Wohnungswirtschaft, Dach, Drohnen allgemein), research-branchen.md D6, H6, H9, research-ratgeber.md R5.1, R5.5, R5.6, R5.8 bis R5.12, research-leistungen-b.md L3, Leitfaden F32, F34 bis F36, F45. Der Beschluss des Amtsgerichts München vom 05.01.2026 (222 C 2/26) ist ein Eilverfahren und ein Einzelfall, so steht es im Text. Die Quelle zur Dauerfrage im Wohngebiet (drohnen.de) liegt in der Recherche nur mit gekürzter Adresse vor und wird deshalb nicht genannt. Unsere Arbeitsweise nur mit dem festen Satz aus Leitfaden 13.5. Für dieses Thema gibt es in keywords.md keine Zeile.",
+  "type": "article",
+  "label": "Drohne im Wohngebiet",
+  "teaser": "Was Auftraggeber, Mieter und Nachbarn über Drohnenflüge im Wohngebiet wissen müssen: Zustimmung, Abstände und Datenschutz.",
+  "seo": {
+    "title": "Drohne im Wohngebiet, Datenschutz | {marke}",
+    "description": "Drohne im Wohngebiet: Über Wohngrundstücken nur mit Zustimmung, 30 m Abstand zu Unbeteiligten. Was Auftraggeber, Mieter und Nachbarn wissen müssen.",
+    "primaryKeyword": "drohne wohngebiet datenschutz",
+    "secondaryKeywords": [
+      "drohne wohngebiet",
+      "drohne datenschutz",
+      "drohnenflug regeln",
+      "dachinspektion hausverwaltung"
+    ]
+  },
+  "hero": {
+    "eyebrow": "Ratgeber",
+    "h1": "Drohne im Wohngebiet: Datenschutz, Nachbarn und Mieter",
+    "sub": "Was gewerbliche Auftraggeber, Mieter und Nachbarn vor einem Drohnenflug im Wohngebiet wissen sollten: Zustimmung, Abstände, Datenschutz und ein Beschluss von 2026.",
+    "bullets": [
+      "Regeln mit Paragraf und Quelle",
+      "Checkliste für Verwaltungen",
+      "Keine Rechtsberatung, Stand 06.12.2026"
+    ],
+    "primaryCta": {
+      "label": "Preis berechnen",
+      "href": "/anfrage",
+      "intent": "calculator"
+    },
+    "secondaryCta": {
+      "label": "Rückruf anfordern",
+      "href": "/kontakt#rueckruf",
+      "intent": "callback"
+    },
+    "visual": "hero-ratgeber-drohne-wohngebiet-datenschutz",
+    "note": "Richtpreis in einer Minute. Kontaktdaten erst am Ende."
+  },
+  "meta": {
+    "publishedAt": "2026-12-06",
+    "readingMinutes": 7
+  },
+  "sections": [
+    {
+      "type": "articleBody",
+      "summary": {
+        "title": "Kurz gesagt",
+        "text": "Über Wohngrundstücken darf eine Drohne mit Kamera nur mit Zustimmung des Eigentümers oder Nutzungsberechtigten fliegen. Drohnen der Klasse C2 halten 30 m Abstand zu Unbeteiligten. Sobald Personen erkennbar sind, gilt die Datenschutz Grundverordnung. Einen angekündigten Flug für ein Dachaufmaß mussten Bewohner in einem Fall von 2026 dulden."
+      },
+      "toc": true,
+      "sections": [
+        {
+          "id": "erlaubt",
+          "title": "Darf eine Drohne im Wohngebiet fliegen?",
+          "content": [
+            {
+              "type": "p",
+              "text": "Ja, im Wohngebiet darf eine Drohne fliegen, aber nur mit Zustimmung und Abstand. Über Wohngrundstücken braucht eine Drohne mit Kamera die ausdrückliche Zustimmung des Eigentümers oder Nutzungsberechtigten (§ 21h Abs. 3 Nr. 7 Luftverkehrs Ordnung). Die Ausnahme ist eng: mindestens 100 m Höhe, ein berechtigter Zweck, Information vorab und kein Flug zwischen 22 und 6 Uhr."
+            },
+            {
+              "type": "p",
+              "text": "Für den Abstand zu Menschen zählt die Klasse der Drohne. Drohnen der Klasse C2 fliegen in der Unterkategorie A2: kein Überflug unbeteiligter Personen, mindestens 30 m waagerechter Abstand, im Langsamflug 5 m. Drohnen bis 25 kg ohne Klasse fliegen in der Unterkategorie A3 und halten 150 m Abstand zu Wohngebieten."
+            },
+            {
+              "type": "table",
+              "caption": "Regeln für Drohnenflüge im Wohngebiet",
+              "head": [
+                "Frage",
+                "Regel",
+                "Quelle"
+              ],
+              "rows": [
+                [
+                  "Überflug eines Wohngrundstücks",
+                  "Nur mit ausdrücklicher Zustimmung von Eigentümer oder Nutzungsberechtigtem",
+                  "§ 21h Abs. 3 Nr. 7 Luftverkehrs Ordnung"
+                ],
+                [
+                  "Abstand zu Unbeteiligten, Klasse C2",
+                  "30 m waagerecht, im Langsamflug 5 m",
+                  "EASA, Unterkategorie A2"
+                ],
+                [
+                  "Abstand zu Wohngebieten, Unterkategorie A3",
+                  "150 m",
+                  "EASA, Unterkategorie A3"
+                ],
+                [
+                  "Flughöhe in der Kategorie offen",
+                  "höchstens 120 m über Grund",
+                  "Durchführungsverordnung (EU) 2019/947"
+                ],
+                [
+                  "Flug in der Dunkelheit",
+                  "Ohne besondere Genehmigung, mit grünem Blinklicht und Sichtkontakt",
+                  "Luftfahrt Bundesamt"
+                ],
+                [
+                  "Datenschutz",
+                  "Datenschutz Grundverordnung, sobald Personen erkennbar erfasst werden",
+                  "Datenschutzkonferenz, 16.01.2019"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "auftraggeber",
+          "title": "Was müssen gewerbliche Auftraggeber vorher klären?",
+          "content": [
+            {
+              "type": "p",
+              "text": "Als Eigentümer oder Verwaltung geben Sie die Zustimmung für Ihr Grundstück, nicht für die Nachbargrundstücke. Die Wohnungswirtschaft rät in ihrer Arbeitshilfe 94 (GdW, Mai 2023), vor einem Drohnenprojekt Datenschutz, Akzeptanz bei den Mietern und Versicherungsschutz zu klären. Drohnen helfen dort bei Dach und Fassade, die schwer zu erreichen sind, auch im Rahmen der Verkehrssicherung."
+            },
+            {
+              "type": "ol",
+              "items": [
+                "Zustimmung: Erteilen Sie als Eigentümer oder Verwaltung die Zustimmung für das Grundstück schriftlich. In Eigentümergemeinschaften soll laut GdW die Versammlung beschließen.",
+                "Information: Informieren Sie die Mieter früh über Zweck, Umfang und Zeitraum, zum Beispiel per E-Mail, Portal, Aushang oder Rundschreiben.",
+                "Versicherung: Lassen Sie sich die Haftpflichtversicherung des Betreibers zeigen. Sie ist nach § 43 Luftverkehrsgesetz Pflicht.",
+                "Bildrechte: Sichern Sie die Nutzungsrechte an den Bildern im Vertrag. Personen sollen laut GdW vor einer Verwendung unkenntlich gemacht werden.",
+                "Nachbarn: Sagen Sie den Nachbarn vorher Bescheid. Ihre Grundstücke werden nur mit deren Zustimmung überflogen."
+              ]
+            },
+            {
+              "type": "p",
+              "text": "Bei großen Wohnanlagen ist die Zustimmung jedes einzelnen Nutzers kaum praktikabel. Wie das rechtlich zu lösen ist, lässt die Arbeitshilfe offen."
+            }
+          ]
+        },
+        {
+          "id": "mieter",
+          "title": "Müssen Mieter und Bewohner einen Drohnenflug dulden?",
+          "content": [
+            {
+              "type": "p",
+              "text": "In einem Fall von 2026 mussten Bewohner einen angekündigten Drohnenflug dulden. Das Amtsgericht München hielt am 05.01.2026 im Eilverfahren einen Flug für ein Dachaufmaß für zulässig (Beschluss 222 C 2/26). Der Flug war für einen bestimmten Tag angekündigt und dauerte wenige Minuten, die Bewohner konnten sich darauf einstellen."
+            },
+            {
+              "type": "p",
+              "text": "Das Gericht sah den Eingriff als gering an. Gerüst und Begehung des Dachs wären der stärkere Eingriff gewesen. Der Beschluss ist ein Einzelfall. Er zeigt aber, worauf das Gericht geachtet hat: Ankündigung, kurze Dauer und ein Zweck, der sonst mehr Aufwand vor Ort bedeutet hätte."
+            }
+          ]
+        },
+        {
+          "id": "datenschutz",
+          "title": "Was gilt für den Datenschutz bei Drohnenaufnahmen?",
+          "content": [
+            {
+              "type": "p",
+              "text": "Der gewerbliche Einsatz von Kameradrohnen fällt unter die Datenschutz Grundverordnung, sobald Personen erkennbar erfasst werden. Das gilt auch, wenn sich Personen über ihr Lebensumfeld bestimmen lassen. Rechtsgrundlage ist meist die Abwägung der Interessen nach Artikel 6 der Verordnung."
+            },
+            {
+              "type": "p",
+              "text": "Datenschutz ist kein absolutes Verbot. Die Datenschutzaufsicht empfiehlt aber: niemanden ohne Einwilligung filmen, die Privatsphäre achten und nur dort fliegen, wo Rechte Dritter nicht verletzt werden. Bei einer Veröffentlichung überwiegen meist die Interessen der Betroffenen. Verstöße können Bußgelder und Ansprüche auf Unterlassung nach sich ziehen."
+            },
+            {
+              "type": "p",
+              "text": "Unsere Arbeitsweise: Wir nehmen das beauftragte Objekt auf. Nachbargrundstücke überfliegen wir nur mit Zustimmung."
+            }
+          ]
+        },
+        {
+          "id": "nachbarn",
+          "title": "An wen wenden sich Nachbarn bei einem Flug ohne Zustimmung?",
+          "content": [
+            {
+              "type": "p",
+              "text": "Nachbarn können zuerst Auftraggeber oder Pilot ansprechen. Jede Drohne trägt die Registriernummer ihres Betreibers beim Luftfahrt Bundesamt. Für die Aufsicht über Drohnenflüge in der Kategorie offen ist die Luftfahrtbehörde des Landes zuständig, für den Datenschutz die Datenschutzaufsicht des Landes."
+            },
+            {
+              "type": "table",
+              "caption": "Zuständige Stellen im Saarland und in Rheinland-Pfalz",
+              "head": [
+                "Aufgabe",
+                "Saarland",
+                "Rheinland-Pfalz"
+              ],
+              "rows": [
+                [
+                  "Aufsicht über Drohnenflüge",
+                  "Ministerium für Umwelt, Klima, Mobilität, Agrar und Verbraucherschutz, Referat Luftfahrt",
+                  "Landesbetrieb Mobilität Rheinland-Pfalz, Fachgruppe Luftverkehr"
+                ],
+                [
+                  "Registrierung der Betreiber",
+                  "Luftfahrt Bundesamt",
+                  "Luftfahrt Bundesamt"
+                ],
+                [
+                  "Datenschutz",
+                  "Datenschutzaufsicht des Landes",
+                  "Datenschutzaufsicht des Landes"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "vorbereitung",
+          "title": "Wie bereitet {marke} einen Flug im Wohngebiet vor?",
+          "content": [
+            {
+              "type": "p",
+              "text": "Vor jedem Einsatz prüfen wir, ob und unter welchen Auflagen am Standort geflogen werden darf. Geflogen wird mit der DJI Matrice 5T, einer Drohne der Klasse C2. Wir nehmen das beauftragte Objekt auf. Nachbargrundstücke überfliegen wir nur mit Zustimmung."
+            },
+            {
+              "type": "callout",
+              "variant": "tip",
+              "title": "Standort prüfen lassen",
+              "text": "Nennen Sie Objekt und Ort. Wir prüfen Standort und Luftraum und nennen den Festpreis: [Preis berechnen](/anfrage). Für Wohnanlagen und Liegenschaften gibt es eigene Seiten für [Hausverwaltungen](/branchen/hausverwaltung) und [Kommunen](/branchen/kommunen)."
+            },
+            {
+              "type": "p",
+              "text": "Abstände zu Bahn, Straßen, Flugplätzen und Industrieanlagen erklärt der Ratgeber [Regeln für Drohnenflüge](/ratgeber/drohnenflug-regeln-saarland-rheinland-pfalz). Was eine Inspektion des Dachs kostet, steht auf der Seite [Dachinspektion](/leistungen/dachinspektion)."
+            },
+            {
+              "type": "callout",
+              "variant": "warning",
+              "title": "Grenzen dieser Übersicht",
+              "text": "Dieser Text ist eine Übersicht und keine Rechtsberatung. Stand: Dezember 2026. Er sagt nicht, ob ein Flug an einem bestimmten Ort erlaubt ist. Der Beschluss aus München ist ein Einzelfall im Eilverfahren. Maßgeblich sind die Verordnungen, die Karte von dipul und die Auskunft der zuständigen Behörde."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "§ 21h Luftverkehrs Ordnung: Betrieb in geografischen Gebieten",
+          "url": "https://www.gesetze-im-internet.de/luftvo_2015/__21h.html",
+          "publisher": "Bundesministerium der Justiz",
+          "accessed": "2026-12-03"
+        },
+        {
+          "label": "§ 21a Luftverkehrs Ordnung: Verfahren und Behörden in der Kategorie offen",
+          "url": "https://www.gesetze-im-internet.de/luftvo_2015/__21a.html",
+          "publisher": "Bundesministerium der Justiz",
+          "accessed": "2026-12-03"
+        },
+        {
+          "label": "Open Category: Klassen, Unterkategorien, Abstände",
+          "url": "https://www.easa.europa.eu/en/node/119320",
+          "publisher": "EASA",
+          "accessed": "2026-12-03"
+        },
+        {
+          "label": "Durchführungsverordnung (EU) 2019/947, konsolidierte Fassung",
+          "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:02019R0947-20220404",
+          "publisher": "EUR-Lex",
+          "accessed": "2026-12-03"
+        },
+        {
+          "label": "Fragen und Antworten zu Drohnen (Nachtflug, gewerbliche Nutzung, Ausnahmen)",
+          "url": "https://www.lba.de/DE/Drohnen/FAQ/Uebersicht_FAQ_node.html",
+          "publisher": "Luftfahrt Bundesamt",
+          "accessed": "2026-12-03"
+        },
+        {
+          "label": "Betreiberregistrierung",
+          "url": "https://www.lba.de/DE/Drohnen/UAS_Betreiberregistrierung/UAS_Betreiberregistrierung_node.html",
+          "publisher": "Luftfahrt Bundesamt",
+          "accessed": "2026-12-03"
+        },
+        {
+          "label": "Mindestalter und Versicherungspflicht",
+          "url": "https://www.dipul.bund.de/homepage/en/information/general/minimum-age-and-mandatory-insurance",
+          "publisher": "Digitale Plattform Unbemannte Luftfahrt",
+          "accessed": "2026-12-03"
+        },
+        {
+          "label": "Positionspapier zur Nutzung von Kameradrohnen durch nicht öffentliche Stellen (16.01.2019)",
+          "url": "https://www.lda.brandenburg.de/sixcms/media.php/9/Apr19_Kameradrohnen.pdf",
+          "publisher": "Datenschutzkonferenz",
+          "accessed": "2026-12-03"
+        },
+        {
+          "label": "Unterlassung einer Drohnenbefliegung: Wann Bewohner die Messung dulden müssen (AG München, 222 C 2/26)",
+          "url": "https://www.ra-kotz.de/unterlassung-einer-drohnenbefliegung-wann-bewohner-die-messung-dulden-muessen.htm",
+          "publisher": "Kanzlei Kotz",
+          "accessed": "2026-12-06"
+        },
+        {
+          "label": "Urteil: Bewohner müssen Drohne dulden",
+          "url": "https://www.immobilienscout24.de/wissen/vermieten/news-urteil-bewohner-muessen-drohne-dulden.html",
+          "publisher": "ImmoScout24",
+          "accessed": "2026-12-06"
+        },
+        {
+          "label": "Bauarbeiten: Drohnenflug über Wohnhaus zulässig",
+          "url": "https://www.iww.de/mk/praxistest/bauarbeiten-drohnenflug-ueber-wohnhaus-zulaessig-f173059",
+          "publisher": "IWW Institut",
+          "accessed": "2026-12-06"
+        },
+        {
+          "label": "Arbeitshilfe 94: Drohnenflüge in der Wohnungswirtschaft",
+          "url": "https://www.gdw.de/media/2023/04/gdw-ah-94_drohnenfluege.pdf",
+          "publisher": "GdW, Mai 2023",
+          "accessed": "2026-12-06"
+        },
+        {
+          "label": "Landesluftfahrtbehörde Saarland",
+          "url": "https://www.lba.de/DE/Presse/Landesluftfahrtbehoerden/Einzelne_Behoerden/Saarland.html",
+          "publisher": "Luftfahrt Bundesamt",
+          "accessed": "2026-12-03"
+        },
+        {
+          "label": "Landesluftfahrtbehörden Rheinland-Pfalz",
+          "url": "https://www.lba.de/DE/Presse/Landesluftfahrtbehoerden/Einzelne_Behoerden/Rheinland_Pfalz.html",
+          "publisher": "Luftfahrt Bundesamt",
+          "accessed": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "title": "Häufige Fragen zu Drohnen im Wohngebiet",
+      "items": [
+        {
+          "question": "Darf eine Drohne über mein Grundstück fliegen?",
+          "answer": "Eine Drohne mit Kamera darf über Ihr Wohngrundstück nur mit Ihrer ausdrücklichen Zustimmung als Eigentümer oder Nutzungsberechtigter fliegen. Die Ausnahme ist eng: mindestens 100 m Höhe, ein berechtigter Zweck, Information vorab und kein Flug zwischen 22 und 6 Uhr. Grundlage ist § 21h Abs. 3 Nr. 7 der Luftverkehrs Ordnung."
+        },
+        {
+          "question": "Muss die Hausverwaltung die Mieter vor dem Flug informieren?",
+          "answer": "Ja, das empfiehlt die Wohnungswirtschaft ausdrücklich. Die Arbeitshilfe 94 des GdW rät, Mieter früh über Zweck, Umfang und Zeitraum zu informieren, etwa per E-Mail, Portal, Aushang oder Rundschreiben. Das Amtsgericht München hat einen angekündigten Flug für ein Dachaufmaß gebilligt, auch weil sich die Bewohner darauf einstellen konnten."
+        },
+        {
+          "question": "Sind Drohnenaufnahmen von Gebäuden ein Problem für den Datenschutz?",
+          "answer": "Aufnahmen von Gebäuden fallen unter die Datenschutz Grundverordnung, sobald Personen darauf erkennbar sind oder sich über ihr Lebensumfeld bestimmen lassen. Datenschutz ist kein absolutes Verbot, es kommt auf die Abwägung an. Die Datenschutzaufsicht empfiehlt, niemanden ohne Einwilligung zu filmen. Wir nehmen das beauftragte Objekt auf."
+        }
+      ],
+      "cta": {
+        "label": "Preis berechnen",
+        "href": "/anfrage",
+        "intent": "calculator"
+      },
+      "secondaryCta": {
+        "label": "Rückruf anfordern",
+        "href": "/kontakt#rueckruf",
+        "intent": "callback"
+      }
+    },
+    {
+      "type": "links",
+      "title": "Weiterlesen: Regeln, Branchen und Dachinspektion",
+      "items": [
+        {
+          "label": "Regeln für Drohnenflüge",
+          "href": "/ratgeber/drohnenflug-regeln-saarland-rheinland-pfalz",
+          "text": "Kategorien, Gebiete und Behörden in beiden Ländern."
+        },
+        {
+          "label": "Drohnenservice für Hausverwaltungen",
+          "href": "/branchen/hausverwaltung",
+          "text": "Dachinspektion als Unterlage für den Beschluss."
+        },
+        {
+          "label": "Drohnenservice für Kommunen",
+          "href": "/branchen/kommunen",
+          "text": "Liegenschaften, Bauamt und Beschlussvorlage."
+        },
+        {
+          "label": "Dachinspektion mit der Drohne",
+          "href": "/leistungen/dachinspektion",
+          "text": "Zoomaufnahmen von Dach und Fassade mit Flugbefund."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Wir prüfen Standort und Luftraum vor jedem Flug",
+      "text": "Nennen Sie Objekt und Ort. Den Festpreis erhalten Sie schriftlich, bevor wir fliegen.",
+      "bullets": [
+        "Festpreis vor dem Flug",
+        "Antwort am selben Werktag",
+        "Anfahrt bis 50 km inklusive"
+      ],
+      "primary": {
+        "label": "Preis berechnen",
+        "href": "/anfrage",
+        "intent": "calculator"
+      },
+      "secondary": {
+        "label": "Rückruf anfordern",
+        "href": "/kontakt#rueckruf",
+        "intent": "callback"
+      }
+    }
+  ]
+}

@@ -122,6 +122,8 @@ export function estimate(input: EstimateInput): Estimate {
   const amount = quantity ? clamp(input.quantity ?? quantity.default, quantity.min, quantity.max) : undefined;
   const dayRate = quantity?.dayRate && amount !== undefined && amount >= quantity.dayRate.from ? quantity.dayRate.price : undefined;
   if (dayRate) baseId = dayRate;
+  const entry = quantity?.entry && !dayRate && amount !== undefined && amount <= quantity.entry.upTo ? quantity.entry.price : undefined;
+  if (entry) baseId = entry;
 
   const base = getPrice(baseId);
   lines.push({ label: base.scope ? `${base.label} (${base.scope})` : base.label, amount: base.amount, priceId: baseId });

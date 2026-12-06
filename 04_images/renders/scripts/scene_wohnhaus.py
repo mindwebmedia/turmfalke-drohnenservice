@@ -139,7 +139,7 @@ if cam_name == 'sturm':
 
     def RP(x, u, off=0.0):
         return base_ + Vector((x, 0, 0)) + up_ * u + nrm_ * off
-    under = Wd.mat_simple('Unterspannbahn', '#3B3D40', rough=0.85, noise_scale=3, noise_amt=0.1)
+    under = Wd.mat_simple('Unterspannbahn', '#26282B', rough=0.95, spec=0.2, noise_scale=3, noise_amt=0.12)
     batten = Wd.mat_simple('Latte', '#9A7B57', rough=0.85, noise_scale=6, noise_amt=0.12)
     tile = Wd.mat_simple('Ziegel lose', '#8F4A36', rough=0.6, noise_scale=8, noise_amt=0.1)
     tile2 = Wd.mat_simple('Ziegel Bruch', '#6E3527', rough=0.7, noise_scale=8, noise_amt=0.1)
@@ -178,7 +178,7 @@ if cam_name == 'sturm':
         mb.box((x, y, z0 + 0.03), (rs.uniform(0.1, 0.22), rs.uniform(0.1, 0.25), 0.02), tile2,
                R=Matrix.Rotation(rs.uniform(0, 3), 3, 'Z'))
     # graue Plane über einem zweiten Schaden, mit Latten beschwert
-    plane = Wd.mat_simple('Plane', '#62676E', rough=0.5, noise_scale=2, noise_amt=0.05)
+    plane = Wd.mat_simple('Plane', '#525960', rough=0.45, noise_scale=2, noise_amt=0.06)
     PX0, PX1, PU0, PU1 = 0.4, 3.9, 1.0, 4.2
     bm = bmesh.new()
     nx_, nu_ = 36, 30
@@ -241,7 +241,7 @@ elif cam_name in ('modell', 'luecke'):
     cam = T.camera(s, tgt + Vector((-46, -78, 52)), tgt, lens=50)
 elif cam_name == 'sturm':
     tgt = Vector((0.0, 4.9, z0 + 7.0))
-    cam = T.camera(s, tgt + Vector((5.5, -14.5, 18.5)), tgt, lens=45)
+    cam = T.camera(s, tgt + Vector((4.5, -9.5, 21.0)), tgt, lens=45)
 elif cam_name == 'nah':
     tgt = Vector((3.2, 3.2, z0 + 6.3))
     cam = T.camera(s, tgt + Vector((7.5, -9.5, 6.5)), tgt, lens=45, dof=0, fstop=5.6)

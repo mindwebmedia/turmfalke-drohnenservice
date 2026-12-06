@@ -194,6 +194,7 @@
     },
     {
       "type": "compare",
+      "band": "zwischen-3d-visualisierung",
       "tone": "muted",
       "title": "3D Scan, freies Rendering oder Fotomontage",
       "intro": "Drei Wege, ein geplantes Gebäude zu zeigen.",

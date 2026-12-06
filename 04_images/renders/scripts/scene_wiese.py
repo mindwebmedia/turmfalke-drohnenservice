@@ -77,7 +77,7 @@ def wald(x, y, z):
     r = math.hypot(x, y)
     w = near if r < 260 else max(near * (1 - Wd.smoothstep(260, 420, r)), far * Wd.smoothstep(260, 420, r))
     # Wiese und Mais frei halten
-    if r < 260 and y < edge_y(x) - 4:
+    if r < 260 and y < edge_y(x) + 2.5:
         w = 0.0
     return w * clearing(x, y)
 
@@ -203,9 +203,10 @@ DMG = (-112, -14)     # Mitte der Schadfläche
 
 
 def meadow_h(x, y):
-    return hfn(x, y) + 0.12
+    return hfn(x, y) + 0.4   # über dem groben Gelände, damit es nirgends durchsticht
 
 
+WIDE = cam_name in ('hoch', 'strasse')
 mw = Wd.terrain('Wiese', (410, 200), (410, 200), meadow_h, mat_meadow(), center=(-5, -15))
 # Wiese nur zwischen Feldweg und Waldrand
 import bmesh
@@ -232,8 +233,8 @@ mz = Wd.terrain('Mais', (MZ[2] - MZ[0], MZ[3] - MZ[1]), (280, 188),
 # Seitenränder des Maisfelds (Wand)
 mb = Wd.MB()
 side = Wd.mat_simple('Maisrand', '#43592C', rough=0.85, noise_scale=2, noise_amt=0.15)
-for (ax, ay, bx, by) in ((MZ[0], MZ[1], MZ[2], MZ[1]), (MZ[0], MZ[1], MZ[0], MZ[3]), (MZ[0], MZ[3], MZ[2], MZ[3]),
-                         (MZ[2], MZ[1], MZ[2], MZ[3])):
+for (ax, ay, bx, by) in (() if WIDE else ((MZ[0], MZ[1], MZ[2], MZ[1]), (MZ[0], MZ[1], MZ[0], MZ[3]), (MZ[0], MZ[3], MZ[2], MZ[3]),
+                         (MZ[2], MZ[1], MZ[2], MZ[3]))):
     n = 50
     for k in range(n):
         x0 = ax + (bx - ax) * k / n; y0 = ay + (by - ay) * k / n
@@ -250,12 +251,12 @@ Wd.road('Grasnarbe', [(-420, PATH_Y + 3), (-200, PATH_Y), (0, PATH_Y - 1), (240,
 # Waldsaum: Büsche und junge Bäume vor der Kante, damit keine Stämme frei stehen
 rs = random.Random(21)
 saum = []
-for k in range(260):
-    x = -330 + k * 2.2 + rs.uniform(-0.8, 0.8)
-    y = edge_y(x) - rs.uniform(0.5, 4.5)
+for k in range(400):
+    x = -330 + k * 1.45 + rs.uniform(-0.6, 0.6)
+    y = edge_y(x) + rs.uniform(-3.5, 2.0)
     if abs(x - HX) < 8.0:
         continue
-    saum.append((x, y, hfn(x, y), rs.choice([4, 5, 4, 3, 1]), rs.uniform(0.9, 1.5), rs.uniform(0, 6.3)))
+    saum.append((x, y, hfn(x, y), rs.choice([4, 5, 4]), rs.uniform(1.1, 1.9), rs.uniform(0, 6.3)))
 Wd.place_instances(trees, saum)
 
 # Fahrspuren in der Wiese: vom Feldweg in einem Bogen zum Hochsitz am Waldrand
@@ -289,7 +290,7 @@ for off in (-0.95, 0.95):
 # Hochsitz am Waldrand (offene Kanzel mit Dach)
 wood = Wd.mat_simple('Holz', '#6E5A45', rough=0.85, noise_scale=3, noise_amt=0.12)
 wood2 = Wd.mat_simple('Holz hell', '#8B7458', rough=0.85, noise_scale=3, noise_amt=0.12)
-roofm = Wd.mat_simple('Hochsitzdach', '#3D3F3A', rough=0.7)
+roofm = Wd.mat_simple('Hochsitzdach', '#5A5750', rough=0.75)
 hx = HX
 hy = edge_y(hx) - 10.0
 hz = hfn(hx, hy)
@@ -395,6 +396,11 @@ vm.box(Vector((vx, vy, vz + 1.0)) + Rv @ Vector((2.85, 0, -0.1)), (0.6, 1.95, 1.
 vm.box(Vector((vx, vy, vz + 1.75)) + Rv @ Vector((2.62, 0, 0)), (0.2, 1.85, 0.75), tg, R=Rv)
 vm.build('Transporter')
 
+if WIDE:
+    for ob in bpy.data.objects:
+        if ob.name.startswith(('Wiese', 'Mais', 'Spur')):
+            ob.hide_render = True
+
 if cam_name == 'schraeg':
     # Steilblick auf den Feldrand: Feldweg mit Traktor unten, Wiese, Hochsitz am Waldrand, Mais rechts
     tgt = Vector((-25, 10, hfn(-25, 10) + 2))
@@ -412,8 +418,8 @@ elif cam_name == 'hoch':
     tgt = Vector((-80, -10, hfn(-80, -10)))
     cam = T.camera(s, tgt + Vector((-110, -380, 300)), tgt, lens=30)
 elif cam_name == 'aufsicht':
-    tgt = Vector((40, 24, hfn(40, 24)))
-    cam = T.camera(s, tgt + Vector((0, -0.01, 85)), tgt, lens=35)
+    tgt = Vector((42, 22, hfn(42, 22)))
+    cam = T.camera(s, tgt + Vector((0, -0.01, 96)), tgt, lens=35)
     cam.rotation_euler = (0, 0, 0)
 elif cam_name == 'mais':
     tgt = Vector((DMG[0], DMG[1], hfn(DMG[0], DMG[1])))

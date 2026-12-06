@@ -1,5 +1,5 @@
 {
-  "_note": "Leistungsseite Drohnenvermessung, Copy Agent Leistungen A. Aufbau wie PV Thermografie. Der Satz zur amtlichen Vermessung steht in Vertrauensleiste, Ergebnisblock, Vergleich und Fragen. Dateiformate werden nicht genannt (Leitfaden F25), sie werden vor dem Flug abgestimmt. Quellen über die Faktenliste hinaus: Drohne erfasst die ganze Fläche, klassische Verfahren ausgewählte Punkte, Abstecken geht nicht, schwer zugängliche Flächen aus sicherem Abstand (Montanuniversität Leoben, Tscharf und andere 2016, https://link.springer.com/content/pdf/10.1007/s00501-016-0527-x.pdf). Dort auf Seite 482 auch das Prinzip der Photogrammetrie (überlappende Bilder, gleiche Punkte, daraus Lage und Höhe). Bewuchs verdeckt den Boden, kleine Flächen am Boden oft schneller (https://www.passpunkt.de/wie-viel-kostet-eine-drohnenvermessung-im-vergleich-zur-traditionellen-vermessung). Absturzsicherung (DGUV Vorschrift 38 § 9). Das Rechenbeispiel zur Genauigkeit (2 cm Bodenauflösung) folgt rechnerisch aus F21. Vollständig in 03_content/research-leistungen-a.md Abschnitt 4. Annahmen in 03_content/FAKTEN_OFFEN-leistungen-a.md, vor allem: RTK Korrekturdaten und Ausrüstung für Pass und Kontrollpunkte, Aufbau des Berichts bei Vermessungen, Dateiformate, Frist von 3 Werktagen bei großen Flächen. Demo: Szene „halle“ wie auf der Seite Projekte.",
+  "_note": "Leistungsseite Drohnenvermessung, Copy Agent Leistungen A. Aufbau wie PV Thermografie. Der Satz zur amtlichen Vermessung steht in Vertrauensleiste, Ergebnisblock, Vergleich und Fragen. Dateiformate werden nicht genannt (Leitfaden F25), sie werden vor dem Flug abgestimmt. Quellen über die Faktenliste hinaus: Drohne erfasst die ganze Fläche, klassische Verfahren ausgewählte Punkte, Abstecken geht nicht, schwer zugängliche Flächen aus sicherem Abstand (Montanuniversität Leoben, Tscharf und andere 2016, https://link.springer.com/content/pdf/10.1007/s00501-016-0527-x.pdf). Dort auf Seite 482 auch das Prinzip der Photogrammetrie (überlappende Bilder, gleiche Punkte, daraus Lage und Höhe). Bewuchs verdeckt den Boden, kleine Flächen am Boden oft schneller (https://www.passpunkt.de/wie-viel-kostet-eine-drohnenvermessung-im-vergleich-zur-traditionellen-vermessung). Absturzsicherung (DGUV Vorschrift 38 § 9). Das Rechenbeispiel zur Genauigkeit (2 cm Bodenauflösung) folgt rechnerisch aus F21. Vollständig in 03_content/research-leistungen-a.md Abschnitt 4. Annahmen in 03_content/FAKTEN_OFFEN-leistungen-a.md, vor allem: RTK Korrekturdaten und Ausrüstung für Pass und Kontrollpunkte, Aufbau des Berichts bei Vermessungen, Dateiformate, Frist von 3 Werktagen bei großen Flächen. Demo: Szene „halle“ wie auf der Seite Projekte. Ergänzt am 06.12.2026: RTK oder Passpunkte und Nachweis an Kontrollpunkten (research-foren-2026-12.md: r/UAVmapping, mckissock.com, Pix4D; Leitfaden F22, F23; Hochschulstudien Bochum 2020 und Dresden 2022 aus dem Ratgeber). Kontrollpunkte im Bericht: Vorgabe von Joel vom 06.12.2026.",
   "type": "service",
   "teaser": "Aufmaß von Dach, Grundstück oder Baustelle aus der Luft. Sie erhalten Orthofoto, Punktwolke und Volumen zum Nachmessen.",
   "seo": {
@@ -124,6 +124,7 @@
     },
     {
       "type": "compare",
+      "band": "zwischen-drohnenvermessung",
       "id": "vergleich",
       "title": "Drohne oder Messung am Boden: was wofür passt",
       "intro": "Die Drohne ergänzt Tachymeter und GNSS. Sie ersetzt sie nicht in jedem Fall.",
@@ -187,6 +188,14 @@
         {
           "question": "Wie genau ist die Vermessung mit Drohne?",
           "answer": "Ein Aufmaß aus Drohnenbildern ist nach einer Faustregel des Softwareherstellers Pix4D in der Lage auf 1 bis 2 mal Bodenauflösung genau. In der Höhe sind es 1 bis 3 mal Bodenauflösung. Bei 2 cm Bodenauflösung sind das 2 bis 4 cm in der Lage und 2 bis 6 cm in der Höhe. Dafür braucht es RTK an der Drohne oder eingemessene Passpunkte. Eine feste Zahl für jedes Projekt nennen wir nicht."
+        },
+        {
+          "question": "RTK oder Passpunkte: was braucht eine genaue Vermessung?",
+          "answer": "Für Genauigkeit im Zentimeterbereich braucht es RTK an der Drohne oder eingemessene Passpunkte am Boden, oder beides. Die RTK Positionierung arbeitet laut Hersteller mit 1 cm + 1 ppm in der Lage. Das ist die Position der Drohne, nicht die Genauigkeit des Modells. In zwei Hochschulstudien brachte schon ein Passpunkt die Höhe von 10 cm und mehr auf 1,5 bis 3 cm. Mehr im [Ratgeber zur Genauigkeit](/ratgeber/drohnenvermessung-genauigkeit-kosten#rtk-passpunkte)."
+        },
+        {
+          "question": "Wie wird die Genauigkeit der Vermessung nachgewiesen?",
+          "answer": "Die Genauigkeit wird an Kontrollpunkten nachgewiesen: eingemessene Punkte am Boden, die nicht in die Berechnung einfließen. Passpunkte verorten das Modell, Kontrollpunkte prüfen danach, wie gut es stimmt. Die Abweichungen an den Kontrollpunkten stehen in unserem Bericht. Gut ausgeführte Drohnenphotogrammetrie erreicht typisch 1 bis 5 cm, abhängig von Flugplanung, Passpunkten und Gelände."
         },
         {
           "question": "Ist die Drohnenvermessung eine amtliche Vermessung?",

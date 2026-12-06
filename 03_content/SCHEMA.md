@@ -1,6 +1,6 @@
 # Inhaltsschema der Website (SCHEMA.md)
 
-Stand: 04.12.2026. Diese Datei wird erzeugt: `cd /home/claude/company/site && npm run docs`. Nicht von Hand ändern.
+Stand: 06.12.2026. Diese Datei wird erzeugt: `cd /home/claude/company/site && npm run docs`. Nicht von Hand ändern.
 Quelle der Wahrheit: `site/src/content/schema.ts` (zod), `site/site.config.ts`, `site/content/examples/`.
 
 Copy Agenten schreiben ausschließlich die JSON Dateien unter `site/content/pages/`. Dieses Dokument sagt, wie.
@@ -12,32 +12,32 @@ Das Dokument ist lang. Lesen Sie Abschnitt 1 bis 5 ganz, dann gezielt den Block 
 | Abschnitt | Zeilen |
 | --- | --- |
 | 1. So arbeiten Copy Agenten | 43 bis 55 |
-| 2. Seitentypen und Slugs | 58 bis 138 |
-| 3. Felder der Seite | 141 bis 199 |
-| 4. CTA Objekt | 202 bis 224 |
-| 5. Texte: Auszeichnung, Platzhalter, Links | 227 bis 271 |
-| 6. Daten aus site.config.ts | 274 bis 355 |
-| 7. Icons | 358 bis 374 |
-| 8. Blöcke | 377 bis 984 |
-| 9. Inhaltsknoten | 987 bis 1050 |
-| 10. Bildplätze | 1053 bis 1061 |
-| 11. Validator | 1064 bis 1109 |
-| 12.1 Beispiel home (Startseite) | 1112 bis 1332 |
-| 12.2 Beispiel hub (Übersichtsseite) | 1335 bis 1397 |
-| 12.3 Beispiel service (Leistungsseite) | 1400 bis 1659 |
-| 12.4 Beispiel industry (Branchenseite) | 1662 bis 1775 |
-| 12.5 Beispiel region (Regionsseite) | 1778 bis 1886 |
-| 12.6 Beispiel pricing (Preisseite) | 1889 bis 1992 |
-| 12.7 Beispiel funnel (Anfragestrecke) | 1995 bis 2035 |
-| 12.8 Beispiel thanks (Danke Seite) | 2038 bis 2080 |
-| 12.9 Beispiel projects (Projekte) | 2083 bis 2188 |
-| 12.10 Beispiel tech (Technik) | 2191 bis 2316 |
-| 12.11 Beispiel article (Ratgeber) | 2319 bis 2480 |
-| 12.12 Beispiel about (Über uns) | 2483 bis 2565 |
-| 12.13 Beispiel partner (Partnerprogramm) | 2568 bis 2658 |
-| 12.14 Beispiel contact (Kontakt) | 2661 bis 2698 |
-| 12.15 Beispiel legal (Rechtstext) | 2701 bis 2748 |
-| 12.16 Beispiel notFound (Fehlerseite) | 2751 bis 2786 |
+| 2. Seitentypen und Slugs | 58 bis 141 |
+| 3. Felder der Seite | 144 bis 202 |
+| 4. CTA Objekt | 205 bis 227 |
+| 5. Texte: Auszeichnung, Platzhalter, Links | 230 bis 274 |
+| 6. Daten aus site.config.ts | 277 bis 360 |
+| 7. Icons | 363 bis 379 |
+| 8. Blöcke | 382 bis 989 |
+| 9. Inhaltsknoten | 992 bis 1055 |
+| 10. Bildplätze | 1058 bis 1066 |
+| 11. Validator | 1069 bis 1114 |
+| 12.1 Beispiel home (Startseite) | 1117 bis 1337 |
+| 12.2 Beispiel hub (Übersichtsseite) | 1340 bis 1402 |
+| 12.3 Beispiel service (Leistungsseite) | 1405 bis 1664 |
+| 12.4 Beispiel industry (Branchenseite) | 1667 bis 1780 |
+| 12.5 Beispiel region (Regionsseite) | 1783 bis 1891 |
+| 12.6 Beispiel pricing (Preisseite) | 1894 bis 1997 |
+| 12.7 Beispiel funnel (Anfragestrecke) | 2000 bis 2040 |
+| 12.8 Beispiel thanks (Danke Seite) | 2043 bis 2085 |
+| 12.9 Beispiel projects (Projekte) | 2088 bis 2193 |
+| 12.10 Beispiel tech (Technik) | 2196 bis 2321 |
+| 12.11 Beispiel article (Ratgeber) | 2324 bis 2485 |
+| 12.12 Beispiel about (Über uns) | 2488 bis 2570 |
+| 12.13 Beispiel partner (Partnerprogramm) | 2573 bis 2663 |
+| 12.14 Beispiel contact (Kontakt) | 2666 bis 2703 |
+| 12.15 Beispiel legal (Rechtstext) | 2706 bis 2753 |
+| 12.16 Beispiel notFound (Fehlerseite) | 2756 bis 2791 |
 
 <!-- anchor:arbeiten -->
 ## 1. So arbeiten Copy Agenten
@@ -69,7 +69,7 @@ Das Dokument ist lang. Lesen Sie Abschnitt 1 bis 5 ganz, dann gezielt den Block 
 | `thanks` | Danke Seite | `/anfrage/danke` | keine | `process`, `links` | nein |
 | `projects` | Projekte | `/projekte` | keine | `deliverables`, `examples`, `viewer`, `cta` | ja |
 | `tech` | Technik | `/technik` | keine | `stats`, `tech`, `richText`, `faq`, `cta` | ja |
-| `article` | Ratgeber | `/ratgeber/pv-thermografie-kosten`, `/ratgeber/dachinspektion-drohne-kosten`, `/ratgeber/drohnenvermessung-genauigkeit-kosten` und 3 weitere | `articleBody` | `articleBody`, `faq`, `links`, `cta` | ja |
+| `article` | Ratgeber | `/ratgeber/pv-thermografie-kosten`, `/ratgeber/dachinspektion-drohne-kosten`, `/ratgeber/drohnenvermessung-genauigkeit-kosten` und 6 weitere | `articleBody` | `articleBody`, `faq`, `links`, `cta` | ja |
 | `about` | Über uns | `/ueber-uns` | keine | `richText`, `team`, `benefits`, `promise`, `cta` | ja |
 | `partner` | Partnerprogramm | `/partner` | keine | `problem`, `pricing`, `process`, `faq`, `cta` | ja |
 | `contact` | Kontakt | `/kontakt` | `contact` | `contact`, `cta` | nein |
@@ -80,7 +80,7 @@ Spalte „Hauptbutton und Abschluss“: Bei „ja“ erwartet der Validator `her
 
 Leistungs, Branchen und Regionsseiten bekommen automatisch Querverweise zueinander (Zuordnung in `site.config.ts`). Dafür ist kein Block nötig.
 
-**Alle 52 Slugs:**
+**Alle 55 Slugs:**
 
 | Slug | Datei | type |
 | --- | --- | --- |
@@ -131,6 +131,9 @@ Leistungs, Branchen und Regionsseiten bekommen automatisch Querverweise zueinand
 | `/ratgeber/waermebildkamera-leihen-oder-beauftragen` | `content/pages/ratgeber/waermebildkamera-leihen-oder-beauftragen.json` | `article` |
 | `/ratgeber/drohnenflug-regeln-saarland-rheinland-pfalz` | `content/pages/ratgeber/drohnenflug-regeln-saarland-rheinland-pfalz.json` | `article` |
 | `/ratgeber/kitzrettung-drohne-ablauf` | `content/pages/ratgeber/kitzrettung-drohne-ablauf.json` | `article` |
+| `/ratgeber/pv-anlage-pruefen-wann-wie-oft` | `content/pages/ratgeber/pv-anlage-pruefen-wann-wie-oft.json` | `article` |
+| `/ratgeber/drohne-wohngebiet-datenschutz` | `content/pages/ratgeber/drohne-wohngebiet-datenschutz.json` | `article` |
+| `/ratgeber/gebaeudethermografie-innen-oder-aussen` | `content/pages/ratgeber/gebaeudethermografie-innen-oder-aussen.json` | `article` |
 | `/ueber-uns` | `content/pages/ueber-uns.json` | `about` |
 | `/partner` | `content/pages/partner.json` | `partner` |
 | `/kontakt` | `content/pages/kontakt.json` | `contact` |
@@ -281,7 +284,8 @@ Alle Beträge netto. „Vorschlag“ heißt: Preis mit Stern im Briefing, Joel m
 
 | Preis ID | Bezeichnung | Anzeige | Umfang | Status |
 | --- | --- | --- | --- | --- |
-| `pv-check-gewerbe` | PV Check Gewerbe | 690 € | bis 100 kWp | aus dem Briefing |
+| `pv-check-privat` | PV Check Privat | 335,29 € | bis 30 kWp | aus dem Briefing |
+| `pv-check-gewerbe` | PV Check Gewerbe | 690 € | über 30 bis 100 kWp | aus dem Briefing |
 | `pv-kwp-zuschlag` | je kWp über 100 kWp | 1,50 € je kWp |  | Vorschlag |
 | `pv-check-gross` | PV Check Groß | 2.500 € je Einsatztag | Parks ab 1 MWp | aus dem Briefing |
 | `dach-check` | Dach und Fassaden Check | 590 € | Gebäude bis 500 m² Dachfläche | aus dem Briefing |
@@ -301,6 +305,7 @@ Alle Beträge netto. „Vorschlag“ heißt: Preis mit Stern im Briefing, Joel m
 | `wildschaden-doku` | Wildschaden Doku | 390 € | bis 5 Hektar | aus dem Briefing |
 | `kitzrettung` | Kitzrettung | kostenlos | Ehrenamt, nach Verfügbarkeit | aus dem Briefing |
 | `partner-abo-basis` | Partner Abo Basis | 890 € im Monat |  | aus dem Briefing |
+| `pv-inbetriebnahme-partner` | Inbetriebnahme Check für Solarteure | 290 € | je Anlage, beauftragt über den Solarteur, mehrere Anlagen an einem Tag | aus dem Briefing |
 | `partner-abo-plus` | Partner Abo Plus | 1.690 € im Monat |  | aus dem Briefing |
 | `anfahrt-zone-2` | Anfahrt 50 bis 100 km | 60 € |  | Vorschlag |
 | `anfahrt-zone-3` | Anfahrt 100 bis 150 km | 120 € |  | Vorschlag |
@@ -311,7 +316,7 @@ Anfahrt ab Ottweiler: bis 50 km ab Ottweiler inklusive, 50 bis 100 km plus 60 �
 
 | Kennung | Kurzname | Seite | Preis ID für „ab“ | Icon |
 | --- | --- | --- | --- | --- |
-| `pv-thermografie` | PV Thermografie | `/leistungen/pv-thermografie` | `pv-check-gewerbe` | `solar` |
+| `pv-thermografie` | PV Thermografie | `/leistungen/pv-thermografie` | `pv-check-privat` | `solar` |
 | `dachinspektion` | Dachinspektion | `/leistungen/dachinspektion` | `dach-check` | `roof` |
 | `gebaeudethermografie` | Gebäudethermografie | `/leistungen/gebaeudethermografie` | `waerme-check` | `thermal` |
 | `drohnenvermessung` | Drohnenvermessung | `/leistungen/drohnenvermessung` | `aufmass-3d` | `ruler` |

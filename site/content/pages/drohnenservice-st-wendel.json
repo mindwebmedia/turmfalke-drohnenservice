@@ -34,7 +34,7 @@
       "intro": "Kreisstadt und 15 Dörfer, dazwischen Felder und Wald: Hier zählen Dach, Wärmebild und Wildschaden.",
       "items": [
         { "icon": "roof", "title": "Dachinspektion", "text": "Nach einem Sturm oder vor der Sanierung: der Zustand des Dachs in Zoomaufnahmen. Ab {preis:dach-check} für Gebäude bis 500 m² Dachfläche.", "href": "/leistungen/dachinspektion", "linkLabel": "Zur Dachinspektion" },
-        { "icon": "solar", "title": "PV Thermografie", "text": "Wärmebild für PV Anlagen auf Scheunen, Hallen und Wohnhäusern. Ab {preis:pv-check-gewerbe} für Anlagen bis 100 kWp.", "href": "/leistungen/pv-thermografie", "linkLabel": "Zur PV Thermografie" },
+        { "icon": "solar", "title": "PV Thermografie", "text": "Wärmebild für PV Anlagen auf Scheunen, Hallen und Wohnhäusern. Ab {preis:pv-check-privat} für Anlagen bis 30 kWp, {preis:pv-check-gewerbe} bis 100 kWp.", "href": "/leistungen/pv-thermografie", "linkLabel": "Zur PV Thermografie" },
         { "icon": "leaf", "title": "Wild und Landwirtschaft", "text": "Die Wildschaden Doku kostet {preis:wildschaden-doku} für Flächen bis 5 Hektar. Kitzrettung fliegen wir kostenlos im Ehrenamt, nach Verfügbarkeit.", "href": "/leistungen/wild-und-landwirtschaft", "linkLabel": "Zu Wild und Landwirtschaft" }
       ],
       "cta": { "label": "Preis berechnen", "href": "/anfrage?ort=St.%20Wendel", "intent": "calculator" },

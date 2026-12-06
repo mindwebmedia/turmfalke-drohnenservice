@@ -34,7 +34,7 @@
       "intro": "Festungsstadt, Industriegebiete und Hafen: Zu Saarlouis passen diese Leistungen.",
       "items": [
         { "icon": "roof", "title": "Dachinspektion", "text": "Dach und Fassade im Zoom, für Häuser in Altstadt und Stadtteilen. Ab {preis:dach-check} für Gebäude bis 500 m² Dachfläche.", "href": "/leistungen/dachinspektion", "linkLabel": "Zur Dachinspektion" },
-        { "icon": "solar", "title": "PV Thermografie", "text": "Das Wärmebild zeigt, welche Module auf dem Hallendach auffällig sind. Ab {preis:pv-check-gewerbe} für Anlagen bis 100 kWp.", "href": "/leistungen/pv-thermografie", "linkLabel": "Zur PV Thermografie" },
+        { "icon": "solar", "title": "PV Thermografie", "text": "Das Wärmebild zeigt, welche Module auf dem Hallendach auffällig sind. Ab {preis:pv-check-privat} für Anlagen bis 30 kWp, {preis:pv-check-gewerbe} bis 100 kWp.", "href": "/leistungen/pv-thermografie", "linkLabel": "Zur PV Thermografie" },
         { "icon": "camera", "title": "Luftaufnahmen", "text": "Der sechseckige Grundriss der Festungsstadt zeigt sich erst aus der Luft. Fotopaket ab {preis:luftaufnahmen-foto} für Betriebe, Stadtmarketing und Immobilien.", "href": "/leistungen/luftaufnahmen", "linkLabel": "Zu den Luftaufnahmen" }
       ],
       "cta": { "label": "Preis berechnen", "href": "/anfrage?ort=Saarlouis", "intent": "calculator" },

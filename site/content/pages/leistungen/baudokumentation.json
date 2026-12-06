@@ -1,5 +1,5 @@
 {
-  "_note": "Leistungsseite Baudokumentation, Copy Agent Leistungen B. Reihenfolge nach Auftrag: erster Bildschirm, Belege, Problem, Ergebnis, Ablauf, Preise mit Rechner, Vergleich, Technik, Für wen, Fragen, verwandte Leistungen, Abschluss. Kein Block viewer: Für den Vergleich zweier Bauzustände fehlen Modus und deckungsgleiche Bilder (03_content/SCHEMA_WUENSCHE-leistungen-b.md). Quellen außerhalb der Faktenliste: Übersichtsaufnahmen zum Baufortschritt, Personen nur schemenhaft, keine Kontrolle von Verhalten oder Leistung, Betriebsrat: Orientierungshilfe Videoüberwachung der Datenschutzkonferenz, Stand 17.07.2020, Abschnitte 5.1 und 5.4, https://datenschutzkonferenz-online.de/media/oh/20200903_oh_vü_dsk.pdf. Eingewiesene Personen gelten als beteiligt: https://www.easa.europa.eu/en/faq/116453. Dokumentation des Bauablaufs in Leistungsphase 8: https://www.gesetze-im-internet.de/hoai_2013/anlage_10.html. Wind bei Start und Landung 12 m/s: https://enterprise.dji.com/matrice-5t/specs. Wiederholte Flugrouten: https://www.baulinks.de/webplugin/2026/1643.php4. Startplatz absperren: DGUV Information 208-058. Alles Weitere in 03_content/research-leistungen-b.md. Offene Annahmen in 03_content/FAKTEN_OFFEN-leistungen-b.md.",
+  "_note": "Leistungsseite Baudokumentation, Copy Agent Leistungen B. Reihenfolge nach Auftrag: erster Bildschirm, Belege, Problem, Ergebnis, Ablauf, Preise mit Rechner, Vergleich, Technik, Für wen, Fragen, verwandte Leistungen, Abschluss. Kein Block viewer: Für den Vergleich zweier Bauzustände fehlen Modus und deckungsgleiche Bilder (03_content/SCHEMA_WUENSCHE-leistungen-b.md). Quellen außerhalb der Faktenliste: Übersichtsaufnahmen zum Baufortschritt, Personen nur schemenhaft, keine Kontrolle von Verhalten oder Leistung, Betriebsrat: Orientierungshilfe Videoüberwachung der Datenschutzkonferenz, Stand 17.07.2020, Abschnitte 5.1 und 5.4, https://datenschutzkonferenz-online.de/media/oh/20200903_oh_vü_dsk.pdf. Eingewiesene Personen gelten als beteiligt: https://www.easa.europa.eu/en/faq/116453. Dokumentation des Bauablaufs in Leistungsphase 8: https://www.gesetze-im-internet.de/hoai_2013/anlage_10.html. Wind bei Start und Landung 12 m/s: https://enterprise.dji.com/matrice-5t/specs. Wiederholte Flugrouten: https://www.baulinks.de/webplugin/2026/1643.php4. Startplatz absperren: DGUV Information 208-058. Alles Weitere in 03_content/research-leistungen-b.md. Offene Annahmen in 03_content/FAKTEN_OFFEN-leistungen-b.md. Ergänzt am 06.12.2026: feste Positionen und zuerst fotografieren, was bald verdeckt wird (dronedeploy.com), Banken und Investoren (Hensel Phelps bei DJI Enterprise), beide in research-foren-2026-12.md. Wiederholte Flugrouten: research-leistungen-b.md B2.",
   "type": "service",
   "teaser": "Ein Flug im Monat hält den Bautenstand fest: Orthofoto, Vergleich zum Vormonat und kurzer Film, mit Datum und zum festen Preis.",
   "seo": {
@@ -226,6 +226,7 @@
     },
     {
       "type": "compare",
+      "band": "zwischen-baudokumentation",
       "title": "Drohne, feste Baustellenkamera oder Fotos von der Begehung",
       "intro": "Drei Wege, den Baufortschritt festzuhalten. Sie ergänzen sich.",
       "criterionLabel": "Kriterium",
@@ -352,6 +353,14 @@
         {
           "question": "Wie oft sollte eine Baustelle beflogen werden?",
           "answer": "Im Baustellen Abo wird die Baustelle einmal im Monat beflogen. Das passt zu Monatsbericht und Abschlagsrechnung. Für Erdarbeiten und Rohbau gibt es den Flug alle 14 Tage oder jede Woche. Sinnvoll ist ein erster Flug vor Baubeginn: Er hält den Ausgangszustand von Grundstück und Zufahrt fest."
+        },
+        {
+          "question": "Von welchen Positionen wird die Baustelle fotografiert?",
+          "answer": "Wir fliegen bei jedem Termin dieselbe Route und fotografieren von denselben Positionen. Bilder in festen Abständen aus gleichen Blickwinkeln lassen sich vergleichen und sind belastbar. Zuerst gehört ins Bild, was bald verdeckt wird, etwa Leitungen, Bewehrung und offene Gräben. Den Ausgangszustand von Grundstück und Zufahrt hält ein erster Flug vor Baubeginn fest."
+        },
+        {
+          "question": "Wofür nutzen Banken und Investoren die Luftbilder?",
+          "answer": "Banken und Investoren nutzen Luftbilder als Beleg für den Baufortschritt, bevor sie Zahlungen freigeben. Das US Bauunternehmen Hensel Phelps berichtet, dass solche Fortschrittsbilder Freigaben von Zahlungen beschleunigen. Ob Ihre Bank Luftbilder als Nachweis annimmt, entscheidet sie selbst. Datum und gleicher Blickwinkel machen den Vergleich zum Vormonat leicht."
         },
         {
           "question": "Was passiert, wenn am Flugtag das Wetter nicht passt?",

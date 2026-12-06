@@ -216,6 +216,7 @@
     },
     {
       "type": "compare",
+      "band": "zwischen-industrieinspektion",
       "title": "Drohne, Hubsteiger oder Gerüst: was wofür taugt",
       "intro": "Die Drohne ersetzt den Blick, nicht die Hand. Für Reparatur und Messung am Bauteil braucht es weiter den Zugang.",
       "criterionLabel": "Kriterium",

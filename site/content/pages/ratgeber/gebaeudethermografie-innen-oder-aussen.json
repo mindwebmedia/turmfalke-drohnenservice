@@ -1,0 +1,384 @@
+{
+  "_note": "Ratgeber vom Content und SEO Redakteur, 06.12.2026. Quellen: 03_content/research-foren-2026-12.md (Gebäudethermografie), research-leistungen-a.md G1 bis G12, research-ratgeber.md R4.1 bis R4.7, Leitfaden F10 bis F16, research-branchen.md E3. Marktpreise mit Quelle als Spanne, eigener Preis nur über Platzhalter. Die Aussage, dass Bilder von innen oft mehr zeigen, stammt aus einem Forum (energiesparhaus.at, Thread 52563) und deckt sich mit der Deutschen Handwerks Zeitung (die meisten der bis zu 30 Aufnahmen von innen). Die Norm DIN EN ISO 6781-1 steht nur in einem Satz mit Verneinung (Leitfaden 9.6). Hauptkeyword „thermografie haus“ aus keywords.md.",
+  "type": "article",
+  "label": "Thermografie: innen, außen",
+  "teaser": "Ob Wärmebilder von innen oder außen mehr zeigen, welche Bedingungen nötig sind und warum Steildächer schwierig sind. Mit Marktpreisen.",
+  "seo": {
+    "title": "Thermografie Haus innen und außen | {marke}",
+    "description": "Thermografie am Haus braucht 10 bis 15 Kelvin Unterschied zwischen innen und außen. Wann Bilder von innen mehr zeigen und wann die Drohne von oben hilft.",
+    "primaryKeyword": "thermografie haus",
+    "secondaryKeywords": [
+      "wärmebildkamera haus",
+      "gebäudethermografie",
+      "thermografie haus kosten",
+      "bauthermografie",
+      "thermografie kosten"
+    ]
+  },
+  "hero": {
+    "eyebrow": "Ratgeber",
+    "h1": "Thermografie am Haus: innen oder außen messen?",
+    "sub": "Was Wärmebilder von innen und von außen zeigen, welche Bedingungen nötig sind, warum Steildächer schwierig sind und wann die Drohne den Blick von oben ergänzt.",
+    "bullets": [
+      "Innen, außen und Luft im Vergleich",
+      "Bedingungen mit Zahlen und Quelle",
+      "Quellenliste, Stand 06.12.2026"
+    ],
+    "primaryCta": {
+      "label": "Preis berechnen",
+      "href": "/anfrage?leistung=gebaeudethermografie",
+      "intent": "calculator"
+    },
+    "secondaryCta": {
+      "label": "Beispielbericht ansehen",
+      "href": "/projekte#beispielbericht",
+      "intent": "sample"
+    },
+    "visual": "hero-ratgeber-gebaeudethermografie-innen-oder-aussen",
+    "note": "Richtpreis in einer Minute. Kontaktdaten erst am Ende."
+  },
+  "meta": {
+    "publishedAt": "2026-12-06",
+    "readingMinutes": 7
+  },
+  "sections": [
+    {
+      "type": "articleBody",
+      "summary": {
+        "title": "Kurz gesagt",
+        "text": "Am meisten zeigt die Thermografie am Haus, wenn Aufnahmen von innen und von außen zusammenkommen. Nötig sind mindestens 10 Kelvin, besser 15 Kelvin Unterschied zwischen innen und außen, keine Sonne auf den Flächen und wenig Wind. Steildächer und hinterlüftete Fassaden lassen sich von außen kaum sicher beurteilen."
+      },
+      "toc": true,
+      "sections": [
+        {
+          "id": "innen-aussen",
+          "title": "Zeigt die Thermografie von innen oder von außen mehr?",
+          "content": [
+            {
+              "type": "p",
+              "text": "Beides zusammen zeigt am meisten. Zu einer fachgerechten Untersuchung gehören nach Angaben eines Thermografen bis zu 30 Aufnahmen, die meisten davon von innen. Hausbesitzer berichten in Foren, dass Bilder von innen oft mehr zeigen, weil Wind und Sonne sie weniger stören. Die Verbraucherzentrale Rheinland-Pfalz rät, dass sich der Anbieter das Haus auch von innen ansieht."
+            },
+            {
+              "type": "table",
+              "caption": "Thermografie von innen, von außen und aus der Luft",
+              "head": [
+                "Frage",
+                "Von innen",
+                "Von außen am Boden",
+                "Aus der Luft"
+              ],
+              "rows": [
+                [
+                  "Stärke",
+                  "Details an Ecken und Anschlüssen, Schimmel in Außenecken",
+                  "Fassade im Überblick",
+                  "Dach und Fassade hoher Gebäude, schwer einsehbare Winkel"
+                ],
+                [
+                  "Einfluss von Wind und Sonne",
+                  "gering",
+                  "hoch",
+                  "hoch"
+                ],
+                [
+                  "Grenze",
+                  "Braucht Zugang zu den Räumen",
+                  "Hinterlüftete Fassaden und die meisten Dachflächen nicht sicher",
+                  "In klaren Nächten spiegelt sich der Himmel auf Dachflächen"
+                ],
+                [
+                  "Was die Farben bedeuten",
+                  "Kalte Stellen sind auffällig",
+                  "Warme Stellen sind auffällig",
+                  "Warme Stellen sind auffällig"
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "Wärmebilder aus der Drohne zeigen Wärmebrücken etwa an Fensterrahmen und Balkonen, besonders bei höheren Gebäuden. So beschreibt es die Wohnungswirtschaft in ihrer Arbeitshilfe 94."
+            }
+          ]
+        },
+        {
+          "id": "bedingungen",
+          "title": "Welche Bedingungen braucht die Thermografie am Haus?",
+          "content": [
+            {
+              "type": "p",
+              "text": "Die Thermografie am Haus braucht einen deutlichen Temperaturunterschied: mindestens 10 Kelvin (10 Grad Unterschied) zwischen innen und außen, besser 15 Kelvin, über mehrere Stunden. Deshalb geht sie nur in der Heizperiode, meist von November bis Februar. Draußen sollte es nicht wärmer als etwa 5 °C sein."
+            },
+            {
+              "type": "ul",
+              "items": [
+                "Heizen: das Haus etwa 24 Stunden durchgehend auf 20 bis 22 °C heizen, Nachtabsenkung aus, Fenster zu, Rollläden oben",
+                "Sonne: keine Sonne auf den Flächen, laut einem Thermografen frühestens zwölf Stunden nach Sonne auf der Fassade",
+                "Uhrzeit: bei Dunkelheit, abends 18 bis 22 Uhr oder früh 5 bis 7 Uhr",
+                "Wetter: trocken und möglichst windstill, denn Regen, Schnee und Nebel verfälschen das Bild"
+              ]
+            },
+            {
+              "type": "p",
+              "text": "Das Haus muss fertig und gleichmäßig beheizt sein. Massive Häuser brauchen mehrere Tage, bis sie durchgeheizt sind. Nasse Flächen machen die Bilder unbrauchbar."
+            }
+          ]
+        },
+        {
+          "id": "steildach",
+          "title": "Warum ist ein Steildach mit Wärmebild schwer zu beurteilen?",
+          "content": [
+            {
+              "type": "p",
+              "text": "Steildächer lassen sich kaum sinnvoll thermografieren, schreibt ein Fachportal für Energieberatung. Die meisten Dachflächen und hinterlüftete Fassaden lassen sich von außen nicht sicher beurteilen, so auch der Bundesverband für Angewandte Thermografie. In klaren Nächten spiegelt sich außerdem der Himmel auf den Dachflächen und senkt den Kontrast."
+            },
+            {
+              "type": "p",
+              "text": "Eine Studie des Karlsruher Instituts für Technologie hat Wärmebilder von vier Wohnhäusern aus der Luft ausgewertet. Für eine qualitative Beurteilung von Dach und Fassade eigneten sich Flüge in 22 m über dem Gebäude mit 45 Grad Kamerawinkel. In 42 m Höhe taugte das Bild nur als Überblick. Kameras am Boden erreichen die Dächer hoher Gebäude nicht."
+            }
+          ]
+        },
+        {
+          "id": "was-zeigt",
+          "title": "Was zeigt ein Wärmebild vom Haus und was nicht?",
+          "content": [
+            {
+              "type": "p",
+              "text": "Wärmebilder zeigen, wo die Gebäudehülle auffällig ist. Sie zeigen nicht, wie viel Energie verloren geht. Dämmwerte lassen sich damit nicht bestimmen. Auch die Norm DIN EN ISO 6781-1 beschreibt ein qualitatives Verfahren ohne Messwerte der Dämmung."
+            },
+            {
+              "type": "p",
+              "text": "Außen stehen warme Farben für Auffälligkeiten, innen sind die kalten Farben die auffälligen. Laien stellen die Farbskala oft falsch ein und deuten Spiegelungen an Glas falsch. Die Auswertung braucht deshalb bauphysikalisches Wissen."
+            }
+          ]
+        },
+        {
+          "id": "kosten",
+          "title": "Was kostet eine Thermografie am Haus?",
+          "content": [
+            {
+              "type": "p",
+              "text": "Am Markt kostet eine fachgerechte Thermografie für ein Einfamilienhaus meist 400 bis 600 Euro, mit Bildern von innen und außen. Die Verbraucherzentrale Rheinland-Pfalz nennt mindestens 300 Euro. Vor Angeboten für 60 bis 100 Euro mit vier Außenbildern warnen Fachleute."
+            },
+            {
+              "type": "table",
+              "caption": "Marktpreise für Thermografie am Haus, Stand 06.12.2026",
+              "head": [
+                "Leistung",
+                "Preis am Markt",
+                "Quelle"
+              ],
+              "rows": [
+                [
+                  "Fachgerechte Wärmebilder",
+                  "mindestens 300 Euro",
+                  "Verbraucherzentrale Rheinland-Pfalz, 27.02.2024"
+                ],
+                [
+                  "Einfamilienhaus, innen und außen",
+                  "400 bis 600 Euro",
+                  "Deutsche Handwerks Zeitung"
+                ],
+                [
+                  "Nur außen",
+                  "200 bis 500 Euro brutto",
+                  "Portal sanier.de"
+                ],
+                [
+                  "Innen und außen",
+                  "400 bis 800 Euro brutto",
+                  "Portal sanier.de"
+                ],
+                [
+                  "Vier Bilder von außen",
+                  "60 bis 100 Euro, Fachleute warnen davor",
+                  "Deutsche Handwerks Zeitung"
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "Bei {marke} kostet der Wärme Check Gebäude {preis:waerme-check} für ein Gebäude. Er enthält Wärmebilder von Dach und Außenhülle von außen und von oben, in der Heizperiode und früh am Morgen. Aufnahmen von innen gehören fachgerecht dazu und kommen von Ihrem Energieberater."
+            },
+            {
+              "type": "callout",
+              "variant": "tip",
+              "title": "Richtpreis für Ihr Gebäude",
+              "text": "Der Rechner nennt in einer Minute den Richtpreis: [Preis berechnen](/anfrage?leistung=gebaeudethermografie). Unternehmen sehen Nettopreise zzgl. USt. Privatkunden sehen über den Umschalter die Preise inklusive 19 % USt."
+            },
+            {
+              "type": "p",
+              "text": "Ablauf und Ergebnis beschreibt die Seite [Gebäudethermografie](/leistungen/gebaeudethermografie). Ob sich eine geliehene Kamera lohnt, klärt der Ratgeber [Wärmebildkamera leihen oder beauftragen](/ratgeber/waermebildkamera-leihen-oder-beauftragen). Für Energieberater gibt es eine eigene Seite: [Thermografie für Energieberater](/branchen/energieberater)."
+            },
+            {
+              "type": "callout",
+              "variant": "warning",
+              "title": "Grenzen der Thermografie von außen",
+              "text": "Der Blick von außen und von oben liefert Hinweise. Er ersetzt keine Energieberatung und keine Aufnahmen von innen. Hinterlüftete Fassaden und die meisten Dachflächen lassen sich von außen nicht sicher beurteilen. Wärmebilder zeigen, wo die Gebäudehülle auffällig ist. Sie zeigen nicht, wie viel Energie verloren geht. Der Bericht ist kein Sachverständigengutachten."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Forum: Thermografie von innen oder außen?",
+          "url": "https://www.energiesparhaus.at/forum/52563_1",
+          "publisher": "energiesparhaus.at",
+          "accessed": "2026-12-06"
+        },
+        {
+          "label": "Forum Außenwände: Bedingungen der Thermografie",
+          "url": "https://bau.de/forum/aussenwaende/10399.php",
+          "publisher": "bau.de",
+          "accessed": "2026-12-06"
+        },
+        {
+          "label": "Thermografie: Blick hinter die Kulissen des Hauses",
+          "url": "https://www.energie-fachberater.de/news/thermografie-blick-hinter-die-kulissen-des-hauses.php",
+          "publisher": "Energie Fachberater",
+          "accessed": "2026-12-06"
+        },
+        {
+          "label": "Forum: Thermografie, wer macht das, was kostet das, wann?",
+          "url": "https://www.energiesparhaus.at/forum/1771",
+          "publisher": "energiesparhaus.at",
+          "accessed": "2026-12-06"
+        },
+        {
+          "label": "Röntgenblick fürs Haus: Wann sich eine Thermografie lohnt",
+          "url": "https://www.energie-fachberater.de/news/roentgenblick-fuers-haus-wann-sich-eine-thermografie-lohnt.php",
+          "publisher": "Energie Fachberater, 24.01.2019",
+          "accessed": "2026-12-03"
+        },
+        {
+          "label": "Fachleute klagen über billige bunte Bildchen",
+          "url": "https://www.deutsche-handwerks-zeitung.de/?p=87199",
+          "publisher": "Deutsche Handwerks Zeitung",
+          "accessed": "2026-12-03"
+        },
+        {
+          "label": "Thermografie: Kosten für ein Einfamilienhaus",
+          "url": "https://www.deutsche-handwerks-zeitung.de/?p=134927",
+          "publisher": "Deutsche Handwerks Zeitung",
+          "accessed": "2026-12-03"
+        },
+        {
+          "label": "Energietipp: Experte oder buntes Bild?",
+          "url": "https://www.vg-asbach.de/klima-umweltschutz/energieberatung-und-energietipps/2024/asbach-240227-ent-experte-oder-buntes-bild-vzrlp.pdf?cid=yg1",
+          "publisher": "Verbraucherzentrale Rheinland-Pfalz, 27.02.2024",
+          "accessed": "2026-12-03"
+        },
+        {
+          "label": "Energieberater und Thermografie: Kosten",
+          "url": "https://www.sanier.de/service/energieberater-thermografie",
+          "publisher": "sanier.de",
+          "accessed": "2026-12-03"
+        },
+        {
+          "label": "Thermal imager practical guide: building thermography",
+          "url": "https://www.testo.com/en-US/downloads/thermal-imager-practical-guide-building-registration",
+          "publisher": "Testo",
+          "accessed": "2026-12-03"
+        },
+        {
+          "label": "Bauthermografie (Broschüre)",
+          "url": "https://www.land-oberoesterreich.gv.at/files/publikationen/US_Bauthermografie.pdf",
+          "publisher": "Land Oberösterreich, September 2022",
+          "accessed": "2026-12-03"
+        },
+        {
+          "label": "Mayer und andere: Thermografie von Wohngebäuden mit Drohnen (Remote Sensing 2023)",
+          "url": "https://publikationen.bibliothek.kit.edu/1000154253/150038188",
+          "publisher": "Karlsruher Institut für Technologie",
+          "accessed": "2026-12-03"
+        },
+        {
+          "label": "Arbeitshilfe 94: Drohnenflüge in der Wohnungswirtschaft",
+          "url": "https://www.gdw.de/media/2023/04/gdw-ah-94_drohnenfluege.pdf",
+          "publisher": "GdW, Mai 2023",
+          "accessed": "2026-12-06"
+        },
+        {
+          "label": "Norm zur Thermografie von Gebäuden, Ausgabe 2023-11",
+          "url": "https://www.dinmedia.de/de/norm/din-en-iso-6781-1/372148116",
+          "publisher": "DIN Media",
+          "accessed": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "title": "Häufige Fragen zur Thermografie am Haus",
+      "items": [
+        {
+          "question": "Kann ich mit einer Wärmebildkamera am Handy selbst messen?",
+          "answer": "Selbst messen geht, Fachleute raten bei Handyaufsätzen aber ab. Aufsätze gibt es für unter 250 Euro, ihre Auflösung ist für die Gebäudehülle zu gering. Laien stellen außerdem oft die Farbskala falsch ein und deuten Spiegelungen an Glas falsch. Was Leihen und Beauftragen kosten, vergleicht der [Ratgeber Wärmebildkamera leihen](/ratgeber/waermebildkamera-leihen-oder-beauftragen)."
+        },
+        {
+          "question": "Muss das Haus für die Thermografie fertig und beheizt sein?",
+          "answer": "Ja, das Haus muss fertig und gleichmäßig beheizt sein. Fachleute raten, es etwa 24 Stunden vorher durchgehend auf 20 bis 22 °C zu heizen und die Nachtabsenkung auszuschalten. Massive Häuser brauchen mehrere Tage. Zwischen innen und außen sollen mindestens 10 Kelvin Unterschied liegen, besser 15 Kelvin."
+        },
+        {
+          "question": "Zu welcher Uhrzeit wird die Thermografie am Haus gemacht?",
+          "answer": "Die Thermografie am Haus entsteht bei Dunkelheit, abends zwischen 18 und 22 Uhr oder früh zwischen 5 und 7 Uhr. Dann liegt keine Sonne auf den Flächen. Mit der Drohne fliegen wir früh am Morgen vor Sonnenaufgang, in der Heizperiode und bei trockenem Wetter mit wenig Wind."
+        }
+      ],
+      "cta": {
+        "label": "Preis berechnen",
+        "href": "/anfrage?leistung=gebaeudethermografie",
+        "intent": "calculator"
+      },
+      "secondaryCta": {
+        "label": "Beispielbericht ansehen",
+        "href": "/projekte#beispielbericht",
+        "intent": "sample"
+      }
+    },
+    {
+      "type": "links",
+      "title": "Weiterlesen: Leistung, Energieberater und Wärmebildkamera",
+      "items": [
+        {
+          "label": "Gebäudethermografie per Drohne",
+          "href": "/leistungen/gebaeudethermografie",
+          "text": "Wärme Check Gebäude: Ablauf, Ergebnis und Preis."
+        },
+        {
+          "label": "Thermografie für Energieberater",
+          "href": "/branchen/energieberater",
+          "text": "Bilder von Dach und Hülle für Ihre Beratung."
+        },
+        {
+          "label": "Wärmebildkamera leihen oder beauftragen",
+          "href": "/ratgeber/waermebildkamera-leihen-oder-beauftragen",
+          "text": "Selbst messen oder Fachleute beauftragen."
+        },
+        {
+          "label": "Alle Preise und Rechner",
+          "href": "/preise",
+          "text": "Pakete, Zuschläge und Kosten der Anfahrt."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "In einer Minute zum Richtpreis für Ihr Gebäude",
+      "text": "Nennen Sie Gebäude und Ort. Geflogen wird in der Heizperiode, den Festpreis erhalten Sie vor dem Flug.",
+      "bullets": [
+        "Festpreis vor dem Flug",
+        "Bericht in 3 Werktagen",
+        "Antwort am selben Werktag"
+      ],
+      "primary": {
+        "label": "Preis berechnen",
+        "href": "/anfrage?leistung=gebaeudethermografie",
+        "intent": "calculator"
+      },
+      "secondary": {
+        "label": "Rückruf anfordern",
+        "href": "/kontakt#rueckruf",
+        "intent": "callback"
+      }
+    }
+  ]
+}

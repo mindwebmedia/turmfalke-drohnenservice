@@ -66,6 +66,11 @@ export interface CalcQuantity {
   /** Ab dieser Menge gilt ein Tagessatz statt der Staffel. */
   dayRate?: { from: number; price: PriceId };
   /**
+   * Kleines Einstiegspaket: Bis einschließlich dieser Menge gilt price statt des Grundpakets (Staffel nach Menge).
+   * Beispiel PV: bis 30 kWp PV Check Privat, darüber PV Check Gewerbe bis 100 kWp, dann Zuschlag je kWp, ab 1 MWp Tagessatz.
+   */
+  entry?: { upTo: number; price: PriceId };
+  /**
    * Schnellwahl in Alltagssprache für Rechner und Anfragestrecke (ergänzt vom Interaktiv Agenten).
    * value ist eine typische Größe in der Einheit der Menge. Die Werte sind Annahmen und ändern keinen Preis
    * (siehe FAKTEN_OFFEN.md, Abschnitt Rechner und Anfragestrecke).
@@ -88,7 +93,9 @@ export interface CalcModel {
 /* ------------------------------------------------------------------ */
 
 const prices = {
-  'pv-check-gewerbe': { label: 'PV Check Gewerbe', amount: 690, unit: 'einmalig', kind: 'paket', scope: 'bis 100 kWp' },
+  // Entscheidung von Joel vom 06.12.2026: 399 € brutto für Anlagen bis 30 kWp (Einfamilienhaus), als Nettopreis gespeichert.
+  'pv-check-privat': { label: 'PV Check Privat', amount: 335.29, unit: 'einmalig', kind: 'paket', scope: 'bis 30 kWp' },
+  'pv-check-gewerbe': { label: 'PV Check Gewerbe', amount: 690, unit: 'einmalig', kind: 'paket', scope: 'über 30 bis 100 kWp' },
   'pv-kwp-zuschlag': { label: 'je kWp über 100 kWp', amount: 1.5, unit: 'kwp', kind: 'zuschlag', proposed: true },
   'pv-check-gross': { label: 'PV Check Groß', amount: 2500, unit: 'einsatztag', kind: 'paket', scope: 'Parks ab 1 MWp' },
 
@@ -118,6 +125,8 @@ const prices = {
   'kitzrettung': { label: 'Kitzrettung', amount: 0, unit: 'einmalig', kind: 'paket', scope: 'Ehrenamt, nach Verfügbarkeit' },
 
   'partner-abo-basis': { label: 'Partner Abo Basis', amount: 890, unit: 'monat', kind: 'abo' },
+  // Entscheidung von Joel vom 06.12.2026: Partnerpreis für Solarteure. Nur auf /partner und /branchen/solar, nicht im Rechner.
+  'pv-inbetriebnahme-partner': { label: 'Inbetriebnahme Check für Solarteure', amount: 290, unit: 'einmalig', kind: 'paket', scope: 'je Anlage, beauftragt über den Solarteur, mehrere Anlagen an einem Tag' },
   'partner-abo-plus': { label: 'Partner Abo Plus', amount: 1690, unit: 'monat', kind: 'abo' },
 
   'anfahrt-zone-2': { label: 'Anfahrt 50 bis 100 km', amount: 60, unit: 'einmalig', kind: 'zuschlag', proposed: true },
@@ -134,6 +143,9 @@ const articles = [
   'waermebildkamera-leihen-oder-beauftragen',
   'drohnenflug-regeln-saarland-rheinland-pfalz',
   'kitzrettung-drohne-ablauf',
+  'pv-anlage-pruefen-wann-wie-oft',
+  'drohne-wohngebiet-datenschutz',
+  'gebaeudethermografie-innen-oder-aussen',
 ] as const;
 
 export type ArticleId = (typeof articles)[number];
@@ -159,15 +171,16 @@ interface ServiceDef {
 const services = {
   'pv-thermografie': {
     label: 'PV Thermografie',
-    articles: ['pv-thermografie-kosten', 'waermebildkamera-leihen-oder-beauftragen', 'drohnenflug-regeln-saarland-rheinland-pfalz'],
+    articles: ['pv-thermografie-kosten', 'pv-anlage-pruefen-wann-wie-oft', 'drohne-wohngebiet-datenschutz', 'drohnenflug-regeln-saarland-rheinland-pfalz'],
     icon: 'solar',
-    priceFrom: 'pv-check-gewerbe',
-    prices: ['pv-check-gewerbe', 'pv-kwp-zuschlag', 'pv-check-gross'],
+    priceFrom: 'pv-check-privat',
+    prices: ['pv-check-privat', 'pv-check-gewerbe', 'pv-kwp-zuschlag', 'pv-check-gross'],
     calc: {
       base: 'pv-check-gewerbe',
       quantity: {
         id: 'kwp', label: 'Leistung der Anlage', unit: 'kWp', included: 100, extra: 'pv-kwp-zuschlag',
         min: 10, max: 20000, step: 10, default: 100, dayRate: { from: 1000, price: 'pv-check-gross' },
+        entry: { upTo: 30, price: 'pv-check-privat' },
         presets: [
           { id: 'einfamilienhaus', label: 'Einfamilienhaus', value: 10 },
           { id: 'gewerbedach', label: 'Gewerbedach', value: 100 },
@@ -175,12 +188,12 @@ const services = {
           { id: 'solarpark', label: 'Solarpark', value: 1000 },
         ],
       },
-      note: 'Ab 1 MWp rechnen wir je Einsatztag. Die Zahl der Tage klären wir vor dem Flug.',
+      note: 'Bis 30 kWp gilt der PV Check Privat. Ab 1 MWp rechnen wir je Einsatztag. Die Zahl der Tage klären wir vor dem Flug.',
     },
   },
   'dachinspektion': {
     label: 'Dachinspektion',
-    articles: ['dachinspektion-drohne-kosten', 'waermebildkamera-leihen-oder-beauftragen', 'drohnenflug-regeln-saarland-rheinland-pfalz'],
+    articles: ['dachinspektion-drohne-kosten', 'drohne-wohngebiet-datenschutz', 'waermebildkamera-leihen-oder-beauftragen', 'drohnenflug-regeln-saarland-rheinland-pfalz'],
     icon: 'roof',
     priceFrom: 'dach-check',
     prices: ['dach-check', 'dach-m2-zuschlag', 'dach-waermebild'],
@@ -200,7 +213,7 @@ const services = {
   },
   'gebaeudethermografie': {
     label: 'Gebäudethermografie',
-    articles: ['waermebildkamera-leihen-oder-beauftragen', 'dachinspektion-drohne-kosten'],
+    articles: ['gebaeudethermografie-innen-oder-aussen', 'waermebildkamera-leihen-oder-beauftragen', 'dachinspektion-drohne-kosten'],
     icon: 'thermal',
     priceFrom: 'waerme-check',
     prices: ['waerme-check'],
@@ -248,7 +261,7 @@ const services = {
   },
   'baudokumentation': {
     label: 'Baudokumentation',
-    articles: ['drohnenvermessung-genauigkeit-kosten', 'drohnenflug-regeln-saarland-rheinland-pfalz'],
+    articles: ['drohnenvermessung-genauigkeit-kosten', 'drohne-wohngebiet-datenschutz', 'drohnenflug-regeln-saarland-rheinland-pfalz'],
     icon: 'construction',
     priceFrom: 'baustellen-abo-monatlich',
     prices: ['baustellen-abo-monatlich', 'baustellen-abo-14-taegig', 'baustellen-abo-woechentlich'],
@@ -271,7 +284,7 @@ const services = {
   },
   'luftaufnahmen': {
     label: 'Luftaufnahmen',
-    articles: ['drohnenflug-regeln-saarland-rheinland-pfalz'],
+    articles: ['drohne-wohngebiet-datenschutz', 'drohnenflug-regeln-saarland-rheinland-pfalz'],
     icon: 'camera',
     priceFrom: 'luftaufnahmen-foto',
     prices: ['luftaufnahmen-foto', 'luftaufnahmen-film'],

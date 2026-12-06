@@ -215,7 +215,7 @@ if cam_name in ('marke', 'pflock'):
 
 elif cam_name in ('vorbereitung', 'ueberuns'):
     # Startplatz am Feldweg: kurze Wiese links, Schotterweg mit Grasnarbe rechts
-    soil = Wd.mat_ground('Erde unter Gras', '#5D5E3C', var=0.14, scale=1.2, fine=30, bump=0.6, rough=0.95)
+    soil = Wd.mat_ground('Erde unter Gras', '#6A684C', var=0.16, scale=1.2, fine=30, bump=0.6, rough=0.95)
     g = Wd.terrain('Wiese', 60, 240, lambda x, y: 0.012 * Wd.fbm(x, y, 0.5, 3, 1.0), soil)
     peb = pebbles('Kiesel', seed=2)
     path_m = Wd.mat_ground('Feldweg', '#968D7B', var=0.14, scale=1.6, fine=40, bump=0.8)
@@ -393,19 +393,19 @@ if cam_name == 'pv':
             mb.cyl(c, rnd.uniform(0.004, 0.016), 0.0015, kot if rnd.random() < 0.7 else kot2, segs=9)
     # Sprung im Glas: feine Linien über einer Zelle
     crack = Wd.mat_simple('Sprung', '#E9EEF2', rough=0.15, spec=0.8)
-    p0 = onmod(0.75, 0.7, 0.047)
+    p0 = onmod(0.75, 0.7, 0.0443)
     pts = [p0]
     for k in range(6):
         p0 = p0 + Vector((rnd.uniform(0.03, 0.08), rnd.uniform(-0.05, 0.06) * math.cos(t12), 0.0))
-        p0.z = onmod(0, (p0.y + 1.0) / math.cos(t12), 0.047).z
+        p0.z = onmod(0, (p0.y + 1.0) / math.cos(t12), 0.0443).z
         pts.append(p0)
     for a_, b_ in zip(pts, pts[1:]):
-        Wd.strut(mb, a_, b_, 0.006, crack)
+        Wd.strut(mb, a_, b_, 0.0028, crack)
     p0 = pts[2]
     for k in range(3):
         q = p0 + Vector((rnd.uniform(-0.05, 0.0), rnd.uniform(0.02, 0.06) * math.cos(t12), 0))
-        q.z = onmod(0, (q.y + 1.0) / math.cos(t12), 0.047).z
-        Wd.strut(mb, p0, q, 0.0045, crack)
+        q.z = onmod(0, (q.y + 1.0) / math.cos(t12), 0.0443).z
+        Wd.strut(mb, p0, q, 0.0022, crack)
         p0 = q
     mb.build('Module')
     tgt = onmod(0.2, 0.85, 0)

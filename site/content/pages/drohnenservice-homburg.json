@@ -34,7 +34,7 @@
       "intro": "Homburg ist Industriestandort und Sitz des Universitätsklinikums. Dazu passen diese Leistungen:",
       "items": [
         { "icon": "factory", "title": "Industrieinspektion", "text": "Befunde mit Bild und Lage für Hallendach, Schornstein oder Rohrbrücke, ohne Gerüst und Hubsteiger. Ab {preis:industrie-einsatz} je Einsatz.", "href": "/leistungen/industrieinspektion", "linkLabel": "Zur Industrieinspektion" },
-        { "icon": "solar", "title": "PV Thermografie", "text": "Für Dachanlagen auf Werkshallen: Wärmebild, Sichtprüfung und eine Liste der Module, die zuerst geprüft werden sollten. Ab {preis:pv-check-gewerbe} für Anlagen bis 100 kWp.", "href": "/leistungen/pv-thermografie", "linkLabel": "Zur PV Thermografie" },
+        { "icon": "solar", "title": "PV Thermografie", "text": "Für Dachanlagen auf Werkshallen: Wärmebild, Sichtprüfung und eine Liste der Module, die zuerst geprüft werden sollten. Ab {preis:pv-check-privat} für Anlagen bis 30 kWp, {preis:pv-check-gewerbe} bis 100 kWp.", "href": "/leistungen/pv-thermografie", "linkLabel": "Zur PV Thermografie" },
         { "icon": "roof", "title": "Dachinspektion", "text": "Für Wohnhäuser und Verwaltungsbauten: Dach und Fassade im Zoom. Ab {preis:dach-check} für Gebäude bis 500 m² Dachfläche.", "href": "/leistungen/dachinspektion", "linkLabel": "Zur Dachinspektion" }
       ],
       "cta": { "label": "Preis berechnen", "href": "/anfrage?ort=Homburg", "intent": "calculator" },
@@ -114,7 +114,7 @@
         },
         {
           "question": "Können Sie die PV Anlage auf unserem Hallendach prüfen?",
-          "answer": "Ja, PV Anlagen auf Hallendächern prüfen wir mit Wärmebild und Sichtprüfung. Der PV Check Gewerbe kostet {preis:pv-check-gewerbe} für Anlagen bis 100 kWp, darüber kommen {preis:pv-kwp-zuschlag} je kWp dazu. Das Wärmebild zeigt Auffälligkeiten. Ursache und Leistungsverlust klärt Ihr Fachbetrieb mit einer elektrischen Messung."
+          "answer": "Ja, PV Anlagen auf Hallendächern prüfen wir mit Wärmebild und Sichtprüfung. Der PV Check Gewerbe kostet {preis:pv-check-gewerbe} für Anlagen über 30 bis 100 kWp, darüber kommen {preis:pv-kwp-zuschlag} je kWp dazu. Das Wärmebild zeigt Auffälligkeiten. Ursache und Leistungsverlust klärt Ihr Fachbetrieb mit einer elektrischen Messung."
         }
       ]
     },

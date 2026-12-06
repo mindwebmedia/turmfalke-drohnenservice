@@ -1,19 +1,19 @@
 {
-  "_note": "Übersicht des Ratgebers vom Copy Agenten Ratgeber. Die Liste der Artikel entsteht automatisch aus label und teaser der sechs Artikel. Das Hauptkeyword „drohnen ratgeber“ und die Nebenkeywords stammen aus dem Platzhalter des Architekten, in keywords.md gibt es für die Übersicht keine Zeile. Die Aussagen im Block „Was alle Ratgeber gemeinsam haben“ gelten für alle sechs Artikel mit Stand 03.12.2026 und müssen bei neuen Artikeln geprüft werden. Offene Punkte: 03_content/FAKTEN_OFFEN-ratgeber.md.",
+  "_note": "Übersicht des Ratgebers vom Copy Agenten Ratgeber. Die Liste der Artikel entsteht automatisch aus label und teaser der sechs Artikel. Das Hauptkeyword „drohnen ratgeber“ und die Nebenkeywords stammen aus dem Platzhalter des Architekten, in keywords.md gibt es für die Übersicht keine Zeile. Die Aussagen im Block „Was alle Ratgeber gemeinsam haben“ gelten für alle sechs Artikel mit Stand 03.12.2026 und müssen bei neuen Artikeln geprüft werden. Offene Punkte: 03_content/FAKTEN_OFFEN-ratgeber.md. Ergänzt am 06.12.2026: drei neue Artikel (PV Anlage prüfen, Drohne im Wohngebiet, Thermografie innen oder außen), Zahl und Wegweiser angepasst. Der Block „Was alle Ratgeber gemeinsam haben“ gilt auch für die neuen Artikel, Foren sind als solche gekennzeichnet.",
   "type": "hub",
   "label": "Ratgeber",
-  "teaser": "Sechs Ratgeber zu Kosten, Genauigkeit und Regeln beim Einsatz von Drohnen. Mit Quellen, Tabellen und den Grenzen jedes Verfahrens.",
+  "teaser": "Neun Ratgeber zu Kosten, Prüfterminen, Genauigkeit, Datenschutz und Regeln beim Einsatz von Drohnen. Mit Quellen und Grenzen.",
   "seo": {
     "title": "Drohnen Ratgeber im Überblick | {marke}",
-    "description": "Drohnen Ratgeber für Auftraggeber im Saarland und in Rheinland-Pfalz: sechs Artikel zu Kosten, Genauigkeit und Regeln, jeder mit Quellen und Grenzen.",
+    "description": "Drohnen Ratgeber für Auftraggeber im Saarland und in Rheinland-Pfalz: neun Artikel zu Kosten, Genauigkeit und Regeln, jeder mit Quellen und Grenzen.",
     "primaryKeyword": "drohnen ratgeber",
     "secondaryKeywords": ["pv thermografie kosten", "dachinspektion drohne kosten", "drohnenvermessung kosten"]
   },
   "hero": {
     "eyebrow": "Ratgeber",
     "h1": "Drohnen Ratgeber: Kosten, Regeln und Grenzen der Verfahren",
-    "sub": "Der Drohnen Ratgeber klärt in sechs Artikeln, was Thermografie, Dachinspektion und Vermessung kosten und welche Regeln im Saarland und in Rheinland-Pfalz gelten.",
-    "bullets": ["Kurzantwort mit Zahl am Anfang", "Marktpreise mit Quelle als Spanne", "Stand aller Artikel: 03.12.2026"],
+    "sub": "Der Drohnen Ratgeber klärt in neun Artikeln, was Thermografie, Dachinspektion und Vermessung kosten und welche Regeln im Saarland und in Rheinland-Pfalz gelten.",
+    "bullets": ["Kurzantwort mit Zahl am Anfang", "Marktpreise mit Quelle als Spanne", "Stand der Artikel: Dezember 2026"],
     "primaryCta": { "label": "Preis berechnen", "href": "/anfrage", "intent": "calculator" },
     "secondaryCta": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" },
     "visual": "hero-ratgeber",
@@ -23,9 +23,10 @@
     {
       "type": "pageList",
       "id": "alle-ratgeber",
-      "title": "Sechs Drohnen Ratgeber im Überblick",
+      "title": "Neun Drohnen Ratgeber im Überblick",
       "intro": "Jeder Artikel beantwortet eine Frage, die Auftraggeber vor einem Drohneneinsatz stellen. Er beginnt mit der Kurzantwort und endet mit der Quellenliste.",
-      "source": "articles"
+      "source": "articles",
+      "layout": "cards"
     },
     {
       "type": "richText",
@@ -43,10 +44,13 @@
           "head": ["Ihre Frage", "Ratgeber", "Passende Leistung"],
           "rows": [
             ["Was kostet die Prüfung meiner PV Anlage mit Wärmebild?", "[PV Thermografie Kosten](/ratgeber/pv-thermografie-kosten)", "[PV Thermografie](/leistungen/pv-thermografie)"],
+            ["Wann und wie oft sollte ich meine PV Anlage prüfen lassen?", "[PV Anlage prüfen: wann und wie oft](/ratgeber/pv-anlage-pruefen-wann-wie-oft)", "[PV Thermografie](/leistungen/pv-thermografie)"],
             ["Was kostet eine Dachinspektion mit Drohne?", "[Dachinspektion Kosten](/ratgeber/dachinspektion-drohne-kosten)", "[Dachinspektion](/leistungen/dachinspektion)"],
             ["Wie genau ist eine Vermessung mit Drohne?", "[Genauigkeit der Vermessung](/ratgeber/drohnenvermessung-genauigkeit-kosten)", "[Drohnenvermessung](/leistungen/drohnenvermessung)"],
             ["Wärmebildkamera leihen oder Thermografie beauftragen?", "[Wärmebildkamera leihen?](/ratgeber/waermebildkamera-leihen-oder-beauftragen)", "[Gebäudethermografie](/leistungen/gebaeudethermografie)"],
+            ["Zeigt die Thermografie am Haus von innen oder außen mehr?", "[Thermografie am Haus: innen oder außen](/ratgeber/gebaeudethermografie-innen-oder-aussen)", "[Gebäudethermografie](/leistungen/gebaeudethermografie)"],
             ["Was muss ich als Auftraggeber über die Flugregeln wissen?", "[Regeln für Drohnenflüge](/ratgeber/drohnenflug-regeln-saarland-rheinland-pfalz)", "[Alle Leistungen](/leistungen)"],
+            ["Was gilt im Wohngebiet für Nachbarn, Mieter und Datenschutz?", "[Drohne im Wohngebiet und Datenschutz](/ratgeber/drohne-wohngebiet-datenschutz)", "[Dachinspektion](/leistungen/dachinspektion)"],
             ["Wie läuft die Kitzrettung mit der Drohne ab?", "[Kitzrettung: Ablauf](/ratgeber/kitzrettung-drohne-ablauf)", "[Wild und Landwirtschaft](/leistungen/wild-und-landwirtschaft)"]
           ]
         },
@@ -65,7 +69,7 @@
         { "icon": "target", "title": "Antwort zuerst", "text": "Jeder Artikel beginnt mit einer Kurzantwort in zwei bis drei Sätzen und einer konkreten Zahl. Die Abschnitte tragen Fragen als Überschrift." },
         { "icon": "receipt", "title": "Preise mit Quelle", "text": "Marktpreise stehen als Spanne mit Quelle. Unsere eigenen Preise stehen getrennt davon und erst nach der neutralen Antwort." },
         { "icon": "alert", "title": "Grenzen des Verfahrens", "text": "Ein Kasten sagt, was die Methode nicht leistet und wann ein Fachbetrieb, eine Vermessungsstelle oder ein Energieberater gefragt ist." },
-        { "icon": "checklist", "title": "Quellenliste mit Datum", "text": "Am Ende stehen die Quellen mit Link: Behörden, Gesetze, Verbände, Hochschulen und Fachmedien. Stand aller Artikel: 03.12.2026." }
+        { "icon": "checklist", "title": "Quellenliste mit Datum", "text": "Am Ende stehen die Quellen mit Link: Behörden, Gesetze, Verbände, Hochschulen, Fachmedien und, wo gekennzeichnet, Foren. Jeder Artikel nennt seinen Stand." }
       ],
       "cta": { "label": "Preis berechnen", "href": "/anfrage", "intent": "calculator" }
     },

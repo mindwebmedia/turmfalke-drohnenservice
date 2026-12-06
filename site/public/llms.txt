@@ -11,7 +11,7 @@
 
 ## Einstiegspreise je Leistung
 
-- PV Thermografie: PV Check Gewerbe 690 € netto (bis 100 kWp)
+- PV Thermografie: PV Check Privat 335,29 € netto (bis 30 kWp)
 - Dachinspektion: Dach und Fassaden Check 590 € netto (Gebäude bis 500 m² Dachfläche)
 - Gebäudethermografie: Wärme Check Gebäude 590 € netto (nur in der Heizperiode, früh morgens)
 - Drohnenvermessung: Aufmaß und 3D Modell 790 € netto (ein Gebäude oder bis 1 Hektar, Volumenberechnung inklusive)
@@ -25,7 +25,7 @@
 ## Leistungen
 
 - [Alle Drohnen Dienstleistungen](https://www.turmfalke-drohnenservice.de/leistungen): Zehn Drohnen Dienstleistungen im Saarland und in Rheinland-Pfalz: Thermografie, Inspektion, Vermessung, 3D Modell und Luftaufnahmen. Jede mit Preis.
-- [PV Thermografie ab 690 € netto](https://www.turmfalke-drohnenservice.de/leistungen/pv-thermografie): PV Thermografie im Saarland und in Rheinland-Pfalz: Wärmebild der Anlage mit Liste auffälliger Module. PV Check Gewerbe bis 100 kWp für 690 € netto.
+- [PV Thermografie ab 335,29 € netto](https://www.turmfalke-drohnenservice.de/leistungen/pv-thermografie): PV Thermografie im Saarland und in Rheinland-Pfalz: Wärmebild mit Liste auffälliger Module. Bis 30 kWp 335,29 € netto, bis 100 kWp 690 € netto.
 - [Dachinspektion Drohne im Saarland](https://www.turmfalke-drohnenservice.de/leistungen/dachinspektion): Dachinspektion mit Drohne im Saarland und in Rheinland-Pfalz: Zoomaufnahmen von Dach und Fassade, Bericht mit Prioritäten. Festpreis vor dem Flug.
 - [Gebäudethermografie im Saarland](https://www.turmfalke-drohnenservice.de/leistungen/gebaeudethermografie): Gebäudethermografie im Saarland und in Rheinland-Pfalz: Wärmebilder von Dach und Fassade in der Heizperiode. Bericht mit Hinweisen, Festpreis vor dem Flug.
 - [Drohnenvermessung ab 790 € netto](https://www.turmfalke-drohnenservice.de/leistungen/drohnenvermessung): Drohnenvermessung im Saarland und in Rheinland-Pfalz: Aufmaß, Orthofoto, Punktwolke und Volumen. Paket Aufmaß und 3D Modell für 790 € netto.
@@ -66,13 +66,16 @@
 
 ## Ratgeber
 
-- [Drohnen Ratgeber im Überblick](https://www.turmfalke-drohnenservice.de/ratgeber): Drohnen Ratgeber für Auftraggeber im Saarland und in Rheinland-Pfalz: sechs Artikel zu Kosten, Genauigkeit und Regeln, jeder mit Quellen und Grenzen.
+- [Drohnen Ratgeber im Überblick](https://www.turmfalke-drohnenservice.de/ratgeber): Drohnen Ratgeber für Auftraggeber im Saarland und in Rheinland-Pfalz: neun Artikel zu Kosten, Genauigkeit und Regeln, jeder mit Quellen und Grenzen.
 - [PV Thermografie Kosten und Nutzen](https://www.turmfalke-drohnenservice.de/ratgeber/pv-thermografie-kosten): PV Thermografie mit Drohne kostet oft 300 bis 700 Euro für kleine und mittlere Anlagen. Wann sie sich lohnt und was Wartung und Reinigung klären.
 - [Dachinspektion Drohne Kosten](https://www.turmfalke-drohnenservice.de/ratgeber/dachinspektion-drohne-kosten): Eine Dachinspektion mit Drohne kostet am Markt rund 150 bis 500 Euro für ein Einfamilienhaus. Ablauf, Grenzen und Vergleich mit Gerüst und Hubsteiger.
 - [Drohnenvermessung Kosten, Grenzen](https://www.turmfalke-drohnenservice.de/ratgeber/drohnenvermessung-genauigkeit-kosten): Drohnenvermessung erreicht in Tests mit RTK und einem Passpunkt 1 bis 3 cm. Was sie kostet und wann Sie ein Vermessungsbüro oder das Katasteramt brauchen.
 - [Wärmebildkamera leihen und mieten](https://www.turmfalke-drohnenservice.de/ratgeber/waermebildkamera-leihen-oder-beauftragen): Eine geliehene Wärmebildkamera liefert nur bei mindestens 15 Kelvin Unterschied brauchbare Bilder. Voraussetzungen, Fehler und Kosten im Vergleich.
 - [Drohnenflug Regeln im Überblick](https://www.turmfalke-drohnenservice.de/ratgeber/drohnenflug-regeln-saarland-rheinland-pfalz): Drohnenflug Regeln für Auftraggeber: bis 120 m Höhe, in Sichtweite, registriert und versichert. Kategorien und Behörden in Saarland und Rheinland-Pfalz.
 - [Kitzrettung Drohne: Ablauf, Recht](https://www.turmfalke-drohnenservice.de/ratgeber/kitzrettung-drohne-ablauf): Kitzrettung mit Drohne: Suche ab erstem Licht bis etwa 8:30 Uhr, im Schnitt 1 Kitz je 10 Hektar. Ablauf, Rechtslage beim Mähen und Förderung im Überblick.
+- [PV Anlage Wartung: wann, wie oft](https://www.turmfalke-drohnenservice.de/ratgeber/pv-anlage-pruefen-wann-wie-oft): PV Anlage Wartung: erste Thermografie zur Inbetriebnahme, zweite spätestens nach einem Jahr, Sichtprüfung jedes Jahr. Termine, Kosten und Grenzen.
+- [Drohne im Wohngebiet, Datenschutz](https://www.turmfalke-drohnenservice.de/ratgeber/drohne-wohngebiet-datenschutz): Drohne im Wohngebiet: Über Wohngrundstücken nur mit Zustimmung, 30 m Abstand zu Unbeteiligten. Was Auftraggeber, Mieter und Nachbarn wissen müssen.
+- [Thermografie Haus innen und außen](https://www.turmfalke-drohnenservice.de/ratgeber/gebaeudethermografie-innen-oder-aussen): Thermografie am Haus braucht 10 bis 15 Kelvin Unterschied zwischen innen und außen. Wann Bilder von innen mehr zeigen und wann die Drohne von oben hilft.
 
 ## Unternehmen und Preise
 

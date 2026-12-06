@@ -1,5 +1,5 @@
 {
-  "_note": "Leistungsseite Dachinspektion, Copy Agent Leistungen A. Aufbau wie PV Thermografie, statt der Demo steht ein Textblock mit den Bauteilen, die aufgenommen werden (für die Dachinspektion gibt es keine passende Demo, Wunsch in SCHEMA_WUENSCHE-leistungen-a.md). Keine Preiszahl in Title und Description (Leitfaden 8.3). Quellen über die Faktenliste hinaus: Absturzsicherung ab mehr als 2 m Absturzhöhe (DGUV Vorschrift 38 § 9, https://vorschriften.bgn-branchenwissen.de/daten/dguv/101_038/9.htm). Prüfpunkte Steildach (https://www.dach-holzbau.de/download/599587/Checkliste_Steildachinspektion.pdf). DachCheck mit Begehung, Prüfung der Befestigung und Sofortreparatur (Zentralverband des Deutschen Dachdeckerhandwerks, https://www.dachdeckerinsachsen.de/media/modelfield_files/dokumente/dokument/datei/12_DachCheck_Wartung.pdf). Sturm ab Windstärke 8, melden und fotografieren (Verbraucherzentrale Hamburg, Stand 23.10.2025, https://www.vzhh.de/themen/versicherungen/sturmschaden-wer-zahlt). Vollständig in 03_content/research-leistungen-a.md Abschnitt 2. Annahmen in 03_content/FAKTEN_OFFEN-leistungen-a.md, vor allem: Wann der Zuschlag Wärmebild sinnvoll ist, und der Preis im Vergleich zum Markt. Schritt „Flug vor Ort“ ohne Dauer (Leitfaden Abschnitt 12).",
+  "_note": "Leistungsseite Dachinspektion, Copy Agent Leistungen A. Aufbau wie PV Thermografie, statt der Demo steht ein Textblock mit den Bauteilen, die aufgenommen werden (für die Dachinspektion gibt es keine passende Demo, Wunsch in SCHEMA_WUENSCHE-leistungen-a.md). Keine Preiszahl in Title und Description (Leitfaden 8.3). Quellen über die Faktenliste hinaus: Absturzsicherung ab mehr als 2 m Absturzhöhe (DGUV Vorschrift 38 § 9, https://vorschriften.bgn-branchenwissen.de/daten/dguv/101_038/9.htm). Prüfpunkte Steildach (https://www.dach-holzbau.de/download/599587/Checkliste_Steildachinspektion.pdf). DachCheck mit Begehung, Prüfung der Befestigung und Sofortreparatur (Zentralverband des Deutschen Dachdeckerhandwerks, https://www.dachdeckerinsachsen.de/media/modelfield_files/dokumente/dokument/datei/12_DachCheck_Wartung.pdf). Sturm ab Windstärke 8, melden und fotografieren (Verbraucherzentrale Hamburg, Stand 23.10.2025, https://www.vzhh.de/themen/versicherungen/sturmschaden-wer-zahlt). Vollständig in 03_content/research-leistungen-a.md Abschnitt 2. Annahmen in 03_content/FAKTEN_OFFEN-leistungen-a.md, vor allem: Wann der Zuschlag Wärmebild sinnvoll ist, und der Preis im Vergleich zum Markt. Schritt „Flug vor Ort“ ohne Dauer (Leitfaden Abschnitt 12). Ergänzt am 06.12.2026 (Fragen aus Foren): alle Bilder und Befund ohne Verkauf einer Reparatur (Vorgabe von Joel, Vertrauensproblem laut thecooldown.com, research-foren-2026-12.md), nähere Prüfung bei deutlichem Schaden (racv.com.au), Zustimmung der Nachbarn F36, Abstand F32.",
   "type": "service",
   "teaser": "Zoomaufnahmen von Dach und Fassade aus der Luft. Der Bericht ordnet Schäden und Auffälligkeiten nach Priorität.",
   "seo": {
@@ -140,6 +140,7 @@
     },
     {
       "type": "compare",
+      "band": "zwischen-dachinspektion",
       "id": "vergleich",
       "title": "Drohne oder Begehung: was welcher Weg leistet",
       "intro": "Die Drohne ersetzt weder Dachdecker noch Dachwartung. Sie zeigt dem Dachdecker, wo er hinmuss.",
@@ -205,7 +206,11 @@
         },
         {
           "question": "Ersetzt die Drohne den Dachdecker oder ein Gutachten?",
-          "answer": "Nein, die Drohne ersetzt den Dachdecker nicht, und der Flugbefund ist kein Sachverständigengutachten. Die Kamera sieht nur, was von außen sichtbar ist. Der Bericht zeigt dem Dachdecker, wo er nachsehen soll. Prüfung von Hand, Reparatur und Bewertung bleiben bei ihm."
+          "answer": "Nein, die Drohne ersetzt den Dachdecker nicht, und der Flugbefund ist kein Sachverständigengutachten. Die Kamera sieht nur, was von außen sichtbar ist. Der Bericht zeigt dem Dachdecker, wo er nachsehen soll. Bei einem deutlichen Schaden ist oft eine nähere Prüfung durch den Fachbetrieb nötig. Prüfung von Hand, Reparatur und Bewertung bleiben bei ihm."
+        },
+        {
+          "question": "Bekomme ich alle Bilder des Flugs?",
+          "answer": "Ja, Sie bekommen alle Bilder des Flugs, nicht nur eine Auswahl. Dazu kommt der Flugbefund mit Prioritätenliste. Eine Reparatur verkaufen wir nicht: Der Befund stammt nicht von dem Betrieb, der danach das Angebot schreibt. Mit allen Bildern können Sie den Befund selbst nachvollziehen und mehrere Dachdecker anfragen."
         },
         {
           "question": "Hilft die Drohne nach einem Sturmschaden am Dach?",
@@ -216,8 +221,12 @@
           "answer": "Nötig ist in jedem Fall die Zustimmung des Eigentümers oder Nutzungsberechtigten. Über Wohngrundstücken darf eine Kameradrohne nur mit dieser Zustimmung fliegen. Vor jedem Einsatz prüfen wir, ob und unter welchen Auflagen am Standort geflogen werden darf. Mehr im [Ratgeber zu den Regeln für Drohnenflüge](/ratgeber/drohnenflug-regeln-saarland-rheinland-pfalz)."
         },
         {
-          "question": "Was ist mit den Nachbarn und dem Datenschutz?",
-          "answer": "Wir nehmen das beauftragte Objekt auf. Nachbargrundstücke überfliegen wir nur mit Zustimmung. Werden Personen erkennbar erfasst, gilt für den gewerblichen Flug die Datenschutz Grundverordnung. Sagen Sie Ihren Nachbarn vorher Bescheid, das erspart Rückfragen am Flugtag."
+          "question": "Muss mein Nachbar dem Drohnenflug zustimmen?",
+          "answer": "Ihr Nachbar muss nur zustimmen, wenn wir über sein Grundstück fliegen. Über Wohngrundstücken braucht eine Kameradrohne die ausdrückliche Zustimmung des Eigentümers oder Nutzungsberechtigten. Für Ihr eigenes Dach genügt Ihre Zustimmung. Zu unbeteiligten Personen hält unsere Drohne der Klasse C2 mindestens 30 m Abstand, im Langsamflug 5 m. Mehr im [Ratgeber Drohne im Wohngebiet und Datenschutz](/ratgeber/drohne-wohngebiet-datenschutz)."
+        },
+        {
+          "question": "Was gilt für den Datenschutz bei der Dachinspektion?",
+          "answer": "Werden Personen erkennbar erfasst, gilt für den gewerblichen Flug die Datenschutz Grundverordnung. Die Datenschutzaufsicht empfiehlt, niemanden ohne Einwilligung zu filmen. Wir nehmen das beauftragte Objekt auf. Nachbargrundstücke überfliegen wir nur mit Zustimmung. Sagen Sie Ihren Nachbarn vorher Bescheid, das erspart Rückfragen am Flugtag."
         }
       ]
     },

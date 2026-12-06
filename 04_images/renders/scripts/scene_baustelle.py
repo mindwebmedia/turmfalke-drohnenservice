@@ -168,13 +168,22 @@ if cam_name == 'decke':
     tube_m = Wd.mat_simple('Leerrohr', '#8A8E94', rough=0.5)
     for k, (ya, yb, xo) in enumerate(((y0 + 0.6, y0 + 5.2, 1.2), (y0 + 0.3, y0 + 6.0, 2.6), (y0 + 1.5, y0 + 5.5, 4.4))):
         pts_ = []
-        for j in range(25):
-            f = j / 24
+        for j in range(61):
+            f = j / 60
             xx = x0 + BL * 0.6 + xo + 0.6 * math.sin(f * 3.1 + k) + 1.4 * f
             yy = ya + (yb - ya) * f
             pts_.append(Vector((xx, yy, zc + 0.13)))
-        for a_, b_ in zip(pts_, pts_[1:]):
-            Wd.strut(mb, a_, b_, 0.032, tube_m)
+        cu = bpy.data.curves.new(f'Leerrohr {k}', 'CURVE')
+        cu.dimensions = '3D'
+        cu.bevel_depth = 0.017
+        cu.bevel_resolution = 4
+        sp = cu.splines.new('POLY')
+        sp.points.add(len(pts_) - 1)
+        for i_, p_ in enumerate(pts_):
+            sp.points[i_].co = (p_.x, p_.y, p_.z + 0.03, 1.0)
+        cu.materials.append(tube_m)
+        cob = bpy.data.objects.new(f'Leerrohr {k}', cu)
+        bpy.context.scene.collection.objects.link(cob)
     for j in range(7):
         Wd.strut(mb, (x0 + BL * 0.6 + 2.0 + j * 0.03, y0 + 4.0, zc + 0.23 + (j % 2) * 0.02),
                  (x0 + BL * 0.6 + 6.5 + j * 0.03, y0 + 5.6, zc + 0.23 + (j % 2) * 0.02), 0.022, rebar)

@@ -34,7 +34,7 @@
       "intro": "Die Anfahrt nach Saarbrücken ist in jedem Preis enthalten.",
       "items": [
         { "icon": "roof", "title": "Dachinspektion", "text": "Zoomaufnahmen von Dach und Fassade in der dicht bebauten Tallage, ohne Gerüst am Gehweg. Ab {preis:dach-check} für Gebäude bis 500 m² Dachfläche.", "href": "/leistungen/dachinspektion", "linkLabel": "Zur Dachinspektion" },
-        { "icon": "solar", "title": "PV Thermografie", "text": "Wärmebild und Sichtprüfung für PV Anlagen auf Hallen und Gewerbebauten. Ab {preis:pv-check-gewerbe} für Anlagen bis 100 kWp.", "href": "/leistungen/pv-thermografie", "linkLabel": "Zur PV Thermografie" },
+        { "icon": "solar", "title": "PV Thermografie", "text": "Wärmebild und Sichtprüfung für PV Anlagen auf Hallen und Gewerbebauten. Ab {preis:pv-check-privat} für Anlagen bis 30 kWp, {preis:pv-check-gewerbe} bis 100 kWp.", "href": "/leistungen/pv-thermografie", "linkLabel": "Zur PV Thermografie" },
         { "icon": "ruler", "title": "Drohnenvermessung", "text": "Aufmaß und 3D Modell als Grundlage für Planung und Angebot. Ab {preis:aufmass-3d} für ein Gebäude oder bis 1 Hektar.", "href": "/leistungen/drohnenvermessung", "linkLabel": "Zur Drohnenvermessung" }
       ],
       "cta": { "label": "Preis berechnen", "href": "/anfrage?ort=Saarbr%C3%BCcken", "intent": "calculator" },

@@ -52,6 +52,7 @@
     },
     {
       "type": "benefits",
+      "band": "ueber-uns-ausruestung",
       "id": "grundsaetze",
       "tone": "muted",
       "title": "Fünf Grundsätze, nach denen wir arbeiten",

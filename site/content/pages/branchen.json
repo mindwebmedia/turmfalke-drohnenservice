@@ -39,7 +39,7 @@
           "type": "table",
           "head": ["Ihre Aufgabe", "Branche", "Passendes Paket"],
           "rows": [
-            ["Minderertrag klären, Wartung vorbereiten", "[Solar und PV](/branchen/solar)", "PV Check Gewerbe für {preis:pv-check-gewerbe} bis 100 kWp"],
+            ["Minderertrag klären, Wartung vorbereiten", "[Solar und PV](/branchen/solar)", "PV Check Privat für {preis:pv-check-privat} bis 30 kWp, PV Check Gewerbe für {preis:pv-check-gewerbe} bis 100 kWp"],
             ["Aufmaß für das Angebot", "[Dachdecker und Zimmerer](/branchen/dachdecker)", "Aufmaß und 3D Modell für {preis:aufmass-3d} je Gebäude"],
             ["Bautenstand mit Datum belegen", "[Bauunternehmen und Bauträger](/branchen/bauunternehmen)", "Baustellen Abo für {preis:baustellen-abo-monatlich} im Monat"],
             ["Bestand aufnehmen", "[Architekten und Planer](/branchen/architekten)", "Aufmaß und 3D Modell für {preis:aufmass-3d} bis 1 Hektar"],

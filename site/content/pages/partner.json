@@ -1,5 +1,5 @@
 {
-  "_note": "Seite Partner vom Lead Copywriter. Das Briefing nennt nur die Preise der Partner Abos. Umfang (2 oder 4 Einsätze im Monat, je Einsatz ein kurzer Film) stammt aus dem Geschäftsplan und ist dort ein Vorschlag (FAKTEN_OFFEN.md Z25). Noch offen: was als Einsatz zählt, Laufzeit, Anfahrt, Verfall nicht genutzter Einsätze. Hauptaktion dieser Seite ist der Rückruf.",
+  "_note": "Seite Partner vom Lead Copywriter. Das Briefing nennt nur die Preise der Partner Abos. Umfang (2 oder 4 Einsätze im Monat, je Einsatz ein kurzer Film) stammt aus dem Geschäftsplan und ist dort ein Vorschlag (FAKTEN_OFFEN.md Z25). Noch offen: was als Einsatz zählt, Laufzeit, Anfahrt, Verfall nicht genutzter Einsätze. Hauptaktion dieser Seite ist der Rückruf. Ergänzt am 06.12.2026: Partnerpreis Inbetriebnahme Check für Solarteure, 290 € netto je Anlage, über den Solarteur, mehrere Anlagen am Tag, nicht im öffentlichen Rechner (Entscheidung von Joel vom 06.12.2026). Was der Check je Anlage enthält und ab wie vielen Anlagen am Tag der Preis gilt, ist nicht festgelegt, deshalb steht der Umfang im Angebot (OFFENE_PUNKTE.md). DGS Zitat: 03_content/research-foren-2026-12.md.",
   "type": "partner",
   "label": "Partnerprogramm",
   "teaser": "Für Dachdecker, Solarteure und Verwalter: 2 oder 4 Einsätze im Monat zum festen Monatspreis, mit Bericht für Ihre Kunden.",
@@ -45,8 +45,8 @@
     {
       "type": "pricing",
       "id": "abos",
-      "title": "Zwei Abos für regelmäßige Einsätze",
-      "intro": "Beide Abos sind für Handwerksbetriebe und Verwaltungen gedacht, die jeden Monat Einsätze haben.",
+      "title": "Zwei Abos und ein Partnerpreis für Solarteure",
+      "intro": "Die Abos sind für Handwerksbetriebe und Verwaltungen gedacht, die jeden Monat Einsätze haben. Solarteure buchen den Inbetriebnahme Check je Anlage.",
       "packages": [
         {
           "name": "Partner Abo Basis",
@@ -62,12 +62,21 @@
           "features": ["4 Einsätze im Monat", "Flugbefund je Einsatz", "Kurzer Film je Einsatz für Ihre Kanäle", "Online Viewer für Sie und Ihre Kunden"],
           "highlight": true,
           "cta": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" }
+        },
+        {
+          "name": "Inbetriebnahme Check",
+          "priceId": "pv-inbetriebnahme-partner",
+          "description": "Für Solarteure: PV Check zur Inbetriebnahme, je Anlage.",
+          "features": ["Beauftragt über Ihren Betrieb", "Mehrere Anlagen an einem Tag", "Umfang je Anlage steht im Angebot"],
+          "note": "Partnerpreis, nicht im Rechner.",
+          "cta": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" }
         }
       ],
       "note": "Unternehmen sehen Nettopreise zzgl. USt. Privatkunden sehen über den Umschalter die Preise inklusive 19 % USt. Welche Leistungen ein Einsatz umfasst, die Laufzeit und die Anfahrt stehen in Ihrem Angebot."
     },
     {
       "type": "process",
+      "band": "ablauf-flug",
       "tone": "muted",
       "title": "So starten wir: drei Schritte zum Partner Abo",
       "steps": [
@@ -85,6 +94,10 @@
         {
           "question": "Was kostet das Partner Abo?",
           "answer": "Das Partner Abo Basis kostet {preis:partner-abo-basis} im Monat und enthält 2 Einsätze. Das Partner Abo Plus kostet {preis:partner-abo-plus} im Monat und enthält 4 Einsätze. Anfahrt und Laufzeit stehen in Ihrem Angebot."
+        },
+        {
+          "question": "Gibt es für Solarteure einen Preis je Anlage?",
+          "answer": "Ja, für Solarteure gibt es den Inbetriebnahme Check für {preis:pv-inbetriebnahme-partner} je Anlage. Sie beauftragen ihn über Ihren Betrieb, und wir fliegen mehrere Ihrer Anlagen an einem Tag. Der Rechner zeigt diesen Preis nicht, er gilt nur über das Partnerprogramm. Eine Thermografie bei der Inbetriebnahme nennt ein Gutachter der Deutschen Gesellschaft für Sonnenenergie als Mindestforderung (pv magazine, 17.07.2026)."
         },
         {
           "question": "Für wen ist das Partner Abo gedacht?",

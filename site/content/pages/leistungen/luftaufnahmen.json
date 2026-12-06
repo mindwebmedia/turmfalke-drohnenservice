@@ -209,6 +209,7 @@
     },
     {
       "type": "compare",
+      "band": "zwischen-luftaufnahmen",
       "title": "Drohne, Hubsteiger oder Foto vom Boden",
       "intro": "Drei Wege zu einem Bild von Ihrem Standort.",
       "criterionLabel": "Kriterium",

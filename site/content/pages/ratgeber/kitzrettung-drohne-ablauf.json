@@ -1,5 +1,5 @@
 {
-  "_note": "Ratgeber vom Copy Agenten Ratgeber. Kitzrettung ist bei uns kostenlos (Ehrenamt, nach Verfügbarkeit), deshalb sagt der Hinweis unter dem Hauptbutton, dass keine Kosten entstehen. Die Fläche je Einsatzstunde ist eine eigene Rechnung aus dem Zensus des Deutschen Jagdverbands (450 Hektar in 118 Stunden). Setzzeit nur mit Quelle (Projekt WiOPro). Der Wortlaut der Allgemeinverfügung zur Wildtierrettung ließ sich nicht abrufen, der Text nennt nur, dass es sie gibt. Förderung: Stand 2026, die Frist ist abgelaufen, für 2027 liegt keine Quelle vor. Quellen: 03_content/research-ratgeber.md Abschnitt 6. Offene Punkte: 03_content/FAKTEN_OFFEN-ratgeber.md.",
+  "_note": "Ratgeber vom Copy Agenten Ratgeber. Kitzrettung ist bei uns kostenlos (Ehrenamt, nach Verfügbarkeit), deshalb sagt der Hinweis unter dem Hauptbutton, dass keine Kosten entstehen. Die Fläche je Einsatzstunde ist eine eigene Rechnung aus dem Zensus des Deutschen Jagdverbands (450 Hektar in 118 Stunden). Setzzeit nur mit Quelle (Projekt WiOPro). Der Wortlaut der Allgemeinverfügung zur Wildtierrettung ließ sich nicht abrufen, der Text nennt nur, dass es sie gibt. Förderung: Stand 2026, die Frist ist abgelaufen, für 2027 liegt keine Quelle vor. Quellen: 03_content/research-ratgeber.md Abschnitt 6. Offene Punkte: 03_content/FAKTEN_OFFEN-ratgeber.md. Ergänzt am 06.12.2026: Zustimmung, Helfer, Flughöhe und Bodenauflösung (KitzCon 2026, am 06.12.2026 abgerufen: 7 cm optimal, 55 m Mindesthöhe aus Erfahrung, Unruhe bei Absinken auf etwa 40 m), Förderung laut DJI, Spenden (landtreff.de). Quellen: research-foren-2026-12.md.",
   "type": "article",
   "label": "Kitzrettung: Ablauf",
   "teaser": "Wie die Kitzrettung mit Drohne und Wärmebild abläuft: Uhrzeit, Fläche je Morgen, Aufgaben von Landwirt und Jagdpächter, Recht und Förderung.",
@@ -7,19 +7,41 @@
     "title": "Kitzrettung Drohne: Ablauf, Recht | {marke}",
     "description": "Kitzrettung mit Drohne: Suche ab erstem Licht bis etwa 8:30 Uhr, im Schnitt 1 Kitz je 10 Hektar. Ablauf, Rechtslage beim Mähen und Förderung im Überblick.",
     "primaryKeyword": "kitzrettung drohne ablauf",
-    "secondaryKeywords": ["kitzrettung drohne", "rehkitzrettung", "kitzrettung", "rehkitzrettung drohne", "wärmebilddrohne jagd"]
+    "secondaryKeywords": [
+      "kitzrettung drohne",
+      "rehkitzrettung",
+      "kitzrettung",
+      "rehkitzrettung drohne",
+      "wärmebilddrohne jagd"
+    ]
   },
   "hero": {
     "eyebrow": "Ratgeber",
     "h1": "Kitzrettung mit der Drohne: Ablauf am Morgen der Mahd",
     "sub": "So arbeiten Landwirt, Jagdpächter und Drohnenteam zusammen: Uhrzeit, Fläche je Morgen, Sichern der Kitze, Rechtslage beim Mähen und Förderung. Saison ist im Mai.",
-    "bullets": ["Zahlen aus Zensus und Forschung", "Aufgaben in einer Tabelle", "Quellenliste, Stand 03.12.2026"],
-    "primaryCta": { "label": "Kitzrettung anfragen", "href": "/anfrage?leistung=wild-und-landwirtschaft&variante=kitzrettung", "intent": "calculator" },
-    "secondaryCta": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" },
+    "bullets": [
+      "Zahlen aus Zensus und Forschung",
+      "Aufgaben in einer Tabelle",
+      "Quellenliste, Stand 06.12.2026"
+    ],
+    "primaryCta": {
+      "label": "Kitzrettung anfragen",
+      "href": "/anfrage?leistung=wild-und-landwirtschaft&variante=kitzrettung",
+      "intent": "calculator"
+    },
+    "secondaryCta": {
+      "label": "Rückruf anfordern",
+      "href": "/kontakt#rueckruf",
+      "intent": "callback"
+    },
     "visual": "hero-ratgeber-kitzrettung-drohne-ablauf",
     "note": "Kitzrettung ist bei uns kostenlos: Ehrenamt, nach Verfügbarkeit."
   },
-  "meta": { "publishedAt": "2026-12-03", "readingMinutes": 7 },
+  "meta": {
+    "publishedAt": "2026-12-03",
+    "readingMinutes": 7,
+    "updatedAt": "2026-12-06"
+  },
   "sections": [
     {
       "type": "articleBody",
@@ -51,6 +73,20 @@
           ]
         },
         {
+          "id": "zustimmung",
+          "title": "Wer muss der Kitzrettung mit der Drohne zustimmen?",
+          "content": [
+            {
+              "type": "p",
+              "text": "Zustimmen muss der Jagdausübungsberechtigte, meist der Jagdpächter. Ohne seine Zustimmung droht der Vorwurf der Jagdwilderei. Der Landwirt bleibt dafür verantwortlich, dass bei der Mahd kein Jungwild in der Fläche liegt. Er informiert den Jagdpächter mindestens 24 Stunden vor der Mahd."
+            },
+            {
+              "type": "p",
+              "text": "Fangen dürfen nach Angaben der Deutschen Wildtierrettung nur Inhaber eines Jagdscheins. Andere Helfer packen nur in Absprache mit dem Jagdausübungsberechtigten mit an."
+            }
+          ]
+        },
+        {
           "id": "uhrzeit",
           "title": "Zu welcher Uhrzeit wird geflogen?",
           "content": [
@@ -65,6 +101,24 @@
           ]
         },
         {
+          "id": "hoehe",
+          "title": "Welche Flughöhe und Bodenauflösung braucht die Suche?",
+          "content": [
+            {
+              "type": "p",
+              "text": "Für die Suche nach Kitzen nennt ein Praxisvortrag der KitzCon 2026 eine optimale Bodenauflösung von etwa 7 cm. Gängige Drohnen erreichen sie in rund 55 m Höhe, die der Vortrag aus Erfahrung als Mindesthöhe nennt. Sinkt die Drohne auf etwa 40 m, beunruhigt das Motorgeräusch das Wild bereits. Im Zensus der Jagdverbände fliegen die Teams im Schnitt in gut 60 m Höhe."
+            },
+            {
+              "type": "p",
+              "text": "Die Bodenauflösung ist der Abstand zweier Bildpunkte am Boden. 7 cm heißt: Ein Bildpunkt zeigt 7 cm. Je niedriger der Flug, desto feiner das Bild. Zu tief beunruhigt die Drohne aber das Wild."
+            },
+            {
+              "type": "visual",
+              "visual": "zwischen-ratgeber-kitzrettung-drohne-ablauf"
+            }
+          ]
+        },
+        {
           "id": "flaeche",
           "title": "Wie viel Fläche schafft ein Team an einem Morgen?",
           "content": [
@@ -75,15 +129,57 @@
             {
               "type": "table",
               "caption": "Zahlen zur Kitzrettung mit der Drohne",
-              "head": ["Kennzahl", "Wert", "Quelle"],
+              "head": [
+                "Kennzahl",
+                "Wert",
+                "Quelle"
+              ],
               "rows": [
-                ["Fläche an einem Morgen ohne Standortwechsel", "bis zu 80 Hektar", "Deutsche Wildtierrettung"],
-                ["Fläche je Team im Mai", "im Schnitt 450 Hektar in 118 Einsatzstunden", "Deutscher Jagdverband, Zensus 2023"],
-                ["Fläche je Einsatzstunde", "knapp 4 Hektar (eigene Rechnung aus dem Zensus)", "Deutscher Jagdverband, Zensus 2023"],
-                ["Funde", "im Schnitt 1 Kitz je 10 Hektar", "Deutscher Jagdverband, Zensus 2023"],
-                ["Übersehene Kitze", "weniger als 3 %", "Deutscher Jagdverband, Zensus 2023"],
-                ["Gefundene Kitze im Versuch", "92 % im ersten Projektjahr", "Fachhochschule Südwestfalen, Projekt WiOPro"],
-                ["Team", "im Schnitt 2 Piloten und 6 Helfer", "Deutscher Jagdverband, Zensus 2023"]
+                [
+                  "Fläche an einem Morgen ohne Standortwechsel",
+                  "bis zu 80 Hektar",
+                  "Deutsche Wildtierrettung"
+                ],
+                [
+                  "Fläche je Team im Mai",
+                  "im Schnitt 450 Hektar in 118 Einsatzstunden",
+                  "Deutscher Jagdverband, Zensus 2023"
+                ],
+                [
+                  "Fläche je Einsatzstunde",
+                  "knapp 4 Hektar (eigene Rechnung aus dem Zensus)",
+                  "Deutscher Jagdverband, Zensus 2023"
+                ],
+                [
+                  "Funde",
+                  "im Schnitt 1 Kitz je 10 Hektar",
+                  "Deutscher Jagdverband, Zensus 2023"
+                ],
+                [
+                  "Übersehene Kitze",
+                  "weniger als 3 %",
+                  "Deutscher Jagdverband, Zensus 2023"
+                ],
+                [
+                  "Gefundene Kitze im Versuch",
+                  "92 % im ersten Projektjahr",
+                  "Fachhochschule Südwestfalen, Projekt WiOPro"
+                ],
+                [
+                  "Team",
+                  "im Schnitt 2 Piloten und 6 Helfer",
+                  "Deutscher Jagdverband, Zensus 2023"
+                ],
+                [
+                  "Mindestbesetzung",
+                  "1 geübter Pilot und mindestens 3 bis 4 Helfer",
+                  "top agrar"
+                ],
+                [
+                  "Funde im Projekt",
+                  "im Schnitt 1 Kitz je 7 Hektar Dauergrünland, 1 je 13 Hektar Feldgras",
+                  "top agrar, Projekt WiOPro"
+                ]
               ]
             }
           ]
@@ -97,14 +193,33 @@
               "text": "Der Landwirt muss dafür sorgen, dass bei der Mahd kein Jungwild in der Fläche liegt. Der Jagdpächter muss dem Einsatz der Drohne zustimmen. Fangen dürfen nach Angaben der Deutschen Wildtierrettung nur Inhaber eines Jagdscheins."
             },
             {
+              "type": "p",
+              "text": "Wie viele Helfer nötig sind, nennen die Quellen unterschiedlich: einen geübten Piloten und mindestens drei bis vier Helfer (top agrar), mindestens vier Personen (Deutsche Wildtierrettung), einen Piloten und zwei bis drei Helfer (Sächsisches Landesamt). Im Zensus arbeiten die Teams im Schnitt mit 2 Piloten und 6 Helfern."
+            },
+            {
               "type": "table",
               "caption": "Aufgaben bei der Kitzrettung",
-              "head": ["Wer", "Aufgabe"],
+              "head": [
+                "Wer",
+                "Aufgabe"
+              ],
               "rows": [
-                ["Landwirt", "Meldet Termin und Flächen früh, mäht direkt nach dem Flug und von innen nach außen"],
-                ["Jagdpächter", "Erfährt den Termin mindestens 24 Stunden vorher und stimmt dem Einsatz zu"],
-                ["Drohnenteam", "Fliegt die Flächen ab, sichert die Kitze und lässt sie nach der Mahd frei"],
-                ["Helfer ohne Jagdschein", "Fangen nicht selbst und helfen nur in Absprache mit dem Jagdpächter"]
+                [
+                  "Landwirt",
+                  "Meldet Termin und Flächen früh, mäht direkt nach dem Flug und von innen nach außen"
+                ],
+                [
+                  "Jagdpächter",
+                  "Erfährt den Termin mindestens 24 Stunden vorher und stimmt dem Einsatz zu"
+                ],
+                [
+                  "Drohnenteam",
+                  "Fliegt die Flächen ab, sichert die Kitze und lässt sie nach der Mahd frei"
+                ],
+                [
+                  "Helfer ohne Jagdschein",
+                  "Fangen nicht selbst und helfen nur in Absprache mit dem Jagdpächter"
+                ]
               ]
             }
           ]
@@ -138,6 +253,10 @@
             {
               "type": "p",
               "text": "Die Anträge liefen bis zum 30.06.2026 über die Bundesanstalt für Landwirtschaft und Ernährung. Ob es 2027 wieder Mittel gibt, war am 03.12.2026 nicht belegt. Einzelne Landwirte und Unternehmen nennt die Meldung nicht als Antragsteller."
+            },
+            {
+              "type": "p",
+              "text": "Auch der Hersteller DJI verweist auf ein Förderprogramm 2026 mit bis zu 3.000 Euro je Drohne. Viele Teams sind als Vereine organisiert und finanzieren sich über Spenden. Wer eine Drohne anschaffen will, prüft Frist und Bedingungen beim Antrag."
             }
           ]
         },
@@ -169,14 +288,78 @@
         }
       ],
       "sources": [
-        { "label": "Flyer Jungwildrettung mit Zahlen des Zensus 2023", "url": "https://www.jagdverband.de/sites/default/files/2026-05/2025-09_Flyer_Jungwildrettung.pdf", "publisher": "Deutscher Jagdverband, Stand 2025", "accessed": "2026-12-03" },
-        { "label": "Kitze mit Drohne effektiver retten (Projekt WiOPro)", "url": "https://www.topagrar.com/jagd-und-wald/news/kitze-mit-drohne-effektiver-retten-20013919.html", "publisher": "top agrar, Fachhochschule Südwestfalen, 30.04.2025", "accessed": "2026-12-03" },
-        { "label": "Grasschnitt: Das müssen Sie zu Kitzrettung, Auflagen und Pflichten wissen", "url": "https://www.topagrar.com/rind/news/grasschnitt-das-muessen-sie-zu-kitzrettung-auflagen-pflichten-wissen-a-13377425.html", "publisher": "top agrar, aktualisiert 27.02.2026", "accessed": "2026-12-03" },
-        { "label": "Nachlese Rehkitzrettung vom 21.01.2026 (Rechtslage und Ablauf)", "url": "https://www.lfulg.sachsen.de/download/Nachlese_LOEB_20260121Rehkitzrettung.pdf", "publisher": "Sächsisches Landesamt für Umwelt, Landwirtschaft und Geologie", "accessed": "2026-12-03" },
-        { "label": "Fragen und Antworten zur Jungwildrettung", "url": "https://deutsche-wildtierrettung.de/fragen-antworten/", "publisher": "Deutsche Wildtierrettung", "accessed": "2026-12-03" },
-        { "label": "Rehkitzrettung wird weiter gestärkt: Förderung für Drohnen mit Wärmebildtechnik", "url": "https://deutsche-wildtierrettung.de/rehkitzrettung-wird-weiter-gestaerkt-foerderung-fuer-drohnen-mit-waermebildtechnik/", "publisher": "Deutsche Wildtierrettung, 25.02.2026", "accessed": "2026-12-03" },
-        { "label": "Kitzrettungsteam finden: Karte der Teams nach Bundesland", "url": "https://deutsche-wildtierrettung.de/kitzrettungsteams/", "publisher": "Deutsche Wildtierrettung", "accessed": "2026-12-03" },
-        { "label": "Drohnen, Allgemeine Informationen (mit Allgemeinverfügung zu Tierschutz und Wildtierrettung)", "url": "https://www.lba.de/DE/Drohnen/Allgemeine_Informationen/Allgemeine_Informationen_node.html", "publisher": "Luftfahrt Bundesamt", "accessed": "2026-12-03" }
+        {
+          "label": "Flyer Jungwildrettung mit Zahlen des Zensus 2023",
+          "url": "https://www.jagdverband.de/sites/default/files/2026-05/2025-09_Flyer_Jungwildrettung.pdf",
+          "publisher": "Deutscher Jagdverband, Stand 2025",
+          "accessed": "2026-12-03"
+        },
+        {
+          "label": "Kitze mit Drohne effektiver retten (Projekt WiOPro)",
+          "url": "https://www.topagrar.com/jagd-und-wald/news/kitze-mit-drohne-effektiver-retten-20013919.html",
+          "publisher": "top agrar, Fachhochschule Südwestfalen, 30.04.2025",
+          "accessed": "2026-12-03"
+        },
+        {
+          "label": "Grasschnitt: Das müssen Sie zu Kitzrettung, Auflagen und Pflichten wissen",
+          "url": "https://www.topagrar.com/rind/news/grasschnitt-das-muessen-sie-zu-kitzrettung-auflagen-pflichten-wissen-a-13377425.html",
+          "publisher": "top agrar, aktualisiert 27.02.2026",
+          "accessed": "2026-12-03"
+        },
+        {
+          "label": "Nachlese Rehkitzrettung vom 21.01.2026 (Rechtslage und Ablauf)",
+          "url": "https://www.lfulg.sachsen.de/download/Nachlese_LOEB_20260121Rehkitzrettung.pdf",
+          "publisher": "Sächsisches Landesamt für Umwelt, Landwirtschaft und Geologie",
+          "accessed": "2026-12-03"
+        },
+        {
+          "label": "Fragen und Antworten zur Jungwildrettung",
+          "url": "https://deutsche-wildtierrettung.de/fragen-antworten/",
+          "publisher": "Deutsche Wildtierrettung",
+          "accessed": "2026-12-03"
+        },
+        {
+          "label": "Rehkitzrettung wird weiter gestärkt: Förderung für Drohnen mit Wärmebildtechnik",
+          "url": "https://deutsche-wildtierrettung.de/rehkitzrettung-wird-weiter-gestaerkt-foerderung-fuer-drohnen-mit-waermebildtechnik/",
+          "publisher": "Deutsche Wildtierrettung, 25.02.2026",
+          "accessed": "2026-12-03"
+        },
+        {
+          "label": "Kitzrettungsteam finden: Karte der Teams nach Bundesland",
+          "url": "https://deutsche-wildtierrettung.de/kitzrettungsteams/",
+          "publisher": "Deutsche Wildtierrettung",
+          "accessed": "2026-12-03"
+        },
+        {
+          "label": "Drohnen, Allgemeine Informationen (mit Allgemeinverfügung zu Tierschutz und Wildtierrettung)",
+          "url": "https://www.lba.de/DE/Drohnen/Allgemeine_Informationen/Allgemeine_Informationen_node.html",
+          "publisher": "Luftfahrt Bundesamt",
+          "accessed": "2026-12-03"
+        },
+        {
+          "label": "Wie effektiv ist die Kitzrettung per Drohne? (Zustimmung, Helfer)",
+          "url": "https://www.topagrar.com/acker/news/wie-effektiv-ist-die-kitzrettung-per-drohne-13362397.html",
+          "publisher": "top agrar",
+          "accessed": "2026-12-06"
+        },
+        {
+          "label": "Praktische Anwendung der Rehkitzrettung mit Hilfe von Drohnen (KitzCon 2026)",
+          "url": "https://jagd-bayern.de/download/607/kitzcon-2026/152439/praktische_anwendung_der_rehkitzrettung_mit_hilfe_von_drohnen_kitzcon_bvcp.pdf",
+          "publisher": "Bayerischer Jagdverband",
+          "accessed": "2026-12-06"
+        },
+        {
+          "label": "Wildtierrettung und Kitzrettung mit Drohnen (Förderprogramm 2026)",
+          "url": "https://enterprise-insights.dji.com/de/wildtierrettung-kitzrettung",
+          "publisher": "DJI Enterprise",
+          "accessed": "2026-12-06"
+        },
+        {
+          "label": "Forum: Kitzrettung mit Drohne, wer fliegt, was kostet das?",
+          "url": "https://www.landtreff.de/post2066358.html",
+          "publisher": "landtreff.de",
+          "accessed": "2026-12-06"
+        }
       ]
     },
     {
@@ -193,6 +376,10 @@
           "answer": "Den Mahdtermin sollten Sie dem Jagdpächter mindestens 24 Stunden vorher melden. Das Projekt WiOPro rät außerdem, die Flächen früh mit Größe und Koordinaten beim Drohnenteam anzumelden. Kurzfristige Meldungen lassen sich nicht immer einplanen, denn die Teams arbeiten im Ehrenamt."
         },
         {
+          "question": "Wie viele Helfer braucht die Kitzrettung mit der Drohne?",
+          "answer": "Für die Kitzrettung mit der Drohne braucht es einen geübten Piloten und mindestens drei bis vier Helfer, so top agrar. Die Deutsche Wildtierrettung nennt mindestens vier Personen, im Zensus arbeiten die Teams im Schnitt mit 2 Piloten und 6 Helfern. Fangen dürfen nur Inhaber eines Jagdscheins, andere Helfer nur in Absprache mit dem Jagdpächter."
+        },
+        {
           "question": "Darf ich als Landwirt selbst mit einer Drohne nach Kitzen suchen?",
           "answer": "Ja, auch Landwirte suchen selbst mit der Drohne: Laut Zensus sind 30 % der Aktiven Landwirte. Nötig ist die Zustimmung des Jagdausübungsberechtigten, sonst droht der Vorwurf der Jagdwilderei. Fangen dürfen nach Angaben der Deutschen Wildtierrettung nur Inhaber eines Jagdscheins. Dazu kommen die Flugregeln: Registrierung, Nachweis des Piloten und Haftpflichtversicherung."
         },
@@ -205,26 +392,62 @@
           "answer": "Bei {marke} ist die Kitzrettung mit der Drohne kostenlos: ein Ehrenamt, nach Verfügbarkeit und in Absprache mit dem Jagdpächter. Auch die Teams der Jagdverbände und Vereine arbeiten laut Zensus ehrenamtlich und unbezahlt. Ob ein Team einen Beitrag oder eine Spende erbittet, klären Sie direkt mit ihm."
         }
       ],
-      "cta": { "label": "Kitzrettung anfragen", "href": "/anfrage?leistung=wild-und-landwirtschaft&variante=kitzrettung", "intent": "calculator" },
-      "secondaryCta": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" }
+      "cta": {
+        "label": "Kitzrettung anfragen",
+        "href": "/anfrage?leistung=wild-und-landwirtschaft&variante=kitzrettung",
+        "intent": "calculator"
+      },
+      "secondaryCta": {
+        "label": "Rückruf anfordern",
+        "href": "/kontakt#rueckruf",
+        "intent": "callback"
+      }
     },
     {
       "type": "links",
       "title": "Weiterlesen: Leistung, Branche und Regeln",
       "items": [
-        { "label": "Wild und Landwirtschaft", "href": "/leistungen/wild-und-landwirtschaft", "text": "Wildschaden Doku und Kitzrettung." },
-        { "label": "Drohnenservice für Landwirtschaft und Jagd", "href": "/branchen/landwirtschaft-jagd", "text": "Für Landwirte, Jagdpächter und Jagdgenossenschaften." },
-        { "label": "Regeln für Drohnenflüge", "href": "/ratgeber/drohnenflug-regeln-saarland-rheinland-pfalz", "text": "Kategorien, Gebiete und Behörden in beiden Ländern." },
-        { "label": "Alle Preise und Rechner", "href": "/preise", "text": "Pakete, Zuschläge und Kosten der Anfahrt." }
+        {
+          "label": "Wild und Landwirtschaft",
+          "href": "/leistungen/wild-und-landwirtschaft",
+          "text": "Wildschaden Doku und Kitzrettung."
+        },
+        {
+          "label": "Drohnenservice für Landwirtschaft und Jagd",
+          "href": "/branchen/landwirtschaft-jagd",
+          "text": "Für Landwirte, Jagdpächter und Jagdgenossenschaften."
+        },
+        {
+          "label": "Regeln für Drohnenflüge",
+          "href": "/ratgeber/drohnenflug-regeln-saarland-rheinland-pfalz",
+          "text": "Kategorien, Gebiete und Behörden in beiden Ländern."
+        },
+        {
+          "label": "Alle Preise und Rechner",
+          "href": "/preise",
+          "text": "Pakete, Zuschläge und Kosten der Anfahrt."
+        }
       ]
     },
     {
       "type": "cta",
       "title": "Mahdtermin steht fest? Fläche und Termin früh melden",
       "text": "Kitzrettung ist bei uns kostenlos, im Ehrenamt und nach Verfügbarkeit. Je früher Sie melden, desto eher können wir einplanen.",
-      "bullets": ["Kostenlos im Ehrenamt", "In Absprache mit dem Jagdpächter", "Nach Verfügbarkeit"],
-      "primary": { "label": "Kitzrettung anfragen", "href": "/anfrage?leistung=wild-und-landwirtschaft&variante=kitzrettung", "intent": "calculator" },
-      "secondary": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" }
+      "bullets": [
+        "Kostenlos im Ehrenamt",
+        "In Absprache mit dem Jagdpächter",
+        "Nach Verfügbarkeit"
+      ],
+      "primary": {
+        "label": "Kitzrettung anfragen",
+        "href": "/anfrage?leistung=wild-und-landwirtschaft&variante=kitzrettung",
+        "intent": "calculator"
+      },
+      "secondary": {
+        "label": "Rückruf anfordern",
+        "href": "/kontakt#rueckruf",
+        "intent": "callback"
+      }
     }
   ]
 }

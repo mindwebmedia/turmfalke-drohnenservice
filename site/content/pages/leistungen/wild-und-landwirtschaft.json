@@ -1,5 +1,5 @@
 {
-  "_note": "Leistungsseite Wild und Landwirtschaft, Copy Agent Leistungen B. Zwei Leistungen auf einer Seite: Kitzrettung (kostenlos, Ehrenamt, nach Verfügbarkeit) und Wildschaden Doku (bezahlt). Die H1 nennt beide und die Region, deshalb ist sie länger als empfohlen. Der Title nennt nur die Kitzrettung, weil beide Leistungen nicht in 33 Zeichen passen. Die Wildschaden Doku steht in der Description. Reihenfolge: erster Bildschirm, Belege, Problem, Kitzrettung als eigener Block, Ergebnis der Wildschaden Doku, Ablauf, Preise mit Rechner, Vergleich, Technik, Für wen, Fragen, verwandte Seiten, Abschluss. Kein Block viewer, weil es keine passende Demo gibt. ACHTUNG FRISTEN: Die Seite nennt die Fristen der Länder und geht damit über F50 hinaus. Saarland zwei Wochen: § 66 Abs. 1 DV-SJG, https://lexaris.de/book/version/documentflat/head/1370397. Rheinland-Pfalz eine Woche bis 31.03.2027: § 43 Landesjagdgesetz von 2010, https://lwk-rlp.de/fileadmin/lwk/Beratung/SV/Wildschaden/Rechtliche_Grundlagen_Wildschadensersatz.pdf. Rheinland-Pfalz zwei Wochen ab 01.04.2027: § 40 Landesjagdgesetz vom 09.07.2025, https://mkuem.rlp.de/fileadmin/14/Service/FAQs/Landesjagdgesetz-Positionspapier/Landesjagdgesetz_09.07.2025.pdf. Die Texte zu den Fristen müssen zum 01.04.2027 angepasst werden. Eigene Kosten werden im Saarland nicht erstattet: https://www.landkreis-st-wendel.de/fileadmin/user_upload/Leitfaden_Wildschadensersatz_Stand_2026.pdf. Alle weiteren Quellen (Setzzeit, Verhalten der Kitze, früher Morgen, Sichern und Mähen, Jagdausübung, Kreisgruppen, Schwarzwild im Mais, Messrad und Abschreiten): 03_content/research-leistungen-b.md, Abschnitt 5, W1 bis W30. Offene Annahmen (Joel ist Jäger, Bedingungen der Kitzrettung, Inhalt des Bildberichts, Flächen über 5 Hektar): 03_content/FAKTEN_OFFEN-leistungen-b.md.",
+  "_note": "Leistungsseite Wild und Landwirtschaft, Copy Agent Leistungen B. Zwei Leistungen auf einer Seite: Kitzrettung (kostenlos, Ehrenamt, nach Verfügbarkeit) und Wildschaden Doku (bezahlt). Die H1 nennt beide und die Region, deshalb ist sie länger als empfohlen. Der Title nennt nur die Kitzrettung, weil beide Leistungen nicht in 33 Zeichen passen. Die Wildschaden Doku steht in der Description. Reihenfolge: erster Bildschirm, Belege, Problem, Kitzrettung als eigener Block, Ergebnis der Wildschaden Doku, Ablauf, Preise mit Rechner, Vergleich, Technik, Für wen, Fragen, verwandte Seiten, Abschluss. Kein Block viewer, weil es keine passende Demo gibt. ACHTUNG FRISTEN: Die Seite nennt die Fristen der Länder und geht damit über F50 hinaus. Saarland zwei Wochen: § 66 Abs. 1 DV-SJG, https://lexaris.de/book/version/documentflat/head/1370397. Rheinland-Pfalz eine Woche bis 31.03.2027: § 43 Landesjagdgesetz von 2010, https://lwk-rlp.de/fileadmin/lwk/Beratung/SV/Wildschaden/Rechtliche_Grundlagen_Wildschadensersatz.pdf. Rheinland-Pfalz zwei Wochen ab 01.04.2027: § 40 Landesjagdgesetz vom 09.07.2025, https://mkuem.rlp.de/fileadmin/14/Service/FAQs/Landesjagdgesetz-Positionspapier/Landesjagdgesetz_09.07.2025.pdf. Die Texte zu den Fristen müssen zum 01.04.2027 angepasst werden. Eigene Kosten werden im Saarland nicht erstattet: https://www.landkreis-st-wendel.de/fileadmin/user_upload/Leitfaden_Wildschadensersatz_Stand_2026.pdf. Alle weiteren Quellen (Setzzeit, Verhalten der Kitze, früher Morgen, Sichern und Mähen, Jagdausübung, Kreisgruppen, Schwarzwild im Mais, Messrad und Abschreiten): 03_content/research-leistungen-b.md, Abschnitt 5, W1 bis W30. Offene Annahmen (Joel ist Jäger, Bedingungen der Kitzrettung, Inhalt des Bildberichts, Flächen über 5 Hektar): 03_content/FAKTEN_OFFEN-leistungen-b.md. Ergänzt 06.12.2026: Zustimmung, Helfer, Förderung, Uhrzeit (research-foren-2026-12.md, research-ratgeber.md R6.1 bis R6.7).",
   "type": "service",
   "teaser": "Kitzrettung im Ehrenamt und Wildschaden Doku zum Festpreis: Schadfläche vermessen, mit Luftbild und Bildbericht für den Wildschadensschätzer.",
   "seo": {
@@ -243,6 +243,7 @@
     },
     {
       "type": "compare",
+      "band": "zwischen-wild-und-landwirtschaft",
       "title": "Schadfläche messen: Drohne, Messrad oder Abschreiten",
       "criterionLabel": "Kriterium",
       "columns": [
@@ -358,12 +359,24 @@
           "answer": "Die Wildschaden Doku kostet {preis:wildschaden-doku} für Flächen bis 5 Hektar. Enthalten sind Flug, Vermessung der Schadfläche, Bildbericht und die Anfahrt bis 50 km ab {ort}. Rechnen Sie damit, dass Sie den Bericht selbst bezahlen: Im Saarland werden eigene Kosten des Geschädigten im Verfahren nicht erstattet, so der Leitfaden des Landkreises St. Wendel. Die vollständige Preisliste steht auf der Seite [Preise](/preise)."
         },
         {
+          "question": "Wer muss der Kitzrettung mit der Drohne zustimmen?",
+          "answer": "Der Jagdausübungsberechtigte, meist der Jagdpächter, muss der Kitzrettung zustimmen. Ohne seine Zustimmung droht der Vorwurf der Jagdwilderei. Er soll den Mahdtermin mindestens 24 Stunden vorher kennen. Fangen dürfen nach Angaben der Deutschen Wildtierrettung nur Inhaber eines Jagdscheins, andere Helfer nur in Absprache mit ihm."
+        },
+        {
+          "question": "Wie viele Helfer braucht die Kitzrettung?",
+          "answer": "Für die Kitzrettung braucht es einen geübten Piloten und mindestens drei bis vier Helfer, so top agrar. Die Deutsche Wildtierrettung nennt mindestens vier Personen. Im Zensus der Jagdverbände arbeitet ein Team im Schnitt mit 2 Piloten und 6 Helfern. Wer die Helfer stellt, sprechen wir vor der Saison mit Landwirt und Jagdpächter ab."
+        },
+        {
+          "question": "Gibt es eine Förderung für Drohnen zur Kitzrettung?",
+          "answer": "Ja, 2026 förderte der Bund Drohnen mit Wärmebildtechnik mit 3.000 Euro je Drohne, eine Drohne je Team. Antragsberechtigt waren eingetragene Kreisjagdvereine, Jägervereinigungen und regionale Kitzrettungsvereine. Die Anträge liefen bis zum 30.06.2026. Ob es 2027 wieder Mittel gibt, war am 06.12.2026 nicht belegt. Mehr im [Ratgeber zur Kitzrettung](/ratgeber/kitzrettung-drohne-ablauf#foerderung)."
+        },
+        {
           "question": "Bis wann muss ich Wildschaden melden?",
           "answer": "Im Saarland melden Sie Wildschaden binnen zwei Wochen bei der Gemeinde an. In Rheinland-Pfalz gilt eine Woche, zuständig ist die Verwaltung der Verbandsgemeinde, der verbandsfreien Gemeinde oder der Stadt. Ab dem 01.04.2027 gelten auch dort zwei Wochen. Die Frist läuft, sobald Sie den Schaden kennen oder bei gehöriger Sorgfalt kennen müssten. Melden Sie sofort an und warten Sie nicht auf unseren Bericht.\n\nDieser Text ist eine Übersicht und keine Rechtsberatung. Stand: Dezember 2026."
         },
         {
           "question": "Bei welchem Wetter und zu welcher Tageszeit wird geflogen?",
-          "answer": "Für die Wildschaden Doku fliegen wir bei Tageslicht, trockenem Wetter und guter Sicht. Bei Regen, Nebel oder starkem Wind verschieben wir den Flug. Die Suche nach Kitzen gelingt nur am frühen Morgen. Sobald die Sonne die Fläche erwärmt, werden Maulwurfshügel, kahle Stellen und Zaunpfähle im Wärmebild zu Fehlerquellen."
+          "answer": "Für die Wildschaden Doku fliegen wir bei Tageslicht, trockenem Wetter und guter Sicht. Bei Regen, Nebel oder starkem Wind verschieben wir den Flug. Die Suche nach Kitzen beginnt bei erstem Licht kurz vor Sonnenaufgang. Ende April und im Mai wird der Boden spätestens ab etwa 8:30 Uhr zu warm. Dann werden Maulwurfshügel, kahle Stellen und Zaunpfähle im Wärmebild zu Fehlerquellen."
         },
         {
           "question": "Braucht der Flug eine Genehmigung?",

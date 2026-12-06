@@ -250,7 +250,8 @@ Preisliste zum Nachschlagen (Briefing Abschnitt 4, Stern = Vorschlag):
 
 | Paket | Preis ID | Umfang und Wortlaut |
 |---|---|---|
-| PV Check Gewerbe | `pv-check-gewerbe` | für Anlagen bis 100 kWp |
+| PV Check Privat | `pv-check-privat` | für Anlagen bis 30 kWp (399 € brutto, Entscheidung Joel 06.12.2026) |
+| PV Check Gewerbe | `pv-check-gewerbe` | für Anlagen über 30 bis 100 kWp |
 | Zuschlag PV* | `pv-kwp-zuschlag` | je kWp über 100 kWp |
 | PV Check Groß | `pv-check-gross` | je Einsatztag, für Parks ab 1 MWp |
 | Dach und Fassaden Check | `dach-check` | für Gebäude bis 500 m² Dachfläche |
@@ -271,6 +272,7 @@ Preisliste zum Nachschlagen (Briefing Abschnitt 4, Stern = Vorschlag):
 | Kitzrettung | `kitzrettung` | kostenlos, Ehrenamt, nach Verfügbarkeit. Im Text das Wort „kostenlos“ schreiben, nicht den Platzhalter. |
 | Partner Abo Basis | `partner-abo-basis` | im Monat |
 | Partner Abo Plus | `partner-abo-plus` | im Monat |
+| Inbetriebnahme Check | `pv-inbetriebnahme-partner` | je Anlage, nur für Solarteure über das Partnerprogramm, nur auf /partner und /branchen/solar, nicht im Rechner |
 | Anfahrt* | `anfahrt-zone-2`, `anfahrt-zone-3` | bis 50 km ab Ottweiler inklusive, 50 bis 100 km plus Zone 2, 100 bis 150 km plus Zone 3 |
 
 Die Volumenberechnung ist im Paket Aufmaß und 3D Modell enthalten (Briefing Abschnitt 4). Einen eigenen Preis dafür gibt es nicht.
@@ -279,6 +281,7 @@ Inhalt der Pakete (aus dem Geschäftsplan vom 03.12.2026, dort als Vorschlag gef
 
 | Paket | Inhalt |
 |---|---|
+| PV Check Privat | Wärmebild plus Sichtbild der Anlage bis 30 kWp, Kurzbericht mit Prioritätenliste, Anfahrt bis 50 km inklusive (Entscheidung Joel 06.12.2026) |
 | PV Check Gewerbe | Wärmebild und Sichtprüfung der Anlage bis 100 kWp, Flugbefund, Befunde im Online Viewer |
 | Dach und Fassaden Check | Zoomaufnahmen von Dach und Fassade, Flugbefund mit Schäden und Auffälligkeiten. Wärmebild nur mit dem Zuschlag. |
 | Wärme Check Gebäude | Wärmebilder von Dach und Außenhülle von außen, in der Heizperiode. Aufnahmen von innen gehören fachgerecht dazu und kommen vom Energieberater des Kunden. |

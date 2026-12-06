@@ -7,19 +7,41 @@
     "title": "Wärmebildkamera leihen und mieten | {marke}",
     "description": "Eine geliehene Wärmebildkamera liefert nur bei mindestens 15 Kelvin Unterschied brauchbare Bilder. Voraussetzungen, Fehler und Kosten im Vergleich.",
     "primaryKeyword": "wärmebildkamera leihen",
-    "secondaryKeywords": ["wärmebildkamera mieten", "wärmebildkamera haus", "thermografie haus kosten", "thermografie kosten", "thermografie haus", "gebäudethermografie"]
+    "secondaryKeywords": [
+      "wärmebildkamera mieten",
+      "wärmebildkamera haus",
+      "thermografie haus kosten",
+      "thermografie kosten",
+      "thermografie haus",
+      "gebäudethermografie"
+    ]
   },
   "hero": {
     "eyebrow": "Ratgeber",
     "h1": "Wärmebildkamera leihen oder Thermografie beauftragen?",
     "sub": "Ein ehrlicher Vergleich für Hausbesitzer und Verwalter: was Sie selbst erkennen, was die Messung braucht und wo Laien sich täuschen. Mit Kosten und Quellen.",
-    "bullets": ["Voraussetzungen in einer Tabelle", "Sechs typische Fehler beim Deuten", "Quellenliste, Stand 03.12.2026"],
-    "primaryCta": { "label": "Preis berechnen", "href": "/anfrage?leistung=gebaeudethermografie", "intent": "calculator" },
-    "secondaryCta": { "label": "Beispielbericht ansehen", "href": "/projekte#beispielbericht", "intent": "sample" },
+    "bullets": [
+      "Voraussetzungen in einer Tabelle",
+      "Sechs typische Fehler beim Deuten",
+      "Quellenliste, Stand 03.12.2026"
+    ],
+    "primaryCta": {
+      "label": "Preis berechnen",
+      "href": "/anfrage?leistung=gebaeudethermografie",
+      "intent": "calculator"
+    },
+    "secondaryCta": {
+      "label": "Beispielbericht ansehen",
+      "href": "/projekte#beispielbericht",
+      "intent": "sample"
+    },
     "visual": "hero-ratgeber-waermebildkamera-leihen-oder-beauftragen",
     "note": "Richtpreis in einer Minute. Kontaktdaten erst am Ende."
   },
-  "meta": { "publishedAt": "2026-12-03", "readingMinutes": 6 },
+  "meta": {
+    "publishedAt": "2026-12-03",
+    "readingMinutes": 6
+  },
   "sections": [
     {
       "type": "articleBody",
@@ -54,13 +76,37 @@
             {
               "type": "table",
               "caption": "Wege zum Wärmebild vom Haus im Vergleich",
-              "head": ["Weg", "Kosten", "Was Sie bekommen"],
+              "head": [
+                "Weg",
+                "Kosten",
+                "Was Sie bekommen"
+              ],
               "rows": [
-                ["Wärmebildkamera leihen oder mieten", "Tagespreis und Kaution je nach Vermieter und Gerät", "Bilder ohne Auswertung"],
-                ["Aufsatz für das Handy kaufen", "unter 250 Euro (Zukunft Altbau, 2019)", "Meist zu geringe Auflösung für Aussagen zum Gebäude"],
-                ["Billigangebot", "um 100 Euro für vier Bilder (energie-fachberater.de)", "Wenige Bilder, laut Fachleuten meist unseriös"],
-                ["Fachgerechte Thermografie", "ab 300 Euro, üblich 400 bis 600 Euro", "Aufnahmen innen und außen, Bericht mit Empfehlungen"],
-                ["Energieberatung der Verbraucherzentrale", "kostenfrei (Rheinland-Pfalz, Stand 2024)", "Beratung, welche Sanierung sich lohnt"]
+                [
+                  "Wärmebildkamera leihen oder mieten",
+                  "Tagespreis und Kaution je nach Vermieter und Gerät",
+                  "Bilder ohne Auswertung"
+                ],
+                [
+                  "Aufsatz für das Handy kaufen",
+                  "unter 250 Euro (Zukunft Altbau, 2019)",
+                  "Meist zu geringe Auflösung für Aussagen zum Gebäude"
+                ],
+                [
+                  "Billigangebot",
+                  "um 100 Euro für vier Bilder (energie-fachberater.de)",
+                  "Wenige Bilder, laut Fachleuten meist unseriös"
+                ],
+                [
+                  "Fachgerechte Thermografie",
+                  "ab 300 Euro, üblich 400 bis 600 Euro",
+                  "Aufnahmen innen und außen, Bericht mit Empfehlungen"
+                ],
+                [
+                  "Energieberatung der Verbraucherzentrale",
+                  "kostenfrei (Rheinland-Pfalz, Stand 2024)",
+                  "Beratung, welche Sanierung sich lohnt"
+                ]
               ]
             },
             {
@@ -80,16 +126,52 @@
             {
               "type": "table",
               "caption": "Voraussetzungen für Wärmebilder vom Gebäude",
-              "head": ["Voraussetzung", "Richtwert", "Quelle"],
+              "head": [
+                "Voraussetzung",
+                "Richtwert",
+                "Quelle"
+              ],
               "rows": [
-                ["Unterschied zwischen innen und außen", "mindestens 15 Kelvin, zum Beispiel 20 °C innen und 5 °C außen", "energie-fachberater.de, Land Oberösterreich"],
-                ["Dauer des Unterschieds", "mindestens 12 Stunden stabil", "Testo"],
-                ["Tageszeit", "bei Dunkelheit, abends 18 bis 22 Uhr oder früh 5 bis 7 Uhr", "Zukunft Altbau"],
-                ["Sonne", "keine Sonne auf der Fassade, frühestens 12 Stunden danach", "Deutsche Handwerks Zeitung, Land Oberösterreich"],
-                ["Wetter", "trocken, kein Regen, Schnee oder Nebel, Wind unter 5 m/s", "Testo"],
-                ["Heizung", "24 Stunden durchgehend 20 bis 22 °C, Nachtabsenkung aus", "Zukunft Altbau"],
-                ["Fenster und Rollläden", "Fenster geschlossen, Rollläden oben", "Zukunft Altbau"]
+                [
+                  "Unterschied zwischen innen und außen",
+                  "mindestens 15 Kelvin, zum Beispiel 20 °C innen und 5 °C außen",
+                  "energie-fachberater.de, Land Oberösterreich"
+                ],
+                [
+                  "Dauer des Unterschieds",
+                  "mindestens 12 Stunden stabil",
+                  "Testo"
+                ],
+                [
+                  "Tageszeit",
+                  "bei Dunkelheit, abends 18 bis 22 Uhr oder früh 5 bis 7 Uhr",
+                  "Zukunft Altbau"
+                ],
+                [
+                  "Sonne",
+                  "keine Sonne auf der Fassade, frühestens 12 Stunden danach",
+                  "Deutsche Handwerks Zeitung, Land Oberösterreich"
+                ],
+                [
+                  "Wetter",
+                  "trocken, kein Regen, Schnee oder Nebel, Wind unter 5 m/s",
+                  "Testo"
+                ],
+                [
+                  "Heizung",
+                  "24 Stunden durchgehend 20 bis 22 °C, Nachtabsenkung aus",
+                  "Zukunft Altbau"
+                ],
+                [
+                  "Fenster und Rollläden",
+                  "Fenster geschlossen, Rollläden oben",
+                  "Zukunft Altbau"
+                ]
               ]
+            },
+            {
+              "type": "visual",
+              "visual": "zwischen-ratgeber-waermebildkamera-leihen-oder-beauftragen"
             }
           ]
         },
@@ -97,7 +179,10 @@
           "id": "fehler",
           "title": "Welche Fehler machen Laien mit der Wärmebildkamera?",
           "content": [
-            { "type": "p", "text": "Die meisten Fehler entstehen beim Deuten, nicht beim Aufnehmen. Sechs kommen besonders oft vor." },
+            {
+              "type": "p",
+              "text": "Die meisten Fehler entstehen beim Deuten, nicht beim Aufnehmen. Sechs kommen besonders oft vor."
+            },
             {
               "type": "ol",
               "items": [
@@ -161,15 +246,60 @@
         }
       ],
       "sources": [
-        { "label": "Energietipp: Experte oder buntes Bild?", "url": "https://www.vg-asbach.de/klima-umweltschutz/energieberatung-und-energietipps/2024/asbach-240227-ent-experte-oder-buntes-bild-vzrlp.pdf?cid=yg1", "publisher": "Verbraucherzentrale Rheinland-Pfalz, 27.02.2024", "accessed": "2026-12-03" },
-        { "label": "Ratgeber Thermografie und Blower Door", "url": "https://www.energie-fachberater.de/ratgeber/ratgeber-thermografie-blower-door/", "publisher": "energie-fachberater.de", "accessed": "2026-12-03" },
-        { "label": "Kosten für eine Thermografie", "url": "https://www.energie-fachberater.de/ratgeber/ratgeber-thermografie-blower-door/kosten-und-foerderung-fuer-eine-thermografie.php", "publisher": "energie-fachberater.de", "accessed": "2026-12-03" },
-        { "label": "Checkliste Thermografie", "url": "https://www.energie-fachberater.de/presse/PI-checkliste-thermografie.php", "publisher": "energie-fachberater.de, 11.12.2014", "accessed": "2026-12-03" },
-        { "label": "Röntgenblick fürs Haus: Wann sich eine Thermografie lohnt", "url": "https://www.energie-fachberater.de/news/roentgenblick-fuers-haus-wann-sich-eine-thermografie-lohnt.php", "publisher": "energie-fachberater.de mit Zukunft Altbau, 24.01.2019", "accessed": "2026-12-03" },
-        { "label": "Fachleute klagen über „billige bunte Bildchen“", "url": "https://www.deutsche-handwerks-zeitung.de/?p=87199", "publisher": "Deutsche Handwerks Zeitung", "accessed": "2026-12-03" },
-        { "label": "Practical guide: Thermography for building contractors", "url": "https://www.testo.com/en-US/downloads/thermal-imager-practical-guide-building-registration", "publisher": "Testo", "accessed": "2026-12-03" },
-        { "label": "Bauthermografie: Den Energieverlusten auf der Spur", "url": "https://www.land-oberoesterreich.gv.at/files/publikationen/US_Bauthermografie.pdf", "publisher": "Land Oberösterreich, September 2022", "accessed": "2026-12-03" },
-        { "label": "Infrarotverfahren zur Feststellung von Unregelmäßigkeiten in Gebäuden, Teil 1, Ausgabe 2023-11", "url": "https://www.dinmedia.de/de/norm/din-en-iso-6781-1/372148116", "publisher": "DIN Media", "accessed": "2026-12-03" }
+        {
+          "label": "Energietipp: Experte oder buntes Bild?",
+          "url": "https://www.vg-asbach.de/klima-umweltschutz/energieberatung-und-energietipps/2024/asbach-240227-ent-experte-oder-buntes-bild-vzrlp.pdf?cid=yg1",
+          "publisher": "Verbraucherzentrale Rheinland-Pfalz, 27.02.2024",
+          "accessed": "2026-12-03"
+        },
+        {
+          "label": "Ratgeber Thermografie und Blower Door",
+          "url": "https://www.energie-fachberater.de/ratgeber/ratgeber-thermografie-blower-door/",
+          "publisher": "energie-fachberater.de",
+          "accessed": "2026-12-03"
+        },
+        {
+          "label": "Kosten für eine Thermografie",
+          "url": "https://www.energie-fachberater.de/ratgeber/ratgeber-thermografie-blower-door/kosten-und-foerderung-fuer-eine-thermografie.php",
+          "publisher": "energie-fachberater.de",
+          "accessed": "2026-12-03"
+        },
+        {
+          "label": "Checkliste Thermografie",
+          "url": "https://www.energie-fachberater.de/presse/PI-checkliste-thermografie.php",
+          "publisher": "energie-fachberater.de, 11.12.2014",
+          "accessed": "2026-12-03"
+        },
+        {
+          "label": "Röntgenblick fürs Haus: Wann sich eine Thermografie lohnt",
+          "url": "https://www.energie-fachberater.de/news/roentgenblick-fuers-haus-wann-sich-eine-thermografie-lohnt.php",
+          "publisher": "energie-fachberater.de mit Zukunft Altbau, 24.01.2019",
+          "accessed": "2026-12-03"
+        },
+        {
+          "label": "Fachleute klagen über „billige bunte Bildchen“",
+          "url": "https://www.deutsche-handwerks-zeitung.de/?p=87199",
+          "publisher": "Deutsche Handwerks Zeitung",
+          "accessed": "2026-12-03"
+        },
+        {
+          "label": "Practical guide: Thermography for building contractors",
+          "url": "https://www.testo.com/en-US/downloads/thermal-imager-practical-guide-building-registration",
+          "publisher": "Testo",
+          "accessed": "2026-12-03"
+        },
+        {
+          "label": "Bauthermografie: Den Energieverlusten auf der Spur",
+          "url": "https://www.land-oberoesterreich.gv.at/files/publikationen/US_Bauthermografie.pdf",
+          "publisher": "Land Oberösterreich, September 2022",
+          "accessed": "2026-12-03"
+        },
+        {
+          "label": "Infrarotverfahren zur Feststellung von Unregelmäßigkeiten in Gebäuden, Teil 1, Ausgabe 2023-11",
+          "url": "https://www.dinmedia.de/de/norm/din-en-iso-6781-1/372148116",
+          "publisher": "DIN Media",
+          "accessed": "2026-12-03"
+        }
       ]
     },
     {
@@ -198,26 +328,62 @@
           "answer": "Nein, ein Wärmebild ersetzt die Energieberatung nicht. Nach Ansicht der Verbraucherzentrale Rheinland-Pfalz kann die Beratung vor Ort die bessere Wahl sein. Erfahrene Berater erkennen beim Rundgang häufig, wo am meisten Wärme entweicht. Das Wärmebild kann die Beratung ergänzen und einzelne Stellen zeigen."
         }
       ],
-      "cta": { "label": "Preis berechnen", "href": "/anfrage?leistung=gebaeudethermografie", "intent": "calculator" },
-      "secondaryCta": { "label": "Beispielbericht ansehen", "href": "/projekte#beispielbericht", "intent": "sample" }
+      "cta": {
+        "label": "Preis berechnen",
+        "href": "/anfrage?leistung=gebaeudethermografie",
+        "intent": "calculator"
+      },
+      "secondaryCta": {
+        "label": "Beispielbericht ansehen",
+        "href": "/projekte#beispielbericht",
+        "intent": "sample"
+      }
     },
     {
       "type": "links",
       "title": "Weiterlesen: Leistung, Dach und Preise",
       "items": [
-        { "label": "Gebäudethermografie mit der Drohne", "href": "/leistungen/gebaeudethermografie", "text": "Wärme Check Gebäude: Ablauf, Ergebnis, Grenzen." },
-        { "label": "Dachinspektion mit Drohne: Kosten", "href": "/ratgeber/dachinspektion-drohne-kosten", "text": "Ratgeber zu Kosten, Ablauf und Grenzen." },
-        { "label": "Drohnenservice für Energieberater", "href": "/branchen/energieberater", "text": "Wärmebilder als Ergänzung der Beratung." },
-        { "label": "Alle Preise und Rechner", "href": "/preise", "text": "Pakete, Zuschläge und Kosten der Anfahrt." }
+        {
+          "label": "Gebäudethermografie mit der Drohne",
+          "href": "/leistungen/gebaeudethermografie",
+          "text": "Wärme Check Gebäude: Ablauf, Ergebnis, Grenzen."
+        },
+        {
+          "label": "Dachinspektion mit Drohne: Kosten",
+          "href": "/ratgeber/dachinspektion-drohne-kosten",
+          "text": "Ratgeber zu Kosten, Ablauf und Grenzen."
+        },
+        {
+          "label": "Drohnenservice für Energieberater",
+          "href": "/branchen/energieberater",
+          "text": "Wärmebilder als Ergänzung der Beratung."
+        },
+        {
+          "label": "Alle Preise und Rechner",
+          "href": "/preise",
+          "text": "Pakete, Zuschläge und Kosten der Anfahrt."
+        }
       ]
     },
     {
       "type": "cta",
       "title": "In einer Minute zum Richtpreis für Ihr Gebäude",
       "text": "Nennen Sie Gebäude und Ort. Den Festpreis erhalten Sie schriftlich, bevor wir fliegen.",
-      "bullets": ["Festpreis vor dem Flug", "Nur in der Heizperiode", "Antwort am selben Werktag"],
-      "primary": { "label": "Preis berechnen", "href": "/anfrage?leistung=gebaeudethermografie", "intent": "calculator" },
-      "secondary": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" }
+      "bullets": [
+        "Festpreis vor dem Flug",
+        "Nur in der Heizperiode",
+        "Antwort am selben Werktag"
+      ],
+      "primary": {
+        "label": "Preis berechnen",
+        "href": "/anfrage?leistung=gebaeudethermografie",
+        "intent": "calculator"
+      },
+      "secondary": {
+        "label": "Rückruf anfordern",
+        "href": "/kontakt#rueckruf",
+        "intent": "callback"
+      }
     }
   ]
 }

@@ -68,6 +68,18 @@ test('Abo: Anfahrt je Flug, nicht im Monatspreis', () => {
   assert.ok(quote.notes.some((note) => note.includes('je Flug')));
 });
 
+test('PV Staffel nach kWp: Privat bis 30, Gewerbe bis 100, Zuschlag, Tagessatz ab 1 MWp', () => {
+  const privat = buildQuote({ service: 'pv-thermografie', quantity: 10, travel: travel('66564') });
+  assert.equal(privat.net, 335.29);
+  assert.equal(toGross(privat.net), 399);
+  assert.equal(privat.lines[0]?.priceId, 'pv-check-privat');
+  assert.equal(privat.kind, 'festpreis');
+  assert.equal(buildQuote({ service: 'pv-thermografie', quantity: 30 }).net, 335.29);
+  assert.equal(buildQuote({ service: 'pv-thermografie', quantity: 40 }).net, 690);
+  assert.equal(buildQuote({ service: 'pv-thermografie', quantity: 250 }).net, 915);
+  assert.equal(buildQuote({ service: 'pv-thermografie', quantity: 1000 }).net, 2500);
+});
+
 test('Tagessatz: PV ab 1 MWp, Anfahrt je Einsatztag', () => {
   const quote = buildQuote({ service: 'pv-thermografie', quantity: 2000, travel: travel('55116') });
   assert.equal(quote.kind, 'tagessatz');
@@ -133,7 +145,7 @@ test('Regler: Stufen sind aufsteigend, enthalten Grenzen, Paketgrenze, Tagessatz
     assert.equal(ticks.at(-1), quantity.max, service);
     assert.ok(ticks.length >= 20 && ticks.length <= 80, `${service}: ${ticks.length} Stufen`);
     for (let index = 1; index < ticks.length; index += 1) assert.ok(ticks[index]! > ticks[index - 1]!, service);
-    for (const value of [quantity.included, quantity.default, quantity.dayRate?.from, ...(quantity.presets ?? []).map((preset) => preset.value)]) {
+    for (const value of [quantity.included, quantity.default, quantity.dayRate?.from, quantity.entry?.upTo, ...(quantity.presets ?? []).map((preset) => preset.value)]) {
       if (value !== undefined) assert.ok(ticks.includes(value), `${service}: ${value}`);
     }
     assert.equal(ticks[nearestTickIndex(ticks, quantity.default)], quantity.default, service);

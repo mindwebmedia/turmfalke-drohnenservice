@@ -1,10 +1,10 @@
 {
-  "_note": "Leistungsseite PV Thermografie, Copy Agent Leistungen A. Aufbau: erster Bildschirm, Vertrauen, Problem, Ergebnis, Demo, Ablauf, Preise mit Rechner, Vergleich, Bedingungen und Technik, für wen, Fragen, Querverweise, Abschluss. Ein eigener Nutzenblock entfällt, der Hauptbutton steht nach dem Ergebnisblock. Quellen über die Faktenliste hinaus: Zeiten für 4 MWp (IEA PVPS T13-10:2018, Seite 12). Absturzsicherung ab mehr als 2 m Absturzhöhe (DGUV Vorschrift 38 § 9, https://vorschriften.bgn-branchenwissen.de/daten/dguv/101_038/9.htm). Wind und zu wenig Einstrahlung (Testo, https://static.testo.com/image/upload/v1710332740/HQ/pv-inspection-2024-checklist-de.pdf). Haarrisse und Handkamera für Stecker und Wechselrichter (https://www.oekovolt.com/ratgeber/pv-thermografie-drohne). Prüfung alle 2 bis 4 Jahre und Anlässe (top agrar vom 13.08.2026, https://www.topagrar.com/energie/news/pv-anlage-warten-thermografie-erkennt-brandrisiken-und-ertragsverluste-20028180.html). Vollständig in 03_content/research-leistungen-a.md Abschnitt 1. Annahmen in 03_content/FAKTEN_OFFEN-leistungen-a.md. Die zwei Befunde im Schieber liegen wie auf der Startseite bei 32/41 und 68/63. Schritt „Flug vor Ort“ ohne Dauer (Leitfaden Abschnitt 12).",
+  "_note": "Leistungsseite PV Thermografie, Copy Agent Leistungen A. Aufbau: erster Bildschirm, Vertrauen, Problem, Ergebnis, Demo, Ablauf, Preise mit Rechner, Vergleich, Bedingungen und Technik, für wen, Fragen, Querverweise, Abschluss. Ein eigener Nutzenblock entfällt, der Hauptbutton steht nach dem Ergebnisblock. Quellen über die Faktenliste hinaus: Zeiten für 4 MWp (IEA PVPS T13-10:2018, Seite 12). Absturzsicherung ab mehr als 2 m Absturzhöhe (DGUV Vorschrift 38 § 9, https://vorschriften.bgn-branchenwissen.de/daten/dguv/101_038/9.htm). Wind und zu wenig Einstrahlung (Testo, https://static.testo.com/image/upload/v1710332740/HQ/pv-inspection-2024-checklist-de.pdf). Haarrisse und Handkamera für Stecker und Wechselrichter (https://www.oekovolt.com/ratgeber/pv-thermografie-drohne). Prüfung alle 2 bis 4 Jahre und Anlässe (top agrar vom 13.08.2026, https://www.topagrar.com/energie/news/pv-anlage-warten-thermografie-erkennt-brandrisiken-und-ertragsverluste-20028180.html). Vollständig in 03_content/research-leistungen-a.md Abschnitt 1. Annahmen in 03_content/FAKTEN_OFFEN-leistungen-a.md. Die zwei Befunde im Schieber liegen wie auf der Startseite bei 32/41 und 68/63. Schritt „Flug vor Ort“ ohne Dauer (Leitfaden Abschnitt 12). Ergänzt am 06.12.2026: PV Check Privat bis 30 kWp für 399 € brutto (335,29 € netto), Entscheidung von Joel vom 06.12.2026. Marktspanne Einfamilienhaus: reduco.ai (03_content/research-foren-2026-12.md) und photovoltaik.info (research-ratgeber.md R1.2). Inbetriebnahme und zweite Prüfung nach einem Jahr: Gutachter der DGS laut pv magazine vom 17.07.2026, zitiert bei reduco.ai. Jährlich bei großen Anlagen: haustechnikdialog.de. Schwelle 50 kW: top agrar Interview (R1.3). Zu wenig Einstrahlung: Testo (research-leistungen-a.md P3). 3 cm und 5 × 5 Bildpunkte: Faktenliste F03.",
   "type": "service",
   "teaser": "Wärmebild Ihrer PV Anlage aus der Luft. Sie erhalten eine Liste der auffälligen Module mit Lage und Priorität.",
   "seo": {
-    "title": "PV Thermografie ab {preis:pv-check-gewerbe} netto | {marke}",
-    "description": "PV Thermografie im Saarland und in Rheinland-Pfalz: Wärmebild der Anlage mit Liste auffälliger Module. PV Check Gewerbe bis 100 kWp für {preis:pv-check-gewerbe} netto.",
+    "title": "PV Thermografie ab {preis:pv-check-privat} netto | {marke}",
+    "description": "PV Thermografie im Saarland und in Rheinland-Pfalz: Wärmebild mit Liste auffälliger Module. Bis 30 kWp {preis:pv-check-privat} netto, bis 100 kWp {preis:pv-check-gewerbe} netto.",
     "primaryKeyword": "pv thermografie",
     "secondaryKeywords": ["photovoltaik thermografie", "thermografie drohne", "pv anlage prüfen", "pv inspektion", "pv anlage mit drohne prüfen", "pv thermografie kosten", "pv anlage wartung"]
   },
@@ -12,11 +12,11 @@
     "eyebrow": "Leistung",
     "h1": "PV Thermografie per Drohne im Saarland und in Rheinland-Pfalz",
     "sub": "Sie sehen nach einem Flug, welche Module auffällig sind und welche Ihr Fachbetrieb zuerst prüfen sollte. Für die PV Thermografie bleibt die Anlage in Betrieb.",
-    "bullets": ["PV Check Gewerbe bis 100 kWp zum Festpreis", "Liste der auffälligen Module mit Priorität", "Bericht in 3 Werktagen beim PV Check Gewerbe"],
+    "bullets": ["Festpreis bis 30 kWp und bis 100 kWp", "Liste der auffälligen Module mit Priorität", "Bericht in 3 Werktagen bis 100 kWp"],
     "primaryCta": { "label": "Preis berechnen", "href": "/anfrage?leistung=pv-thermografie", "intent": "calculator" },
     "secondaryCta": { "label": "Beispielbericht ansehen", "href": "/projekte#beispielbericht", "intent": "sample" },
     "visual": "hero-pv-thermografie",
-    "priceFrom": "pv-check-gewerbe",
+    "priceFrom": "pv-check-privat",
     "note": "Richtpreis in einer Minute. Kontaktdaten erst am Ende."
   },
   "sections": [
@@ -88,18 +88,25 @@
         { "title": "Flug vor Ort", "text": "Geflogen wird bei Sonne und laufender Anlage. Sie schalten nichts ab, aufs Dach steigt niemand." },
         { "title": "Flugbefund erhalten", "text": "Sie erhalten Flugbefund, Modulliste und den Link zum Online Viewer.", "duration": "3 Werktage" }
       ],
-      "note": "Die Fristen gelten für Anfragen an Werktagen bis 15 Uhr und für den PV Check Gewerbe. Beim PV Check Groß steht der Termin für den Bericht im Festpreis."
+      "note": "Die Fristen gelten für Anfragen an Werktagen bis 15 Uhr und für PV Check Privat und PV Check Gewerbe. Beim PV Check Groß steht der Termin für den Bericht im Festpreis."
     },
     {
       "type": "pricing",
       "id": "preise",
       "title": "Was kostet eine PV Thermografie?",
-      "intro": "Der PV Check Gewerbe kostet {preis:pv-check-gewerbe} für Anlagen bis 100 kWp. Darüber kommen {preis:pv-kwp-zuschlag} je kWp dazu, ab 1 MWp gilt der PV Check Groß. Alle Preise stehen auf der Seite [Preise](/preise).",
+      "intro": "Der PV Check Privat kostet {preis:pv-check-privat} für Anlagen bis 30 kWp, der PV Check Gewerbe {preis:pv-check-gewerbe} bis 100 kWp. Darüber kommen {preis:pv-kwp-zuschlag} je kWp dazu, ab 1 MWp gilt der PV Check Groß. Alle Preise stehen auf der Seite [Preise](/preise).",
       "packages": [
+        {
+          "name": "PV Check Privat",
+          "priceId": "pv-check-privat",
+          "description": "Für PV Anlagen bis 30 kWp, zum Beispiel auf dem Einfamilienhaus.",
+          "features": ["Wärmebild und Sichtbild der Anlage", "Kurzbericht mit Prioritätenliste", "Anfahrt bis 50 km ab {ort}"],
+          "cta": { "label": "Preis berechnen", "href": "/anfrage?leistung=pv-thermografie&kwp=10", "intent": "calculator" }
+        },
         {
           "name": "PV Check Gewerbe",
           "priceId": "pv-check-gewerbe",
-          "description": "Für PV Anlagen bis 100 kWp.",
+          "description": "Für PV Anlagen über 30 bis 100 kWp.",
           "features": ["Wärmebild und Sichtprüfung der Anlage", "Flugbefund mit Prioritätenliste", "Befunde im Online Viewer", "Anfahrt bis 50 km ab {ort}"],
           "note": "Größere Anlagen: {preis:pv-kwp-zuschlag} je kWp über 100 kWp.",
           "highlight": true,
@@ -127,6 +134,7 @@
     },
     {
       "type": "compare",
+      "band": "zwischen-pv-thermografie",
       "id": "vergleich",
       "title": "PV Inspektion mit Drohne oder Handkamera im Vergleich",
       "intro": "Beide Wege brauchen Sonne mit mindestens 600 W/m². Sie unterscheiden sich in Zeit, Zugang und Reichweite.",
@@ -182,11 +190,15 @@
       "items": [
         {
           "question": "Was kostet eine PV Thermografie?",
-          "answer": "Eine PV Thermografie kostet im PV Check Gewerbe {preis:pv-check-gewerbe} für Anlagen bis 100 kWp. Darüber kommen {preis:pv-kwp-zuschlag} je kWp über 100 kWp dazu. Solarparks ab 1 MWp fliegen wir für {preis:pv-check-gross} je Einsatztag.\n\nDie Anfahrt bis 50 km ab {ort} ist enthalten. Was den Preis bestimmt, steht im [Ratgeber PV Thermografie Kosten](/ratgeber/pv-thermografie-kosten)."
+          "answer": "Eine PV Thermografie kostet im PV Check Privat {preis:pv-check-privat} für Anlagen bis 30 kWp und im PV Check Gewerbe {preis:pv-check-gewerbe} für Anlagen bis 100 kWp. Darüber kommen {preis:pv-kwp-zuschlag} je kWp über 100 kWp dazu. Solarparks ab 1 MWp fliegen wir für {preis:pv-check-gross} je Einsatztag.\n\nDie Anfahrt bis 50 km ab {ort} ist enthalten. Was den Preis bestimmt, steht im [Ratgeber PV Thermografie Kosten](/ratgeber/pv-thermografie-kosten)."
         },
         {
-          "question": "Bei welchem Wetter ist die Thermografie möglich?",
-          "answer": "Die Thermografie einer PV Anlage braucht Sonne. Die Spezifikation IEC TS 62446-3 nennt mindestens 600 W/m² Einstrahlung, Wind unter 28 km/h und wenig Bewölkung. Passt das Wetter am Termin nicht, stimmen wir einen neuen Termin mit Ihnen ab."
+          "question": "Was kostet die PV Thermografie für ein Einfamilienhaus?",
+          "answer": "Für eine Anlage bis 30 kWp kostet der PV Check Privat {preis:pv-check-privat} mit Wärmebild, Sichtbild, Kurzbericht mit Prioritätenliste und Anfahrt bis 50 km ab {ort}. Privatkunden sehen über den Umschalter den Preis inklusive 19 % USt. Zum Vergleich: Das Vergleichsportal reduco.ai nennt für die Thermografie per Drohne auf dem Einfamilienhaus 250 bis 600 Euro brutto, das Fachportal photovoltaik.info 250 bis 500 Euro."
+        },
+        {
+          "question": "Warum geht die PV Thermografie nur bei Sonne?",
+          "answer": "Die PV Thermografie braucht Sonne, weil Auffälligkeiten nur an der laufenden Anlage warm werden. Erst unter Last heben sich auffällige Zellen, Zellstränge oder Module von ihren Nachbarn ab. Die Spezifikation IEC TS 62446-3 nennt mindestens 600 W/m² Einstrahlung, Wind unter 28 km/h und wenig Bewölkung. Bei zu wenig Einstrahlung können Auffälligkeiten unentdeckt bleiben. Passt das Wetter nicht, stimmen wir einen neuen Termin mit Ihnen ab."
         },
         {
           "question": "Ersetzt der Flugbefund ein Gutachten oder die Messung des Elektrikers?",
@@ -194,7 +206,15 @@
         },
         {
           "question": "Wann und wie oft sollte eine PV Anlage geprüft werden?",
-          "answer": "Ein Fachbetrieb sollte die PV Anlage alle 2 bis 4 Jahre prüfen und messen, so die Empfehlung im Fachmagazin top agrar. Die Thermografie ergänzt diese Prüfung, sie ersetzt sie nicht. Sinnvolle Anlässe: nach der Inbetriebnahme, vor Ablauf der Gewährleistung, nach Hagel oder Sturm und bei sinkendem Ertrag."
+          "answer": "Die erste Thermografie gehört zur Inbetriebnahme, die zweite folgt spätestens nach einem Jahr. So zitiert pv magazine am 17.07.2026 einen Gutachter der Deutschen Gesellschaft für Sonnenenergie. Große Anlagen, etwa auf Freiflächen, sollten mindestens einmal im Jahr geprüft werden. Danach empfiehlt top agrar eine Prüfung durch den Fachbetrieb alle 2 bis 4 Jahre. Mehr im [Ratgeber PV Anlage prüfen: wann und wie oft](/ratgeber/pv-anlage-pruefen-wann-wie-oft)."
+        },
+        {
+          "question": "Lohnt sich die Thermografie für eine kleine Anlage?",
+          "answer": "Auf einer kleinen Anlage lohnt sich die Thermografie vor allem bei einem Anlass: nach der Installation, vor Ende der Gewährleistung oder wenn der Ertrag sinkt. Ein Anbieter hält die Prüfung im Interview mit top agrar wegen der festen Grundkosten erst ab etwa 50 kW für lohnend. Für Anlagen bis 30 kWp gibt es bei uns den kleineren PV Check Privat mit Kurzbericht."
+        },
+        {
+          "question": "Reicht eine eigene kleine Drohne, um die PV Anlage zu kontrollieren?",
+          "answer": "Für Glasbruch, Schmutz und lose Halterungen reicht eine Drohne mit normaler Kamera, für die Thermografie nicht. Auffällige Zellen zeigt nur ein Wärmebild bei mindestens 600 W/m² Einstrahlung. Empfohlen sind höchstens 3 cm je Bildpunkt, eine Zelle soll mit etwa 5 × 5 Bildpunkten abgebildet sein. Wer selbst fliegt, braucht eine Registrierung als Betreiber und eine Haftpflichtversicherung."
         },
         {
           "question": "Brauchen Sie eine Genehmigung für den Flug über meine Anlage?",
@@ -202,7 +222,7 @@
         },
         {
           "question": "Was ist mit Datenschutz und Nachbargrundstücken?",
-          "answer": "Wir nehmen das beauftragte Objekt auf. Nachbargrundstücke überfliegen wir nur mit Zustimmung. Der gewerbliche Einsatz von Kameradrohnen fällt unter die Datenschutz Grundverordnung, sobald Personen erkennbar erfasst werden. Informieren Sie deshalb Beschäftigte und Mieter vor dem Flugtag."
+          "answer": "Wir nehmen das beauftragte Objekt auf. Nachbargrundstücke überfliegen wir nur mit Zustimmung. Der gewerbliche Einsatz von Kameradrohnen fällt unter die Datenschutz Grundverordnung, sobald Personen erkennbar erfasst werden. Informieren Sie deshalb Beschäftigte und Mieter vor dem Flugtag. Was dabei gilt, erklärt der [Ratgeber Drohne im Wohngebiet und Datenschutz](/ratgeber/drohne-wohngebiet-datenschutz)."
         }
       ]
     },
@@ -212,6 +232,7 @@
       "title": "Passend zur PV Thermografie: Branchen, Regionen, Ratgeber",
       "items": [
         { "label": "Ratgeber: PV Thermografie Kosten", "href": "/ratgeber/pv-thermografie-kosten", "text": "Was den Preis bestimmt." },
+        { "label": "Ratgeber: PV Anlage prüfen, wann und wie oft", "href": "/ratgeber/pv-anlage-pruefen-wann-wie-oft", "text": "Inbetriebnahme, erstes Jahr, Wartung im Takt." },
         { "label": "Dachinspektion im selben Einsatz", "href": "/leistungen/dachinspektion", "text": "Zoomaufnahmen vom Dach unter der Anlage." },
         { "label": "Partner Abo für Solarteure", "href": "/partner", "text": "Regelmäßige Einsätze zum festen Preis im Monat." }
       ]

@@ -13,17 +13,38 @@ test('formatEuro: deutsche Schreibweise mit geschütztem Leerzeichen', () => {
 });
 
 test('toGross: 19 % Umsatzsteuer, auf Cent gerundet', () => {
+  assert.equal(toGross(335.29), 399);
   assert.equal(toGross(690), 821.1);
   assert.equal(toGross(590), 702.1);
   assert.equal(toGross(1.5), 1.79);
 });
 
-test('PV: Festpreis bis 100 kWp', () => {
-  for (const quantity of [10, 30, 100]) {
+test('PV: PV Check Privat bis 30 kWp, 399 € brutto (Entscheidung Joel 06.12.2026)', () => {
+  for (const quantity of [10, 20, 30]) {
     const result = estimate({ service: 'pv-thermografie', quantity });
-    assert.equal(result.net, 690);
+    assert.equal(result.net, 335.29);
+    assert.equal(toGross(result.net), 399);
+    assert.equal(result.lines[0]?.priceId, 'pv-check-privat');
+    assert.equal(result.lines.length, 1);
     assert.equal(result.kind, 'festpreis');
     assert.equal(result.proposed, false);
+  }
+});
+
+test('PV: Festpreis PV Check Gewerbe über 30 bis 100 kWp', () => {
+  for (const quantity of [31, 40, 100]) {
+    const result = estimate({ service: 'pv-thermografie', quantity });
+    assert.equal(result.net, 690);
+    assert.equal(result.lines[0]?.priceId, 'pv-check-gewerbe');
+    assert.equal(result.kind, 'festpreis');
+    assert.equal(result.proposed, false);
+  }
+});
+
+test('PV: Partnerpreis für Solarteure steht nicht im Rechner', () => {
+  for (const quantity of [10, 30, 100, 250, 1000, 20000]) {
+    const result = estimate({ service: 'pv-thermografie', quantity });
+    assert.ok(result.lines.every((line) => line.priceId !== 'pv-inbetriebnahme-partner'), String(quantity));
   }
 });
 

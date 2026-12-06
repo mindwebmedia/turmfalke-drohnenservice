@@ -35,7 +35,7 @@
       "items": [
         { "icon": "factory", "title": "Industrieinspektion", "text": "Hallendächer, Schornsteine und Anlagen aus der Luft, immer in Absprache mit dem Betreiber. Ab {preis:industrie-einsatz} je Einsatz.", "href": "/leistungen/industrieinspektion", "linkLabel": "Zur Industrieinspektion" },
         { "icon": "roof", "title": "Dachinspektion", "text": "Der Zustand von Dach und Fassade in scharfen Bildern, ohne dass jemand hinaufsteigt. Ab {preis:dach-check} für Gebäude bis 500 m² Dachfläche.", "href": "/leistungen/dachinspektion", "linkLabel": "Zur Dachinspektion" },
-        { "icon": "solar", "title": "PV Thermografie", "text": "Das Wärmebild zeigt auffällige Module auf Gewerbedächern. Ab {preis:pv-check-gewerbe} für Anlagen bis 100 kWp.", "href": "/leistungen/pv-thermografie", "linkLabel": "Zur PV Thermografie" }
+        { "icon": "solar", "title": "PV Thermografie", "text": "Das Wärmebild zeigt auffällige Module auf Gewerbedächern. Ab {preis:pv-check-privat} für Anlagen bis 30 kWp, {preis:pv-check-gewerbe} bis 100 kWp.", "href": "/leistungen/pv-thermografie", "linkLabel": "Zur PV Thermografie" }
       ],
       "cta": { "label": "Preis berechnen", "href": "/anfrage?ort=Neunkirchen", "intent": "calculator" },
       "secondaryCta": { "label": "Alle Preise ansehen", "href": "/preise", "intent": "link" }

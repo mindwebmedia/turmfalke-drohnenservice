@@ -33,7 +33,7 @@
       "title": "Drohnenservice in Rheinland-Pfalz: Leistungen mit Preis",
       "intro": "Zu jedem Preis kommt die Anfahrt nach Zone dazu. In der ersten Zone ist sie enthalten.",
       "items": [
-        { "icon": "solar", "title": "PV Thermografie", "text": "Sie sehen, welche Module auffällig sind. Ab {preis:pv-check-gewerbe} für Anlagen bis 100 kWp.", "href": "/leistungen/pv-thermografie", "linkLabel": "Zur PV Thermografie" },
+        { "icon": "solar", "title": "PV Thermografie", "text": "Sie sehen, welche Module auffällig sind. Ab {preis:pv-check-privat} für Anlagen bis 30 kWp, {preis:pv-check-gewerbe} bis 100 kWp.", "href": "/leistungen/pv-thermografie", "linkLabel": "Zur PV Thermografie" },
         { "icon": "roof", "title": "Dachinspektion", "text": "Dach und Fassade im Zoom, mit Flugbefund für Eigentümer und Verwalter. Ab {preis:dach-check} für Gebäude bis 500 m² Dachfläche.", "href": "/leistungen/dachinspektion", "linkLabel": "Zur Dachinspektion" },
         { "icon": "ruler", "title": "Drohnenvermessung", "text": "Aufmaß und 3D Modell für Gebäude, Gelände und Hanglagen. Ab {preis:aufmass-3d} für ein Gebäude oder bis 1 Hektar.", "href": "/leistungen/drohnenvermessung", "linkLabel": "Zur Drohnenvermessung" }
       ],
@@ -42,6 +42,7 @@
     },
     {
       "type": "richText",
+      "band": "zwischen-region-rheinland-pfalz",
       "id": "zustaendig",
       "tone": "muted",
       "title": "Wer in Rheinland-Pfalz für Drohnenflüge zuständig ist",

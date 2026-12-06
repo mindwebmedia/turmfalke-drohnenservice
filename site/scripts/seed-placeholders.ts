@@ -256,6 +256,30 @@ const articleSeeds: Record<string, Seed> = {
     primaryKeyword: 'kitzrettung drohne ablauf',
     secondaryKeywords: ['rehkitzrettung', 'kitzrettung', 'rehkitzrettung drohne'],
   },
+  'pv-anlage-pruefen-wann-wie-oft': {
+    label: 'PV Anlage prüfen: wann und wie oft',
+    h1: 'PV Anlage prüfen und Wartung planen: wann und wie oft?',
+    title: 'PV Anlage Wartung: wann, wie oft | {marke}',
+    description: 'PV Anlage Wartung: wann die erste Thermografie fällig ist, wie oft Sichtprüfung und elektrische Prüfung anstehen und was sie am Markt kosten.',
+    primaryKeyword: 'pv anlage wartung',
+    secondaryKeywords: ['pv anlage prüfen', 'photovoltaik wartung', 'solaranlage wartung'],
+  },
+  'drohne-wohngebiet-datenschutz': {
+    label: 'Drohne im Wohngebiet',
+    h1: 'Drohne im Wohngebiet: Datenschutz, Nachbarn und Mieter',
+    title: 'Drohne im Wohngebiet, Datenschutz | {marke}',
+    description: 'Drohne im Wohngebiet: was über Wohngrundstücken gilt, wann Nachbarn zustimmen müssen und was Auftraggeber zum Datenschutz wissen sollten.',
+    primaryKeyword: 'drohne wohngebiet datenschutz',
+    secondaryKeywords: ['drohne wohngebiet', 'drohne datenschutz'],
+  },
+  'gebaeudethermografie-innen-oder-aussen': {
+    label: 'Thermografie: innen, außen',
+    h1: 'Thermografie am Haus: innen oder außen messen?',
+    title: 'Thermografie Haus innen und außen | {marke}',
+    description: 'Thermografie am Haus: ob Wärmebilder von innen oder von außen mehr zeigen, welche Bedingungen nötig sind und was die Messung am Markt kostet.',
+    primaryKeyword: 'thermografie haus',
+    secondaryKeywords: ['wärmebildkamera haus', 'gebäudethermografie', 'thermografie haus kosten'],
+  },
 };
 
 function seo(seed: Seed) {

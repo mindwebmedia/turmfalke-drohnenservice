@@ -1,5 +1,5 @@
 {
-  "_note": "Ratgeber vom Copy Agenten Ratgeber. Marktpreise mit Quelle in der Tabelle, eigene Preise nur über Platzhalter. Quellen und Einordnung: 03_content/research-ratgeber.md Abschnitt 1. Offene Punkte: 03_content/FAKTEN_OFFEN-ratgeber.md (Autor, Paketinhalt, Aussage zum Wetter). Die Beispielrechnung im Abschnitt lohnt-es-sich ist eine eigene Rechnung aus Zahlen des Fraunhofer ISE und kein Ertragsversprechen. Ein Button mitten im Artikel ist im Schema nicht möglich, deshalb steht der Einstieg in den Rechner als Link im Infokasten (Wunsch in SCHEMA_WUENSCHE-ratgeber.md).",
+  "_note": "Ratgeber vom Copy Agenten Ratgeber. Marktpreise mit Quelle in der Tabelle, eigene Preise nur über Platzhalter. Quellen und Einordnung: 03_content/research-ratgeber.md Abschnitt 1. Offene Punkte: 03_content/FAKTEN_OFFEN-ratgeber.md (Autor, Paketinhalt, Aussage zum Wetter). Die Beispielrechnung im Abschnitt lohnt-es-sich ist eine eigene Rechnung aus Zahlen des Fraunhofer ISE und kein Ertragsversprechen. Ein Button mitten im Artikel ist im Schema nicht möglich, deshalb steht der Einstieg in den Rechner als Link im Infokasten (Wunsch in SCHEMA_WUENSCHE-ratgeber.md). Ergänzt am 06.12.2026: PV Check Privat bis 30 kWp für 399 € brutto (Entscheidung von Joel vom 06.12.2026). Marktspanne 250 bis 600 Euro brutto für das Einfamilienhaus: reduco.ai (03_content/research-foren-2026-12.md).",
   "type": "article",
   "label": "PV Thermografie Kosten",
   "teaser": "Was eine PV Thermografie mit Drohne am Markt kostet, wann sie sich lohnt und wie sie sich von Wartung und Reinigung unterscheidet.",
@@ -7,19 +7,42 @@
     "title": "PV Thermografie Kosten und Nutzen | {marke}",
     "description": "PV Thermografie mit Drohne kostet oft 300 bis 700 Euro für kleine und mittlere Anlagen. Wann sie sich lohnt und was Wartung und Reinigung klären.",
     "primaryKeyword": "pv thermografie kosten",
-    "secondaryKeywords": ["pv anlage wartung", "pv anlage prüfen", "pv thermografie", "pv inspektion", "pv anlage mit drohne prüfen", "photovoltaik wartung"]
+    "secondaryKeywords": [
+      "pv anlage wartung",
+      "pv anlage prüfen",
+      "pv thermografie",
+      "pv inspektion",
+      "pv anlage mit drohne prüfen",
+      "photovoltaik wartung"
+    ]
   },
   "hero": {
     "eyebrow": "Ratgeber",
     "h1": "PV Thermografie Kosten: Was die Prüfung kostet und wann sie lohnt",
     "sub": "Marktpreise mit Quelle, die Punkte, die den Preis bestimmen, und die Abgrenzung zu Wartung und Reinigung. Für Betreiber von Dachanlagen und Solarparks.",
-    "bullets": ["Marktpreise als Spanne mit Quelle", "Vergleich mit Wartung und Reinigung", "Quellenliste, Stand 03.12.2026"],
-    "primaryCta": { "label": "Preis berechnen", "href": "/anfrage?leistung=pv-thermografie", "intent": "calculator" },
-    "secondaryCta": { "label": "Beispielbericht ansehen", "href": "/projekte#beispielbericht", "intent": "sample" },
+    "bullets": [
+      "Marktpreise als Spanne mit Quelle",
+      "Vergleich mit Wartung und Reinigung",
+      "Quellenliste, Stand 06.12.2026"
+    ],
+    "primaryCta": {
+      "label": "Preis berechnen",
+      "href": "/anfrage?leistung=pv-thermografie",
+      "intent": "calculator"
+    },
+    "secondaryCta": {
+      "label": "Beispielbericht ansehen",
+      "href": "/projekte#beispielbericht",
+      "intent": "sample"
+    },
     "visual": "hero-ratgeber-pv-thermografie-kosten",
     "note": "Richtpreis in einer Minute. Kontaktdaten erst am Ende."
   },
-  "meta": { "publishedAt": "2026-12-03", "readingMinutes": 6 },
+  "meta": {
+    "publishedAt": "2026-12-03",
+    "updatedAt": "2026-12-06",
+    "readingMinutes": 6
+  },
   "sections": [
     {
       "type": "articleBody",
@@ -39,13 +62,38 @@
             },
             {
               "type": "table",
-              "caption": "Marktpreise für PV Thermografie mit Drohne, Stand 03.12.2026",
-              "head": ["Anlage", "Preis am Markt", "Quelle"],
+              "caption": "Marktpreise für PV Thermografie mit Drohne, Stand 06.12.2026",
+              "head": [
+                "Anlage",
+                "Preis am Markt",
+                "Quelle"
+              ],
               "rows": [
-                ["Hausdach", "250 bis 500 Euro", "Fachportal photovoltaik.info, November 2025"],
-                ["Kleine und mittlere Anlagen", "300 bis 700 Euro", "Fachmedium drohnen.de, Juli 2026"],
-                ["Anlagen bis etwa 100 kWp", "Angebote teils ab rund 499 Euro mit begrenzter Anfahrt", "Fachmedium drohnen.de, Juli 2026"],
-                ["Solarpark", "mehrere Tausend Euro", "Fachmedium drohnen.de, Juli 2026"]
+                [
+                  "Hausdach",
+                  "250 bis 500 Euro",
+                  "Fachportal photovoltaik.info, November 2025"
+                ],
+                [
+                  "Einfamilienhaus mit 5 bis 15 kWp",
+                  "250 bis 600 Euro brutto",
+                  "Vergleichsportal reduco.ai, abgerufen Dezember 2026"
+                ],
+                [
+                  "Kleine und mittlere Anlagen",
+                  "300 bis 700 Euro",
+                  "Fachmedium drohnen.de, Juli 2026"
+                ],
+                [
+                  "Anlagen bis etwa 100 kWp",
+                  "Angebote teils ab rund 499 Euro mit begrenzter Anfahrt",
+                  "Fachmedium drohnen.de, Juli 2026"
+                ],
+                [
+                  "Solarpark",
+                  "mehrere Tausend Euro",
+                  "Fachmedium drohnen.de, Juli 2026"
+                ]
               ]
             }
           ]
@@ -54,7 +102,10 @@
           "id": "preisfaktoren",
           "title": "Wovon hängt der Preis einer PV Thermografie ab?",
           "content": [
-            { "type": "p", "text": "Den Preis bestimmt vor allem die Größe der Anlage, gemessen in kWp. Dazu kommen vier Punkte." },
+            {
+              "type": "p",
+              "text": "Den Preis bestimmt vor allem die Größe der Anlage, gemessen in kWp. Dazu kommen vier Punkte."
+            },
             {
               "type": "ul",
               "items": [
@@ -63,6 +114,10 @@
                 "Standort: Flugplätze, Bahnlinien oder Wohnhäuser in der Nähe erhöhen den Aufwand für die Vorbereitung.",
                 "Anfahrt: Angebote enthalten oft nur eine begrenzte Anfahrt."
               ]
+            },
+            {
+              "type": "visual",
+              "visual": "zwischen-ratgeber-pv-thermografie-kosten"
             }
           ]
         },
@@ -72,11 +127,11 @@
           "content": [
             {
               "type": "p",
-              "text": "Bei {marke} kostet der PV Check Gewerbe {preis:pv-check-gewerbe} für Anlagen bis 100 kWp. Darüber kommen {preis:pv-kwp-zuschlag} je kWp über 100 kWp dazu. Für Solarparks ab 1 MWp gilt der PV Check Groß für {preis:pv-check-gross} je Einsatztag."
+              "text": "Bei {marke} kostet der PV Check Privat {preis:pv-check-privat} für Anlagen bis 30 kWp, zum Beispiel auf dem Einfamilienhaus. Der PV Check Gewerbe kostet {preis:pv-check-gewerbe} für Anlagen über 30 bis 100 kWp. Darüber kommen {preis:pv-kwp-zuschlag} je kWp über 100 kWp dazu. Für Solarparks ab 1 MWp gilt der PV Check Groß für {preis:pv-check-gross} je Einsatztag."
             },
             {
               "type": "p",
-              "text": "Enthalten sind Wärmebild und Sichtprüfung der Anlage, der Flugbefund und die Befunde im Online Viewer. Der Flugbefund ist ein Bericht mit Bild, Lage und Priorität je Befund. Die Anfahrt bis 50 km ab {ort} ist im Preis enthalten. Von 50 bis 100 km kommen {preis:anfahrt-zone-2} dazu, von 100 bis 150 km {preis:anfahrt-zone-3}."
+              "text": "Der PV Check Privat enthält Wärmebild, Sichtbild und einen Kurzbericht mit Prioritätenliste. Im PV Check Gewerbe sind Wärmebild und Sichtprüfung der Anlage, der Flugbefund und die Befunde im Online Viewer enthalten. Der Flugbefund ist ein Bericht mit Bild, Lage und Priorität je Befund. Die Anfahrt bis 50 km ab {ort} ist im Preis enthalten. Von 50 bis 100 km kommen {preis:anfahrt-zone-2} dazu, von 100 bis 150 km {preis:anfahrt-zone-3}."
             },
             {
               "type": "callout",
@@ -114,6 +169,10 @@
               "variant": "example",
               "title": "Rechenweg statt Versprechen",
               "text": "Fällt ein Strang mit 10 kWp ein Jahr lang aus, fehlen bei rund 900 Volllaststunden etwa 9.000 kWh. Multiplizieren Sie diese Menge mit Ihrem Wert je kWh. Ob das Wärmebild den Fehler zeigt und was die Reparatur kostet, hängt vom Einzelfall ab."
+            },
+            {
+              "type": "p",
+              "text": "Wann die erste und die zweite Prüfung fällig sind und wie oft danach, erklärt der Ratgeber [PV Anlage prüfen: wann und wie oft](/ratgeber/pv-anlage-pruefen-wann-wie-oft)."
             }
           ]
         },
@@ -128,12 +187,37 @@
             {
               "type": "table",
               "caption": "PV Anlage prüfen, warten und reinigen im Vergleich",
-              "head": ["Frage", "Thermografie", "Wartung und Prüfung", "Reinigung"],
+              "head": [
+                "Frage",
+                "Thermografie",
+                "Wartung und Prüfung",
+                "Reinigung"
+              ],
               "rows": [
-                ["Was wird geklärt?", "Welche Module und Stränge sind wärmer als ihre Nachbarn", "Ob die Anlage elektrisch sicher ist und vollständig arbeitet", "Ob Schmutz den Ertrag mindert"],
-                ["Wer macht es?", "Dienstleister mit Wärmebildkamera", "Elektrofachkraft des Fachbetriebs", "Reinigungsbetrieb oder Betreiber"],
-                ["Wie oft?", "Nach Anlass. Ein Versicherer nennt für Gewerbedächer jährlich (schadenprisma 1/2024)", "Sichtprüfung jedes Jahr, wiederkehrende Prüfung mindestens alle 4 Jahre (Leitfaden VdS 3145)", "Nach Bedarf, laut Verbraucherzentrale etwa nach zehn Jahren"],
-                ["Was kostet es am Markt?", "300 bis 700 Euro für kleine und mittlere Anlagen", "200 bis 300 Euro für Wohnhäuser (co2online, 2019)", "1 bis 3 Euro je m² (ADAC, 2026)"]
+                [
+                  "Was wird geklärt?",
+                  "Welche Module und Stränge sind wärmer als ihre Nachbarn",
+                  "Ob die Anlage elektrisch sicher ist und vollständig arbeitet",
+                  "Ob Schmutz den Ertrag mindert"
+                ],
+                [
+                  "Wer macht es?",
+                  "Dienstleister mit Wärmebildkamera",
+                  "Elektrofachkraft des Fachbetriebs",
+                  "Reinigungsbetrieb oder Betreiber"
+                ],
+                [
+                  "Wie oft?",
+                  "Nach Anlass. Ein Versicherer nennt für Gewerbedächer jährlich (schadenprisma 1/2024)",
+                  "Sichtprüfung jedes Jahr, wiederkehrende Prüfung mindestens alle 4 Jahre (Leitfaden VdS 3145)",
+                  "Nach Bedarf, laut Verbraucherzentrale etwa nach zehn Jahren"
+                ],
+                [
+                  "Was kostet es am Markt?",
+                  "300 bis 700 Euro für kleine und mittlere Anlagen",
+                  "200 bis 300 Euro für Wohnhäuser (co2online, 2019)",
+                  "1 bis 3 Euro je m² (ADAC, 2026)"
+                ]
               ]
             },
             {
@@ -160,20 +244,96 @@
         }
       ],
       "sources": [
-        { "label": "Drohne für Dach und PV Inspektion 2026: Lohnt sich der Einstieg? (Preisangaben)", "url": "https://www.drohnen.de/86794/drohne-fuer-dach-pv-inspektion-2026-lohnt-sich-der-einstieg/", "publisher": "drohnen.de, 14.07.2026", "accessed": "2026-12-03" },
-        { "label": "Thermografie bei PV Anlagen: Unsichtbare Fehler wie Hotspots aufdecken", "url": "https://www.photovoltaik.info/thermografie-pv-anlagen-fehler-erkennen/", "publisher": "photovoltaik.info, 24.11.2025", "accessed": "2026-12-03" },
-        { "label": "Mit der Drohne erkennen wir früh viele Fehler bei Photovoltaikanlagen (Interview)", "url": "https://www.topagrar.com/energie/news/mit-der-drohne-erkennen-wir-frueh-viele-fehler-bei-photovoltaikanlagen-20001824.html", "publisher": "top agrar, 01.04.2024", "accessed": "2026-12-03" },
-        { "label": "PV Anlage warten: Thermografie erkennt Brandrisiken und Ertragsverluste", "url": "https://www.topagrar.com/energie/news/pv-anlage-warten-thermografie-erkennt-brandrisiken-und-ertragsverluste-20028180.html", "publisher": "top agrar, 13.08.2026", "accessed": "2026-12-03" },
-        { "label": "VdS 3145: Photovoltaikanlagen, Leitfaden der Versicherer, Ausgabe 2025-06", "url": "https://shop.vds.de/download/vds-3145", "publisher": "Gesamtverband der Deutschen Versicherungswirtschaft", "accessed": "2026-12-03" },
-        { "label": "Brandschutztechnische Bewertung von PV Anlagen auf Dächern von Gewerbe und Industrie", "url": "https://www.schadenprisma.de/wp-content/uploads/pdf/1/sp_1_2024_art1.pdf", "publisher": "schadenprisma 1/2024, VGH Versicherungen", "accessed": "2026-12-03" },
-        { "label": "Photovoltaik: Was bei der Planung einer Solaranlage wichtig ist", "url": "https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/photovoltaik-was-bei-der-planung-einer-solaranlage-wichtig-ist-5574", "publisher": "Verbraucherzentrale, Stand 26.08.2026", "accessed": "2026-12-03" },
-        { "label": "Photovoltaik: Bedingungen zu Garantie und Versicherung genau lesen", "url": "https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/solarstromanlage-garantie-und-versicherungsbedingungen-genau-lesen-6700", "publisher": "Verbraucherzentrale, Stand 05.11.2024", "accessed": "2026-12-03" },
-        { "label": "Photovoltaik: Wartung und Entsorgung von Solarmodulen", "url": "https://www.co2online.de/modernisieren-und-bauen/photovoltaik/pflichten-wartung-entsorgung", "publisher": "co2online, 14.05.2019", "accessed": "2026-12-03" },
-        { "label": "PV Anlage reinigen: Ertragseinbußen vermeiden", "url": "https://www.adac.de/rund-ums-haus/energie/versorgung/solaranlage-reinigung/", "publisher": "ADAC, 07.07.2026", "accessed": "2026-12-03" },
-        { "label": "Aktuelle Fakten zur Photovoltaik in Deutschland (Volllaststunden von Dachanlagen)", "url": "https://www.ise.fraunhofer.de/content/dam/ise/de/documents/publications/studies/aktuelle-fakten-zur-photovoltaik-in-deutschland.pdf", "publisher": "Fraunhofer ISE", "accessed": "2026-12-03" },
-        { "label": "IEC TS 62446-3:2017, Photovoltaic (PV) systems, Part 3: Outdoor infrared thermography", "url": "https://webstore.iec.ch/publication/28628", "publisher": "IEC", "accessed": "2026-12-03" },
-        { "label": "Report T13-10:2018, Review on Infrared and Electroluminescence Imaging for PV Field Applications", "url": "https://iea-pvps.org/wp-content/uploads/2020/01/Review_on_IR_and_EL_Imaging_for_PV_Field_Applications_by_Task_13.pdf", "publisher": "IEA PVPS", "accessed": "2026-12-03" },
-        { "label": "Erträge zu niedrig: zwei sichere Wege zur Identifikation leistungsschwacher Module", "url": "https://www.pv-magazine.de/2017/04/21/ertraege-zu-niedrig-zwei-sichere-wege-zur-identifikation-leistungsschwacher-module/", "publisher": "pv magazine, 21.04.2017", "accessed": "2026-12-03" }
+        {
+          "label": "Drohne für Dach und PV Inspektion 2026: Lohnt sich der Einstieg? (Preisangaben)",
+          "url": "https://www.drohnen.de/86794/drohne-fuer-dach-pv-inspektion-2026-lohnt-sich-der-einstieg/",
+          "publisher": "drohnen.de, 14.07.2026",
+          "accessed": "2026-12-03"
+        },
+        {
+          "label": "PV Anlage prüfen lassen: Kosten (Preisband Einfamilienhaus, brutto)",
+          "url": "https://reduco.ai/blog/solar/pv-anlage-pruefen-lassen-kosten",
+          "publisher": "reduco.ai",
+          "accessed": "2026-12-06"
+        },
+        {
+          "label": "Thermografie bei PV Anlagen: Unsichtbare Fehler wie Hotspots aufdecken",
+          "url": "https://www.photovoltaik.info/thermografie-pv-anlagen-fehler-erkennen/",
+          "publisher": "photovoltaik.info, 24.11.2025",
+          "accessed": "2026-12-03"
+        },
+        {
+          "label": "Mit der Drohne erkennen wir früh viele Fehler bei Photovoltaikanlagen (Interview)",
+          "url": "https://www.topagrar.com/energie/news/mit-der-drohne-erkennen-wir-frueh-viele-fehler-bei-photovoltaikanlagen-20001824.html",
+          "publisher": "top agrar, 01.04.2024",
+          "accessed": "2026-12-03"
+        },
+        {
+          "label": "PV Anlage warten: Thermografie erkennt Brandrisiken und Ertragsverluste",
+          "url": "https://www.topagrar.com/energie/news/pv-anlage-warten-thermografie-erkennt-brandrisiken-und-ertragsverluste-20028180.html",
+          "publisher": "top agrar, 13.08.2026",
+          "accessed": "2026-12-03"
+        },
+        {
+          "label": "VdS 3145: Photovoltaikanlagen, Leitfaden der Versicherer, Ausgabe 2025-06",
+          "url": "https://shop.vds.de/download/vds-3145",
+          "publisher": "Gesamtverband der Deutschen Versicherungswirtschaft",
+          "accessed": "2026-12-03"
+        },
+        {
+          "label": "Brandschutztechnische Bewertung von PV Anlagen auf Dächern von Gewerbe und Industrie",
+          "url": "https://www.schadenprisma.de/wp-content/uploads/pdf/1/sp_1_2024_art1.pdf",
+          "publisher": "schadenprisma 1/2024, VGH Versicherungen",
+          "accessed": "2026-12-03"
+        },
+        {
+          "label": "Photovoltaik: Was bei der Planung einer Solaranlage wichtig ist",
+          "url": "https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/photovoltaik-was-bei-der-planung-einer-solaranlage-wichtig-ist-5574",
+          "publisher": "Verbraucherzentrale, Stand 26.08.2026",
+          "accessed": "2026-12-03"
+        },
+        {
+          "label": "Photovoltaik: Bedingungen zu Garantie und Versicherung genau lesen",
+          "url": "https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/solarstromanlage-garantie-und-versicherungsbedingungen-genau-lesen-6700",
+          "publisher": "Verbraucherzentrale, Stand 05.11.2024",
+          "accessed": "2026-12-03"
+        },
+        {
+          "label": "Photovoltaik: Wartung und Entsorgung von Solarmodulen",
+          "url": "https://www.co2online.de/modernisieren-und-bauen/photovoltaik/pflichten-wartung-entsorgung",
+          "publisher": "co2online, 14.05.2019",
+          "accessed": "2026-12-03"
+        },
+        {
+          "label": "PV Anlage reinigen: Ertragseinbußen vermeiden",
+          "url": "https://www.adac.de/rund-ums-haus/energie/versorgung/solaranlage-reinigung/",
+          "publisher": "ADAC, 07.07.2026",
+          "accessed": "2026-12-03"
+        },
+        {
+          "label": "Aktuelle Fakten zur Photovoltaik in Deutschland (Volllaststunden von Dachanlagen)",
+          "url": "https://www.ise.fraunhofer.de/content/dam/ise/de/documents/publications/studies/aktuelle-fakten-zur-photovoltaik-in-deutschland.pdf",
+          "publisher": "Fraunhofer ISE",
+          "accessed": "2026-12-03"
+        },
+        {
+          "label": "IEC TS 62446-3:2017, Photovoltaic (PV) systems, Part 3: Outdoor infrared thermography",
+          "url": "https://webstore.iec.ch/publication/28628",
+          "publisher": "IEC",
+          "accessed": "2026-12-03"
+        },
+        {
+          "label": "Report T13-10:2018, Review on Infrared and Electroluminescence Imaging for PV Field Applications",
+          "url": "https://iea-pvps.org/wp-content/uploads/2020/01/Review_on_IR_and_EL_Imaging_for_PV_Field_Applications_by_Task_13.pdf",
+          "publisher": "IEA PVPS",
+          "accessed": "2026-12-03"
+        },
+        {
+          "label": "Erträge zu niedrig: zwei sichere Wege zur Identifikation leistungsschwacher Module",
+          "url": "https://www.pv-magazine.de/2017/04/21/ertraege-zu-niedrig-zwei-sichere-wege-zur-identifikation-leistungsschwacher-module/",
+          "publisher": "pv magazine, 21.04.2017",
+          "accessed": "2026-12-03"
+        }
       ]
     },
     {
@@ -183,7 +343,7 @@
       "items": [
         {
           "question": "Was kostet eine PV Thermografie für ein Einfamilienhaus?",
-          "answer": "Für ein Einfamilienhaus kostet eine PV Thermografie laut einem Fachportal 250 bis 500 Euro. Bei {marke} gilt der PV Check Gewerbe für {preis:pv-check-gewerbe} auch für kleine Anlagen bis 100 kWp. Privatkunden sehen über den Umschalter die Preise inklusive 19 % USt. Auf dem Hausdach rechnet sich die Prüfung vor allem bei einem konkreten Anlass."
+          "answer": "Für ein Einfamilienhaus kostet eine PV Thermografie am Markt 250 bis 500 Euro (Fachportal photovoltaik.info) oder 250 bis 600 Euro brutto per Drohne (Vergleichsportal reduco.ai). Bei {marke} kostet der PV Check Privat {preis:pv-check-privat} für Anlagen bis 30 kWp. Privatkunden sehen über den Umschalter den Preis inklusive 19 % USt. Auf dem Hausdach rechnet sich die Prüfung vor allem bei einem konkreten Anlass."
         },
         {
           "question": "Wie oft sollte eine PV Anlage geprüft werden?",
@@ -202,26 +362,67 @@
           "answer": "Eine PV Thermografie braucht kräftige Sonne: mindestens 600 W/m² Einstrahlung, wenig Wolken und Wind unter 28 km/h. Die Anlage muss dabei Strom liefern. Bei bedecktem Himmel, Regen oder starkem Wind stimmen wir einen neuen Termin mit Ihnen ab."
         }
       ],
-      "cta": { "label": "Preis berechnen", "href": "/anfrage?leistung=pv-thermografie", "intent": "calculator" },
-      "secondaryCta": { "label": "Beispielbericht ansehen", "href": "/projekte#beispielbericht", "intent": "sample" }
+      "cta": {
+        "label": "Preis berechnen",
+        "href": "/anfrage?leistung=pv-thermografie",
+        "intent": "calculator"
+      },
+      "secondaryCta": {
+        "label": "Beispielbericht ansehen",
+        "href": "/projekte#beispielbericht",
+        "intent": "sample"
+      }
     },
     {
       "type": "links",
       "title": "Weiterlesen: Leistung, Preise und Technik",
       "items": [
-        { "label": "PV Thermografie per Drohne", "href": "/leistungen/pv-thermografie", "text": "Ablauf, Ergebnis und Pakete der Leistung." },
-        { "label": "Alle Preise und Rechner", "href": "/preise", "text": "Pakete, Zuschläge und Kosten der Anfahrt." },
-        { "label": "Drohnenservice für Solar und PV", "href": "/branchen/solar", "text": "Für Betreiber von PV Anlagen und Solarteure." },
-        { "label": "Technik: Wärmebildkamera und Drohne", "href": "/technik", "text": "Herstellerdaten und was sie für das Ergebnis bedeuten." }
+        {
+          "label": "PV Thermografie per Drohne",
+          "href": "/leistungen/pv-thermografie",
+          "text": "Ablauf, Ergebnis und Pakete der Leistung."
+        },
+        {
+          "label": "PV Anlage prüfen: wann und wie oft",
+          "href": "/ratgeber/pv-anlage-pruefen-wann-wie-oft",
+          "text": "Inbetriebnahme, erstes Jahr, Wartung im Takt."
+        },
+        {
+          "label": "Alle Preise und Rechner",
+          "href": "/preise",
+          "text": "Pakete, Zuschläge und Kosten der Anfahrt."
+        },
+        {
+          "label": "Drohnenservice für Solar und PV",
+          "href": "/branchen/solar",
+          "text": "Für Betreiber von PV Anlagen und Solarteure."
+        },
+        {
+          "label": "Technik: Wärmebildkamera und Drohne",
+          "href": "/technik",
+          "text": "Herstellerdaten und was sie für das Ergebnis bedeuten."
+        }
       ]
     },
     {
       "type": "cta",
       "title": "In einer Minute zum Richtpreis für Ihre PV Anlage",
       "text": "Nennen Sie Größe und Standort der Anlage. Den Festpreis erhalten Sie schriftlich, bevor wir fliegen.",
-      "bullets": ["Festpreis vor dem Flug", "Bericht in 3 Werktagen", "Antwort am selben Werktag"],
-      "primary": { "label": "Preis berechnen", "href": "/anfrage?leistung=pv-thermografie", "intent": "calculator" },
-      "secondary": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" }
+      "bullets": [
+        "Festpreis vor dem Flug",
+        "Bericht in 3 Werktagen",
+        "Antwort am selben Werktag"
+      ],
+      "primary": {
+        "label": "Preis berechnen",
+        "href": "/anfrage?leistung=pv-thermografie",
+        "intent": "calculator"
+      },
+      "secondary": {
+        "label": "Rückruf anfordern",
+        "href": "/kontakt#rueckruf",
+        "intent": "callback"
+      }
     }
   ]
 }
