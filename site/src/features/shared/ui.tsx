@@ -138,6 +138,14 @@ interface ChoiceGroupProps {
   columns?: 1 | 2 | 3;
   /** Kleine Kacheln mit Icon links, ab 400 px in zwei Spalten. Für die Wahl der Leistung im Rechner. */
   compact?: boolean;
+  /** Kacheln mit Icon oben, immer mindestens zwei Spalten (ab 1024 px drei). Für die Wahl der Leistung in der Anfragestrecke. */
+  tiles?: boolean;
+  /**
+   * Wird nach einer Wahl per Maus oder Finger aufgerufen, auch wenn die Antwort schon gewählt war.
+   * Die Anfragestrecke geht damit automatisch weiter. Pfeiltasten und Leertaste lösen es nicht aus,
+   * damit Tastatur und Vorleseprogramm die Wahl in Ruhe prüfen können.
+   */
+  onPick?: (id: string) => void;
   /** Größe der Frage: lg für die Hauptfrage eines Bildschirms. */
   legendSize?: "md" | "lg";
   /** true: Die Frage steht schon sichtbar darüber (zum Beispiel im Hilfetext des Schritts). Dann nur für Vorleseprogramme. */
@@ -173,6 +181,8 @@ export function ChoiceGroup({
   optional,
   columns = 1,
   compact = false,
+  tiles = false,
+  onPick,
   legendSize = "md",
   legendHidden = false,
   className,
@@ -183,7 +193,9 @@ export function ChoiceGroup({
       .filter(Boolean)
       .join(" ") || undefined;
   // In schmalen Kacheln (mehrere Spalten) steht der Preis unter dem Namen, damit der Name nicht zusammengedrückt wird.
-  const stackTrailing = compact || columns > 1;
+  const stackTrailing = compact || tiles || columns > 1;
+  // Merkt sich, welche Kachel gerade per Zeiger (Maus, Finger, Stift) gedrückt wurde.
+  const pointer = useRef<string | null>(null);
   return (
     <fieldset
       role={type === "radio" ? "radiogroup" : "group"}
@@ -216,7 +228,9 @@ export function ChoiceGroup({
       <div
         className={cn(
           "mt-3 grid gap-3",
-          compact
+          tiles
+            ? "grid-cols-2 gap-2 sm:gap-2.5 lg:grid-cols-3"
+            : compact
             ? "grid-cols-1 min-[25rem]:grid-cols-2"
             : columns === 3
               ? "grid-cols-1 sm:grid-cols-3"
@@ -234,7 +248,9 @@ export function ChoiceGroup({
               data-checked={checked}
               className={cn(
                 tileClass,
-                compact
+                tiles
+                  ? "min-h-16 flex-col items-start gap-1.5 px-3 py-2.5 sm:flex-row sm:items-center sm:gap-2.5"
+                  : compact
                   ? "min-h-14 items-center gap-2.5 px-3 py-2.5"
                   : "min-h-[4.5rem] items-center px-4 py-3",
               )}
@@ -245,17 +261,28 @@ export function ChoiceGroup({
                 value={option.id}
                 checked={checked}
                 onChange={(event) => onChange(option.id, event.target.checked)}
+                onPointerDown={() => {
+                  pointer.current = option.id;
+                }}
+                onPointerCancel={() => {
+                  pointer.current = null;
+                }}
+                onClick={() => {
+                  const picked = pointer.current === option.id;
+                  pointer.current = null;
+                  if (picked && onPick && type === "radio") onPick(option.id);
+                }}
                 className="absolute inset-0 z-10 size-full cursor-pointer opacity-0"
               />
               {option.icon ? (
                 <Icon
                   name={option.icon}
-                  size={compact ? 24 : 28}
+                  size={compact ? 24 : tiles ? 22 : 28}
                   className="shrink-0 text-brand"
                 />
               ) : null}
               <span className="flex min-w-0 flex-1 flex-col">
-                <span className="text-base leading-snug font-semibold">
+                <span className={cn("font-semibold", tiles ? "text-sm leading-tight sm:text-[0.9375rem]" : "text-base leading-snug")}>
                   <Breakable text={option.label} />
                 </span>
                 {option.hint ? (
@@ -264,7 +291,7 @@ export function ChoiceGroup({
                   </span>
                 ) : null}
                 {option.trailing && stackTrailing ? (
-                  <span className="mt-0.5 text-sm leading-snug text-ink-muted">
+                  <span className={cn("mt-0.5 leading-snug text-ink-muted", tiles ? "text-xs sm:text-sm" : "text-sm")}>
                     {option.trailing}
                   </span>
                 ) : null}
@@ -274,7 +301,7 @@ export function ChoiceGroup({
                   {option.trailing}
                 </span>
               ) : null}
-              {compact ? null : (
+              {compact || tiles ? null : (
                 <span
                   aria-hidden="true"
                   data-tile-mark={type}
@@ -328,6 +355,8 @@ interface QuantityInputProps {
   hint?: string;
   error?: string;
   field?: string;
+  /** Nach einer Schnellwahl per Maus oder Finger. Die Anfragestrecke geht damit automatisch weiter. */
+  onPreset?: (value: number) => void;
 }
 
 /**
@@ -341,6 +370,7 @@ export function QuantityInput({
   hint,
   error,
   field,
+  onPreset,
 }: QuantityInputProps) {
   const id = useId();
   const ticks = useMemo(() => buildTicks(quantity), [quantity]);
@@ -380,7 +410,11 @@ export function QuantityInput({
               type="button"
               data-preset={preset.id}
               aria-pressed={value === preset.value}
-              onClick={() => onChange(preset.value)}
+              onClick={(event) => {
+                onChange(preset.value);
+                // detail ist 0, wenn die Tastatur den Klick auslöst. Dann bleibt die Strecke stehen.
+                if (event.detail > 0) onPreset?.(preset.value);
+              }}
               className="flex min-h-14 flex-col justify-center rounded-md bg-surface px-3 py-2 text-left text-ink shadow-[inset_0_0_0_1.5px_var(--ds-color-line-strong)] transition-[box-shadow,background-color] duration-120 ease-ds hover:shadow-[inset_0_0_0_1.5px_var(--ds-color-ink)] aria-pressed:bg-brand-soft aria-pressed:shadow-[inset_0_0_0_2px_var(--ds-color-brand)]"
             >
               <span className="text-base leading-snug font-semibold">

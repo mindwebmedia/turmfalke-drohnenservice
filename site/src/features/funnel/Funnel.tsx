@@ -34,7 +34,7 @@ import { Icon } from '@/components/ui/Icon';
 import { Inline } from '@/components/ui/Inline';
 import { HONEYPOT_NAME, Honeypot } from '@/components/forms/fields';
 import { LeadStatus, type LeadState } from '@/components/forms/LeadStatus';
-import { useCompactLayout } from '../shared/hooks';
+import { useReducedMotion } from '../shared/hooks';
 import { quantityText } from '../shared/quantity';
 import { CUSTOMERS, CUSTOMER_QUESTION, KITZ_AREAS, KITZ_AREA_QUESTION, MOWING_QUESTION, PERIODS, PERIOD_QUESTION, PLACE_QUESTION, SERVICE_QUESTION, questionsFor } from '../shared/questions';
 import { quoteFor, type Quote } from '../shared/quote';
@@ -60,7 +60,7 @@ export function Funnel({ block }: FunnelProps) {
   const pathname = usePathname();
   const navigate = useNavigate();
   const { mode, setMode } = usePriceMode();
-  const compact = useCompactLayout();
+  const reducedMotion = useReducedMotion();
 
   // Start: gespeicherter Entwurf, darüber die Vorbelegung aus Adresse oder Block. Mit vorbelegter Leistung geht es bei Schritt 2 los.
   const [initial] = useState(() => {
@@ -82,8 +82,13 @@ export function Funnel({ block }: FunnelProps) {
   const headingRef = useRef<HTMLHeadingElement>(null);
   const moved = useRef(false);
   const focusError = useRef(false);
+  // Automatisch weiter: Zähler je Wahl per Maus oder Finger, Zeitgeber wird bei jedem Wechsel gelöscht.
+  const [pick, setPick] = useState(0);
+  const autoTimer = useRef<number | undefined>(undefined);
+  const [moreContact, setMoreContact] = useState(false);
 
-  const screens = useMemo(() => buildScreens(answers, compact), [answers, compact]);
+  // Eine Frage je Bildschirm auf allen Geräten: Die Strecke bleibt im Fenster, ohne Scrollen beim Durchklicken.
+  const screens = useMemo(() => buildScreens(answers, true), [answers]);
   // Nie hinter einen Bildschirm, auf dem noch etwas fehlt (zum Beispiel nach einem alten Entwurf).
   const wanted = screenIndexFor(screens, position.step, position.question);
   const open = firstOpenIndex(screens, answers, contact);
@@ -129,9 +134,25 @@ export function Funnel({ block }: FunnelProps) {
     }
     if (moved.current) {
       moved.current = false;
-      headingRef.current?.focus();
+      headingRef.current?.focus({ preventScroll: true });
+      // Die Strecke bleibt im Fenster: Ihr oberer Rand steht nach jedem Wechsel direkt unter der Kopfzeile.
+      formRef.current?.scrollIntoView({ block: 'start', behavior: reducedMotion ? 'auto' : 'smooth' });
     }
   });
+
+  // Nach einer Wahl per Maus oder Finger kurz zeigen, was gewählt ist, dann weiter.
+  useEffect(() => {
+    if (pick === 0) return;
+    window.clearTimeout(autoTimer.current);
+    autoTimer.current = window.setTimeout(() => next(), reducedMotion ? 0 : 260);
+    // next ist bei jeder Darstellung neu und kennt hier schon die neue Antwort.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [pick]);
+  useEffect(() => () => window.clearTimeout(autoTimer.current), []);
+
+  const picked = () => {
+    if (step < 4) setPick((count) => count + 1);
+  };
 
   const setContact = (next: ContactFields) => {
     setContactState(next);
@@ -139,6 +160,7 @@ export function Funnel({ block }: FunnelProps) {
   };
 
   const goTo = (target: number) => {
+    window.clearTimeout(autoTimer.current);
     const next = screens[Math.max(0, Math.min(target, screens.length - 1))];
     if (!next) return;
     moved.current = true;
@@ -159,7 +181,7 @@ export function Funnel({ block }: FunnelProps) {
     if (returning) {
       setReturning(false);
       const missing = firstOpenIndex(screens, answers, contact);
-      goTo(missing ?? screens.length - 1);
+      goTo(missing ?? screenIndexFor(screens, 4, 'estimate'));
       return;
     }
     goTo(index + 1);
@@ -172,6 +194,7 @@ export function Funnel({ block }: FunnelProps) {
 
   /** „Ändern“ in der Zusammenfassung: zur Frage, danach mit „Weiter zum Richtpreis“ direkt zurück. */
   const edit = (question: QuestionId, questionStep: FunnelStep) => {
+    window.clearTimeout(autoTimer.current);
     setReturning(true);
     moved.current = true;
     setAttempted(false);
@@ -215,7 +238,7 @@ export function Funnel({ block }: FunnelProps) {
 
   const onSubmit = (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
-    if (step < 4) next();
+    if (!contactScreen) next();
     else void send('festpreis');
   };
 
@@ -224,6 +247,7 @@ export function Funnel({ block }: FunnelProps) {
     if (lead !== 'idle' && lead !== 'sending') setLead('idle');
   };
 
+  const contactScreen = screen.questions.includes('contact');
   const progress = progressFor(screen);
   const single = screen.questions.length === 1;
   const legendSize = single ? 'lg' : 'md';
@@ -242,7 +266,8 @@ export function Funnel({ block }: FunnelProps) {
             name={`${id}-leistung`}
             type="radio"
             field="service"
-            columns={2}
+            tiles
+            onPick={picked}
             error={errors.service}
             options={SERVICE_IDS.map((item) => ({
               id: item,
@@ -264,6 +289,7 @@ export function Funnel({ block }: FunnelProps) {
             name={`${id}-variante`}
             type="radio"
             field="variant"
+            onPick={picked}
             error={errors.variant}
             options={variants.map((variant) => ({
               id: variant.id,
@@ -282,7 +308,7 @@ export function Funnel({ block }: FunnelProps) {
           <fieldset key={question} className="min-w-0">
             <legend className={cn('leading-snug font-semibold text-ink', single ? 'text-xl' : 'text-lg')}>{questionsFor(service).size.question}</legend>
             <div className="mt-3">
-              <QuantityInput quantity={quantity} value={answers.quantity} onChange={(value) => update({ ...answers, quantity: value })} hint={questionsFor(service).size.hint} error={errors.size} field="size" />
+              <QuantityInput quantity={quantity} value={answers.quantity} onChange={(value) => update({ ...answers, quantity: value })} hint={questionsFor(service).size.hint} error={errors.size} field="size" onPreset={picked} />
             </div>
           </fieldset>
         ) : null;
@@ -313,6 +339,7 @@ export function Funnel({ block }: FunnelProps) {
             name={`${id}-objekt`}
             type="radio"
             field="kind"
+            onPick={picked}
             columns={2}
             error={errors.kind}
             options={questionsFor(service).kind.options.map((option) => ({ id: option.id, label: option.label, ...(option.beyondScope ? { hint: 'Preis nach kurzer Prüfung' } : {}) }))}
@@ -329,6 +356,7 @@ export function Funnel({ block }: FunnelProps) {
             name={`${id}-flaeche`}
             type="radio"
             field="kitzArea"
+            onPick={picked}
             columns={2}
             error={errors.kitzArea}
             options={KITZ_AREAS}
@@ -354,6 +382,7 @@ export function Funnel({ block }: FunnelProps) {
             name={`${id}-zeitraum`}
             type="radio"
             field="period"
+            onPick={picked}
             columns={2}
             error={errors.period}
             options={PERIODS}
@@ -379,6 +408,7 @@ export function Funnel({ block }: FunnelProps) {
             name={`${id}-kunde`}
             type="radio"
             field="customer"
+            onPick={picked}
             columns={2}
             hint="Danach richtet sich die Preisanzeige."
             options={CUSTOMERS}
@@ -386,25 +416,38 @@ export function Funnel({ block }: FunnelProps) {
             onChange={(customer) => setMode(customer === 'privat' ? 'brutto' : 'netto')}
           />
         );
-      case 'contact':
+      case 'estimate':
         return (
-          <div key={question} className="flex flex-col gap-8">
+          <div key={question} className="flex flex-col gap-5">
             {quote ? <Estimate quote={quote} kitz={kitz} answers={answers} mode={mode} placeLabel={travel.status === 'zone' || travel.status === 'beyond' ? (travel.placeLabel ?? travel.postalCode) : undefined} /> : null}
             <Summary answers={answers} travelText={travelSummary(answers.place, travel)} mode={mode} onEdit={edit} />
-            <fieldset className="flex min-w-0 flex-col gap-5">
-              <legend className="mb-1 text-xl leading-snug font-semibold text-ink">{kitz ? 'Wie erreichen wir Sie?' : 'Wohin dürfen wir den Festpreis schicken?'}</legend>
+          </div>
+        );
+      case 'contact':
+        return (
+          <div key={question} className="flex flex-col gap-6">
+            <fieldset className="flex min-w-0 flex-col gap-4">
+              <legend className="mb-1 text-lg leading-snug font-semibold text-ink sm:text-xl">{kitz ? 'Wie erreichen wir Sie?' : 'Wohin dürfen wir den Festpreis schicken?'}</legend>
               <Honeypot />
               <InputField label="Name" name="name" autoComplete="name" enterKeyHint="next" value={contact.name} onChange={(name) => setContact({ ...contact, name })} error={errors.name} field="name" />
-              <InputField label="Firma" name="firma" optional autoComplete="organization" enterKeyHint="next" value={contact.company} onChange={(company) => setContact({ ...contact, company })} />
-              <div className="flex flex-col gap-5">
-                <p className="text-sm text-ink-muted">Eine von beiden Angaben genügt: E-Mail oder Telefon.</p>
+              <div className="grid gap-4 sm:grid-cols-2">
+                <p className="text-sm text-ink-muted sm:col-span-2">Eine von beiden Angaben genügt: E-Mail oder Telefon.</p>
                 <InputField label="E-Mail" name="email" type="email" inputMode="email" autoComplete="email" enterKeyHint="next" value={contact.email} onChange={(email) => setContact({ ...contact, email })} error={errors.email} field="email" />
                 <InputField label="Telefon" name="telefon" type="tel" inputMode="tel" autoComplete="tel" enterKeyHint="next" value={contact.phone} onChange={(phone) => setContact({ ...contact, phone })} error={errors.phone} field="phone" />
               </div>
-              <InputField label="Nachricht" name="nachricht" optional multiline hint={answers.service === 'pv-thermografie' ? 'Zum Beispiel Zufahrt, Wunschtermin oder Nachbarn für einen Sammeltermin.' : 'Zum Beispiel Zufahrt, Ansprechpartner vor Ort oder Wunschtermin.'} value={contact.message} onChange={(message) => setContact({ ...contact, message })} />
+              {moreContact || contact.company !== '' || contact.message !== '' ? (
+                <>
+                  <InputField label="Firma" name="firma" optional autoComplete="organization" enterKeyHint="next" value={contact.company} onChange={(company) => setContact({ ...contact, company })} />
+                  <InputField label="Nachricht" name="nachricht" optional multiline hint={answers.service === 'pv-thermografie' ? 'Zum Beispiel Zufahrt, Wunschtermin oder Nachbarn für einen Sammeltermin.' : 'Zum Beispiel Zufahrt, Ansprechpartner vor Ort oder Wunschtermin.'} value={contact.message} onChange={(message) => setContact({ ...contact, message })} />
+                </>
+              ) : (
+                <button type="button" data-funnel-more onClick={() => setMoreContact(true)} className={cn(buttonClass({ variant: 'ghost' }), 'self-start text-sm')}>
+                  Firma oder Nachricht ergänzen
+                </button>
+              )}
             </fieldset>
             {block.privacyNote ? (
-              <p className="text-sm text-ink-muted">
+              <p className="text-xs text-ink-muted sm:text-sm">
                 <Inline text={block.privacyNote} />
               </p>
             ) : null}
@@ -415,7 +458,7 @@ export function Funnel({ block }: FunnelProps) {
 
   return (
     <div className="grid gap-6 lg:grid-cols-[minmax(0,1.7fr)_minmax(0,1fr)] lg:items-start lg:gap-8" data-feature="funnel" data-step={step} data-screen={index + 1}>
-      <form ref={formRef} noValidate onSubmit={onSubmit} aria-labelledby={`${id}-heading`} className="relative flex min-w-0 flex-col gap-7 rounded-xl border border-line bg-surface p-5 sm:p-8">
+      <form ref={formRef} noValidate onSubmit={onSubmit} aria-labelledby={`${id}-heading`} className="relative flex min-h-[calc(100svh-var(--ds-header-h)-1.5rem)] min-w-0 flex-col gap-6 rounded-xl border border-line bg-surface p-5 sm:p-8 lg:min-h-[min(44rem,calc(100svh-var(--ds-header-h)-3rem))]">
         <Progress step={step} progress={progress} titles={kitz ? Object.values(KITZ_TITLES) : titles} />
 
         <div className="flex flex-col gap-1.5">
@@ -424,14 +467,14 @@ export function Funnel({ block }: FunnelProps) {
               Frage {screen.part + 1} von {screen.parts}
             </p>
           ) : null}
-          <h2 ref={headingRef} id={`${id}-heading`} tabIndex={-1} className="scroll-mt-[calc(var(--ds-header-h)+1rem)] font-display text-h2 font-bold text-ink outline-none">
+          <h2 ref={headingRef} id={`${id}-heading`} tabIndex={-1} className="scroll-mt-[calc(var(--ds-header-h)+1rem)] font-display text-h3 font-bold text-ink outline-none sm:text-h2">
             <span className="sr-only">
               Schritt {step} von 4{screen.parts > 1 ? `, Frage ${screen.part + 1} von ${screen.parts}` : ''}:{' '}
             </span>
             <Inline text={stepTitle} />
           </h2>
           {stepText && screen.part === 0 ? (
-            <p className="text-ink-muted">
+            <p className={cn('text-sm text-ink-muted sm:text-base', screen.questions[0] === 'service' && 'max-sm:hidden')}>
               <Inline text={stepText} />
             </p>
           ) : null}
@@ -442,34 +485,34 @@ export function Funnel({ block }: FunnelProps) {
           {screen.questions.map(renderQuestion)}
         </div>
 
-        <div className="flex flex-col-reverse gap-3 border-t border-line pt-6 sm:flex-row sm:items-center sm:justify-between">
+        <div className="mt-auto flex items-center justify-between gap-3 border-t border-line pt-5">
           {index > 0 ? (
-            <button type="button" className={cn(buttonClass({ variant: 'ghost' }), 'self-center sm:self-auto')} onClick={back}>
+            <button type="button" className={cn(buttonClass({ variant: 'ghost' }), 'shrink-0')} onClick={back}>
               Zurück
             </button>
           ) : (
             <span aria-hidden="true" />
           )}
-          {step < 4 ? (
-            <button type="submit" className={cn(buttonClass({ size: 'lg' }), 'max-sm:w-full')}>
+          {!contactScreen ? (
+            <button type="submit" className={cn(buttonClass({ size: 'lg' }), 'max-sm:min-w-0 max-sm:flex-1 max-sm:px-4')}>
               {nextLabel(screens, index, returning)}
             </button>
           ) : (
-            <button type="submit" className={cn(buttonClass({ size: 'lg' }), 'max-sm:w-full')} disabled={lead === 'sending'} aria-busy={lead === 'sending' ? true : undefined}>
+            <button type="submit" className={cn(buttonClass({ size: 'lg' }), 'max-sm:min-w-0 max-sm:flex-1 max-sm:px-4')} disabled={lead === 'sending'} aria-busy={lead === 'sending' ? true : undefined}>
               {lead === 'sending' ? 'Wird gesendet' : submitLabel}
             </button>
           )}
         </div>
 
-        {step === 4 && !kitz ? (
-          <p className="-mt-3 flex flex-wrap items-center gap-x-1 text-ink-muted">
+        {contactScreen && !kitz ? (
+          <p className="-mt-3 flex flex-wrap items-center gap-x-1 text-sm text-ink-muted">
             Lieber erst sprechen?
             <button type="button" onClick={() => void send('rueckruf')} className={buttonClass({ variant: 'ghost' })}>
               Rückruf anfordern
             </button>
           </p>
         ) : null}
-        {step === 4 ? <LeadStatus state={lead} sentText="Danke. Ihre Anfrage ist angekommen." /> : null}
+        {contactScreen ? <LeadStatus state={lead} sentText="Danke. Ihre Anfrage ist angekommen." /> : null}
       </form>
 
       <aside aria-label="Ihre Auswahl" className="flex flex-col gap-6 lg:sticky lg:top-[calc(var(--ds-header-h)+1.5rem)]">
@@ -521,9 +564,6 @@ function Progress({ step, progress, titles }: { step: FunnelStep; progress: numb
     <div data-funnel-progress={step} className="flex flex-col gap-2.5">
       <p className="flex flex-wrap items-baseline gap-x-2 text-sm text-ink-muted">
         <span className="font-semibold text-ink">Schritt {step} von 4</span>
-        <span aria-hidden="true" className="lg:hidden">
-          <Inline text={titles[step - 1] ?? ''} />
-        </span>
       </p>
       <div aria-hidden="true" className="tf-progress__bar" style={style}>
         {[1, 2, 3, 4].map((item) => (
@@ -548,7 +588,7 @@ function Estimate({ quote, kitz, answers, mode, placeLabel }: { quote: Quote; ki
   const quantity = service ? getCalcModel(service).quantity : undefined;
   const subject = [service ? siteConfig.services[service].label : '', quantity && answers.quantity !== undefined ? quantityText(answers.quantity, quantity.unit) : '', placeLabel ? `in ${placeLabel}` : ''].filter(Boolean).join(', ');
   return (
-    <section data-funnel-estimate aria-label={kitz ? 'Kosten' : 'Ihr Richtpreis'} className="flex flex-col gap-3 rounded-xl bg-muted p-5 sm:p-6">
+    <section data-funnel-estimate aria-label={kitz ? 'Kosten' : 'Ihr Richtpreis'} className="flex flex-col gap-2 rounded-xl bg-muted p-4 sm:p-5">
       <p className="text-sm font-semibold text-ink-muted">
         {kitz ? 'Kosten' : 'Ihr Richtpreis'}
         {subject ? <span className="font-normal">: {keepUnits(subject)}</span> : null}
@@ -556,10 +596,13 @@ function Estimate({ quote, kitz, answers, mode, placeLabel }: { quote: Quote; ki
       <QuoteTotal quote={quote} mode={mode} size="md" />
       <p className="text-sm text-ink-muted">{kitz ? KITZ_NOTE : QUOTE_LABEL}</p>
       {kitz ? null : (
-        <>
-          <QuoteLines quote={quote} mode={mode} />
-          <QuoteNotes quote={quote} assumedText={ASSUMED_TRAVEL} />
-        </>
+        <details className="group">
+          <summary className="cursor-pointer text-sm font-semibold text-ink underline-offset-4 hover:underline">Aufschlüsselung ansehen</summary>
+          <div className="mt-3 flex flex-col gap-3">
+            <QuoteLines quote={quote} mode={mode} />
+            <QuoteNotes quote={quote} assumedText={ASSUMED_TRAVEL} />
+          </div>
+        </details>
       )}
     </section>
   );
@@ -569,9 +612,12 @@ function Estimate({ quote, kitz, answers, mode, placeLabel }: { quote: Quote; ki
 function Summary({ answers, travelText, mode, onEdit }: { answers: FunnelAnswers; travelText: string; mode: PriceMode; onEdit: (question: QuestionId, step: FunnelStep) => void }) {
   const rows = summaryRows(answers, travelText, mode);
   return (
-    <section data-funnel-summary aria-label="Ihre Angaben">
-      <p className="text-lg font-semibold text-ink">Ihre Angaben</p>
-      <dl className="mt-2 divide-y divide-line border-y border-line">
+    <details data-funnel-summary aria-label="Ihre Angaben" className="group border-y border-line">
+      <summary className="flex cursor-pointer items-center justify-between gap-3 py-3 text-base font-semibold text-ink">
+        Ihre Angaben prüfen oder ändern
+        <Icon name="chevron-down" size={20} className="shrink-0 transition-transform group-open:rotate-180" />
+      </summary>
+      <dl className="divide-y divide-line border-t border-line">
         {rows.map((row) => (
           <div key={row.question} className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-x-3 py-2 sm:grid-cols-[9rem_minmax(0,1fr)_auto]">
             <dt className="text-sm text-ink-muted">{row.label}</dt>
@@ -584,7 +630,7 @@ function Summary({ answers, travelText, mode, onEdit }: { answers: FunnelAnswers
           </div>
         ))}
       </dl>
-    </section>
+    </details>
   );
 }
 

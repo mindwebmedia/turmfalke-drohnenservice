@@ -245,6 +245,10 @@ def run_viewport(browser, base: str, label: str, width: int, height: int) -> Non
     estimate = funnel.locator("[data-funnel-estimate]")
     check(funnel.get_attribute("data-step") == "4" and "590" in estimate.inner_text(), f"{label}/strecke/vier-schritte-bis-richtpreis", estimate.inner_text().replace("\n", " ")[:60])
     axe_scan(page, f"{label}/zustand-strecke-schritt-4")
+    # Schritt 4 hat zwei Bildschirme: erst Richtpreis mit Angaben, dann Kontaktdaten.
+    funnel.get_by_role("button", name="Weiter zu den Kontaktdaten").click()
+    page.wait_for_timeout(150)
+    axe_scan(page, f"{label}/zustand-strecke-kontakt")
     funnel.get_by_label("Name").fill("Test Person")
     funnel.get_by_label("E-Mail").fill("test@example.com")
     page.wait_for_timeout(3200)
@@ -253,6 +257,10 @@ def run_viewport(browser, base: str, label: str, width: int, height: int) -> Non
     check(funnel.locator("[data-lead-state]").inner_text().strip() == PREVIEW_NOTICE, f"{label}/strecke/vorschau-hinweis-statt-versand", funnel.locator("[data-lead-state]").inner_text().strip())
     check(current_slug(page) == "anfrage", f"{label}/strecke/bleibt-auf-der-seite", current_slug(page))
     funnel.get_by_role("button", name="Zurück").click()
+    page.wait_for_timeout(100)
+    check(funnel.locator("[data-funnel-estimate]").count() == 1, f"{label}/strecke/zurueck-zum-richtpreis", "")
+    funnel.get_by_role("button", name="Zurück").click()
+    page.wait_for_timeout(100)
     check(funnel.get_attribute("data-step") == "3", f"{label}/strecke/zurueck", f"Schritt {funnel.get_attribute('data-step')}")
     page.close()
 

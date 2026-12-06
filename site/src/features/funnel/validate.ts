@@ -93,6 +93,7 @@ export function validateQuestion(question: QuestionId, answers: FunnelAnswers, c
     }
     case 'options':
     case 'customer':
+    case 'estimate':
       break;
   }
   return errors;

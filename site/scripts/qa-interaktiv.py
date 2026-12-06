@@ -246,7 +246,10 @@ def run_funnel(page: Page, label: str) -> None:
     shot(page, f"{label}-strecke-09-richtpreis", funnel.locator("form"))
     shot(page, f"{label}-strecke-09-ganz")
 
-    # Absenden ohne Kontakt: Meldungen am Feld.
+    # Vom Richtpreis weiter zu den Kontaktdaten, dann absenden ohne Kontakt: Meldungen am Feld.
+    funnel.get_by_role("button", name="Weiter zu den Kontaktdaten").click()
+    page.wait_for_timeout(150)
+    shot(page, f"{label}-strecke-09-kontakt", funnel.locator("form"))
     funnel.locator("button[type='submit']").click()
     page.wait_for_timeout(150)
     check(funnel.locator("[data-field-error]").count() >= 2, f"{label}/strecke/kontakt-fehlt", str(funnel.locator("[data-field-error]").count()))
@@ -263,6 +266,9 @@ def run_funnel(page: Page, label: str) -> None:
     shot(page, f"{label}-strecke-10-vorschau-hinweis", funnel.locator("form"))
 
     # Ändern führt zur Frage und mit „Weiter zum Richtpreis“ zurück.
+    funnel.get_by_role("button", name="Zurück").click()
+    page.wait_for_timeout(150)
+    funnel.locator("[data-funnel-summary] summary").click()
     funnel.locator("[data-funnel-summary] button", has_text="Ändern").nth(1).click()
     page.wait_for_timeout(150)
     check(step_of(page) == "2", f"{label}/strecke/aendern", step_of(page))
@@ -274,6 +280,8 @@ def run_funnel(page: Page, label: str) -> None:
     page.reload(wait_until="networkidle")
     page.wait_for_selector("[data-feature='funnel']")
     check(step_of(page) == "4", f"{label}/strecke/entwurf-nach-neuladen", step_of(page))
+    page.locator("[data-feature='funnel']").get_by_role("button", name="Weiter zu den Kontaktdaten").click()
+    page.wait_for_timeout(150)
     check(page.locator("[data-feature='funnel']").get_by_label("Name").input_value() == "", f"{label}/strecke/kontakt-nicht-gespeichert", "")
     stored = page.evaluate("() => localStorage.getItem('anfrage-entwurf') || ''")
     check("Test Person" not in stored and "example.com" not in stored, f"{label}/strecke/speicher-ohne-kontakt", stored[:80])
@@ -292,8 +300,10 @@ def run_kitz(page: Page, label: str) -> None:
     advance(page, 4, f"{label}-kitz", shoot=True)
     text = funnel.locator("[data-funnel-estimate]").inner_text()
     check("kostenlos" in text, f"{label}/kitz/kostenlos", text.replace("\n", " ")[:80])
-    check(funnel.locator("button[type='submit']").inner_text().strip() == "Kitzrettung anfragen", f"{label}/kitz/eigener-button", funnel.locator("button[type='submit']").inner_text())
     check("Zeitraum" not in funnel.locator("[data-funnel-summary]").inner_text(), f"{label}/kitz/kurze-strecke", "")
+    funnel.get_by_role("button", name="Weiter zu den Kontaktdaten").click()
+    page.wait_for_timeout(150)
+    check(funnel.locator("button[type='submit']").inner_text().strip() == "Kitzrettung anfragen", f"{label}/kitz/eigener-button", funnel.locator("button[type='submit']").inner_text())
     shot(page, f"{label}-kitz-09-kontakt", funnel.locator("form"))
 
 

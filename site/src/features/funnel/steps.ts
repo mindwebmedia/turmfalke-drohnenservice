@@ -2,8 +2,9 @@
  * Schrittlogik der Anfragestrecke. Rein funktional, ohne React. Tests: tests/funnel.test.ts
  *
  * Die vier Schritte sind fest (Briefing Abschnitt 10). Welche Fragen ein Schritt stellt, hängt von der Leistung ab.
- * Am Handy steht jede Frage auf einem eigenen Bildschirm („eine Sache pro Seite“), am Desktop stehen
- * die Fragen eines Schritts zusammen. Recherche dazu: src/features/RESEARCH.md, F1 und P1.
+ * Jede Frage steht auf einem eigenen Bildschirm („eine Sache pro Seite“), auf allen Geräten (Wunsch Joel 06.12.2026:
+ * Strecke bleibt im Fenster, Antippen führt automatisch weiter). buildScreens(answers, false) fasst die Fragen
+ * eines Schritts zusammen und bleibt für Tests und spätere Varianten erhalten. Recherche dazu: src/features/RESEARCH.md, F1 und P1.
  */
 import { SERVICE_IDS, type ServiceId } from '@config';
 import { getCalcModel, isServiceId } from '@/lib/pricing';
@@ -18,7 +19,8 @@ export { isKitz };
 /** Fragen eines Schritts für die gewählte Leistung. */
 export function questionsForStep(step: FunnelStep, answers: FunnelAnswers): QuestionId[] {
   if (step === 1) return ['service'];
-  if (step === 4) return ['contact'];
+  // Schritt 4: erst der Richtpreis mit Ihren Angaben, dann die Kontaktdaten. So passt jeder Bildschirm ins Fenster.
+  if (step === 4) return ['estimate', 'contact'];
   const kitz = isKitz(answers);
   if (step === 3) return kitz ? ['place', 'mowingDate'] : ['place', 'period', 'customer'];
 
@@ -70,8 +72,8 @@ export function progressFor(screen: Screen | undefined): number {
   if (!screen) return STEP_START[1];
   const start = STEP_START[screen.step];
   const end = screen.step === 4 ? PROGRESS_DONE : STEP_START[(screen.step + 1) as FunnelStep];
-  // Im letzten Schritt bleibt der Balken stehen, bis wirklich gesendet ist.
-  const share = screen.step === 4 ? 0 : screen.part / screen.parts;
+  // Im letzten Schritt rückt der Balken nur ein Stück vor (Richtpreis, dann Kontakt) und wird erst nach dem Senden voll.
+  const share = screen.part / screen.parts;
   return Math.round((start + (end - start) * share) * 1000) / 1000;
 }
 
@@ -81,6 +83,7 @@ export function nextLabel(screens: readonly Screen[], index: number, returning: 
   const next = screens[index + 1];
   if (returning) return 'Weiter zum Richtpreis';
   if (!current || !next) return 'Weiter';
+  if (current.questions.includes('estimate')) return 'Weiter zu den Kontaktdaten';
   if (next.step === current.step) return 'Weiter zur nächsten Frage';
   return { 1: 'Weiter', 2: 'Weiter zum Objekt', 3: 'Weiter zu Ort und Zeitraum', 4: 'Weiter zum Richtpreis' }[next.step];
 }

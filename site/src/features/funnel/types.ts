@@ -69,7 +69,7 @@ export interface ContactFields {
 export type FunnelAction = 'festpreis' | 'rueckruf';
 
 /** Eine Frage. Am Handy steht jede auf einem eigenen Bildschirm. */
-export type QuestionId = 'service' | 'variant' | 'size' | 'options' | 'kind' | 'kitzArea' | 'place' | 'period' | 'mowingDate' | 'customer' | 'contact';
+export type QuestionId = 'service' | 'variant' | 'size' | 'options' | 'kind' | 'kitzArea' | 'place' | 'period' | 'mowingDate' | 'customer' | 'estimate' | 'contact';
 
 /** Ein Bildschirm der Strecke: ein Schritt, eine oder mehrere Fragen. */
 export interface Screen {

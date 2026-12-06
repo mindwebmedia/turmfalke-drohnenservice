@@ -10,14 +10,14 @@
   },
   "hero": {
     "h1": "Preis berechnen und Drohneneinsatz anfragen",
-    "sub": "Vier kurze Schritte, etwa eine Minute. Ihre Kontaktdaten brauchen wir erst am Ende, wenn Sie den Festpreis anfordern."
+    "sub": "Etwa eine Minute. Antippen genügt, Ihre Kontaktdaten brauchen wir erst am Ende."
   },
   "sections": [
     {
       "type": "funnel",
       "id": "strecke",
       "steps": [
-        { "title": "Leistung wählen", "text": "Was sollen wir prüfen, messen oder aufnehmen? Wählen Sie, was am nächsten liegt." },
+        { "title": "Leistung wählen", "text": "Was sollen wir prüfen, messen oder aufnehmen?" },
         { "title": "Objekt beschreiben", "text": "Art und Größe des Objekts. Eine Schätzung reicht." },
         { "title": "Ort und Zeitraum", "text": "Wo steht das Objekt und bis wann brauchen Sie das Ergebnis?" },
         { "title": "Richtpreis und Kontakt", "text": "Sie sehen den Richtpreis. Mit Ihren Kontaktdaten fordern Sie den Festpreis an." }

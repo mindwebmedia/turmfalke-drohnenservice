@@ -19,7 +19,7 @@ test('Fragen je Schritt: passend zur Leistung', () => {
   assert.deepEqual(questionsForStep(2, answers({ service: 'baudokumentation' })), ['variant', 'kind']);
   assert.deepEqual(questionsForStep(2, answers({ service: 'wild-und-landwirtschaft', variant: 'wildschaden' })), ['variant', 'kind']);
   assert.deepEqual(questionsForStep(3, answers({ service: 'pv-thermografie' })), ['place', 'period', 'customer']);
-  assert.deepEqual(questionsForStep(4, EMPTY_ANSWERS), ['contact']);
+  assert.deepEqual(questionsForStep(4, EMPTY_ANSWERS), ['estimate', 'contact']);
   for (const service of SERVICE_IDS) assert.ok(questionsForStep(2, answers({ service })).length >= 1, service);
 });
 
@@ -48,7 +48,7 @@ test('Bildschirme: am Desktop einer je Schritt, am Handy einer je Frage', () => 
   const compact = buildScreens(dach, true);
   assert.deepEqual(
     compact.map((screen) => `${screen.step}:${screen.questions.join('+')}`),
-    ['1:service', '2:size', '2:options', '3:place', '3:period', '3:customer', '4:contact'],
+    ['1:service', '2:size', '2:options', '3:place', '3:period', '3:customer', '4:estimate', '4:contact'],
   );
   assert.ok(compact.every((screen) => screen.questions.length === 1));
   assert.deepEqual(
@@ -61,7 +61,7 @@ test('Bildschirme: am Desktop einer je Schritt, am Handy einer je Frage', () => 
   );
 
   // Ohne Leistung gibt es trotzdem vier Schritte.
-  assert.equal(buildScreens(EMPTY_ANSWERS, true).length, 6);
+  assert.equal(buildScreens(EMPTY_ANSWERS, true).length, 7);
   assert.equal(screenIndexFor(compact, 3, 'period'), 4);
   assert.equal(screenIndexFor(compact, 3), 3);
   assert.equal(screenIndexFor(wide, 3, 'period'), 2);
@@ -91,6 +91,7 @@ test('Buttons nennen ihr Ziel', () => {
   assert.equal(nextLabel(compact, 1, false), 'Weiter zur nächsten Frage');
   assert.equal(nextLabel(compact, 2, false), 'Weiter zu Ort und Zeitraum');
   assert.equal(nextLabel(compact, 5, false), 'Weiter zum Richtpreis');
+  assert.equal(nextLabel(compact, 6, false), 'Weiter zu den Kontaktdaten');
   assert.equal(nextLabel(compact, 1, true), 'Weiter zum Richtpreis');
   const wide = buildScreens(answers({ service: 'dachinspektion' }), false);
   assert.deepEqual([0, 1, 2].map((index) => nextLabel(wide, index, false)), ['Weiter zum Objekt', 'Weiter zu Ort und Zeitraum', 'Weiter zum Richtpreis']);
