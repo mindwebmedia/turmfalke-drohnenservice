@@ -1,0 +1,228 @@
+{
+  "_note": "Leistungsseite Drohnenvermessung, Copy Agent Leistungen A. Aufbau wie PV Thermografie. Der Satz zur amtlichen Vermessung steht in Vertrauensleiste, Ergebnisblock, Vergleich und Fragen. Dateiformate werden nicht genannt (Leitfaden F25), sie werden vor dem Flug abgestimmt. Quellen über die Faktenliste hinaus: Drohne erfasst die ganze Fläche, klassische Verfahren ausgewählte Punkte, Abstecken geht nicht, schwer zugängliche Flächen aus sicherem Abstand (Montanuniversität Leoben, Tscharf und andere 2016, https://link.springer.com/content/pdf/10.1007/s00501-016-0527-x.pdf). Dort auf Seite 482 auch das Prinzip der Photogrammetrie (überlappende Bilder, gleiche Punkte, daraus Lage und Höhe). Bewuchs verdeckt den Boden, kleine Flächen am Boden oft schneller (https://www.passpunkt.de/wie-viel-kostet-eine-drohnenvermessung-im-vergleich-zur-traditionellen-vermessung). Absturzsicherung (DGUV Vorschrift 38 § 9). Das Rechenbeispiel zur Genauigkeit (2 cm Bodenauflösung) folgt rechnerisch aus F21. Vollständig in 03_content/research-leistungen-a.md Abschnitt 4. Annahmen in 03_content/FAKTEN_OFFEN-leistungen-a.md, vor allem: RTK Korrekturdaten und Ausrüstung für Pass und Kontrollpunkte, Aufbau des Berichts bei Vermessungen, Dateiformate, Frist von 3 Werktagen bei großen Flächen. Demo: Szene „halle“ wie auf der Seite Projekte.",
+  "type": "service",
+  "teaser": "Aufmaß von Dach, Grundstück oder Baustelle aus der Luft. Sie erhalten Orthofoto, Punktwolke und Volumen zum Nachmessen.",
+  "seo": {
+    "title": "Drohnenvermessung ab {preis:aufmass-3d} netto | {marke}",
+    "description": "Drohnenvermessung im Saarland und in Rheinland-Pfalz: Aufmaß, Orthofoto, Punktwolke und Volumen. Paket Aufmaß und 3D Modell für {preis:aufmass-3d} netto.",
+    "primaryKeyword": "drohnenvermessung",
+    "secondaryKeywords": ["vermessung mit drohne", "3d vermessung", "digitales aufmaß", "dachaufmaß", "aufmaß drohne", "photogrammetrie drohne", "drohnenvermessung kosten", "geländevermessung"]
+  },
+  "hero": {
+    "eyebrow": "Leistung",
+    "h1": "Drohnenvermessung und Aufmaß im Saarland und in Rheinland-Pfalz",
+    "sub": "Sie messen Dach, Grundstück oder Baustelle am Bildschirm nach, statt das Gelände abzulaufen. Die Drohnenvermessung liefert Aufmaß, Orthofoto und Punktwolke.",
+    "bullets": ["Ein Gebäude oder bis 1 Hektar zum Festpreis", "Volumenberechnung inklusive", "3D Modell mit Messfunktion im Online Viewer"],
+    "primaryCta": { "label": "Preis berechnen", "href": "/anfrage?leistung=drohnenvermessung", "intent": "calculator" },
+    "secondaryCta": { "label": "Beispielbericht ansehen", "href": "/projekte#beispielbericht", "intent": "sample" },
+    "visual": "hero-drohnenvermessung",
+    "priceFrom": "aufmass-3d",
+    "note": "Richtpreis in einer Minute. Kontaktdaten erst am Ende."
+  },
+  "sections": [
+    {
+      "type": "trust",
+      "items": [
+        { "icon": "price", "label": "Festpreis vor dem Flug", "text": "Für den vereinbarten Umfang, schriftlich." },
+        { "icon": "badge", "label": "EU Fernpilotenzeugnis A2", "text": "Haftpflichtversicherung für jeden Flug." },
+        { "icon": "satellite", "label": "RTK Positionierung", "text": "Laut Hersteller 1 cm + 1 ppm in der Lage." },
+        { "icon": "scale", "label": "Keine amtliche Vermessung", "text": "Das Kataster bleibt bei den Vermessungsstellen." }
+      ]
+    },
+    {
+      "type": "problem",
+      "id": "ausgangslage",
+      "title": "Woran Aufmaß und Vermessung in der Praxis scheitern",
+      "intro": "Für Angebot, Planung und Abrechnung braucht es Maße. Sie zu holen kostet Zeit vor Ort.",
+      "items": [
+        { "icon": "roof", "title": "Fürs Aufmaß muss jemand aufs Dach", "text": "Mit Maßband auf dem Steildach braucht es Leiter oder Gerüst und eine Absturzsicherung." },
+        { "icon": "layers", "title": "Bestandspläne fehlen oder stimmen nicht", "text": "Geplant wird dann auf Skizzen. Abweichungen zeigen sich erst auf der Baustelle." },
+        { "icon": "construction", "title": "Erdmassen werden geschätzt", "text": "Einzelne Messpunkte erfassen Haufwerk und Aushub nur grob. Bei der Abrechnung fehlt der Beleg." }
+      ],
+      "conclusion": "Ein Flug erfasst die ganze Fläche in Bildern. Aus der 3D Vermessung entstehen Orthofoto, Punktwolke und 3D Modell, an denen Sie selbst nachmessen."
+    },
+    {
+      "type": "deliverables",
+      "id": "ergebnis",
+      "tone": "muted",
+      "title": "Das bekommen Sie nach der Vermessung mit Drohne",
+      "items": [
+        { "icon": "report", "title": "Flugbefund als PDF", "text": "Der Flugbefund ist Ihr Bericht: Maße, Flächen und Volumen mit Luftbild und Lage, dazu die Angaben zur Genauigkeit.", "format": "PDF" },
+        { "icon": "image", "title": "Orthofoto", "text": "Ein maßhaltiges Luftbild. Sie messen Strecken und Flächen direkt im Bild." },
+        { "icon": "cube", "title": "Punktwolke und 3D Modell", "text": "Dach, Gelände oder Baustelle in Millionen Punkten. Im Online Viewer messen Sie selbst nach und teilen den Link.", "format": "Link" },
+        { "icon": "calculator", "title": "Volumenberechnung", "text": "Aushub, Haufwerk oder Lagerbestand als Volumen in m³." },
+        { "icon": "download", "title": "Daten für Ihre Planung", "text": "Orthofoto, Punktwolke und 3D Modell als Dateien. Das Format stimmen wir vor dem Flug ab." }
+      ],
+      "visual": "beispiel-aufmass",
+      "note": "Beispiel zur Veranschaulichung. Kein Kundenprojekt. Vermessung per Drohne ist keine amtliche Vermessung.",
+      "cta": { "label": "Preis berechnen", "href": "/anfrage?leistung=drohnenvermessung", "intent": "calculator" },
+      "secondaryCta": { "label": "Beispielbericht ansehen", "href": "/projekte#beispielbericht", "intent": "sample" }
+    },
+    {
+      "type": "viewer",
+      "id": "beispiel",
+      "title": "So sieht eine Punktwolke aus der Drohnenvermessung aus",
+      "intro": "Ziehen Sie mit Maus oder Finger. Jeder Punkt hat Lage und Höhe. An solchen Daten messen Sie Strecken, Flächen und Volumen.",
+      "mode": "pointcloud",
+      "badge": "Beispiel",
+      "caption": "Beispiel zur Veranschaulichung. Kein Kundenprojekt.",
+      "pointcloud": {
+        "scene": "gelaende",
+        "poster": "demo-punktwolke-halle",
+        "facts": [
+          { "label": "Darstellung", "value": "Punktwolke eines Baugeländes mit Erdhaufen" },
+          { "label": "Daraus entstehen", "value": "Aufmaß und Volumen" }
+        ]
+      }
+    },
+    {
+      "type": "process",
+      "id": "ablauf",
+      "tone": "muted",
+      "title": "So läuft die Drohnenvermessung ab: vier Schritte",
+      "steps": [
+        { "title": "Preis berechnen", "text": "Sie nennen Objekt und Fläche in Hektar. Der Rechner zeigt sofort den Richtpreis.", "duration": "1 Minute" },
+        { "title": "Festpreis und Termin", "text": "Wir klären, was Sie messen wollen und wie genau. Danach erhalten Sie den Festpreis schriftlich.", "duration": "am selben Werktag" },
+        { "title": "Flug vor Ort", "text": "Die Drohne fliegt die Fläche in Bahnen ab und nimmt überlappende Bilder auf. Kontrollpunkte am Boden zeigen, wie genau das Ergebnis ist." },
+        { "title": "Flugbefund erhalten", "text": "Sie erhalten Bericht, Orthofoto, Punktwolke und den Link zum Online Viewer.", "duration": "3 Werktage" }
+      ],
+      "note": "Die Fristen gelten für Anfragen an Werktagen bis 15 Uhr."
+    },
+    {
+      "type": "pricing",
+      "id": "preise",
+      "title": "Was kostet eine Drohnenvermessung?",
+      "intro": "Ein Paket deckt ein Gebäude oder eine Fläche bis 1 Hektar ab. Alle Preise stehen auf der Seite [Preise](/preise).",
+      "packages": [
+        {
+          "name": "Aufmaß und 3D Modell",
+          "priceId": "aufmass-3d",
+          "description": "Für ein Gebäude oder bis 1 Hektar Fläche.",
+          "features": ["Dachaufmaß oder Geländevermessung", "Volumenberechnung inklusive", "Orthofoto und Punktwolke", "3D Modell im Online Viewer mit Messfunktion", "Daten für Ihre Planung", "Anfahrt bis 50 km ab {ort}"],
+          "note": "Größere Flächen: {preis:aufmass-hektar-zuschlag} je weiterem Hektar.",
+          "highlight": true,
+          "cta": { "label": "Preis berechnen", "href": "/anfrage?leistung=drohnenvermessung", "intent": "calculator" }
+        },
+        {
+          "name": "Baustellen Abo",
+          "priceId": "baustellen-abo-monatlich",
+          "description": "Ein Flug im Monat je Baustelle.",
+          "features": ["Orthofoto je Monat", "Vergleich mit dem Vormonat", "Kurzer Film"],
+          "cta": { "label": "Preis berechnen", "href": "/anfrage?leistung=baudokumentation", "intent": "calculator" }
+        }
+      ],
+      "note": "Unternehmen sehen Nettopreise zzgl. USt. Privatkunden sehen über den Umschalter die Preise inklusive 19 % USt. Die Anfahrtszonen zeigt die Seite [Einsatzgebiet](/einsatzgebiet)."
+    },
+    {
+      "type": "calculator",
+      "id": "rechner",
+      "tone": "muted",
+      "title": "Richtpreis für Ihre Fläche berechnen",
+      "intro": "Geben Sie die Fläche in Hektar ein. Für ein einzelnes Gebäude lassen Sie 1 Hektar stehen.",
+      "service": "drohnenvermessung",
+      "note": "Richtpreis nach Ihren Angaben. Den Festpreis nennen wir nach der Prüfung von Standort und Luftraum."
+    },
+    {
+      "type": "compare",
+      "id": "vergleich",
+      "title": "Drohne oder Messung am Boden: was wofür passt",
+      "intro": "Die Drohne ergänzt Tachymeter und GNSS. Sie ersetzt sie nicht in jedem Fall.",
+      "criterionLabel": "Kriterium",
+      "columns": ["Drohne", "Messung am Boden"],
+      "highlightColumn": 0,
+      "rows": [
+        { "label": "Erfasst wird", "values": ["die ganze Fläche", "ausgewählte Einzelpunkte"] },
+        { "label": "Unter Bäumen und Bewuchs", "values": ["Boden nicht sichtbar", "messbar"] },
+        { "label": "Schwer zugängliche Flächen", "values": ["aus sicherem Abstand", "müssen betreten werden"] },
+        { "label": "Abstecken im Gelände", "values": ["nicht möglich", "möglich"] },
+        { "label": "Grenzen und Kataster", "values": ["keine amtliche Vermessung", "durch Vermessungsstellen"] }
+      ],
+      "note": "Quellen: Montanuniversität Leoben (2016) und Faustregeln von Pix4D. Für kleine, gut zugängliche Flächen ist die Messung am Boden oft der kürzere Weg."
+    },
+    {
+      "type": "tech",
+      "id": "technik",
+      "tone": "muted",
+      "title": "Genauigkeit und Technik der Drohnenvermessung in Kürze",
+      "intro": "Geflogen wird mit der DJI Matrice 5T, ausgewertet mit DJI Terra. Das Verfahren heißt Photogrammetrie: Die Software berechnet aus überlappenden Bildern Lage und Höhe.",
+      "groups": [
+        {
+          "title": "Genauigkeit",
+          "specs": [
+            { "label": "Bodenauflösung", "value": "Abstand zweier Bildpunkte am Boden", "note": "2 cm heißt: Ein Bildpunkt zeigt 2 cm. Je niedriger der Flug, desto feiner." },
+            { "label": "Faustregel Lage", "value": "1 bis 2 mal Bodenauflösung", "note": "Laut Softwarehersteller Pix4D, für ein genau verortetes Projekt." },
+            { "label": "Faustregel Höhe", "value": "1 bis 3 mal Bodenauflösung", "note": "Kontrollpunkte zeigen, was im Projekt erreicht wurde." }
+          ]
+        },
+        {
+          "title": "Drohne",
+          "specs": [
+            { "label": "RTK Positionierung", "value": "1 cm + 1 ppm in der Lage", "note": "Laut Hersteller. Gemeint ist die Position der Drohne, nicht die Genauigkeit des Modells." },
+            { "label": "Hinderniserkennung", "value": "LiDAR und Radar", "note": "Dient der Sicherheit im Flug. Es ist kein Vermessungs LiDAR." }
+          ]
+        }
+      ],
+      "note": "Herstellerangaben und Faustregel von Pix4D. Mehr im [Ratgeber zu Genauigkeit und Kosten](/ratgeber/drohnenvermessung-genauigkeit-kosten)."
+    },
+    {
+      "type": "useCases",
+      "id": "fuer-wen",
+      "title": "Für wen sich die Drohnenvermessung eignet",
+      "items": [
+        { "icon": "construction", "title": "Bauunternehmen", "text": "Erdmassen und Bautenstand sind mit Datum belegt statt geschätzt.", "href": "/branchen/bauunternehmen", "linkLabel": "Zu den Bauunternehmen" },
+        { "icon": "compass", "title": "Architekten und Planer", "text": "Sie planen auf Orthofoto und Punktwolke des Bestands statt auf lückenhaften Plänen.", "href": "/branchen/architekten", "linkLabel": "Zu Architekten und Planern" },
+        { "icon": "roof", "title": "Dachdecker und Solarteure", "text": "Das Dachaufmaß liegt vor, bevor jemand eine Leiter anstellt.", "href": "/branchen/dachdecker", "linkLabel": "Zu Dachdeckern und Zimmerern" },
+        { "icon": "landmark", "title": "Kommunen", "text": "Flächen, Wege und Liegenschaften als maßhaltiges Luftbild für Planung und Beschluss.", "href": "/branchen/kommunen", "linkLabel": "Zu den Kommunen" }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "title": "Häufige Fragen zur Drohnenvermessung",
+      "items": [
+        {
+          "question": "Was kostet eine Drohnenvermessung?",
+          "answer": "Eine Drohnenvermessung kostet {preis:aufmass-3d} für ein Gebäude oder eine Fläche bis 1 Hektar. Das Paket heißt Aufmaß und 3D Modell, die Volumenberechnung ist enthalten. Jeder weitere Hektar kostet {preis:aufmass-hektar-zuschlag}.\n\nBis 50 km ab {ort} kostet die Anfahrt nichts extra. Mehr im [Ratgeber Drohnenvermessung Kosten und Genauigkeit](/ratgeber/drohnenvermessung-genauigkeit-kosten)."
+        },
+        {
+          "question": "Wie genau ist die Vermessung mit Drohne?",
+          "answer": "Ein Aufmaß aus Drohnenbildern ist nach einer Faustregel des Softwareherstellers Pix4D in der Lage auf 1 bis 2 mal Bodenauflösung genau. In der Höhe sind es 1 bis 3 mal Bodenauflösung. Bei 2 cm Bodenauflösung sind das 2 bis 4 cm in der Lage und 2 bis 6 cm in der Höhe. Dafür braucht es RTK an der Drohne oder eingemessene Passpunkte. Eine feste Zahl für jedes Projekt nennen wir nicht."
+        },
+        {
+          "question": "Ist die Drohnenvermessung eine amtliche Vermessung?",
+          "answer": "Nein. Vermessung per Drohne ist keine amtliche Vermessung. Katastervermessung bleibt den Vermessungsämtern und den Öffentlich bestellten Vermessungsingenieuren vorbehalten. Grenzen feststellen und Gebäude für das Kataster einmessen können wir nicht. Unsere Daten dienen Planung, Angebot und Mengen."
+        },
+        {
+          "question": "Bei welchem Wetter kann vermessen werden?",
+          "answer": "Vermessen wird bei trockenem Wetter, wenig Wind und guter Sicht. Schnee und hoher Bewuchs verdecken den Boden, denn die Kamera misst nur, was sie sieht. Bei Regen, Nebel oder starkem Wind fliegen wir nicht und stimmen einen neuen Termin ab."
+        },
+        {
+          "question": "Brauchen Sie eine Genehmigung für den Vermessungsflug?",
+          "answer": "Das hängt vom Standort ab. Vor jedem Einsatz prüfen wir, ob und unter welchen Auflagen am Standort geflogen werden darf. Geflogen wird in Sichtweite und höchstens 120 m über Grund. Neben Bahnanlagen und Bundesfernstraßen sind seitlich 100 m Abstand einzuhalten, mit Ausnahmen. Mehr im [Ratgeber zu den Regeln für Drohnenflüge](/ratgeber/drohnenflug-regeln-saarland-rheinland-pfalz)."
+        },
+        {
+          "question": "Was ist mit Datenschutz auf Baustelle und Betriebsgelände?",
+          "answer": "Wir nehmen das beauftragte Objekt auf. Nachbargrundstücke überfliegen wir nur mit Zustimmung. Sind Personen auf Baustelle oder Betriebsgelände erkennbar im Bild, gilt die Datenschutz Grundverordnung. Informieren Sie deshalb Beschäftigte und beteiligte Firmen vor dem Flug."
+        }
+      ]
+    },
+    {
+      "type": "links",
+      "source": "related",
+      "title": "Passend zur Vermessung: Branchen, Regionen, weitere Leistungen",
+      "items": [
+        { "label": "Ratgeber: Drohnenvermessung Kosten", "href": "/ratgeber/drohnenvermessung-genauigkeit-kosten", "text": "Genauigkeit und Kosten im Überblick." },
+        { "label": "3D Modell vom Gebäude", "href": "/leistungen/3d-modell", "text": "Bestand als Modell im Online Viewer." },
+        { "label": "Baudokumentation", "href": "/leistungen/baudokumentation", "text": "Monatlicher Flug mit Vergleich zum Vormonat." }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "In einer Minute zum Richtpreis für Ihr digitales Aufmaß",
+      "text": "Nennen Sie Objekt und Fläche. Wir fliegen im Saarland und in Rheinland-Pfalz. Den Festpreis erhalten Sie schriftlich vor dem Flug.",
+      "bullets": ["Unverbindlich und kostenlos", "Festpreis vor dem Flug", "Antwort am selben Werktag"],
+      "primary": { "label": "Preis berechnen", "href": "/anfrage?leistung=drohnenvermessung", "intent": "calculator" },
+      "secondary": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" }
+    }
+  ]
+}

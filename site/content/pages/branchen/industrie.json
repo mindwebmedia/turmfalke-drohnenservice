@@ -1,0 +1,115 @@
+{
+  "_note": "Branchenseite Industrie und Gewerbe (Copy Agent Branchen). Recherche und Quellen: 03_content/research-branchen.md, Abschnitt 6. Belege außerhalb der Faktenliste: 183 tödliche Stürze von oder durch Dachflächen von Januar 2009 bis Februar 2023, davon 146 durch nicht tragfähige Bauteile, und der Hinweis, dass Inspektionen mit einer Drohne möglich sind (DGUV, 08.09.2023: https://www.dguv.de/de/mediencenter/pm/pressemitteilung_584786.jsp). Begehung alle 2 bis 3 Jahre für Hallen mit Stützweiten über 12 m, empfehlend (Hinweise der Bauministerkonferenz, September 2006: https://bau.bremen.de/sixcms/media.php/13/Hinweise%20zur%20Standsicherheit_September%202006.pdf). Angabe zur regelmäßigen Prüfung von PV Anlagen gegenüber dem Versicherer seit 01.01.2024 (TÜV SÜD: https://www.tuvsud.com/de-de/branchen/real-estate/technische-gebaeudeausruestung-und-aufzuege/pruefung-elektrische-anlagen-betriebsmittel). Praxis im Chemiepark, Werkschutz, fremde Anlagen hinter der Kamera (https://chemanager-online.com/de/news/chemiepark-knapsack-nutzt-industriedrohnen-fuer-mehr-sicherheit-und-effizienz). Geräte in explosionsgefährdeten Bereichen (https://www.komnet.nrw.de/_sitetools/dialog/26381). Zustimmung des Betreibers F38, Abstände F32, Brennweite F64. Dachfläche im Rechenbeispiel ist ein Beispielwert, der Button übergibt 3.000 m² an den Rechner. Annahmen (kein Flug in explosionsgefährdeten Bereichen, Vertraulichkeit, Regeln für Fremdfirmen im Festpreis) stehen in 03_content/FAKTEN_OFFEN-branchen.md.",
+  "type": "industry",
+  "teaser": "Für Industrie und Gewerbe: Hallendach, Anlagen und PV Flächen aus der Luft prüfen, ohne Gerüst und Hubsteiger.",
+  "seo": {
+    "title": "Drohne für Industrie und Gewerbe | {marke}",
+    "description": "Drohne für Industrie und Gewerbe im Saarland und in Rheinland-Pfalz: Hallendach, Anlagen und PV Flächen prüfen, ohne Gerüst. Einsatz ab {preis:industrie-einsatz} netto.",
+    "primaryKeyword": "drohne industrie",
+    "secondaryKeywords": ["drohneninspektion", "inspektion drohne", "fassadeninspektion", "pv anlage prüfen"]
+  },
+  "hero": {
+    "eyebrow": "Für Industrie und Gewerbe",
+    "h1": "Drohne für Industrie und Gewerbe: Inspektion von Dach und Anlage",
+    "sub": "Hallendächer, Rohrbrücken und Schornsteine sind schwer zugänglich. Die Drohne für die Industrie prüft sie ohne Gerüst und Hubsteiger und liefert Befunde mit Bild und Lage.",
+    "bullets": ["Befunde mit Bild, Lage und Priorität", "Wärmebild, Zoom und 3D in einem Einsatz", "Im Saarland und in Rheinland-Pfalz"],
+    "primaryCta": { "label": "Preis berechnen", "href": "/anfrage?leistung=industrieinspektion", "intent": "calculator" },
+    "secondaryCta": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" },
+    "visual": "hero-branche-industrie",
+    "priceFrom": "industrie-einsatz",
+    "note": "Richtpreis in einer Minute. Kontaktdaten erst am Ende."
+  },
+  "sections": [
+    {
+      "type": "problem",
+      "title": "Was die Instandhaltung auf Dach und Anlage bremst",
+      "items": [
+        { "icon": "alert", "title": "Dächer mit Lichtbändern", "text": "Die DGUV nennt für Januar 2009 bis Februar 2023 insgesamt 183 tödliche Arbeitsunfälle durch Stürze von oder durch Dachflächen. In 146 Fällen brachen nicht tragfähige Bauteile wie Lichtbänder, Lichtkuppeln oder Dachplatten." },
+        { "icon": "construction", "title": "Zugang kostet Zeit", "text": "Für Rohrbrücke, Schornstein oder Fassade braucht es sonst Gerüst, Hubsteiger oder Kletterer, und der Bereich darunter wird gesperrt." },
+        { "icon": "solar", "title": "PV Anlage auf der Halle", "text": "Bei der Prüfung der Elektroanlage nach Vorgaben der Versicherer geben Betreiber seit 2024 an, ob ihre PV Anlage regelmäßig geprüft wird." }
+      ],
+      "conclusion": "Die DGUV nennt die Drohne als Weg, Inspektionen vom Boden aus zu erledigen. Die Prüfung durch Ihre Fachleute ersetzt sie nicht."
+    },
+    {
+      "type": "useCases",
+      "id": "einsaetze",
+      "title": "Typische Einsätze: Drohneninspektion von Halle und Anlage",
+      "items": [
+        { "icon": "factory", "title": "Anlagen und Bauwerke", "text": "Rohrbrücken, Schornsteine, Silos und Fassaden in Zoomaufnahmen, auf Wunsch mit Wärmebild.", "href": "/leistungen/industrieinspektion", "linkLabel": "Zur Industrieinspektion" },
+        { "icon": "warehouse", "title": "Hallendach", "text": "Abdichtung, Entwässerung, Lichtbänder und Aufbauten im Detail, ohne dass jemand das Dach betritt.", "href": "/leistungen/dachinspektion", "linkLabel": "Zur Dachinspektion" },
+        { "icon": "thermal", "title": "PV Flächen", "text": "Wärmebild der laufenden Anlage: auffällige Module mit Bild und Lage, als Vorbereitung für die Elektrofachkraft.", "href": "/leistungen/pv-thermografie", "linkLabel": "Zur PV Thermografie" },
+        { "icon": "ruler", "title": "Halden und Flächen", "text": "Schüttgut, Lagerflächen und Gelände als Volumen und Aufmaß aus dem 3D Modell.", "href": "/leistungen/drohnenvermessung", "linkLabel": "Zur Drohnenvermessung" }
+      ],
+      "cta": { "label": "Preis berechnen", "href": "/anfrage?leistung=industrieinspektion", "intent": "calculator" }
+    },
+    {
+      "type": "process",
+      "id": "ablauf",
+      "tone": "muted",
+      "title": "So passt der Flug in Instandhaltung und Arbeitssicherheit",
+      "steps": [
+        { "title": "Freigabe", "text": "Im Abstand von 100 m zu Industrieanlagen darf nur mit Zustimmung des Betreibers geflogen werden. Die erteilen Sie selbst." },
+        { "title": "Abstimmung im Werk", "text": "Flugzeit und Flugweg legen wir mit Arbeitssicherheit und Werkschutz fest. Ihre Regeln für Fremdfirmen gelten auch für uns." },
+        { "title": "Flug", "text": "Unbeteiligte Personen überfliegen wir nicht. Beschäftigte im Flugbereich werden eingewiesen, oder der Bereich bleibt für den Flug frei." },
+        { "title": "Instandhaltung", "text": "Der Flugbefund nennt jeden Befund mit Bild, Lage und Priorität. Gerüst oder Hubsteiger planen Sie danach nur dort, wo es nötig ist." }
+      ],
+      "note": "Unser Ablauf: Preis berechnen, Festpreis und Termin, Flug vor Ort, Flugbefund erhalten."
+    },
+    {
+      "type": "richText",
+      "id": "rechenbeispiel",
+      "title": "Rechenbeispiel: Hallendach mit 3.000 m² Dachfläche",
+      "content": [
+        {
+          "type": "table",
+          "head": ["Posten", "Beispiel"],
+          "rows": [
+            ["Objekt", "Produktionshalle mit 3.000 m² Dachfläche (Beispielwert)"],
+            ["Dach", "Dach und Fassaden Check für {preis:dach-check} bis 500 m², dazu 2.500 m² zu je {preis:dach-m2-zuschlag}"],
+            ["Anlagen", "Industrieinspektion ab {preis:industrie-einsatz} je Einsatz, {preis:industrie-einsatztag} je Einsatztag"],
+            ["Zeit auf dem Dach", "keine, das Dach wird für den Flug nicht betreten"],
+            ["Festpreis", "Antwort am selben Werktag bei Anfragen bis 15 Uhr"],
+            ["Flugbefund", "innerhalb von 3 Werktagen nach dem Flug, beim Einsatztag nach Termin im Festpreis"],
+            ["Turnus", "Begehung alle 2 bis 3 Jahre bei über 12 m Stützweite (Hinweise der Bauministerkonferenz)"]
+          ]
+        }
+      ],
+      "cta": { "label": "Preis berechnen", "href": "/anfrage?leistung=dachinspektion&m2=3000", "intent": "calculator" }
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "title": "Häufige Fragen aus Industrie und Gewerbe zur Drohne",
+      "items": [
+        {
+          "question": "Stört der Flug den laufenden Betrieb?",
+          "answer": "Ganz ohne Abstimmung mit Ihrem Betrieb geht der Flug nicht. Unbeteiligte Personen dürfen nicht überflogen werden, der Abstand zu ihnen beträgt mindestens 30 m, im Langsamflug mindestens 5 m. Deshalb legen wir Flugzeit und Flugweg mit Ihnen fest, zum Beispiel in den Schichtwechsel oder über einen gesperrten Hof."
+        },
+        {
+          "question": "Fliegen Sie in explosionsgefährdeten Bereichen?",
+          "answer": "Nein, in explosionsgefährdeten Bereichen fliegen wir nicht. Dort gehören nur Geräte hin, die für die jeweilige Zone geeignet sind. Wir bleiben außerhalb und nehmen Details mit dem Zoom auf, laut Hersteller mit bis zu 252 mm Brennweite. Welche Bereiche das sind, sagen Sie uns vor dem Festpreis."
+        },
+        {
+          "question": "Was passiert mit den Aufnahmen aus unserem Werk?",
+          "answer": "Was mit den Aufnahmen aus Ihrem Werk geschieht, legen wir vor dem Flug schriftlich mit Ihnen fest. Dazu gehört, was im Bild sein darf, wer die Daten erhält und wie lange sie gespeichert werden. Eine Vereinbarung zur Vertraulichkeit können Sie dabei vorgeben. Wir nehmen das beauftragte Objekt auf. Nachbargrundstücke überfliegen wir nur mit Zustimmung."
+        },
+        {
+          "question": "Ersetzt die Drohneninspektion die wiederkehrende Prüfung?",
+          "answer": "Nein. Der Flugbefund ist eine Sichtprüfung aus der Luft mit Bild, Lage und Priorität, kein Sachverständigengutachten. Prüfungen durch Elektrofachkraft, Statiker oder andere Sachkundige bleiben nötig. Der Bericht zeigt diesen Fachleuten vorab, welche Stellen sie sich ansehen sollten."
+        },
+        {
+          "question": "Brauchen Sie eine Unterweisung oder einen Erlaubnisschein?",
+          "answer": "Ja, wenn Ihr Werk das für Fremdfirmen verlangt. Nennen Sie uns in der Anfrage, was gilt: Unterweisung, Erlaubnisschein, Schutzausrüstung, Anmeldung beim Werkschutz. Die Zeit dafür planen wir in den Festpreis ein."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "In einer Minute zum Richtpreis für Ihre Inspektion",
+      "text": "Nennen Sie Objekt, Fläche und Standort im Saarland oder in Rheinland-Pfalz. Wir prüfen Luftraum und Auflagen und nennen den Festpreis vor dem Flug.",
+      "bullets": ["Unverbindlich und kostenlos", "Festpreis vor dem Flug", "Antwort am selben Werktag"],
+      "primary": { "label": "Preis berechnen", "href": "/anfrage?leistung=industrieinspektion", "intent": "calculator" },
+      "secondary": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" }
+    }
+  ]
+}

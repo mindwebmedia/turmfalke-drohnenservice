@@ -1,0 +1,131 @@
+{
+  "_note": "Stadtseite St. Wendel vom Copy Agenten Regionen. Quellen je Aussage: 03_content/research-regionen.md, Abschnitte 1, 3 und 6.5, Fakten zu Wildschaden und Kitzrettung aus dem Leitfaden (F50, F53, F54). Strecke 9,6 bis 9,7 km, 8 bis 10 Minuten (zwei Routenrechner). Die Lage von {ort} „südlich“ folgt aus den Koordinaten beider Orte. Nicht geprüft: Status der Landestelle am Krankenhaus, welche Naturschutzgebiete im Stadtgebiet liegen. Kitzrettung ist Ehrenamt ohne Terminzusage (Briefing Abschnitt 4). Vor Livegang von Joel gegenlesen (FAKTEN_OFFEN-regionen.md).",
+  "type": "region",
+  "teaser": "Etwa 10 km ab {ort}, Anfahrt inklusive. Mit Hinweisen zu B 41, Bahn, Sonderlandeplatz Marpingen und Schutzgebieten im Landkreis.",
+  "seo": {
+    "title": "Drohnenservice St. Wendel | {marke}",
+    "description": "Drohnenservice in St. Wendel: Dachinspektion, Wärmebild und Wildschaden Doku. Basis {ort}, etwa 10 km, Anfahrt inklusive. Richtpreis in einer Minute.",
+    "primaryKeyword": "drohnenservice st. wendel",
+    "secondaryKeywords": ["dachinspektion st. wendel", "pv thermografie st. wendel", "kitzrettung st. wendel", "wildschaden st. wendel"]
+  },
+  "hero": {
+    "eyebrow": "Einsatzgebiet Saarland",
+    "h1": "Drohnenservice in St. Wendel",
+    "sub": "Sie erhalten einen Bericht mit Prioritäten zu Dach, PV Anlage oder Wildschaden in St. Wendel. Der Drohnenservice startet in {ort}, etwa 10 km südlich der Kreisstadt.",
+    "bullets": ["Etwa 10 km, rund 10 Minuten ab {ort}", "Erste Anfahrtszone: Anfahrt inklusive", "Festpreis vor dem Flug"],
+    "primaryCta": { "label": "Preis berechnen", "href": "/anfrage?ort=St.%20Wendel", "intent": "calculator" },
+    "secondaryCta": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" },
+    "visual": "hero-region-st-wendel",
+    "note": "Richtpreis in einer Minute. Kontaktdaten erst am Ende."
+  },
+  "sections": [
+    {
+      "type": "trust",
+      "items": [
+        { "icon": "clock", "label": "Antwort am selben Werktag" },
+        { "icon": "report", "label": "Bericht in 3 Werktagen" },
+        { "icon": "shield", "label": "EU Fernpilotenzeugnis A2" }
+      ]
+    },
+    {
+      "type": "useCases",
+      "id": "leistungen",
+      "title": "Drohnenservice in St. Wendel: Dach, PV Anlage und Wildschaden",
+      "intro": "Kreisstadt und 15 Dörfer, dazwischen Felder und Wald: Hier zählen Dach, Wärmebild und Wildschaden.",
+      "items": [
+        { "icon": "roof", "title": "Dachinspektion", "text": "Nach einem Sturm oder vor der Sanierung: der Zustand des Dachs in Zoomaufnahmen. Ab {preis:dach-check} für Gebäude bis 500 m² Dachfläche.", "href": "/leistungen/dachinspektion", "linkLabel": "Zur Dachinspektion" },
+        { "icon": "solar", "title": "PV Thermografie", "text": "Wärmebild für PV Anlagen auf Scheunen, Hallen und Wohnhäusern. Ab {preis:pv-check-gewerbe} für Anlagen bis 100 kWp.", "href": "/leistungen/pv-thermografie", "linkLabel": "Zur PV Thermografie" },
+        { "icon": "leaf", "title": "Wild und Landwirtschaft", "text": "Die Wildschaden Doku kostet {preis:wildschaden-doku} für Flächen bis 5 Hektar. Kitzrettung fliegen wir kostenlos im Ehrenamt, nach Verfügbarkeit.", "href": "/leistungen/wild-und-landwirtschaft", "linkLabel": "Zu Wild und Landwirtschaft" }
+      ],
+      "cta": { "label": "Preis berechnen", "href": "/anfrage?ort=St.%20Wendel", "intent": "calculator" },
+      "secondaryCta": { "label": "Alle Preise ansehen", "href": "/preise", "intent": "link" }
+    },
+    {
+      "type": "richText",
+      "id": "luftraum",
+      "tone": "muted",
+      "title": "Fliegen in St. Wendel: B 41, Bahn und Schutzgebiete",
+      "content": [
+        { "type": "p", "text": "Einen Flughafen gibt es bei St. Wendel nicht, dafür Schnellstraße, Bahn und viele Schutzgebiete. Wir prüfen:" },
+        {
+          "type": "ul",
+          "items": [
+            "**B 41 und Bahn:** Die B 41 quert das Stadtgebiet mit fünf Anschlussstellen, die Nahetalbahn führt durch die Stadt. Im Abstand von 100 m zu beiden ist ein Flug nur unter Bedingungen zulässig.",
+            "**Sonderlandeplatz Marpingen:** Westlich der Kreisstadt liegt ein Zentrum des Segelflugs. Im Abstand von 1,5 km zum Platz braucht ein Flug die Zustimmung des Betreibers.",
+            "**Krankenhaus:** Über dem Gelände und im Abstand von 100 m fliegen wir nur mit Zustimmung des Hauses.",
+            "**Schutzgebiete:** Im Landkreis gibt es 19 Naturschutzgebiete, im Norden beginnt der Nationalpark Hunsrück-Hochwald. Dort braucht jeder Flug die Zustimmung der Naturschutzbehörde.",
+            "**Wohngrundstücke:** In den Dörfern liegen viele Objekte zwischen Wohnhäusern. Über die Grundstücke der Nachbarn fliegen wir nur mit deren Zustimmung."
+          ]
+        },
+        { "type": "p", "text": "Den Standort gleichen wir mit der Karte der Digitalen Plattform Unbemannte Luftfahrt (dipul) ab. Vor jedem Einsatz prüfen wir, ob und unter welchen Auflagen am Standort geflogen werden darf. Was allgemein gilt, steht im [Ratgeber zu den Regeln für Drohnenflüge](/ratgeber/drohnenflug-regeln-saarland-rheinland-pfalz)." }
+      ]
+    },
+    {
+      "type": "richText",
+      "id": "objekte",
+      "title": "Typische Objekte und Aufgaben in St. Wendel",
+      "content": [
+        { "type": "p", "text": "St. Wendel hat rund 27.000 Einwohner in der Kernstadt und 15 Dörfern. Zwischen den Stadtteilen liegen Felder, Wiesen und Wald. Typisch sind:" },
+        {
+          "type": "ul",
+          "items": [
+            "Wohnhäuser und Höfe, vom Dach bis zur PV Anlage",
+            "Wiesen vor der Mahd und Felder mit Wildschaden",
+            "Hallen von Handel und Gewerbe in der Kernstadt",
+            "Kirchen und andere hohe Gebäude"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "serviceArea",
+      "id": "anfahrt",
+      "tone": "muted",
+      "title": "Anfahrt nach St. Wendel: etwa 10 km ab {ort}",
+      "intro": "St. Wendel liegt in der ersten Anfahrtszone, gleich nördlich unserer Basis. Die Anfahrt ist im Festpreis enthalten.",
+      "hints": ["Strecke: etwa 10 km", "Fahrzeit: rund 10 Minuten"],
+      "showTravelCosts": true,
+      "cta": { "label": "Preis berechnen", "href": "/anfrage?ort=St.%20Wendel", "intent": "calculator" }
+    },
+    {
+      "type": "richText",
+      "id": "projekte",
+      "title": "Projekte aus St. Wendel: Referenzen folgen",
+      "content": [
+        { "type": "p", "text": "Noch steht hier kein Projekt aus St. Wendel. Echte Einsätze aus dem Landkreis folgen, wenn die Kunden einverstanden sind. So lange hilft der [Beispielbericht](/projekte#beispielbericht)." }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "tone": "muted",
+      "title": "Häufige Fragen zum Drohnenservice in St. Wendel",
+      "items": [
+        {
+          "question": "Kostet die Anfahrt nach St. Wendel extra?",
+          "answer": "Nein. St. Wendel liegt etwa 10 km von {ort} entfernt, die Fahrt dauert rund 10 Minuten. Die Anfahrt ist im Festpreis enthalten, auch für Stadtteile wie Bliesen, Niederkirchen oder Winterbach."
+        },
+        {
+          "question": "Suchen Sie vor der Mahd Wiesen nach Rehkitzen ab?",
+          "answer": "Ja, im Ehrenamt und soweit Zeit ist. Die Kitzrettung ist kostenlos, einen Termin können wir nicht zusagen. Abgesucht wird am Morgen der Mahd bei erstem Licht, in Absprache mit dem Jagdpächter. Den Ablauf beschreibt der [Ratgeber zur Kitzrettung](/ratgeber/kitzrettung-drohne-ablauf)."
+        },
+        {
+          "question": "Wie belegen Sie einen Wildschaden?",
+          "answer": "Wir vermessen die Schadfläche aus der Luft und liefern einen Bildbericht als Unterlage für den Wildschadensschätzer. Wichtig ist die Frist: Im Saarland erlischt der Anspruch auf Ersatz, wenn der Schaden nicht binnen zwei Wochen nach Kenntnis bei der Gemeinde angemeldet wird. Melden Sie sofort an, der Bericht kann folgen. Stand: Dezember 2026."
+        },
+        {
+          "question": "Dürfen Sie im Nationalpark oder in Naturschutzgebieten fliegen?",
+          "answer": "Nur unter besonderen Bedingungen. Im Nationalpark Hunsrück-Hochwald braucht jeder Flug die Zustimmung der Naturschutzbehörde, über Naturschutzgebieten gelten ebenfalls Auflagen. Ob Ihre Fläche betroffen ist, prüfen wir vor dem Festpreis."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Richtpreis für Dach, PV Anlage oder Schadfläche in St. Wendel",
+      "text": "Den Festpreis erhalten Sie vor dem Flug, die Anfahrt ist darin enthalten.",
+      "bullets": ["Anfahrt bis 50 km inklusive", "Festpreis vor dem Flug", "Antwort am selben Werktag"],
+      "primary": { "label": "Preis berechnen", "href": "/anfrage?ort=St.%20Wendel", "intent": "calculator" },
+      "secondary": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" }
+    }
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "_note": "Leistungsseite 3D Modell, Copy Agent Leistungen A. Aufbau wie Drohnenvermessung. Das Hauptkeyword steht im Fließtext in der natürlichen Form „3D Modell vom Gebäude“. Der Begriff digitaler Zwilling wird einmal erklärt (Frage 2) und ehrlich abgegrenzt: Unser Modell liefert die Form der Außenhülle, keine Zustandsdaten. Quellen über die Faktenliste hinaus: Begriff digitaler Zwilling (BauNetz Wissen, https://www.baunetzwissen.de/glossar/d/digitaler-zwilling-9950211). Laserscan am Boden mit 1 bis 4 mm, Kran für große Höhen (Deutsche Energie Agentur, Leitfaden 3D Scannen 2024, https://dena.de/fileadmin/dena/Publikationen/PDFs/2024/Anforderungen_an_das_3D-Scannen_bei_seriellen_Sanierungsprojekten.pdf). 3D Gaussian Splatting in DJI Terra, Darstellung statt Messung (https://www.heliguy.com/blogs/posts/dji-terra-update-gaussian-splatting/). Spiegelnde Flächen, scharfe Kanten und Bäume örtlich ungenauer (https://support.pix4d.com/hc/en-us/articles/202558889). Senkrechte und schräge Aufnahmen (https://enterprise-insights.dji.com/de/blog/creating-digital-twins-with-dji-enterprise-drones). Prinzip der Photogrammetrie (Montanuniversität Leoben 2016, Seite 482, https://link.springer.com/content/pdf/10.1007/s00501-016-0527-x.pdf). Innenräume per Laserscanner: Anbieterangabe (https://greenox-group.de/digitaler-zwilling/). Vollständig in 03_content/research-leistungen-a.md Abschnitt 5. Annahmen in 03_content/FAKTEN_OFFEN-leistungen-a.md, vor allem: Inhalt des Berichts beim 3D Modell, Dateiformate, ob eine Szene aus Gaussian Splatting geliefert wird und zu welchem Preis, Karte 3D Visualisierung im Preisblock. Demo: Szene „halle“, dieselbe wie auf den Seiten Drohnenvermessung und 3D Visualisierung (Wunsch nach weiteren Szenen steht in SCHEMA_WUENSCHE-leistungen-a.md).",
+  "type": "service",
+  "teaser": "Ihr Gebäude als 3D Modell im Browser: drehen, nachmessen und per Link teilen. Dazu Punktwolke und Orthofoto für die Planung.",
+  "seo": {
+    "title": "3D Modell Gebäude ab {preis:aufmass-3d} netto | {marke}",
+    "description": "3D Modell vom Gebäude im Saarland und in Rheinland-Pfalz: Bestand zum Messen im Online Viewer, Grundlage für den digitalen Zwilling. Ab {preis:aufmass-3d} netto.",
+    "primaryKeyword": "3d modell gebäude",
+    "secondaryKeywords": ["3d scan gebäude", "3d modell erstellen lassen", "digitaler zwilling gebäude", "digitaler zwilling", "photogrammetrie", "gaussian splatting", "punktwolke"]
+  },
+  "hero": {
+    "eyebrow": "Leistung",
+    "h1": "3D Modell vom Gebäude im Saarland und in Rheinland-Pfalz",
+    "sub": "Sie drehen Ihr Gebäude im Browser, messen nach und teilen den Link mit Planern und Handwerkern. Das 3D Modell vom Gebäude zeigt Dach und Fassaden, wie sie am Flugtag dastehen.",
+    "bullets": ["Im Browser drehen, messen und teilen", "Punktwolke und Orthofoto für die Planung", "Festpreis für ein Gebäude oder bis 1 Hektar"],
+    "primaryCta": { "label": "Preis berechnen", "href": "/anfrage?leistung=3d-modell", "intent": "calculator" },
+    "secondaryCta": { "label": "Beispielbericht ansehen", "href": "/projekte#beispielbericht", "intent": "sample" },
+    "visual": "hero-3d-modell",
+    "priceFrom": "aufmass-3d",
+    "note": "Richtpreis in einer Minute. Kontaktdaten erst am Ende."
+  },
+  "sections": [
+    {
+      "type": "trust",
+      "items": [
+        { "icon": "price", "label": "Festpreis vor dem Flug", "text": "Sie kennen den Preis, bevor wir starten." },
+        { "icon": "badge", "label": "EU Fernpilotenzeugnis A2", "text": "Haftpflichtversichert bei jedem Flug." },
+        { "icon": "monitor", "label": "Online Viewer inklusive", "text": "Läuft im Browser. Ein Link genügt." },
+        { "icon": "scale", "label": "Keine amtliche Vermessung", "text": "Das Modell dient Planung, Angebot und Abstimmung." }
+      ]
+    },
+    {
+      "type": "problem",
+      "id": "ausgangslage",
+      "title": "Woran die Bestandsaufnahme am Gebäude oft scheitert",
+      "intro": "Wer umbaut, saniert oder ein Angebot schreibt, braucht das Gebäude, wie es heute dasteht.",
+      "items": [
+        { "icon": "layers", "title": "Der Bestand steht in keinem Plan", "text": "Anbauten, Gauben und Dachaufbauten kamen über die Jahre dazu. In den alten Plänen fehlen sie." },
+        { "icon": "ruler", "title": "Dach und Fassade sind schwer zu messen", "text": "Für Maße in der Höhe braucht es Leiter, Gerüst oder Hubsteiger." },
+        { "icon": "users", "title": "Jeder arbeitet mit anderen Fotos", "text": "Bauherr, Planer und Handwerker klären dieselbe Frage mehrmals vor Ort." }
+      ],
+      "conclusion": "Ein Flug nimmt Dach und Fassaden aus vielen Blickwinkeln auf. Am Modell sehen alle dasselbe und messen selbst nach."
+    },
+    {
+      "type": "deliverables",
+      "id": "ergebnis",
+      "tone": "muted",
+      "title": "Das bekommen Sie: 3D Modell, Punktwolke und Orthofoto",
+      "items": [
+        { "icon": "report", "title": "Flugbefund als PDF", "text": "Der Flugbefund ist Ihr Bericht: Ansichten des Modells mit Lage und Datum, Maße des Dachs und Angaben zur Genauigkeit.", "format": "PDF" },
+        { "icon": "cube", "title": "3D Modell im Online Viewer", "text": "Sie drehen das Gebäude im Browser und messen selbst nach. Den Link teilen Sie mit allen Beteiligten.", "format": "Link" },
+        { "icon": "layers", "title": "Punktwolke und Orthofoto", "text": "Das Gebäude in Millionen Punkten mit Lage und Höhe. Dazu ein maßhaltiges Luftbild, senkrecht von oben." },
+        { "icon": "download", "title": "Daten für Ihre Planung", "text": "Alle Ergebnisse als Dateien für die Software Ihres Planers. Das Format stimmen wir vor dem Flug ab." }
+      ],
+      "visual": "beispiel-3d-modell",
+      "note": "Beispiel zur Veranschaulichung. Kein Kundenprojekt. Erfasst wird, was aus der Luft sichtbar ist. Innenräume gehören nicht dazu.",
+      "cta": { "label": "Preis berechnen", "href": "/anfrage?leistung=3d-modell", "intent": "calculator" },
+      "secondaryCta": { "label": "Beispielbericht ansehen", "href": "/projekte#beispielbericht", "intent": "sample" }
+    },
+    {
+      "type": "viewer",
+      "id": "beispiel",
+      "title": "So sieht die Punktwolke aus, aus der ein 3D Modell entsteht",
+      "intro": "Drehen Sie die Halle mit Maus oder Finger. Aus solchen Punkten berechnet die Software die Flächen des Modells.",
+      "mode": "pointcloud",
+      "badge": "Beispiel",
+      "caption": "Beispiel zur Veranschaulichung. Kein Kundenprojekt.",
+      "pointcloud": {
+        "scene": "halle",
+        "poster": "demo-punktwolke-halle",
+        "facts": [
+          { "label": "Darstellung", "value": "Punktwolke einer Gewerbehalle" }
+        ]
+      }
+    },
+    {
+      "type": "process",
+      "id": "ablauf",
+      "tone": "muted",
+      "title": "3D Modell erstellen lassen: der Ablauf in vier Schritten",
+      "steps": [
+        { "title": "Preis berechnen", "text": "Sie wählen 3D Modell und nennen den Standort. Der Rechner zeigt sofort den Richtpreis.", "duration": "1 Minute" },
+        { "title": "Festpreis und Termin", "text": "Wir klären, wofür Sie das Modell brauchen: Planung, Aufmaß oder Präsentation. Dann erhalten Sie den Festpreis schriftlich.", "duration": "am selben Werktag" },
+        { "title": "Flug vor Ort", "text": "Die Drohne nimmt Dach und Fassaden in überlappenden Bildern auf, senkrecht und schräg. Ein Gerüst braucht es nicht." },
+        { "title": "Flugbefund erhalten", "text": "Sie erhalten Flugbefund, Daten und den Link zum 3D Modell im Online Viewer.", "duration": "3 Werktage" }
+      ],
+      "note": "Die Fristen gelten für Anfragen an Werktagen bis 15 Uhr."
+    },
+    {
+      "type": "pricing",
+      "id": "preise",
+      "title": "Was kostet ein 3D Modell vom Gebäude?",
+      "intro": "Das 3D Modell gehört zum Paket Aufmaß und 3D Modell. Alle Preise stehen auf der Seite [Preise](/preise).",
+      "packages": [
+        {
+          "name": "Aufmaß und 3D Modell",
+          "priceId": "aufmass-3d",
+          "description": "Für ein Gebäude oder eine Fläche bis 1 Hektar.",
+          "features": ["3D Modell im Online Viewer mit Messfunktion", "Per Link teilbar", "Punktwolke und Orthofoto", "Dachaufmaß und Volumenberechnung inklusive", "Daten für Ihre Planung", "Anfahrt bis 50 km ab {ort}"],
+          "note": "Größere Flächen: {preis:aufmass-hektar-zuschlag} je weiterem Hektar.",
+          "highlight": true,
+          "cta": { "label": "Preis berechnen", "href": "/anfrage?leistung=3d-modell", "intent": "calculator" }
+        },
+        {
+          "name": "3D Visualisierung",
+          "priceId": "visualisierung",
+          "description": "Geplanter Neubau oder Anbau im 3D Modell der echten Umgebung.",
+          "features": ["Mit Blender visualisiert", "Fünf Ansichten als Bild"],
+          "cta": { "label": "Preis berechnen", "href": "/anfrage?leistung=3d-visualisierung", "intent": "calculator" }
+        }
+      ],
+      "note": "Unternehmen sehen Nettopreise zzgl. USt. Privatkunden sehen über den Umschalter die Preise inklusive 19 % USt. Die Anfahrtszonen zeigt die Seite [Einsatzgebiet](/einsatzgebiet)."
+    },
+    {
+      "type": "calculator",
+      "id": "rechner",
+      "tone": "muted",
+      "title": "Richtpreis für Ihr 3D Modell berechnen",
+      "intro": "Für ein einzelnes Gebäude bleibt die Fläche bei 1 Hektar. Für ein Areal geben Sie die Fläche ein.",
+      "service": "3d-modell",
+      "note": "Richtpreis nach Ihren Angaben. Den Festpreis erhalten Sie, sobald Standort und Luftraum geprüft sind."
+    },
+    {
+      "type": "compare",
+      "id": "vergleich",
+      "title": "3D Scan vom Gebäude: Drohne oder Laserscanner am Boden",
+      "intro": "Beide Wege liefern eine Punktwolke, aber aus anderem Blickwinkel und mit anderer Genauigkeit.",
+      "criterionLabel": "Kriterium",
+      "columns": ["Drohne", "Laserscanner am Boden"],
+      "highlightColumn": 0,
+      "rows": [
+        { "label": "Dach und Dachaufbauten", "values": ["von oben im Bild", "für große Höhen kann ein Kran nötig sein"] },
+        { "label": "Innenräume", "values": ["nicht erfasst", "erfassbar"] },
+        { "label": "Genauigkeit", "values": ["im Bereich weniger Zentimeter", "1 bis 4 mm"] },
+        { "label": "Passt für", "values": ["Planung, Angebot, Aufmaß, Präsentation", "vorgefertigte Bauteile, Innenräume"] }
+      ],
+      "note": "Quellen: Leitfaden der Deutschen Energie Agentur zum 3D Scannen (2024) und Faustregel von Pix4D. Wer Millimeter braucht, braucht den Laserscanner."
+    },
+    {
+      "type": "tech",
+      "id": "technik",
+      "tone": "muted",
+      "title": "Photogrammetrie und Technik hinter dem 3D Modell in Kürze",
+      "intro": "Geflogen wird mit der DJI Matrice 5T, gerechnet mit der Software DJI Terra.",
+      "groups": [
+        {
+          "title": "Verfahren",
+          "specs": [
+            { "label": "Photogrammetrie", "value": "Maße aus überlappenden Bildern", "note": "Die Software findet dieselben Punkte in vielen Bildern und berechnet daraus Lage und Höhe." },
+            { "label": "Grenzen", "value": "Glas, Kanten, Bäume", "note": "Laut Pix4D örtlich ungenauer: spiegelnde Flächen, scharfe Kanten und Bäume." },
+            { "label": "3D Gaussian Splatting", "value": "fotorealistische Szene aus Fotos", "note": "Zum Zeigen, nicht zum Messen. Ob es zu Ihrem Projekt passt, klären wir vor dem Festpreis." }
+          ]
+        },
+        {
+          "title": "Drohne",
+          "specs": [
+            { "label": "RTK Positionierung", "value": "1 cm + 1 ppm in der Lage", "note": "Herstellerangabe zur Position der Drohne, nicht zur Genauigkeit des Modells." }
+          ]
+        }
+      ],
+      "note": "Herstellerangaben und Hinweise von Pix4D. Mehr auf der Seite [Technik](/technik)."
+    },
+    {
+      "type": "useCases",
+      "id": "fuer-wen",
+      "title": "Für wen sich ein 3D Modell des Bestands lohnt",
+      "items": [
+        { "icon": "compass", "title": "Architekten und Planer", "text": "Sie planen Umbau und Sanierung am Bestand von heute statt an alten Plänen.", "href": "/branchen/architekten", "linkLabel": "Zu Architekten und Planern" },
+        { "icon": "construction", "title": "Bauunternehmen und Bauträger", "text": "Angebot und Arbeitsvorbereitung stützen sich auf Maße aus dem Modell.", "href": "/branchen/bauunternehmen", "linkLabel": "Zu den Bauunternehmen" },
+        { "icon": "roof", "title": "Dachdecker und Zimmerer", "text": "Dachflächen, Gauben und Anschlüsse messen Sie am Schreibtisch nach.", "href": "/branchen/dachdecker", "linkLabel": "Zu Dachdeckern und Zimmerern" }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "title": "Häufige Fragen zu 3D Modell und digitalem Zwilling",
+      "items": [
+        {
+          "question": "Was kostet ein 3D Modell vom Gebäude?",
+          "answer": "Ein 3D Modell vom Gebäude kostet {preis:aufmass-3d} im Paket Aufmaß und 3D Modell. Der Preis gilt für ein Gebäude oder eine Fläche bis 1 Hektar, jeder weitere Hektar kostet {preis:aufmass-hektar-zuschlag}. Online Viewer und Anfahrt bis 50 km ab {ort} sind enthalten."
+        },
+        {
+          "question": "Ist das 3D Modell ein digitaler Zwilling?",
+          "answer": "Das 3D Modell ist die Grundlage für einen digitalen Zwilling, aber noch keiner. Ein digitaler Zwilling verknüpft laut BauNetz Wissen die Form eines Bauwerks mit weiteren Daten, etwa zu Material und Zustand. Unser Modell liefert die Form: die Außenhülle am Tag des Fluges."
+        },
+        {
+          "question": "Wie genau ist das 3D Modell?",
+          "answer": "Das 3D Modell ist im Bereich weniger Zentimeter genau, abhängig von Flughöhe und Verortung. Für Millimeter braucht es einen Laserscan am Boden. Das Modell ist keine amtliche Vermessung. Mehr im [Ratgeber zu Genauigkeit und Kosten](/ratgeber/drohnenvermessung-genauigkeit-kosten)."
+        },
+        {
+          "question": "Erfasst der 3D Scan vom Gebäude auch Innenräume?",
+          "answer": "Nein, der 3D Scan vom Gebäude erfasst nur, was aus der Luft sichtbar ist: Dach, Fassaden und Grundstück. Innenräume und verdeckte Flächen, etwa hinter dichtem Bewuchs, fehlen im Modell. Innenräume nimmt ein Laserscanner am Boden auf, den wir nicht anbieten."
+        },
+        {
+          "question": "Bei welchem Wetter fliegen Sie für das 3D Modell?",
+          "answer": "Für das 3D Modell fliegen wir bei trockenem Wetter, wenig Wind und Tageslicht. Schnee verdeckt die Dachfläche, denn die Kamera erfasst nur, was sie sieht. Bei Regen, Nebel oder starkem Wind nennen wir Ihnen einen neuen Termin."
+        },
+        {
+          "question": "Brauchen Sie eine Genehmigung für den Flug am Gebäude?",
+          "answer": "Ob der Flug am Gebäude eine Genehmigung braucht, hängt vom Standort ab. Vor jedem Einsatz prüfen wir, ob und unter welchen Auflagen am Standort geflogen werden darf. Nötig ist außerdem die Zustimmung des Eigentümers. Was dabei gilt, erklärt der [Ratgeber zu den Regeln für Drohnenflüge](/ratgeber/drohnenflug-regeln-saarland-rheinland-pfalz)."
+        },
+        {
+          "question": "Was ist mit Nachbarn und Datenschutz?",
+          "answer": "Wir nehmen das beauftragte Objekt auf. Nachbargrundstücke überfliegen wir nur mit Zustimmung. Sobald Personen erkennbar erfasst werden, gilt die Datenschutz Grundverordnung. Für die Schrägbilder der Fassaden fliegt die Drohne um das Gebäude herum. Informieren Sie deshalb Bewohner und Nachbarn vorher."
+        }
+      ]
+    },
+    {
+      "type": "links",
+      "source": "related",
+      "title": "Passend zum 3D Modell: Branchen, Regionen, weitere Leistungen",
+      "items": [
+        { "label": "Drohnenvermessung", "href": "/leistungen/drohnenvermessung", "text": "Aufmaß und Volumen im Gelände." },
+        { "label": "3D Visualisierung", "href": "/leistungen/3d-visualisierung", "text": "Geplanter Neubau in echter Umgebung." }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "In einer Minute zum Richtpreis für Ihr 3D Modell",
+      "text": "Nennen Sie Gebäude und Standort im Saarland oder in Rheinland-Pfalz. Den Festpreis nennen wir schriftlich vor dem Flug.",
+      "bullets": ["Unverbindlich und kostenlos", "Festpreis vor dem Flug", "Antwort am selben Werktag"],
+      "primary": { "label": "Preis berechnen", "href": "/anfrage?leistung=3d-modell", "intent": "calculator" },
+      "secondary": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" }
+    }
+  ]
+}

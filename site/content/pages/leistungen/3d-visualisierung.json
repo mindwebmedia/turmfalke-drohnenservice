@@ -1,0 +1,388 @@
+{
+  "_note": "Leistungsseite 3D Visualisierung und Animation, Copy Agent Leistungen B. Reihenfolge nach Auftrag: erster Bildschirm, Belege, Problem, Ergebnis, Demo, Ablauf, Preis, Vergleich, Technik, Für wen, Fragen, verwandte Leistungen, Abschluss. Kein Block calculator, weil es nur einen Projektpreis gibt. Zweite Aktion nach Leitfaden 5.2: Rückruf anfordern. Quellen außerhalb der Faktenliste: Blender als freie 3D Software: https://www.blender.org/about/. KI Verordnung (EU) 2024/1689, Artikel 50, Offenlegung täuschend echter KI Inhalte, Geltung der Transparenzregeln seit August 2026: https://artificialintelligenceact.eu/article/50/ und https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai (Stand 27.11.2026). Wind bei Start und Landung 12 m/s: https://enterprise.dji.com/matrice-5t/specs. Die Punktwolke im Block viewer ist die Demo Szene halle, kein Kundenprojekt. Alles Weitere in 03_content/research-leistungen-b.md. Offene Annahmen (Vorschau zur Freigabe, Formate der Pläne, Kennzeichnung von KI Filmen, keine erkennbaren Personen in den Ansichten) in 03_content/FAKTEN_OFFEN-leistungen-b.md.",
+  "type": "service",
+  "teaser": "Ihr Bauvorhaben im 3D Scan der echten Umgebung: fünf Ansichten nach Ihren Plänen, auf Wunsch Animation und kurzer Film.",
+  "seo": {
+    "title": "3D Visualisierung und Animation | {marke}",
+    "description": "3D Visualisierung im Saarland und in Rheinland-Pfalz: Ihr Bauvorhaben im 3D Scan der echten Umgebung, fünf Ansichten nach Ihren Plänen. Ab {preis:visualisierung} netto.",
+    "primaryKeyword": "3d visualisierung",
+    "secondaryKeywords": [
+      "architekturvisualisierung",
+      "immobilien visualisierung",
+      "3d visualisierung immobilien",
+      "3d animation erstellen lassen"
+    ]
+  },
+  "hero": {
+    "eyebrow": "Visualisierung und Animation",
+    "h1": "3D Visualisierung für Bauvorhaben im Saarland und in Rheinland-Pfalz",
+    "sub": "Ihr Bauvorhaben steht im 3D Scan des echten Grundstücks, bevor gebaut wird. Die 3D Visualisierung zeigt Bauherrn, Nachbarn und Gemeinderat fünf Ansichten vom Ort.",
+    "bullets": [
+      "Fünf Ansichten nach Ihren Plänen",
+      "Umgebung aus dem Drohnenscan",
+      "Festpreis vor dem Flug"
+    ],
+    "primaryCta": {
+      "label": "Preis berechnen",
+      "href": "/anfrage?leistung=3d-visualisierung",
+      "intent": "calculator"
+    },
+    "secondaryCta": {
+      "label": "Rückruf anfordern",
+      "href": "/kontakt#rueckruf",
+      "intent": "callback"
+    },
+    "visual": "hero-3d-visualisierung",
+    "priceFrom": "visualisierung",
+    "note": "Richtpreis in einer Minute. Kontaktdaten erst am Ende."
+  },
+  "sections": [
+    {
+      "type": "trust",
+      "items": [
+        {
+          "icon": "price",
+          "label": "Festpreis vor dem Flug"
+        },
+        {
+          "icon": "layers",
+          "label": "Scan und Bild aus einem Haus"
+        },
+        {
+          "icon": "sparkles",
+          "label": "KI Filme sind gekennzeichnet"
+        },
+        {
+          "icon": "pin",
+          "label": "Basis Ottweiler"
+        }
+      ]
+    },
+    {
+      "type": "problem",
+      "title": "Warum Pläne und freie Renderings oft nicht überzeugen",
+      "intro": "Wer ein Bauvorhaben erklären muss, wird nach der Wirkung am Ort gefragt.",
+      "items": [
+        {
+          "icon": "eye",
+          "title": "Pläne lesen nur Fachleute",
+          "text": "Grundriss und Ansicht sagen Bauherrn, Nachbarn und Gemeinderat wenig. Die Höhe neben dem Nachbarhaus bleibt Vorstellungssache."
+        },
+        {
+          "icon": "image",
+          "title": "Rendering auf der grünen Wiese",
+          "text": "Ein Bild ohne echte Umgebung zeigt das Gebäude, aber nicht den Ort. Hang, Straße, Bäume und Nachbarbebauung fehlen oder sind frei gestaltet."
+        },
+        {
+          "icon": "briefcase",
+          "title": "Vertrieb vor dem ersten Spatenstich",
+          "text": "Wohnungen und Gewerbeflächen werden angeboten, bevor der Rohbau steht. Der Vertrieb braucht Bilder von einem Gebäude, das es noch nicht gibt."
+        }
+      ],
+      "conclusion": "Wir setzen Ihr Gebäude nach Ihren Plänen in einen 3D Scan des echten Grundstücks. Alle Beteiligten sehen dasselbe Bild."
+    },
+    {
+      "type": "deliverables",
+      "id": "ergebnis",
+      "tone": "muted",
+      "title": "Das bekommen Sie: fünf Ansichten, auf Wunsch Film",
+      "intro": "Grundlage ist ein 3D Modell der echten Umgebung aus dem Drohnenflug. Darin steht Ihr Gebäude, gebaut in Blender nach Ihren Plänen.",
+      "items": [
+        {
+          "icon": "image",
+          "title": "Fünf Ansichten als Bild",
+          "text": "Ihr Bauvorhaben aus fünf Blickwinkeln, zum Beispiel von der Straße, vom Nachbargrundstück und aus der Luft. Die Standpunkte legen Sie mit uns fest.",
+          "format": "Bilddatei"
+        },
+        {
+          "icon": "check-circle",
+          "title": "Vorschau zur Freigabe",
+          "text": "Sie sehen Blickwinkel, Baukörper und Material in einer Vorschau. Erst nach Ihrer Freigabe berechnen wir die fertigen Ansichten."
+        },
+        {
+          "icon": "video",
+          "title": "Animation",
+          "text": "Auf Wunsch ein Kameraflug um das Gebäude, berechnet in Blender aus demselben Modell.",
+          "format": "Video"
+        },
+        {
+          "icon": "sparkles",
+          "title": "Kurzer Film mit KI Video",
+          "text": "Auf Wunsch kurze Filme für Website und Social Media. Jeder KI Film ist als mit KI erzeugt gekennzeichnet.",
+          "format": "Video"
+        }
+      ],
+      "note": "Die Visualisierung zeigt Ihr Bauvorhaben nach Ihren Plänen. Sie ist eine Darstellung und keine Bauvorlage.",
+      "cta": {
+        "label": "Preis berechnen",
+        "href": "/anfrage?leistung=3d-visualisierung",
+        "intent": "calculator"
+      },
+      "secondaryCta": {
+        "label": "Rückruf anfordern",
+        "href": "/kontakt#rueckruf",
+        "intent": "callback"
+      }
+    },
+    {
+      "type": "viewer",
+      "id": "beispiel",
+      "title": "So sieht ein 3D Scan aus, in den wir Ihr Gebäude setzen",
+      "intro": "Ziehen Sie mit Maus oder Finger. Aus den Luftbildern eines Drohnenflugs entsteht eine solche Punktwolke. Darin steht später Ihr geplantes Gebäude.",
+      "mode": "pointcloud",
+      "badge": "Beispiel",
+      "caption": "Beispiel zur Veranschaulichung. Kein Kundenprojekt.",
+      "pointcloud": {
+        "scene": "neubau",
+        "poster": "demo-punktwolke-halle"
+      }
+    },
+    {
+      "type": "process",
+      "id": "ablauf",
+      "tone": "muted",
+      "title": "So läuft die 3D Visualisierung ab: vier Schritte",
+      "steps": [
+        {
+          "title": "Preis berechnen",
+          "text": "Sie beschreiben Bauvorhaben und Standort. Der Rechner nennt sofort den Richtwert.",
+          "duration": "1 Minute"
+        },
+        {
+          "title": "Festpreis und Termin",
+          "text": "Wir sichten Ihre Pläne, prüfen Standort und Luftraum und nennen Festpreis und Liefertermin.",
+          "duration": "am selben Werktag"
+        },
+        {
+          "title": "Flug vor Ort",
+          "text": "Die Drohne nimmt Grundstück und Umgebung aus vielen Blickwinkeln auf. Daraus berechnen wir das 3D Modell der Umgebung."
+        },
+        {
+          "title": "Ergebnis erhalten",
+          "text": "Wir bauen Ihr Gebäude in Blender, setzen es in den Scan und liefern nach Ihrer Freigabe die fünf Ansichten.",
+          "duration": "Termin im Festpreis"
+        }
+      ],
+      "note": "Die Antwort am selben Werktag gilt für Anfragen an Werktagen bis 15 Uhr."
+    },
+    {
+      "type": "pricing",
+      "id": "preise",
+      "title": "Was kostet eine 3D Visualisierung?",
+      "intro": "Die 3D Visualisierung hat einen Projektpreis. Der Richtwert gilt für einen Neubau oder Anbau mit fünf Ansichten.",
+      "packages": [
+        {
+          "name": "3D Visualisierung",
+          "priceId": "visualisierung",
+          "description": "Geplanter Neubau oder Anbau im 3D Modell der echten Umgebung.",
+          "features": [
+            "Drohnenflug und 3D Scan der Umgebung",
+            "Ihr Gebäude in Blender nach Ihren Plänen",
+            "Fünf Ansichten als Bild",
+            "Anfahrt bis 50 km ab {ort}"
+          ],
+          "note": "Animation und kurze Filme stehen mit Umfang und Preis im Festpreis.",
+          "highlight": true,
+          "cta": {
+            "label": "Preis berechnen",
+            "href": "/anfrage?leistung=3d-visualisierung",
+            "intent": "calculator"
+          }
+        }
+      ],
+      "note": "Unternehmen sehen Nettopreise zzgl. USt. Privatkunden sehen über den Umschalter die Preise inklusive 19 % USt."
+    },
+    {
+      "type": "compare",
+      "tone": "muted",
+      "title": "3D Scan, freies Rendering oder Fotomontage",
+      "intro": "Drei Wege, ein geplantes Gebäude zu zeigen.",
+      "criterionLabel": "Kriterium",
+      "columns": [
+        "Im 3D Scan",
+        "Freies Rendering",
+        "Fotomontage"
+      ],
+      "highlightColumn": 0,
+      "rows": [
+        {
+          "label": "Umgebung",
+          "values": [
+            "Echt: Gelände, Straße, Nachbarbebauung",
+            "Frei gestaltet oder neutral",
+            "Echt, aus einem Foto"
+          ]
+        },
+        {
+          "label": "Blickwinkel",
+          "values": [
+            "Frei wählbar, auch als Kameraflug",
+            "Frei wählbar",
+            "Fest durch das Foto"
+          ]
+        },
+        {
+          "label": "Größe zur Umgebung",
+          "values": [
+            "Gebäude steht maßstäblich im Scan",
+            "Hängt vom Nachbau der Umgebung ab",
+            "Nach Augenmaß eingepasst"
+          ]
+        },
+        {
+          "label": "Grenze",
+          "values": [
+            "Flug muss am Standort möglich sein",
+            "Sagt wenig über die Wirkung am Ort",
+            "Neue Ansicht braucht ein neues Foto"
+          ]
+        }
+      ],
+      "note": "Eigene Einschätzung. Welcher Weg passt, hängt vom Zweck der Bilder ab."
+    },
+    {
+      "type": "tech",
+      "title": "Technik und Werkzeuge in Kürze",
+      "intro": "Vom Flug bis zum Bild bleiben alle Schritte in einem Haus.",
+      "groups": [
+        {
+          "specs": [
+            {
+              "label": "Drohne",
+              "value": "DJI Matrice 5T, 50 Megapixel",
+              "note": "Scharfe Luftbilder mit genauer Position als Grundlage für den Scan."
+            },
+            {
+              "label": "Auswertung",
+              "value": "DJI Terra",
+              "note": "Berechnet aus den Luftbildern Punktwolke und 3D Modell."
+            },
+            {
+              "label": "Modell und Bild",
+              "value": "Blender",
+              "note": "Freie 3D Software für Modell, Material, Licht und die Berechnung der Ansichten."
+            },
+            {
+              "label": "KI Video",
+              "value": "nur für kurze Filme",
+              "note": "Für Stimmung im Marketing. Nicht für Maße, Befunde oder Entscheidungen."
+            }
+          ]
+        }
+      ],
+      "note": "Angaben zur Drohne laut Hersteller. Mehr auf der Seite [Technik](/technik)."
+    },
+    {
+      "type": "useCases",
+      "tone": "muted",
+      "title": "Für wen sich die 3D Visualisierung lohnt",
+      "items": [
+        {
+          "icon": "construction",
+          "title": "Bauunternehmen und Bauträger",
+          "text": "Wohnungen und Gewerbeflächen zeigen, bevor der Rohbau steht.",
+          "href": "/branchen/bauunternehmen",
+          "linkLabel": "Zur Branche Bauunternehmen"
+        },
+        {
+          "icon": "compass",
+          "title": "Architekten und Planer",
+          "text": "Den Entwurf im Bestand prüfen und dem Bauherrn am Ort erklären.",
+          "href": "/branchen/architekten",
+          "linkLabel": "Zur Branche Architekten"
+        },
+        {
+          "icon": "landmark",
+          "title": "Kommunen",
+          "text": "Ein Bauvorhaben in Ausschuss, Rat und Bürgerinformation anschaulich machen.",
+          "href": "/branchen/kommunen",
+          "linkLabel": "Zur Branche Kommunen"
+        },
+        {
+          "icon": "building",
+          "title": "Hausverwaltung und Immobilien",
+          "text": "Anbau, Aufstockung oder Neubau den Eigentümern vor dem Beschluss zeigen.",
+          "href": "/branchen/hausverwaltung",
+          "linkLabel": "Zur Branche Hausverwaltung"
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "title": "Häufige Fragen zur 3D Visualisierung",
+      "items": [
+        {
+          "question": "Was kostet eine 3D Visualisierung?",
+          "answer": "Eine 3D Visualisierung kostet ab {preis:visualisierung}. Das ist der Richtwert für einen Neubau oder Anbau mit Drohnenflug, 3D Scan der Umgebung und fünf Ansichten. Der Preis ist ein Projektpreis: Größe des Bauvorhabens, Zahl der Ansichten und eine Animation verändern ihn. Den Festpreis erhalten Sie schriftlich, bevor wir fliegen. Alle Preise stehen auf der Seite [Preise](/preise)."
+        },
+        {
+          "question": "Welche Unterlagen brauchen Sie für die Visualisierung?",
+          "answer": "Für die Visualisierung brauchen wir Ihre Pläne: Lageplan, Grundrisse, Ansichten und Schnitte, als PDF oder als CAD Datei. Gibt es schon ein 3D Modell Ihres Architekten, bauen wir darauf auf. Dazu kommen Angaben zu Fassade, Dach und Farben. Was in den Plänen fehlt, klären wir vor dem Festpreis."
+        },
+        {
+          "question": "Welches Wetter braucht der Flug für den 3D Scan?",
+          "answer": "Für den 3D Scan fliegen wir bei trockenem Wetter und Tageslicht. Bei Regen, Nebel oder starkem Wind verschieben wir den Flug und stimmen einen neuen Termin mit Ihnen ab. Der Hersteller nennt für Start und Landung der Drohne höchstens 12 m/s Wind."
+        },
+        {
+          "question": "Dürfen Sie über dem Baugrundstück und den Nachbarn fliegen?",
+          "answer": "Über Ihrem Baugrundstück fliegen wir mit Ihrer Zustimmung. Über Wohngrundstücken der Nachbarn darf eine Kameradrohne nur mit deren ausdrücklicher Zustimmung fliegen. Vor jedem Einsatz prüfen wir, ob und unter welchen Auflagen am Standort geflogen werden darf. Mehr dazu steht im [Ratgeber zu den Regeln für Drohnenflüge](/ratgeber/drohnenflug-regeln-saarland-rheinland-pfalz)."
+        },
+        {
+          "question": "Was ist mit Nachbarhäusern und Personen im Bild?",
+          "answer": "Nachbarhäuser erscheinen in der Visualisierung so, wie sie von außen zu sehen sind. Wir nehmen das beauftragte Objekt auf. Nachbargrundstücke überfliegen wir nur mit Zustimmung. Sobald Personen erkennbar erfasst werden, gilt die Datenschutz Grundverordnung. In den fertigen Ansichten zeigen wir deshalb keine erkennbaren Personen und keine Kennzeichen."
+        },
+        {
+          "question": "Ist die 3D Visualisierung verbindlich, etwa für den Bauantrag?",
+          "answer": "Nein, die 3D Visualisierung ist keine Bauvorlage und kein amtlicher Lageplan. Sie zeigt, wie das Gebäude nach Ihren Plänen am Ort wirkt. Die Maße des Neubaus stammen aus Ihren Plänen, die Umgebung aus dem Scan. Farben und Materialien sind eine Annäherung. Ändert sich die Planung, ändert sich das Bild."
+        },
+        {
+          "question": "Wo setzen Sie KI ein und wo nicht?",
+          "answer": "KI setzen wir nur für kurze Filme und Stimmungsbilder im Marketing ein. Ein KI Video kann Einzelheiten verändern oder hinzufügen. Die fünf Ansichten und jede Animation, die als Grundlage für eine Entscheidung dient, entstehen deshalb in Blender aus Scan und Plänen.\n\nJeden KI Film kennzeichnen wir als mit KI erzeugt, KI Bilder als Symbolbild. In Befunden und Messwerten setzen wir keine KI ein."
+        }
+      ]
+    },
+    {
+      "type": "links",
+      "source": "related",
+      "title": "Verwandte Leistungen, Branchen und Regionen",
+      "items": [
+        {
+          "label": "3D Modell",
+          "href": "/leistungen/3d-modell",
+          "text": "Der Bestand als 3D Modell mit Messfunktion im Online Viewer."
+        },
+        {
+          "label": "Drohnenvermessung",
+          "href": "/leistungen/drohnenvermessung",
+          "text": "Aufmaß von Grundstück und Gelände als Grundlage der Planung."
+        },
+        {
+          "label": "Baudokumentation",
+          "href": "/leistungen/baudokumentation",
+          "text": "Wenn gebaut wird: jeden Monat derselbe Blick von oben."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "In einer Minute zum Richtwert für Ihr Bauvorhaben",
+      "text": "Beschreiben Sie Bauvorhaben und Standort. Den Festpreis mit Liefertermin erhalten Sie, bevor wir fliegen.",
+      "bullets": [
+        "Unverbindlich und kostenlos",
+        "Festpreis vor dem Flug",
+        "Antwort am selben Werktag"
+      ],
+      "primary": {
+        "label": "Preis berechnen",
+        "href": "/anfrage?leistung=3d-visualisierung",
+        "intent": "calculator"
+      },
+      "secondary": {
+        "label": "Rückruf anfordern",
+        "href": "/kontakt#rueckruf",
+        "intent": "callback"
+      }
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "_note": "Preisseite vom Lead Copywriter. Preistabelle und Rechner lesen ihre Zahlen aus site.config.ts. Achtung: Die Konfiguration führt noch den Zuschlag Volumenberechnung (aufmass-volumen, 190 €). Laut Briefing Abschnitt 4 ist die Volumenberechnung im Paket Aufmaß und 3D Modell enthalten. Wunsch steht in 03_content/SCHEMA_WUENSCHE.md. Preise mit Stern im Briefing sind Vorschläge (FAKTEN_OFFEN.md Z14).",
+  "type": "pricing",
+  "label": "Preise",
+  "teaser": "Alle Pakete mit Festpreis, der Rechner für den Richtpreis und die Kosten der Anfahrt.",
+  "seo": {
+    "title": "Drohnenservice Preise und Rechner | {marke}",
+    "description": "Was ein Drohneneinsatz kostet: alle Festpreise, Rechner für den Richtpreis und Kosten der Anfahrt. Preise netto zzgl. USt, für Privatkunden inklusive.",
+    "primaryKeyword": "drohnenservice preise",
+    "secondaryKeywords": ["drohnenaufnahmen kosten", "thermografie kosten", "drohnenvermessung kosten", "dachinspektion kosten", "pv thermografie kosten"]
+  },
+  "hero": {
+    "eyebrow": "Preise",
+    "h1": "Drohnenservice Preise: Festpreise für jede Leistung",
+    "sub": "Hier steht, was ein Einsatz kostet. Der Rechner nennt in einer Minute den Richtpreis für Ihr Objekt, den Festpreis erhalten Sie vor dem Flug.",
+    "bullets": ["Festpreis vor dem Flug", "Anfahrt bis 50 km inklusive", "Unternehmen netto, Privatkunden brutto"],
+    "primaryCta": { "label": "Preis berechnen", "href": "/preise#rechner", "intent": "calculator" },
+    "secondaryCta": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" },
+    "visual": "hero-preise",
+    "note": "Der Rechner braucht keine Kontaktdaten."
+  },
+  "sections": [
+    {
+      "type": "calculator",
+      "id": "rechner",
+      "tone": "muted",
+      "title": "Richtpreis berechnen: Leistung und Größe angeben",
+      "intro": "Wählen Sie die Leistung und geben Sie die Größe an. Eine Schätzung reicht.",
+      "note": "Richtpreis nach Ihren Angaben. Den Festpreis nennen wir, nachdem wir Standort und Luftraum geprüft haben."
+    },
+    {
+      "type": "priceTable",
+      "id": "preisliste",
+      "title": "Alle Preise für Drohneneinsätze im Überblick",
+      "intro": "Die Tabelle zeigt jedes Paket mit Umfang und Zuschlägen. Unternehmen sehen Nettopreise zzgl. USt. Privatkunden sehen über den Umschalter die Preise inklusive 19 % USt.",
+      "showTravel": true,
+      "showPartner": true,
+      "note": "Preise mit dem Zusatz „ab“ hängen vom Umfang ab, den Festpreis nennen wir vor dem Flug. Kitzrettung ist ein Ehrenamt und nur nach Verfügbarkeit möglich.",
+      "cta": { "label": "Preis berechnen", "href": "/anfrage", "intent": "calculator" }
+    },
+    {
+      "type": "richText",
+      "id": "preisregeln",
+      "tone": "muted",
+      "title": "So setzen sich die Preise zusammen",
+      "content": [
+        { "type": "p", "text": "Jedes Paket hat einen Grundpreis für einen festen Umfang. Ist das Objekt größer, kommt ein Zuschlag je Einheit dazu. Die Regeln im Einzelnen:" },
+        {
+          "type": "ul",
+          "items": [
+            "PV Thermografie: {preis:pv-check-gewerbe} für Anlagen bis 100 kWp. Darüber kommen {preis:pv-kwp-zuschlag} je kWp dazu. Parks ab 1 MWp rechnen wir mit {preis:pv-check-gross} je Einsatztag.",
+            "Dachinspektion: {preis:dach-check} für Gebäude bis 500 m² Dachfläche. Darüber kommen {preis:dach-m2-zuschlag} je m² dazu. Das Wärmebild zum Dach kostet {preis:dach-waermebild} zusätzlich.",
+            "Gebäudethermografie: {preis:waerme-check} für den Wärme Check Gebäude, nur in der Heizperiode.",
+            "Vermessung und 3D Modell: {preis:aufmass-3d} für ein Gebäude oder bis 1 Hektar, Volumenberechnung inklusive. Jeder weitere Hektar kostet {preis:aufmass-hektar-zuschlag}.",
+            "Baudokumentation: {preis:baustellen-abo-monatlich} im Monat für einen Flug im Monat.",
+            "Wildschaden Doku: {preis:wildschaden-doku} für Flächen bis 5 Hektar."
+          ]
+        },
+        { "type": "callout", "variant": "info", "title": "Netto oder brutto?", "text": "Unternehmen sehen Nettopreise zzgl. USt. Privatkunden sehen über den Umschalter die Preise inklusive 19 % USt. Die Auswahl gilt für alle Preise auf dieser Website." }
+      ]
+    },
+    {
+      "type": "richText",
+      "id": "inklusive",
+      "title": "Das ist in jedem Festpreis enthalten",
+      "content": [
+        {
+          "type": "ul",
+          "items": [
+            "Prüfung von Standort und Luftraum vor dem Flug",
+            "Flug mit der Technik, die das Paket braucht: Wärmebild, Zoom oder Vermessung",
+            "Auswertung der Aufnahmen",
+            "Flugbefund als PDF bei allen Paketen mit Bericht",
+            "Zugang zum Online Viewer",
+            "Anfahrt bis 50 km ab {ort}"
+          ]
+        },
+        { "type": "callout", "variant": "info", "title": "Wann kommt etwas dazu?", "text": "Wenn das Objekt größer ist als im Paket genannt, wenn die Anfahrt über 50 km liegt oder wenn Sie eine Zusatzleistung wie das Wärmebild zum Dach wünschen. Jeder Zuschlag steht in der Preisliste und im Festpreis, bevor wir fliegen." }
+      ]
+    },
+    {
+      "type": "promise",
+      "tone": "muted",
+      "title": "Worauf Sie sich beim Preis verlassen können",
+      "items": [
+        { "icon": "price", "title": "Festpreis vor dem Flug", "text": "Sie erhalten den Festpreis schriftlich, bevor wir fliegen. Er gilt für den vereinbarten Umfang.", "condition": "Ändert sich der Umfang, nennen wir vorher einen neuen Festpreis." },
+        { "icon": "calculator", "title": "Richtpreis ohne Kontaktdaten", "text": "Der Rechner zeigt den Richtpreis sofort. Ihre Kontaktdaten brauchen wir erst, wenn Sie den Festpreis anfordern." },
+        { "icon": "tag", "title": "Jeder Zuschlag steht auf der Seite", "text": "Größere Flächen, weitere Anfahrt, Wärmebild zum Dach: Jeder Zuschlag steht mit Preis in der Liste." }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "title": "Häufige Fragen zu Preisen und Kosten",
+      "items": [
+        {
+          "question": "Sind die Preise netto oder brutto?",
+          "answer": "Die Preise sind Nettopreise für Unternehmen, zuzüglich Umsatzsteuer. Privatkunden stellen den Umschalter auf „Privat“ und sehen dann alle Preise inklusive 19 % Umsatzsteuer. Die Auswahl gilt für die ganze Website."
+        },
+        {
+          "question": "Was kostet die Anfahrt?",
+          "answer": "Die Anfahrt bis 50 km ab {ort} ist im Preis enthalten. Von 50 bis 100 km kommen {preis:anfahrt-zone-2} dazu, von 100 bis 150 km {preis:anfahrt-zone-3}. Die Zone ergibt sich aus der Strecke auf der Straße von {ort} bis zu Ihrem Objekt. Liegt es weiter entfernt, nennen wir die Anfahrt im Festpreis."
+        },
+        {
+          "question": "Was ist der Unterschied zwischen Richtpreis und Festpreis?",
+          "answer": "Der Richtpreis kommt aus dem Rechner und beruht auf Ihren Angaben. Den Festpreis nennen wir schriftlich, nachdem wir Standort und Luftraum geprüft haben. Er gilt für den vereinbarten Umfang und steht fest, bevor wir fliegen."
+        },
+        {
+          "question": "Warum steht bei manchen Leistungen „ab“ vor dem Preis?",
+          "answer": "Weil der Umfang bei diesen Leistungen stark schwankt. Das gilt für Fotopaket, Film, 3D Visualisierung und Industrieinspektion. Der Preis mit „ab“ ist der Einstieg. Den Festpreis für Ihren Umfang erhalten Sie vor dem Flug."
+        },
+        {
+          "question": "Gibt es Preise für regelmäßige Einsätze?",
+          "answer": "Ja, für regelmäßige Einsätze gibt es Abos. Das Baustellen Abo kostet {preis:baustellen-abo-monatlich} im Monat für einen Flug im Monat, {preis:baustellen-abo-14-taegig} im Monat für einen Flug alle 14 Tage und {preis:baustellen-abo-woechentlich} im Monat für einen Flug je Woche. Handwerksbetriebe und Verwaltungen buchen das [Partner Abo](/partner) ab {preis:partner-abo-basis} im Monat."
+        },
+        {
+          "question": "Was kostet die Kitzrettung?",
+          "answer": "Die Kitzrettung ist kostenlos. Sie ist ein Ehrenamt und nur nach Verfügbarkeit möglich, in Absprache mit Landwirt und Jagdpächter. Einen festen Termin können wir deshalb nicht zusagen. Wichtig für jede Kitzrettung: Der Jagdpächter sollte mindestens 24 Stunden vor der Mahd Bescheid wissen."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Ihr Objekt, Ihr Preis: in vier Schritten zum Festpreis",
+      "text": "Leistung wählen, Objekt beschreiben, Ort und Zeitraum nennen. Dann sehen Sie den Richtpreis und fordern den Festpreis an.",
+      "bullets": ["Unverbindlich und kostenlos", "Antwort am selben Werktag"],
+      "primary": { "label": "Preis berechnen", "href": "/anfrage", "intent": "calculator" },
+      "secondary": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" }
+    }
+  ]
+}

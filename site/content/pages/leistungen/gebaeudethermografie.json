@@ -1,0 +1,216 @@
+{
+  "_note": "Leistungsseite Gebäudethermografie, Copy Agent Leistungen A. Aufbau wie PV Thermografie, ohne eigenen Rechnerblock (der Rechner hat bei dieser Leistung keine Eingabe, der Einstieg läuft über die Buttons der Pakete). Keine Preiszahl in Title und Description (Leitfaden 8.3). Schritt 3 trägt statt einer Dauer die Tageszeit „vor Sonnenaufgang“ (F13). Quellen über die Faktenliste hinaus: Blick vom Boden und aus der Luft, Detail an Fenstern, Dachflächen (Karlsruher Institut für Technologie, Remote Sensing 2023, https://publikationen.bibliothek.kit.edu/1000154253/150038188). Vorbereitung des Hauses: 24 Stunden heizen, Nachtabsenkung aus, Fenster zu, Rollläden oben (Zukunft Altbau, https://www.energie-fachberater.de/news/roentgenblick-fuers-haus-wann-sich-eine-thermografie-lohnt.php). Warnung vor bunten Bildern (Verbraucherzentrale Rheinland-Pfalz, 27.02.2024). Vollständig in 03_content/research-leistungen-a.md Abschnitt 3. Annahmen in 03_content/FAKTEN_OFFEN-leistungen-a.md, vor allem: Preis gilt je Gebäude, Messbedingungen stehen im Bericht, Abgrenzung zum Zuschlag Wärmebild der Dachinspektion. Die Demo trägt keine markierten Befunde, weil das Bild noch nicht vorliegt.",
+  "type": "service",
+  "teaser": "Wärmebilder von Dach und Fassade in der Heizperiode. Der Bericht zeigt auffällige Stellen als Hinweis für die Energieberatung.",
+  "seo": {
+    "title": "Gebäudethermografie im Saarland | {marke}",
+    "description": "Gebäudethermografie im Saarland und in Rheinland-Pfalz: Wärmebilder von Dach und Fassade in der Heizperiode. Bericht mit Hinweisen, Festpreis vor dem Flug.",
+    "primaryKeyword": "gebäudethermografie",
+    "secondaryKeywords": ["thermografie haus", "wärmebildkamera haus", "thermografie haus kosten", "thermografie kosten", "bauthermografie"]
+  },
+  "hero": {
+    "eyebrow": "Leistung",
+    "h1": "Gebäudethermografie per Drohne im Saarland und in Rheinland-Pfalz",
+    "sub": "Sie sehen, wo Dach und Fassade von außen auffällig warm sind. Die Gebäudethermografie liefert Wärmebilder mit Lage und Hinweisen für Ihren Energieberater.",
+    "bullets": ["Wärmebilder von Dach und Fassade von außen", "Nur in der Heizperiode, vor Sonnenaufgang", "Bericht mit Prioritätenliste in 3 Werktagen"],
+    "primaryCta": { "label": "Preis berechnen", "href": "/anfrage?leistung=gebaeudethermografie", "intent": "calculator" },
+    "secondaryCta": { "label": "Beispielbericht ansehen", "href": "/projekte#beispielbericht", "intent": "sample" },
+    "visual": "hero-gebaeudethermografie",
+    "priceFrom": "waerme-check",
+    "note": "Richtpreis in einer Minute. Kontaktdaten erst am Ende."
+  },
+  "sections": [
+    {
+      "type": "trust",
+      "items": [
+        { "icon": "price", "label": "Festpreis vor dem Flug", "text": "Schriftlich, bevor wir fliegen." },
+        { "icon": "badge", "label": "EU Fernpilotenzeugnis A2", "text": "Jeder Flug mit Haftpflichtversicherung." },
+        { "icon": "thermal", "label": "Wärmebild mit 1280 × 1024 Pixeln", "text": "Laut Hersteller, Empfindlichkeit ≤ 50 mK." },
+        { "icon": "user", "label": "Auch für Privatkunden", "text": "Der Umschalter zeigt Preise inklusive 19 % USt." }
+      ]
+    },
+    {
+      "type": "problem",
+      "id": "ausgangslage",
+      "title": "Thermografie am Haus: woran sie in der Praxis scheitert",
+      "intro": "Wärmebilder sind schnell gemacht. Ob eine Bauthermografie etwas aussagt, hängt an Jahreszeit, Uhrzeit und Blickwinkel.",
+      "items": [
+        { "icon": "roof", "title": "Vom Boden bleibt das Dach unsichtbar", "text": "Die Handkamera erreicht Fassaden bis zur Traufe. Dachflächen, Gauben und obere Geschosse sieht sie nicht oder nur steil von unten." },
+        { "icon": "sun", "title": "Bunte Bilder ohne Aussage", "text": "Bei Sonne, Regen oder mildem Wetter entstehen eindrucksvolle Bilder, die nichts belegen. Verbraucherschützer warnen davor." },
+        { "icon": "building", "title": "Viele Gebäude, wenig Überblick", "text": "Verwalter und Kommunen brauchen einen ersten Blick auf mehrere Gebäude, bevor sie Sanierungen planen." }
+      ],
+      "conclusion": "Der Wärme Check Gebäude liefert den Blick von außen und von oben, zur richtigen Zeit. Er ergänzt die Energieberatung, ersetzt sie aber nicht."
+    },
+    {
+      "type": "deliverables",
+      "id": "ergebnis",
+      "tone": "muted",
+      "title": "Das bekommen Sie nach dem Wärmebildflug am Gebäude",
+      "items": [
+        { "icon": "report", "title": "Flugbefund als PDF", "text": "Der Flugbefund ist Ihr Bericht: jede auffällige Stelle mit Wärmebild, Foto, Lage am Gebäude und Priorität.", "format": "PDF" },
+        { "icon": "checklist", "title": "Prioritätenliste auf Seite 1", "text": "Zuerst prüfen, Beobachten, Unauffällig: So wissen Sie, wo Ihr Energieberater genauer hinsieht." },
+        { "icon": "thermal", "title": "Wärmebilder aller Seiten", "text": "Dach und Außenhülle von außen und schräg von oben. Im Bericht stehen Datum, Uhrzeit und Außentemperatur." },
+        { "icon": "monitor", "title": "Online Viewer", "text": "Alle Aufnahmen im Browser. Den Link geben Sie an Energieberater oder Handwerker weiter.", "format": "Link" }
+      ],
+      "visual": "bericht-beispiel",
+      "note": "Abbildung zeigt einen Beispielbericht. Kein Kundenprojekt. Wärmebilder zeigen, wo die Gebäudehülle auffällig ist. Sie zeigen nicht, wie viel Energie verloren geht.",
+      "cta": { "label": "Preis berechnen", "href": "/anfrage?leistung=gebaeudethermografie", "intent": "calculator" },
+      "secondaryCta": { "label": "Beispielbericht ansehen", "href": "/projekte#beispielbericht", "intent": "sample" }
+    },
+    {
+      "type": "viewer",
+      "id": "beispiel",
+      "title": "Wohnhaus am frühen Morgen: Foto und Wärmebild im Vergleich",
+      "intro": "Schieben Sie den Regler. Helle Stellen sind wärmer als ihre Umgebung. Ob dahinter eine Schwachstelle steckt, klärt die Prüfung vor Ort.",
+      "mode": "thermal-slider",
+      "badge": "Beispiel",
+      "caption": "Beispiel zur Veranschaulichung. Kein Kundenprojekt.",
+      "thermal": {
+        "visible": "demo-gebaeude-foto",
+        "thermal": "demo-gebaeude-waermebild",
+        "visibleLabel": "Foto",
+        "thermalLabel": "Wärmebild"
+      }
+    },
+    {
+      "type": "process",
+      "id": "ablauf",
+      "tone": "muted",
+      "title": "So läuft die Gebäudethermografie ab: vier Schritte",
+      "steps": [
+        { "title": "Preis berechnen", "text": "Sie nennen Art und Adresse des Gebäudes. Der Rechner zeigt sofort den Richtpreis.", "duration": "1 Minute" },
+        { "title": "Festpreis und Termin", "text": "Sie erhalten den Festpreis schriftlich. Den Flugtag legen wir nach der Wettervorhersage fest: kalt, trocken, wenig Wind.", "duration": "am selben Werktag" },
+        { "title": "Flug vor Ort", "text": "Sie heizen vorher gleichmäßig und halten die Fenster geschlossen. Wir fliegen früh morgens, bevor die Sonne auf die Flächen scheint.", "duration": "vor Sonnenaufgang" },
+        { "title": "Flugbefund erhalten", "text": "Sie erhalten den Flugbefund mit allen Wärmebildern und den Link zum Online Viewer.", "duration": "3 Werktage" }
+      ],
+      "note": "Die Fristen gelten für Anfragen an Werktagen bis 15 Uhr. Außerhalb der Heizperiode fliegen wir den Wärme Check nicht."
+    },
+    {
+      "type": "pricing",
+      "id": "preise",
+      "title": "Was kostet eine Gebäudethermografie per Drohne?",
+      "intro": "Der Wärme Check Gebäude hat einen festen Preis für ein Gebäude. Alle Preise stehen auf der Seite [Preise](/preise).",
+      "packages": [
+        {
+          "name": "Wärme Check Gebäude",
+          "priceId": "waerme-check",
+          "description": "Für ein Gebäude, in der Heizperiode, früh morgens.",
+          "features": ["Wärmebilder von Dach und Außenhülle von außen", "Flugbefund mit Prioritätenliste", "Befunde im Online Viewer", "Anfahrt bis 50 km ab {ort}"],
+          "note": "Aufnahmen von innen kommen von Ihrem Energieberater.",
+          "highlight": true,
+          "cta": { "label": "Preis berechnen", "href": "/anfrage?leistung=gebaeudethermografie", "intent": "calculator" }
+        },
+        {
+          "name": "Dach und Fassaden Check",
+          "priceId": "dach-check",
+          "description": "Wenn Sie zusätzlich den Zustand von Dach und Fassade sehen wollen.",
+          "features": ["Zoomaufnahmen von Dach und Fassade", "Flugbefund mit Schäden und Auffälligkeiten", "Wärmebild für {preis:dach-waermebild} dazu"],
+          "cta": { "label": "Preis berechnen", "href": "/anfrage?leistung=dachinspektion&optionen=waermebild", "intent": "calculator" }
+        }
+      ],
+      "note": "Unternehmen sehen Nettopreise zzgl. USt. Privatkunden sehen über den Umschalter die Preise inklusive 19 % USt. Die Anfahrtszonen zeigt die Seite [Einsatzgebiet](/einsatzgebiet)."
+    },
+    {
+      "type": "compare",
+      "id": "vergleich",
+      "title": "Drohne oder Handkamera vom Boden: was welcher Weg zeigt",
+      "intro": "Beide Wege brauchen dieselben Bedingungen. Sie unterscheiden sich im Blickwinkel.",
+      "criterionLabel": "Kriterium",
+      "columns": ["Drohne", "Handkamera vom Boden"],
+      "highlightColumn": 0,
+      "rows": [
+        { "label": "Dachflächen und Gauben", "values": ["von oben einsehbar", "nur flach oder gar nicht einsehbar"] },
+        { "label": "Obere Geschosse", "values": ["gleicher Abstand auf jeder Höhe", "steiler Blick, weniger Detail"] },
+        { "label": "Details an Fenstern", "values": ["weniger Detail als aus der Nähe", "aus der Nähe gut erkennbar"] },
+        { "label": "Aufnahmen von innen", "values": ["nicht möglich", "möglich und empfohlen"] }
+      ],
+      "note": "Quellen: Studie des Karlsruher Instituts für Technologie zu Wärmebildern aus der Luft (2023), Deutsche Handwerks Zeitung."
+    },
+    {
+      "type": "tech",
+      "id": "technik",
+      "tone": "muted",
+      "title": "Bedingungen und Technik der Gebäudethermografie in Kürze",
+      "intro": "Geflogen wird mit der DJI Matrice 5T. Die Bedingungen entscheiden, ob das Wärmebild etwas aussagt.",
+      "groups": [
+        {
+          "title": "Bedingungen",
+          "specs": [
+            { "label": "Temperaturunterschied", "value": "mindestens 10 Kelvin (10 Grad Unterschied)", "note": "Zwischen innen und außen, über mehrere Stunden. Besser sind 15 Kelvin." },
+            { "label": "Tageszeit", "value": "nachts oder früh vor Sonnenaufgang", "note": "Sonne auf den Flächen verfälscht das Bild." },
+            { "label": "Wetter", "value": "trocken, wenig Wind", "note": "Regen, Schnee und Nebel verfälschen das Bild." },
+            { "label": "Ihre Vorbereitung", "value": "24 Stunden gleichmäßig heizen", "note": "Nachtabsenkung aus, Fenster zu, Rollläden oben. So empfiehlt es Zukunft Altbau." }
+          ]
+        },
+        {
+          "title": "Wärmebildkamera",
+          "specs": [
+            { "label": "Auflösung", "value": "1280 × 1024 Pixel", "note": "Das Vierfache der üblichen 640 × 512 Pixel." },
+            { "label": "Messgenauigkeit", "value": "±2 °C oder ±2 %", "note": "Unterschiede sind verlässlich, absolute Temperaturen Richtwerte." }
+          ]
+        }
+      ],
+      "note": "Bedingungen laut Verbraucherzentrale Rheinland-Pfalz, Testo und Zukunft Altbau. Kameradaten: Herstellerangaben. Mehr auf der Seite [Technik](/technik)."
+    },
+    {
+      "type": "useCases",
+      "id": "fuer-wen",
+      "title": "Für wen sich die Thermografie am Gebäude eignet",
+      "items": [
+        { "icon": "user", "title": "Hausbesitzer", "text": "Vor einer Sanierung sehen Sie, wo Ihr Energieberater genauer hinschauen sollte.", "href": "/anfrage?leistung=gebaeudethermografie&kunde=privat", "linkLabel": "Richtpreis inklusive USt." },
+        { "icon": "gauge", "title": "Energieberater", "text": "Wärmebilder von Dach und Fassade ergänzen Ihre Beratung. Die energetische Bewertung bleibt bei Ihnen.", "href": "/branchen/energieberater", "linkLabel": "Zu den Energieberatern" },
+        { "icon": "building", "title": "Hausverwaltungen", "text": "Sie erhalten einen Überblick über die Gebäudehülle als Grundlage für den Beschluss der Eigentümer.", "href": "/branchen/hausverwaltung", "linkLabel": "Zur Hausverwaltung" },
+        { "icon": "landmark", "title": "Kommunen", "text": "Schulen, Hallen und Rathäuser im Überblick, bevor Sanierungen geplant werden.", "href": "/branchen/kommunen", "linkLabel": "Zu den Kommunen" }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "title": "Häufige Fragen zur Gebäudethermografie",
+      "items": [
+        {
+          "question": "Was kostet eine Gebäudethermografie?",
+          "answer": "Eine Gebäudethermografie kostet {preis:waerme-check} für ein Gebäude im Paket Wärme Check Gebäude. Enthalten sind Wärmebilder von Dach und Außenhülle von außen, der Flugbefund und der Online Viewer.\n\nPrivatkunden sehen über den Umschalter die Preise inklusive 19 % USt. Liegt das Haus höchstens 50 km von {ort} entfernt, ist die Anfahrt dabei. Ob sich Leihen lohnt, steht im [Ratgeber Wärmebildkamera leihen oder beauftragen](/ratgeber/waermebildkamera-leihen-oder-beauftragen)."
+        },
+        {
+          "question": "Wann ist eine Thermografie am Haus möglich?",
+          "answer": "Eine Thermografie am Haus ist nur in der Heizperiode möglich. Zwischen innen und außen braucht es mindestens 10 Kelvin Unterschied, besser 15 Kelvin. Aufgenommen wird früh morgens vor Sonnenaufgang, bei trockenem Wetter und wenig Wind. Passt das Wetter nicht, stimmen wir einen neuen Termin ab."
+        },
+        {
+          "question": "Was zeigt das Wärmebild vom Haus und was nicht?",
+          "answer": "Wärmebilder zeigen, wo die Gebäudehülle auffällig ist. Sie zeigen nicht, wie viel Energie verloren geht. Dämmwerte lassen sich damit nicht bestimmen. Hinterlüftete Fassaden und die meisten Dachflächen lassen sich von außen nicht sicher beurteilen. Fachleute empfehlen deshalb, Aufnahmen von außen mit Aufnahmen von innen zu verbinden."
+        },
+        {
+          "question": "Ersetzt der Wärme Check die Energieberatung oder ein Gutachten?",
+          "answer": "Nein, der Wärme Check Gebäude ersetzt keine Energieberatung und ist kein Sachverständigengutachten. Er liefert Hinweise von außen und von oben. Energetische Bewertung, Sanierungsfahrplan und Aufnahmen von innen bleiben bei Ihrem Energieberater."
+        },
+        {
+          "question": "Brauchen Sie eine Genehmigung für den Flug über mein Haus?",
+          "answer": "Zuerst braucht es Ihre Zustimmung als Eigentümer oder Nutzungsberechtigter. Über Wohngrundstücken fliegt eine Kameradrohne nur mit ausdrücklicher Zustimmung. Vor jedem Einsatz prüfen wir, ob und unter welchen Auflagen am Standort geflogen werden darf. Die Regeln im Einzelnen erklärt der [Ratgeber zu den Regeln für Drohnenflüge](/ratgeber/drohnenflug-regeln-saarland-rheinland-pfalz)."
+        },
+        {
+          "question": "Was ist mit Nachbarn und Datenschutz bei einem Flug am frühen Morgen?",
+          "answer": "Wir nehmen das beauftragte Objekt auf. Nachbargrundstücke überfliegen wir nur mit Zustimmung. Für gewerbliche Flüge mit Kamera gilt die Datenschutz Grundverordnung, sobald Personen erkennbar im Bild sind. Geflogen wird früh am Morgen. Sagen Sie Ihren Nachbarn deshalb vorher Bescheid."
+        }
+      ]
+    },
+    {
+      "type": "links",
+      "source": "related",
+      "title": "Passend zum Wärmebild: Branchen, Regionen, weitere Leistungen",
+      "items": [
+        { "label": "Ratgeber: Wärmebildkamera leihen oder beauftragen", "href": "/ratgeber/waermebildkamera-leihen-oder-beauftragen", "text": "Wann die eigene Kamera reicht und wann nicht." },
+        { "label": "Dachinspektion mit Zoom", "href": "/leistungen/dachinspektion", "text": "Zustand von Dach und Fassade in Detailaufnahmen." },
+        { "label": "PV Thermografie", "href": "/leistungen/pv-thermografie", "text": "Wärmebild der Solaranlage bei Sonne." }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "In einer Minute zum Richtpreis für Ihr Gebäude",
+      "text": "Nennen Sie Gebäude und Adresse. Geflogen wird in der Heizperiode, im Saarland und in Rheinland-Pfalz. Den Festpreis erhalten Sie schriftlich vor dem Flug.",
+      "bullets": ["Unverbindlich und kostenlos", "Festpreis vor dem Flug", "Antwort am selben Werktag"],
+      "primary": { "label": "Preis berechnen", "href": "/anfrage?leistung=gebaeudethermografie", "intent": "calculator" },
+      "secondary": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" }
+    }
+  ]
+}

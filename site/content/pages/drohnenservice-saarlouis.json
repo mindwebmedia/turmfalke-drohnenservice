@@ -1,0 +1,130 @@
+{
+  "_note": "Stadtseite Saarlouis vom Copy Agenten Regionen. Quellen je Aussage: 03_content/research-regionen.md, Abschnitte 1, 3 und 6.4. Strecke 41 km und 34 Minuten oder 49,3 km und 39 Minuten, je nach Routenrechner. Saarlouis liegt damit knapp unter der Grenze der ersten Anfahrtszone (50 km). Die Seite sagt das offen und nennt den Zuschlag für Objekte über 50 km. Joel muss entscheiden, ob Saarlouis fest zur ersten Zone zählt (FAKTEN_OFFEN-regionen.md). Nicht geprüft: aktueller Stand der Werke am Röderberg, Naturschutzgebiete im Stadtgebiet. Firmennamen stehen absichtlich nicht auf der Seite.",
+  "type": "region",
+  "teaser": "Etwa 41 bis 49 km ab {ort}, knapp in der ersten Anfahrtszone. Mit Hinweisen zu Saar, Schleuse Lisdorf, Flugplatz Düren und Festung.",
+  "seo": {
+    "title": "Drohnenservice Saarlouis | {marke}",
+    "description": "Drohnenservice in Saarlouis: Dachinspektion, PV Thermografie und Luftaufnahmen. Basis {ort}, etwa 41 bis 49 km, Anfahrt bis 50 km inklusive.",
+    "primaryKeyword": "drohnenservice saarlouis",
+    "secondaryKeywords": ["dachinspektion saarlouis", "pv thermografie saarlouis", "luftaufnahmen saarlouis", "drohnenpilot saarlouis"]
+  },
+  "hero": {
+    "eyebrow": "Einsatzgebiet Saarland",
+    "h1": "Drohnenservice in Saarlouis",
+    "sub": "Ob Dach in der Altstadt oder Halle im Industriegebiet: Sie erhalten einen Bericht mit Prioritäten und kennen den Preis vorher. Der Drohnenservice für Saarlouis startet in {ort}.",
+    "bullets": ["Etwa 41 bis 49 km ab {ort}", "Erste Anfahrtszone: Anfahrt inklusive", "Festpreis vor dem Flug"],
+    "primaryCta": { "label": "Preis berechnen", "href": "/anfrage?ort=Saarlouis", "intent": "calculator" },
+    "secondaryCta": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" },
+    "visual": "hero-region-saarlouis",
+    "note": "Richtpreis in einer Minute. Kontaktdaten erst am Ende."
+  },
+  "sections": [
+    {
+      "type": "trust",
+      "items": [
+        { "icon": "clock", "label": "Antwort am selben Werktag" },
+        { "icon": "report", "label": "Bericht in 3 Werktagen" },
+        { "icon": "shield", "label": "EU Fernpilotenzeugnis A2" }
+      ]
+    },
+    {
+      "type": "useCases",
+      "id": "leistungen",
+      "title": "Drohnenservice in Saarlouis: Dach, PV Anlage und Luftbild",
+      "intro": "Festungsstadt, Industriegebiete und Hafen: Zu Saarlouis passen diese Leistungen.",
+      "items": [
+        { "icon": "roof", "title": "Dachinspektion", "text": "Dach und Fassade im Zoom, für Häuser in Altstadt und Stadtteilen. Ab {preis:dach-check} für Gebäude bis 500 m² Dachfläche.", "href": "/leistungen/dachinspektion", "linkLabel": "Zur Dachinspektion" },
+        { "icon": "solar", "title": "PV Thermografie", "text": "Das Wärmebild zeigt, welche Module auf dem Hallendach auffällig sind. Ab {preis:pv-check-gewerbe} für Anlagen bis 100 kWp.", "href": "/leistungen/pv-thermografie", "linkLabel": "Zur PV Thermografie" },
+        { "icon": "camera", "title": "Luftaufnahmen", "text": "Der sechseckige Grundriss der Festungsstadt zeigt sich erst aus der Luft. Fotopaket ab {preis:luftaufnahmen-foto} für Betriebe, Stadtmarketing und Immobilien.", "href": "/leistungen/luftaufnahmen", "linkLabel": "Zu den Luftaufnahmen" }
+      ],
+      "cta": { "label": "Preis berechnen", "href": "/anfrage?ort=Saarlouis", "intent": "calculator" },
+      "secondaryCta": { "label": "Alle Preise ansehen", "href": "/preise", "intent": "link" }
+    },
+    {
+      "type": "richText",
+      "id": "luftraum",
+      "tone": "muted",
+      "title": "Fliegen in Saarlouis: Saar, Schleuse und Flugplatz Düren",
+      "content": [
+        { "type": "p", "text": "Saarlouis liegt an einer Bundeswasserstraße, an zwei Autobahnen und nahe einem Flugplatz. Für jede Anschrift prüfen wir:" },
+        {
+          "type": "ul",
+          "items": [
+            "**Saar und Schleuse:** Die Saar ist Bundeswasserstraße, in Lisdorf liegt eine Schleuse. Im Abstand von 100 m zum Fluss gelten Bedingungen, Schleusen und Schiffe überfliegen wir nicht.",
+            "**Flugplatz Saarlouis-Düren:** Der Verkehrslandeplatz liegt etwa 6 km westlich bei Wallerfangen. Im Abstand von 1,5 km braucht ein Flug die Zustimmung des Platzes.",
+            "**Autobahnen und Bahn:** Für A 8, A 620, drei Bundesstraßen und die Bahnstrecke von Saarbrücken nach Trier gilt ein Abstand von 100 m.",
+            "**Industrie und Hafen:** Über Betriebsgelände am Röderberg, am Lisdorfer Berg und am Hafen fliegen wir nur mit Zustimmung des Betreibers.",
+            "**Altstadt:** Hier stehen Wohnhäuser dicht an dicht. Nachbargrundstücke überfliegen wir nur mit Zustimmung."
+          ]
+        },
+        { "type": "p", "text": "Die Karte der Digitalen Plattform Unbemannte Luftfahrt (dipul) zeigt, welche dieser Gebiete an Ihrem Standort gelten. Vor jedem Einsatz prüfen wir, ob und unter welchen Auflagen am Standort geflogen werden darf. Näheres im [Ratgeber zu den Regeln für Drohnenflüge](/ratgeber/drohnenflug-regeln-saarland-rheinland-pfalz)." }
+      ]
+    },
+    {
+      "type": "richText",
+      "id": "objekte",
+      "title": "Typische Objekte und Aufgaben in Saarlouis",
+      "content": [
+        { "type": "p", "text": "Saarlouis hat rund 35.000 Einwohner und wurde 1680 als Festungsstadt gegründet. Kasematten, Gräben und der Grundriss der Altstadt sind erhalten. Typisch sind:" },
+        {
+          "type": "ul",
+          "items": [
+            "Dächer und Fassaden in der Altstadt und in Roden, Fraulautern oder Lisdorf",
+            "Hallen und PV Anlagen in den Industriegebieten",
+            "Festungsanlagen und Altstadt als Motiv für Luftaufnahmen oder 3D Modell"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "serviceArea",
+      "id": "anfahrt",
+      "tone": "muted",
+      "title": "Anfahrt nach Saarlouis: etwa 41 bis 49 km ab {ort}",
+      "intro": "Saarlouis liegt je nach Route knapp innerhalb der ersten Anfahrtszone bis 50 km. Maßgeblich ist die Strecke bis zu Ihrem Objekt.",
+      "hints": ["Fahrzeit: rund 35 bis 40 Minuten", "Über 50 km Strecke: plus {preis:anfahrt-zone-2}"],
+      "showTravelCosts": true,
+      "cta": { "label": "Preis berechnen", "href": "/anfrage?ort=Saarlouis", "intent": "calculator" }
+    },
+    {
+      "type": "richText",
+      "id": "projekte",
+      "title": "Projekte aus Saarlouis: Referenzen folgen",
+      "content": [
+        { "type": "p", "text": "Für Saarlouis haben wir noch kein Projekt vorzuweisen. Geflogene Projekte erscheinen hier mit Zustimmung des Kunden. Vorab zeigt der [Beispielbericht](/projekte#beispielbericht), was Sie erhalten." }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "tone": "muted",
+      "title": "Häufige Fragen zum Drohnenservice in Saarlouis",
+      "items": [
+        {
+          "question": "Kostet die Anfahrt nach Saarlouis extra?",
+          "answer": "In der Regel nein. Saarlouis liegt je nach Route etwa 41 bis 49 km von {ort} entfernt, also knapp in der ersten Anfahrtszone. Nur wenn die Strecke bis zu Ihrem Objekt über 50 km liegt, kommen {preis:anfahrt-zone-2} dazu. Der Betrag steht im Festpreis, den Sie vor dem Flug erhalten."
+        },
+        {
+          "question": "Dürfen Sie an der Saar und am Hafen fliegen?",
+          "answer": "Das hängt vom Standort ab. Die Saar ist Bundeswasserstraße. Im Abstand von 100 m zum Fluss gelten Bedingungen für den Flug, zum Beispiel die Zustimmung der zuständigen Stelle. Für Betriebe am Hafen braucht es zusätzlich die Zustimmung des Betreibers."
+        },
+        {
+          "question": "Stört der Flugplatz Düren einen Einsatz in Saarlouis?",
+          "answer": "Das hängt von der Lage Ihres Objekts ab. Der Flugplatz Saarlouis-Düren liegt etwa 6 km westlich der Stadt, die Auflage gilt im Abstand von 1,5 km zum Platz. Ob Ihr Objekt in diesem Umkreis liegt, prüfen wir auf der Karte der dipul, bevor wir Festpreis und Termin nennen."
+        },
+        {
+          "question": "Was kosten Luftaufnahmen der Festungsanlagen?",
+          "answer": "Luftaufnahmen gibt es als Fotopaket ab {preis:luftaufnahmen-foto} und als Film ab {preis:luftaufnahmen-film}. Ob am gewünschten Standort geflogen werden darf, klären wir vor dem Festpreis."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Ihr Richtpreis für Saarlouis, die Anfahrtszone im Festpreis",
+      "text": "Der Festpreis nennt auch die Anfahrtszone Ihres Objekts.",
+      "bullets": ["Anfahrt bis 50 km inklusive", "Festpreis vor dem Flug", "Antwort am selben Werktag"],
+      "primary": { "label": "Preis berechnen", "href": "/anfrage?ort=Saarlouis", "intent": "calculator" },
+      "secondary": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" }
+    }
+  ]
+}

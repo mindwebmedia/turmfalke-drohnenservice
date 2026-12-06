@@ -1,0 +1,329 @@
+{
+  "_note": "Startseite vom Lead Copywriter, gekürzt nach Joels Rückmeldung (ruhiger, weniger Elemente): erster Bildschirm, Vertrauensleiste, Leistungen, Wärmebild Beispiel, Ergebnis, Ablauf, Preise in Kürze, Branchen, Einsatzgebiet, Fragen, Abschluss. Gestrichen: Block „Ein Flug, fünf Ergebnisse“ (doppelt zu „Das bekommen Sie“), Rechner (der Button unter den Preisen führt in die Anfrage), Team (steht auf /ueber-uns). Offene Annahmen stehen in 03_content/FAKTEN_OFFEN.md. UI Agent 04.12.2026 (Apple Fassung nach Joels Rückmeldung): Leistungen als Karten mit Bild, neuer Abschnitt „Geflogen wird mit der DJI Matrice 5T.“ (Block tech, Werte aus voice-guide.md 13.7 F61 bis F68, Satz zur Leasing Drohne nach 9.3) mit dem Symbolbild der eigenen neutralen Drohne.",
+  "type": "home",
+  "label": "Startseite",
+  "teaser": "Drohnenservice mit Wärmebild, Zoom und 3D Vermessung. Bericht mit Prioritäten, Festpreis vor dem Flug.",
+  "seo": {
+    "title": "{marke}: Saarland und Rheinland-Pfalz",
+    "description": "Drohnenservice im Saarland und in Rheinland-Pfalz: Wärmebild, Zoom und 3D Vermessung in einem Einsatz. Bericht mit Prioritäten, Festpreis vor dem Flug.",
+    "primaryKeyword": "drohnenservice",
+    "secondaryKeywords": [
+      "drohnen dienstleister",
+      "drohnen dienstleistungen",
+      "drohnenpilot"
+    ]
+  },
+  "hero": {
+    "eyebrow": "Saarland und Rheinland-Pfalz",
+    "h1": "Drohnenservice mit Wärmebild, Zoom und 3D Vermessung",
+    "sub": "Aus einem Flug wird eine Entscheidung: Ihr Bericht sagt, was zuerst zu tun ist, was warten kann und was in Ordnung ist. Den Preis kennen Sie vorher.",
+    "bullets": [
+      "Festpreis vor dem Flug",
+      "Bericht mit Prioritätenliste",
+      "Basis Ottweiler, Anfahrt bis 50 km inklusive"
+    ],
+    "primaryCta": {
+      "label": "Preis berechnen",
+      "href": "/anfrage",
+      "intent": "calculator"
+    },
+    "secondaryCta": {
+      "label": "Beispielbericht ansehen",
+      "href": "/projekte#beispielbericht",
+      "intent": "sample"
+    },
+    "visual": "hero-startseite",
+    "note": "Richtpreis in einer Minute. Kontaktdaten erst am Ende."
+  },
+  "sections": [
+    {
+      "type": "trust",
+      "items": [
+        {
+          "icon": "price",
+          "label": "Festpreis vor dem Flug",
+          "text": "Sie kennen den Preis, bevor wir starten."
+        },
+        {
+          "icon": "report",
+          "label": "Bericht statt Bilderflut",
+          "text": "Jeder Befund mit Bild, Lage und Priorität."
+        },
+        {
+          "icon": "shield",
+          "label": "EU Fernpilotenzeugnis A2",
+          "text": "Geflogen wird mit Zeugnis und Haftpflichtversicherung."
+        }
+      ]
+    },
+    {
+      "type": "pageList",
+      "id": "leistungen",
+      "title": "Zehn Leistungen, jede mit Preis und eigenem Ergebnis",
+      "intro": "Jede Leistung hat eine eigene Seite mit Ablauf, Ergebnis, Grenzen und Preis.",
+      "source": "services",
+      "showPrice": true,
+      "layout": "cards"
+    },
+    {
+      "type": "tech",
+      "id": "technik",
+      "title": "Geflogen wird mit der DJI Matrice 5T.",
+      "intro": "Die Maschine ist geleast und noch nicht im Einsatz. Die Werte unten sind Angaben des Herstellers.",
+      "groups": [
+        {
+          "specs": [
+            {
+              "label": "Wärmebild",
+              "value": "1280 × 1024 Pixel",
+              "note": "Mit Superauflösung 2560 × 2048 Pixel."
+            },
+            {
+              "label": "Messgenauigkeit",
+              "value": "±2 °C",
+              "note": "Oder ±2 %, der größere Wert gilt."
+            },
+            {
+              "label": "Drei Kameras",
+              "value": "50 Megapixel",
+              "note": "Weitwinkel 23,5 mm, Tele 70 mm und Tele 252 mm."
+            },
+            {
+              "label": "Hybridzoom",
+              "value": "bis 176 fach",
+              "note": "Details aus sicherem Abstand."
+            },
+            {
+              "label": "Laser Entfernungsmesser",
+              "value": "bis 3.000 m",
+              "note": "Entfernungen und Positionen im Bild."
+            },
+            {
+              "label": "Flugzeit",
+              "value": "bis 59 Minuten",
+              "note": "Ohne Wind. Lange Flüge über großen Flächen."
+            },
+            {
+              "label": "Schutzart",
+              "value": "IP55",
+              "note": "Für gute Bilder fliegen wir trotzdem nur bei trockenem Wetter."
+            },
+            {
+              "label": "RTK Positionierung",
+              "value": "1 cm + 1 ppm",
+              "note": "In der Lage. Grundlage für maßhaltige Modelle."
+            }
+          ]
+        }
+      ],
+      "visual": "drohne-hero-dunkel",
+      "note": "Herstellerangaben DJI, abgerufen am 03.12.2026.",
+      "cta": {
+        "label": "Zur Technik",
+        "href": "/technik",
+        "intent": "link"
+      }
+    },
+    {
+      "type": "viewer",
+      "id": "beispiel",
+      "tone": "muted",
+      "title": "So sieht ein Befund im Wärmebild aus",
+      "intro": "Schieben Sie den Regler und vergleichen Sie Foto und Wärmebild derselben PV Fläche.",
+      "mode": "thermal-slider",
+      "badge": "Beispiel",
+      "caption": "Beispiel zur Veranschaulichung. Kein Kundenprojekt.",
+      "thermal": {
+        "visible": "demo-pv-foto",
+        "thermal": "demo-pv-waermebild",
+        "visibleLabel": "Foto",
+        "thermalLabel": "Wärmebild",
+        "findings": [
+          {
+            "x": 32,
+            "y": 41,
+            "label": "Zelle deutlich wärmer",
+            "text": "Mögliche Ursache: Verschattung oder defekte Zelle. Stufe im Bericht: Zuerst prüfen.",
+            "severity": "critical"
+          },
+          {
+            "x": 68,
+            "y": 63,
+            "label": "Modulreihe gleichmäßig wärmer",
+            "text": "Mögliche Ursache: Der Strang liefert keinen Strom. Stufe im Bericht: Zuerst prüfen.",
+            "severity": "notice"
+          }
+        ]
+      }
+    },
+    {
+      "type": "deliverables",
+      "id": "ergebnis",
+      "title": "Das bekommen Sie nach dem Flug",
+      "intro": "Jeder Einsatz mit Auswertung endet mit Unterlagen, die Sie weitergeben können: an den Fachbetrieb, an die Eigentümer, an die Versicherung.",
+      "items": [
+        {
+          "icon": "report",
+          "title": "Flugbefund als PDF",
+          "text": "Der Flugbefund ist Ihr Bericht: jeder Befund mit Bild, Lage und Priorität, verständlich beschrieben.",
+          "format": "PDF"
+        },
+        {
+          "icon": "checklist",
+          "title": "Prioritätenliste auf Seite 1",
+          "text": "Drei Stufen: Zuerst prüfen, Beobachten, Unauffällig. So wissen Sie, womit Sie anfangen."
+        },
+        {
+          "icon": "monitor",
+          "title": "Online Viewer",
+          "text": "Wärmebildkarte, Orthofoto oder 3D Modell im Browser. Den Link geben Sie an Ihren Fachbetrieb weiter.",
+          "format": "Link"
+        }
+      ],
+      "visual": "bericht-beispiel",
+      "note": "Abbildung zeigt einen Beispielbericht. Kein Kundenprojekt.",
+      "cta": {
+        "label": "Beispielbericht ansehen",
+        "href": "/projekte#beispielbericht",
+        "intent": "sample"
+      }
+    },
+    {
+      "type": "process",
+      "id": "ablauf",
+      "tone": "default",
+      "title": "So läuft ein Einsatz ab: vier Schritte",
+      "steps": [
+        {
+          "title": "Preis berechnen",
+          "text": "Sie wählen die Leistung und beschreiben das Objekt. Der Rechner nennt sofort einen Richtpreis.",
+          "duration": "1 Minute"
+        },
+        {
+          "title": "Festpreis und Termin",
+          "text": "Wir prüfen Standort und Luftraum und melden uns mit Festpreis und Terminvorschlag.",
+          "duration": "am selben Werktag"
+        },
+        {
+          "title": "Flug vor Ort",
+          "text": "Wir fliegen das Objekt ab. Wetter und Tageszeit richten sich nach der Leistung: PV braucht Sonne, das Gebäude einen kalten Morgen."
+        },
+        {
+          "title": "Flugbefund erhalten",
+          "text": "Sie erhalten den Flugbefund als PDF und den Link zum Online Viewer.",
+          "duration": "3 Werktage"
+        }
+      ],
+      "note": "Die Fristen gelten für Anfragen an Werktagen bis 15 Uhr und für Pakete mit Festpreis."
+    },
+    {
+      "type": "pricing",
+      "id": "preise",
+      "title": "Preise in Kürze: drei häufig gefragte Pakete",
+      "intro": "Alle Pakete, Zuschläge und die Kosten der Anfahrt stehen auf der Seite [Preise](/preise).",
+      "packages": [
+        {
+          "name": "PV Check Gewerbe",
+          "priceId": "pv-check-gewerbe",
+          "description": "Für PV Anlagen bis 100 kWp.",
+          "features": [
+            "Wärmebild und Sichtprüfung der Anlage",
+            "Flugbefund mit Prioritätenliste",
+            "Befunde im Online Viewer"
+          ],
+          "cta": {
+            "label": "Preis berechnen",
+            "href": "/anfrage?leistung=pv-thermografie",
+            "intent": "calculator"
+          }
+        },
+        {
+          "name": "Dach und Fassaden Check",
+          "priceId": "dach-check",
+          "description": "Für Gebäude bis 500 m² Dachfläche.",
+          "features": [
+            "Zoomaufnahmen von Dach und Fassade",
+            "Flugbefund mit Prioritätenliste",
+            "Wärmebild für {preis:dach-waermebild} dazu"
+          ],
+          "cta": {
+            "label": "Preis berechnen",
+            "href": "/anfrage?leistung=dachinspektion",
+            "intent": "calculator"
+          }
+        },
+        {
+          "name": "Aufmaß und 3D Modell",
+          "priceId": "aufmass-3d",
+          "description": "Für ein Gebäude oder bis 1 Hektar Fläche.",
+          "features": [
+            "Aufmaß von Dach oder Gelände",
+            "Volumenberechnung inklusive",
+            "3D Modell im Online Viewer"
+          ],
+          "cta": {
+            "label": "Preis berechnen",
+            "href": "/anfrage?leistung=drohnenvermessung",
+            "intent": "calculator"
+          }
+        }
+      ],
+      "note": "Unternehmen sehen Nettopreise zzgl. USt. Privatkunden sehen über den Umschalter die Preise inklusive 19 % USt. Die Anfahrt bis 50 km ab {ort} ist enthalten.",
+      "tone": "muted"
+    },
+    {
+      "type": "pageList",
+      "id": "branchen",
+      "title": "Drohnenservice für Ihre Branche",
+      "source": "industries",
+      "layout": "list"
+    },
+    {
+      "type": "serviceArea",
+      "id": "einsatzgebiet",
+      "tone": "default",
+      "title": "Einsatzgebiet: Saarland und Rheinland-Pfalz",
+      "intro": "Wir starten in {ort} im Landkreis Neunkirchen. Bis 50 km ist die Anfahrt im Preis enthalten.",
+      "visual": "einsatzgebiet-karte",
+      "showTravelCosts": false
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "tone": "muted",
+      "title": "Häufige Fragen zum Drohnenservice",
+      "items": [
+        {
+          "question": "Was kostet ein Drohneneinsatz?",
+          "answer": "Ein Drohneneinsatz kostet je nach Leistung ab {preis:luftaufnahmen-foto} für ein Fotopaket. Der PV Check Gewerbe kostet {preis:pv-check-gewerbe}, der Dach und Fassaden Check {preis:dach-check}, das Paket Aufmaß und 3D Modell {preis:aufmass-3d}.\n\nPrivatkunden sehen über den Umschalter die Preise inklusive 19 % USt. Alle Pakete, Zuschläge und die Kosten der Anfahrt stehen auf der Seite [Preise](/preise)."
+        },
+        {
+          "question": "Ersetzt der Bericht ein Gutachten?",
+          "answer": "Nein, der Flugbefund ist kein Sachverständigengutachten. Er liefert Befunde und Hinweise mit Bild und Lage. Fachbetriebe und Sachverständige können die Daten als Grundlage für ihre eigene Bewertung nutzen."
+        },
+        {
+          "question": "Dürfen Sie überall fliegen?",
+          "answer": "Nein, nicht überall. Über Wohngrundstücken braucht es die Zustimmung des Eigentümers. In der Nähe von Flugplätzen, Bahnanlagen, Bundesfernstraßen und Industrieanlagen gelten Abstände oder Auflagen. Vor jedem Einsatz prüfen wir, ob und unter welchen Auflagen am Standort geflogen werden darf. Die Einzelheiten stehen im [Ratgeber zu den Regeln für Drohnenflüge](/ratgeber/drohnenflug-regeln-saarland-rheinland-pfalz)."
+        },
+        {
+          "question": "Was passiert bei schlechtem Wetter?",
+          "answer": "Bei Regen, Nebel oder starkem Wind fliegen wir nicht, weil Bilder und Wärmebilder dann nicht verlässlich sind. Wir stimmen einen neuen Termin mit Ihnen ab. Wärmebilder brauchen zusätzlich die passende Lage: PV Anlagen kräftige Sonne, Gebäude einen kalten Morgen in der Heizperiode."
+        },
+        {
+          "question": "Fliegen Sie auch für Privatkunden?",
+          "answer": "Ja. Die meisten Leistungen richten sich an Unternehmen, Verwaltungen und Kommunen. Für Hausbesitzer sind vor allem der Dach und Fassaden Check und der Wärme Check Gebäude gedacht. Privatkunden sehen über den Umschalter alle Preise inklusive 19 % USt."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "In einer Minute zum Richtpreis für Ihr Objekt",
+      "text": "Wählen Sie die Leistung, beschreiben Sie das Objekt und sehen Sie sofort, womit Sie rechnen können.",
+      "primary": {
+        "label": "Preis berechnen",
+        "href": "/anfrage",
+        "intent": "calculator"
+      }
+    }
+  ]
+}

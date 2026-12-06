@@ -1,0 +1,43 @@
+{
+  "bildmarke": {
+    "raster": 48,
+    "aussenradius": 24,
+    "innenradius": 18,
+    "ringstaerke": 6,
+    "rasterzelle": 6,
+    "punkt_mitte": [
+      21,
+      27
+    ],
+    "punkt_radius": 6.5,
+    "punkt_radius_16px": 6
+  },
+  "quer_kompakt": {
+    "breite": 162.61,
+    "hoehe": 48,
+    "turmfalke_groesse": 29.9,
+    "zusatz_groesse": 14.35,
+    "grundlinie_1": 26.04,
+    "grundlinie_2": 42.62,
+    "text_links": 56.0
+  },
+  "quer_bemasst": {
+    "breite": 182.46,
+    "hoehe": 48,
+    "turmfalke_groesse": 34.91,
+    "zusatz_groesse": 11.52,
+    "linienstaerke": 1.222
+  },
+  "gestapelt": {
+    "breite": 142.62,
+    "hoehe": 114.2,
+    "bildmarke": 54.0,
+    "turmfalke_groesse": 40.0,
+    "zusatz_groesse": 13.2,
+    "linienstaerke": 1.4
+  },
+  "schrift": {
+    "turmfalke": "Sofia Sans Condensed, wght 780, Paare r|m +8, f|a -8 (1/1000 em)",
+    "zusatz": "Sofia Sans, wght 600, Laufweite +2 %"
+  }
+}

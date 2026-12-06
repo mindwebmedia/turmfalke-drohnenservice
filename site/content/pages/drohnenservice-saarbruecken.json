@@ -1,0 +1,131 @@
+{
+  "_note": "Stadtseite Saarbrücken vom Copy Agenten Regionen. Quellen je Aussage: 03_content/research-regionen.md, Abschnitte 1, 3 und 6.1 (Kontrollzone mit vier Zonen seit 06.08.2026 nach NfL 2026-1-3960 der DFS, Christoph 16 laut ADAC, Saar als Bundeswasserstraße, Naturschutzgebiete laut NABU und Land). Strecke 31,9 bis 32,9 km, 30 bis 33 Minuten (zwei Routenrechner). Nicht geprüft und deshalb nicht behauptet: welche Stadtteile in welcher Zone der Kontrollzone liegen. Vor Livegang von Joel auf der Karte der dipul gegenlesen (FAKTEN_OFFEN-regionen.md). Der Hauptbutton übergibt den Ort an die Anfragestrecke (Parameter ort). Drei Leistungen statt vier und kurze Antworten, damit die Seite unter 700 Wörtern bleibt (Auftrag).",
+  "type": "region",
+  "teaser": "Etwa 32 km ab {ort}, Anfahrt inklusive. Mit Hinweisen zu Flughafen, Kontrollzone, Saar und Innenstadt.",
+  "seo": {
+    "title": "Drohnenservice Saarbrücken | {marke}",
+    "description": "Drohnenservice in Saarbrücken: Dachinspektion, PV Thermografie und Vermessung. Basis {ort}, etwa 32 km, Anfahrt inklusive. Richtpreis in einer Minute.",
+    "primaryKeyword": "drohnenservice saarbrücken",
+    "secondaryKeywords": ["dachinspektion saarbrücken", "pv thermografie saarbrücken", "drohnenvermessung saarbrücken", "drohnenpilot saarbrücken"]
+  },
+  "hero": {
+    "eyebrow": "Einsatzgebiet Saarland",
+    "h1": "Drohnenservice in Saarbrücken",
+    "sub": "Sie erhalten einen Bericht mit Prioritäten zu Dach, PV Anlage oder Baustelle in Saarbrücken. Der Drohnenservice startet in {ort}, etwa 32 km entfernt.",
+    "bullets": ["Etwa 32 km, rund 30 Minuten ab {ort}", "Erste Anfahrtszone: Anfahrt inklusive", "Festpreis vor dem Flug"],
+    "primaryCta": { "label": "Preis berechnen", "href": "/anfrage?ort=Saarbr%C3%BCcken", "intent": "calculator" },
+    "secondaryCta": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" },
+    "visual": "hero-region-saarbruecken",
+    "note": "Richtpreis in einer Minute. Kontaktdaten erst am Ende."
+  },
+  "sections": [
+    {
+      "type": "trust",
+      "items": [
+        { "icon": "clock", "label": "Antwort am selben Werktag" },
+        { "icon": "report", "label": "Bericht in 3 Werktagen" },
+        { "icon": "shield", "label": "EU Fernpilotenzeugnis A2" }
+      ]
+    },
+    {
+      "type": "useCases",
+      "id": "leistungen",
+      "title": "Drohnenservice in Saarbrücken: Leistungen mit Preis",
+      "intro": "Die Anfahrt nach Saarbrücken ist in jedem Preis enthalten.",
+      "items": [
+        { "icon": "roof", "title": "Dachinspektion", "text": "Zoomaufnahmen von Dach und Fassade in der dicht bebauten Tallage, ohne Gerüst am Gehweg. Ab {preis:dach-check} für Gebäude bis 500 m² Dachfläche.", "href": "/leistungen/dachinspektion", "linkLabel": "Zur Dachinspektion" },
+        { "icon": "solar", "title": "PV Thermografie", "text": "Wärmebild und Sichtprüfung für PV Anlagen auf Hallen und Gewerbebauten. Ab {preis:pv-check-gewerbe} für Anlagen bis 100 kWp.", "href": "/leistungen/pv-thermografie", "linkLabel": "Zur PV Thermografie" },
+        { "icon": "ruler", "title": "Drohnenvermessung", "text": "Aufmaß und 3D Modell als Grundlage für Planung und Angebot. Ab {preis:aufmass-3d} für ein Gebäude oder bis 1 Hektar.", "href": "/leistungen/drohnenvermessung", "linkLabel": "Zur Drohnenvermessung" }
+      ],
+      "cta": { "label": "Preis berechnen", "href": "/anfrage?ort=Saarbr%C3%BCcken", "intent": "calculator" },
+      "secondaryCta": { "label": "Alle Preise ansehen", "href": "/preise", "intent": "link" }
+    },
+    {
+      "type": "richText",
+      "id": "luftraum",
+      "tone": "muted",
+      "title": "Fliegen in Saarbrücken: Flughafen, Saar und Ministerien",
+      "content": [
+        { "type": "p", "text": "Flughafen, Fluss, Stadtautobahn, Landtag und Ministerien liegen in Saarbrücken dicht beieinander. Diese Punkte prüfen wir für jeden Standort:" },
+        {
+          "type": "ul",
+          "items": [
+            "**Flughafen:** In der Kontrollzone um den Flughafen in Ensheim gelten seit dem 06.08.2026 vier Zonen mit abgestuften Höhengrenzen. Nahe am Platz braucht jeder Flug eine Einzelfreigabe.",
+            "**Rettungshubschrauber:** Am Klinikum auf dem Winterberg ist Christoph 16 stationiert. Nahe Kliniken und Landeplätzen braucht es die Zustimmung des Betreibers.",
+            "**Saar und A 620:** Der Fluss ist Bundeswasserstraße, die Stadtautobahn führt am Ufer entlang. Im Abstand von 100 m ist ein Flug nur unter Bedingungen zulässig.",
+            "**Landtag und Ministerien:** Im Abstand von 100 m zu Landtag und Ministerien braucht es deren Zustimmung.",
+            "**Naturschutz:** Der Urwald vor den Toren der Stadt und die St. Arnualer Wiesen sind Naturschutzgebiete mit eigenen Bedingungen."
+          ]
+        },
+        { "type": "p", "text": "Ob Ihr Objekt betroffen ist, zeigt die Karte der Digitalen Plattform Unbemannte Luftfahrt (dipul). Vor jedem Einsatz prüfen wir, ob und unter welchen Auflagen am Standort geflogen werden darf. Mehr im [Ratgeber zu den Regeln für Drohnenflüge](/ratgeber/drohnenflug-regeln-saarland-rheinland-pfalz)." }
+      ]
+    },
+    {
+      "type": "richText",
+      "id": "objekte",
+      "title": "Typische Objekte und Aufgaben in Saarbrücken",
+      "content": [
+        { "type": "p", "text": "Saarbrücken hat rund 182.000 Einwohner. Die Talsohle ist fast vollständig bebaut, ringsum liegt Wald. Daraus ergeben sich typische Aufgaben:" },
+        {
+          "type": "ul",
+          "items": [
+            "Dächer und Fassaden in engen Straßen, wo ein Gerüst den Gehweg belegt",
+            "Hallendächer mit PV Anlage in den Gewerbegebieten",
+            "Baustellen im Bestand, jeden Monat aus demselben Blickwinkel",
+            "Liegenschaften von Stadt, Land und Hochschulen"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "serviceArea",
+      "id": "anfahrt",
+      "tone": "muted",
+      "title": "Anfahrt nach Saarbrücken: etwa 32 km ab {ort}",
+      "intro": "Saarbrücken liegt in der ersten Anfahrtszone. Die Anfahrt ist im Festpreis enthalten.",
+      "hints": ["Strecke: etwa 32 km", "Fahrzeit: rund 30 Minuten ohne Verkehr"],
+      "showTravelCosts": true,
+      "cta": { "label": "Preis berechnen", "href": "/anfrage?ort=Saarbr%C3%BCcken", "intent": "calculator" }
+    },
+    {
+      "type": "richText",
+      "id": "projekte",
+      "title": "Projekte aus Saarbrücken: Referenzen folgen",
+      "content": [
+        { "type": "p", "text": "Aus Saarbrücken können wir noch kein Projekt zeigen. Projekte aus der Stadt stehen hier, sobald geflogen wurde und der Kunde zugestimmt hat. Bis dahin: [Beispielbericht ansehen](/projekte#beispielbericht)." }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "tone": "muted",
+      "title": "Häufige Fragen zum Drohnenservice in Saarbrücken",
+      "items": [
+        {
+          "question": "Kostet die Anfahrt nach Saarbrücken extra?",
+          "answer": "Nein, die Anfahrt nach Saarbrücken kostet nichts extra. Die Stadt liegt etwa 32 km von {ort} entfernt und damit in der ersten Anfahrtszone bis 50 km. Die Anfahrt ist im Festpreis enthalten."
+        },
+        {
+          "question": "Darf in Saarbrücken trotz Flughafen geflogen werden?",
+          "answer": "Das hängt von der Lage des Objekts ab. In der Kontrollzone gelten je nach Zone feste Höhengrenzen, nahe am Flughafen braucht jeder Flug eine Einzelfreigabe der Deutschen Flugsicherung. Dafür nennt die Flugsicherung etwa 14 Tage Bearbeitungszeit. Wir klären das, bevor wir Festpreis und Termin nennen."
+        },
+        {
+          "question": "Fliegen Sie auch direkt am Ufer der Saar?",
+          "answer": "Am Ufer der Saar gelten Auflagen, weil der Fluss eine Bundeswasserstraße ist. Im Abstand von 100 m ist ein Flug nur unter Bedingungen zulässig, zum Beispiel mit Zustimmung der zuständigen Stelle. Schleusen und Schiffe überfliegen wir nicht."
+        },
+        {
+          "question": "Was bekomme ich nach einer Dachinspektion in Saarbrücken?",
+          "answer": "Nach der Dachinspektion erhalten Sie den Flugbefund: einen Bericht mit Bild, Lage und Priorität je Befund, als PDF und im Online Viewer. Er liegt innerhalb von 3 Werktagen nach dem Flug bei Ihnen. Der Bericht liefert Befunde und Hinweise. Er ist kein Sachverständigengutachten."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "In einer Minute zum Richtpreis für Ihr Objekt in Saarbrücken",
+      "text": "Den Festpreis erhalten Sie, nachdem wir Standort und Luftraum geprüft haben.",
+      "bullets": ["Anfahrt bis 50 km inklusive", "Festpreis vor dem Flug", "Antwort am selben Werktag"],
+      "primary": { "label": "Preis berechnen", "href": "/anfrage?ort=Saarbr%C3%BCcken", "intent": "calculator" },
+      "secondary": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" }
+    }
+  ]
+}

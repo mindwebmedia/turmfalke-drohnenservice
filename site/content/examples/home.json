@@ -1,0 +1,215 @@
+{
+  "_placeholder": true,
+  "_note": "Beispielseite für den Seitentyp home. Der Copy Agent ersetzt den Text. Serviceversprechen, Versicherung und Fernpilotenzeugnis sind noch nicht bestätigt (site/FAKTEN_OFFEN.md).",
+  "type": "home",
+  "label": "Startseite",
+  "seo": {
+    "title": "Wärmebild, Zoom, 3D Vermessung | {marke}",
+    "description": "Drohnenservice mit Wärmebild, Zoom und 3D Vermessung in {gebiet}. Festpreise ab {preis:luftaufnahmen-foto}, Befundbericht mit Prioritäten.",
+    "primaryKeyword": "drohnenservice",
+    "secondaryKeywords": ["drohnen dienstleistungen", "drohnen dienstleister", "drohnenpilot"]
+  },
+  "hero": {
+    "eyebrow": "Saarland und Rheinland-Pfalz",
+    "h1": "Drohnenservice mit Wärmebild, Zoom und 3D Vermessung",
+    "sub": "Aus einem Flug wird eine Entscheidung. Sie bekommen einen klaren Befund mit Prioritäten und keine Bilderflut.",
+    "bullets": ["Festpreise, die auf der Website stehen", "Befundbericht mit Prioritätenliste", "Basis Ottweiler, Einsatz in zwei Bundesländern"],
+    "primaryCta": { "label": "Preis berechnen", "href": "/anfrage", "intent": "calculator" },
+    "secondaryCta": { "label": "Beispielbericht ansehen", "href": "/projekte#beispielbericht", "intent": "sample" },
+    "visual": "hero-startseite",
+    "note": "Richtpreis in einer Minute. Den Festpreis nennen wir vor dem Flug."
+  },
+  "sections": [
+    {
+      "type": "trust",
+      "items": [
+        { "icon": "price", "label": "Festpreis vor dem Flug", "text": "Sie kennen die Kosten, bevor wir starten." },
+        { "icon": "report", "label": "Bericht statt Bilderflut", "text": "Befunde mit Bild, Lage und Priorität." },
+        { "icon": "shield", "label": "Versichert geflogen", "text": "Mit EU Fernpilotenzeugnis und Haftpflicht." },
+        { "icon": "pin", "label": "Regional", "text": "Basis Ottweiler im Landkreis Neunkirchen." }
+      ]
+    },
+    {
+      "type": "benefits",
+      "id": "nutzen",
+      "eyebrow": "Warum {marke}",
+      "title": "Was Sie von einem Flug haben",
+      "intro": "Viele Anbieter liefern Fotos und Videos. Wir liefern eine Grundlage für Ihre nächste Entscheidung.",
+      "items": [
+        {
+          "icon": "thermal",
+          "title": "Ein Flug, drei Sichten",
+          "text": "Wärmebild, Zoom und 3D Vermessung entstehen in einem Einsatz. Sie zahlen eine Anfahrt und bekommen drei Blickwinkel."
+        },
+        {
+          "icon": "report",
+          "title": "Bericht statt Bilderflut",
+          "text": "Sie erhalten einen verständlichen Befundbericht mit Prioritätenliste, als PDF und im Online Viewer."
+        },
+        {
+          "icon": "price",
+          "title": "Festpreise auf der Website",
+          "text": "Alle Pakete stehen mit Preis auf der Seite. Der Rechner nennt in einer Minute einen Richtpreis."
+        },
+        { "icon": "layers", "title": "Daten, die weiterarbeiten", "text": "Aus dem Flug entstehen 3D Modell, Visualisierung und Material für Vertrieb und Marketing." },
+        { "icon": "route", "title": "Regional und schnell", "text": "Wir starten in Ottweiler und fliegen im ganzen Saarland und in Rheinland-Pfalz." }
+      ],
+      "cta": { "label": "Preis berechnen", "href": "/anfrage", "intent": "calculator" }
+    },
+    {
+      "type": "pageList",
+      "id": "leistungen",
+      "eyebrow": "Leistungen",
+      "title": "Zehn Leistungen, ein Ansprechpartner",
+      "intro": "Vom Wärmebild der PV Anlage bis zum 3D Modell der Baustelle. Jede Leistung hat einen festen Preis oder einen klaren Richtwert.",
+      "source": "services"
+    },
+    {
+      "type": "viewer",
+      "id": "beispiel",
+      "tone": "muted",
+      "eyebrow": "Beispiel",
+      "title": "So sieht ein Befund im Wärmebild aus",
+      "intro": "Schieben Sie den Regler und vergleichen Sie Foto und Wärmebild derselben Fläche.",
+      "mode": "thermal-slider",
+      "badge": "Beispiel",
+      "caption": "Beispiel zur Veranschaulichung. Kein Kundenprojekt.",
+      "thermal": {
+        "visible": "demo-pv-foto",
+        "thermal": "demo-pv-waermebild",
+        "visibleLabel": "Foto",
+        "thermalLabel": "Wärmebild",
+        "findings": [
+          { "x": 32, "y": 41, "label": "Überhitzte Zelle", "text": "Einzelne Zelle deutlich wärmer als die Nachbarn.", "severity": "critical" },
+          { "x": 68, "y": 63, "label": "Auffälliger Strang", "text": "Mehrere Module einer Reihe gleichmäßig wärmer.", "severity": "notice" }
+        ]
+      }
+    },
+    {
+      "type": "deliverables",
+      "id": "ergebnis",
+      "title": "Das bekommen Sie nach dem Flug",
+      "intro": "Jeder Einsatz endet mit Unterlagen, die Sie direkt weitergeben können.",
+      "items": [
+        { "icon": "report", "title": "Befundbericht als PDF", "text": "Jeder Befund mit Bild, Lage und Einschätzung. Vorn steht die Prioritätenliste.", "format": "PDF" },
+        {
+          "icon": "monitor",
+          "title": "Online Viewer",
+          "text": "Sie sehen Wärmebild Karte, Orthofoto und 3D Modell im Browser und teilen den Link mit Ihrem Handwerker.",
+          "format": "Link"
+        },
+        {
+          "icon": "download",
+          "title": "Originaldaten",
+          "text": "Fotos, Wärmebilder und Messdaten gehören Ihnen und liegen zum Herunterladen bereit.",
+          "format": "Bilddateien"
+        }
+      ],
+      "visual": "bericht-beispiel",
+      "note": "Abbildung zeigt einen Beispielbericht.",
+      "cta": { "label": "Beispielbericht ansehen", "href": "/projekte#beispielbericht", "intent": "sample" }
+    },
+    {
+      "type": "process",
+      "id": "ablauf",
+      "tone": "muted",
+      "title": "In vier Schritten zum Befund",
+      "steps": [
+        { "title": "Preis berechnen", "text": "Sie wählen die Leistung und beschreiben das Objekt. Der Rechner nennt sofort einen Richtpreis.", "duration": "1 Minute" },
+        { "title": "Festpreis und Termin", "text": "Wir prüfen Standort und Luftraum und melden uns mit Festpreis und Terminvorschlag.", "duration": "am selben Werktag" },
+        { "title": "Flug vor Ort", "text": "Wir fliegen das Objekt ab. Sie müssen in der Regel nicht dabei sein.", "duration": "1 bis 3 Stunden" },
+        { "title": "Bericht", "text": "Sie erhalten den Befundbericht als PDF und den Zugang zum Online Viewer.", "duration": "3 Werktage" }
+      ],
+      "cta": { "label": "Preis berechnen", "href": "/anfrage", "intent": "calculator" }
+    },
+    {
+      "type": "pricing",
+      "id": "preise",
+      "eyebrow": "Preise",
+      "title": "Drei Pakete für den Einstieg",
+      "intro": "Alle Preise sind Festpreise für den genannten Umfang. Die vollständige Liste steht auf der Seite [Preise](/preise).",
+      "packages": [
+        {
+          "name": "PV Check Gewerbe",
+          "priceId": "pv-check-gewerbe",
+          "description": "Für PV Anlagen bis 100 kWp.",
+          "features": ["Befliegung mit Wärmebild und Foto", "Befundbericht mit Prioritätenliste", "Zugang zum Online Viewer"],
+          "cta": { "label": "Preis berechnen", "href": "/anfrage?leistung=pv-thermografie", "intent": "calculator" }
+        },
+        {
+          "name": "Dach und Fassaden Check",
+          "priceId": "dach-check",
+          "description": "Für Gebäude bis 500 m² Dachfläche.",
+          "features": ["Zoomaufnahmen von Dach und Fassade", "Befundbericht mit Prioritätenliste", "Wärmebild für {preis:dach-waermebild} dazu"],
+          "highlight": true,
+          "cta": { "label": "Preis berechnen", "href": "/anfrage?leistung=dachinspektion", "intent": "calculator" }
+        },
+        {
+          "name": "Aufmaß und 3D Modell",
+          "priceId": "aufmass-3d",
+          "description": "Für ein Gebäude oder bis 1 Hektar Fläche.",
+          "features": ["Maßhaltiges 3D Modell", "Orthofoto und Punktwolke", "Online Viewer inklusive"],
+          "cta": { "label": "Preis berechnen", "href": "/anfrage?leistung=drohnenvermessung", "intent": "calculator" }
+        }
+      ],
+      "note": "Anfahrt bis 50 km ab Ottweiler inklusive."
+    },
+    {
+      "type": "promise",
+      "tone": "muted",
+      "title": "Darauf können Sie sich verlassen",
+      "items": [
+        {
+          "icon": "clock",
+          "title": "Rückmeldung am selben Werktag",
+          "text": "Auf jede Anfrage antworten wir noch am selben Werktag mit Festpreis oder einer Rückfrage.",
+          "condition": "Gilt für Anfragen bis 15 Uhr."
+        },
+        { "icon": "calendar", "title": "Bericht in 3 Werktagen", "text": "Der Befundbericht liegt innerhalb von 3 Werktagen nach dem Flug bei Ihnen." },
+        { "icon": "price", "title": "Festpreis vor dem Flug", "text": "Der Preis steht fest, bevor wir starten. Nachträgliche Aufschläge gibt es nicht." }
+      ]
+    },
+    {
+      "type": "serviceArea",
+      "id": "einsatzgebiet",
+      "title": "Einsatzgebiet: Saarland und Rheinland-Pfalz",
+      "intro": "Wir starten in {ort}. Bis 50 km ist die Anfahrt im Preis enthalten.",
+      "visual": "einsatzgebiet-karte"
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "title": "Häufige Fragen zum Drohnenservice",
+      "items": [
+        {
+          "question": "Was kostet ein Drohneneinsatz?",
+          "answer": "Das hängt von der Leistung ab. Ein Fotopaket beginnt bei {preis:luftaufnahmen-foto}, der PV Check Gewerbe kostet {preis:pv-check-gewerbe}. Alle Preise stehen auf der Seite [Preise](/preise). Der Rechner nennt Ihnen in einer Minute einen Richtpreis."
+        },
+        {
+          "question": "Was bekomme ich nach dem Flug?",
+          "answer": "Sie bekommen einen Befundbericht als PDF mit Prioritätenliste, den Zugang zum Online Viewer und die Originaldaten."
+        },
+        {
+          "question": "Ersetzt der Bericht ein Gutachten?",
+          "answer": "Nein. Der Bericht liefert Befunde und Hinweise mit Bild und Lage. Er ist kein Sachverständigengutachten. Sachverständige können die Daten aber als Grundlage nutzen."
+        },
+        {
+          "question": "Was passiert bei schlechtem Wetter?",
+          "answer": "Bei Regen, starkem Wind oder Nebel fliegen wir nicht. Wir stimmen dann einen neuen Termin mit Ihnen ab."
+        },
+        {
+          "question": "Dürfen Sie überall fliegen?",
+          "answer": "Nein. Vor jedem Einsatz prüfen wir, ob und unter welchen Auflagen am Standort geflogen werden darf. Mehr dazu steht im Ratgeber [Regeln für Drohnenflüge](/ratgeber/drohnenflug-regeln-saarland-rheinland-pfalz)."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "In einer Minute zum Richtpreis",
+      "text": "Wählen Sie die Leistung, beschreiben Sie das Objekt und sehen Sie sofort, womit Sie rechnen können.",
+      "bullets": ["Unverbindlich", "Festpreis vor dem Flug", "Antwort am selben Werktag"],
+      "primary": { "label": "Preis berechnen", "href": "/anfrage", "intent": "calculator" },
+      "secondary": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" }
+    }
+  ]
+}

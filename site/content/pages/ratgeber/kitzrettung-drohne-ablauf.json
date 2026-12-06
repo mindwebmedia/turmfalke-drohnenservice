@@ -1,0 +1,230 @@
+{
+  "_note": "Ratgeber vom Copy Agenten Ratgeber. Kitzrettung ist bei uns kostenlos (Ehrenamt, nach Verfügbarkeit), deshalb sagt der Hinweis unter dem Hauptbutton, dass keine Kosten entstehen. Die Fläche je Einsatzstunde ist eine eigene Rechnung aus dem Zensus des Deutschen Jagdverbands (450 Hektar in 118 Stunden). Setzzeit nur mit Quelle (Projekt WiOPro). Der Wortlaut der Allgemeinverfügung zur Wildtierrettung ließ sich nicht abrufen, der Text nennt nur, dass es sie gibt. Förderung: Stand 2026, die Frist ist abgelaufen, für 2027 liegt keine Quelle vor. Quellen: 03_content/research-ratgeber.md Abschnitt 6. Offene Punkte: 03_content/FAKTEN_OFFEN-ratgeber.md.",
+  "type": "article",
+  "label": "Kitzrettung: Ablauf",
+  "teaser": "Wie die Kitzrettung mit Drohne und Wärmebild abläuft: Uhrzeit, Fläche je Morgen, Aufgaben von Landwirt und Jagdpächter, Recht und Förderung.",
+  "seo": {
+    "title": "Kitzrettung Drohne: Ablauf, Recht | {marke}",
+    "description": "Kitzrettung mit Drohne: Suche ab erstem Licht bis etwa 8:30 Uhr, im Schnitt 1 Kitz je 10 Hektar. Ablauf, Rechtslage beim Mähen und Förderung im Überblick.",
+    "primaryKeyword": "kitzrettung drohne ablauf",
+    "secondaryKeywords": ["kitzrettung drohne", "rehkitzrettung", "kitzrettung", "rehkitzrettung drohne", "wärmebilddrohne jagd"]
+  },
+  "hero": {
+    "eyebrow": "Ratgeber",
+    "h1": "Kitzrettung mit der Drohne: Ablauf am Morgen der Mahd",
+    "sub": "So arbeiten Landwirt, Jagdpächter und Drohnenteam zusammen: Uhrzeit, Fläche je Morgen, Sichern der Kitze, Rechtslage beim Mähen und Förderung. Saison ist im Mai.",
+    "bullets": ["Zahlen aus Zensus und Forschung", "Aufgaben in einer Tabelle", "Quellenliste, Stand 03.12.2026"],
+    "primaryCta": { "label": "Kitzrettung anfragen", "href": "/anfrage?leistung=wild-und-landwirtschaft&variante=kitzrettung", "intent": "calculator" },
+    "secondaryCta": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" },
+    "visual": "hero-ratgeber-kitzrettung-drohne-ablauf",
+    "note": "Kitzrettung ist bei uns kostenlos: Ehrenamt, nach Verfügbarkeit."
+  },
+  "meta": { "publishedAt": "2026-12-03", "readingMinutes": 7 },
+  "sections": [
+    {
+      "type": "articleBody",
+      "summary": {
+        "title": "Kurz gesagt",
+        "text": "Bei der Kitzrettung sucht eine Drohne mit Wärmebildkamera die Wiese am Morgen der Mahd ab, von erstem Licht bis etwa 8:30 Uhr. Im Schnitt liegt 1 Kitz auf 10 Hektar. Der Landwirt meldet den Termin mindestens 24 Stunden vorher, der Jagdpächter stimmt zu, und gemäht wird direkt nach dem Flug."
+      },
+      "toc": true,
+      "sections": [
+        {
+          "id": "ablauf",
+          "title": "Wie läuft die Kitzrettung mit der Drohne ab?",
+          "content": [
+            {
+              "type": "p",
+              "text": "Die Kitzrettung mit der Drohne läuft in sechs Schritten ab. Entscheidend sind die Absprache am Vortag und das Tempo am Morgen."
+            },
+            {
+              "type": "ol",
+              "items": [
+                "Melden: Der Landwirt nennt dem Jagdpächter den Mahdtermin mindestens 24 Stunden vorher und dem Team die Flächen mit Größe und Lage.",
+                "Zustimmen: Der Jagdausübungsberechtigte stimmt dem Einsatz zu. Ohne seine Zustimmung droht der Vorwurf der Jagdwilderei.",
+                "Fliegen: Am Morgen der Mahd fliegt die Drohne die Wiese bei erstem Licht ab, im Schnitt in gut 60 m Höhe.",
+                "Einweisen: Zeigt das Wärmebild ein Kitz, bleibt die Drohne über der Stelle. Der Pilot weist die Helfer ein.",
+                "Sichern: Die Helfer setzen das Kitz mit Handschuhen in eine luftige, mit Gras gepolsterte Kiste. Sie steht im Schatten.",
+                "Mähen und freilassen: Gemäht wird direkt nach dem Flug. Danach lässt das Team die Kitze wieder frei."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "uhrzeit",
+          "title": "Zu welcher Uhrzeit wird geflogen?",
+          "content": [
+            {
+              "type": "p",
+              "text": "Geflogen wird früh am Morgen, bei erstem Licht kurz vor Sonnenaufgang. Dann hebt sich der warme Körper am deutlichsten vom kühlen Boden ab. Nötig sind rund 8 bis 10 Grad Unterschied zwischen Kitz und Umgebung."
+            },
+            {
+              "type": "p",
+              "text": "Ende April und im Mai wird der Boden nach Angaben der Deutschen Wildtierrettung spätestens ab etwa 8:30 Uhr zu warm. Dann hebt sich das Kitz im Wärmebild kaum noch ab. Bei Nebel oder starkem Wind fliegt die Drohne nicht."
+            }
+          ]
+        },
+        {
+          "id": "flaeche",
+          "title": "Wie viel Fläche schafft ein Team an einem Morgen?",
+          "content": [
+            {
+              "type": "p",
+              "text": "Bis zu 80 Hektar Grünland sind an einem Morgen möglich, wenn das Team gegen 4:30 Uhr startet und den Standort nicht wechselt. Das ist die Obergrenze. Im Zensus der Jagdverbände kommt ein Team im Mai auf 450 Hektar in 118 Einsatzstunden."
+            },
+            {
+              "type": "table",
+              "caption": "Zahlen zur Kitzrettung mit der Drohne",
+              "head": ["Kennzahl", "Wert", "Quelle"],
+              "rows": [
+                ["Fläche an einem Morgen ohne Standortwechsel", "bis zu 80 Hektar", "Deutsche Wildtierrettung"],
+                ["Fläche je Team im Mai", "im Schnitt 450 Hektar in 118 Einsatzstunden", "Deutscher Jagdverband, Zensus 2023"],
+                ["Fläche je Einsatzstunde", "knapp 4 Hektar (eigene Rechnung aus dem Zensus)", "Deutscher Jagdverband, Zensus 2023"],
+                ["Funde", "im Schnitt 1 Kitz je 10 Hektar", "Deutscher Jagdverband, Zensus 2023"],
+                ["Übersehene Kitze", "weniger als 3 %", "Deutscher Jagdverband, Zensus 2023"],
+                ["Gefundene Kitze im Versuch", "92 % im ersten Projektjahr", "Fachhochschule Südwestfalen, Projekt WiOPro"],
+                ["Team", "im Schnitt 2 Piloten und 6 Helfer", "Deutscher Jagdverband, Zensus 2023"]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "aufgaben",
+          "title": "Wer macht was: Landwirt, Jagdpächter, Drohnenteam?",
+          "content": [
+            {
+              "type": "p",
+              "text": "Der Landwirt muss dafür sorgen, dass bei der Mahd kein Jungwild in der Fläche liegt. Der Jagdpächter muss dem Einsatz der Drohne zustimmen. Fangen dürfen nach Angaben der Deutschen Wildtierrettung nur Inhaber eines Jagdscheins."
+            },
+            {
+              "type": "table",
+              "caption": "Aufgaben bei der Kitzrettung",
+              "head": ["Wer", "Aufgabe"],
+              "rows": [
+                ["Landwirt", "Meldet Termin und Flächen früh, mäht direkt nach dem Flug und von innen nach außen"],
+                ["Jagdpächter", "Erfährt den Termin mindestens 24 Stunden vorher und stimmt dem Einsatz zu"],
+                ["Drohnenteam", "Fliegt die Flächen ab, sichert die Kitze und lässt sie nach der Mahd frei"],
+                ["Helfer ohne Jagdschein", "Fangen nicht selbst und helfen nur in Absprache mit dem Jagdpächter"]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rechtslage",
+          "title": "Was gilt rechtlich beim Mähen?",
+          "content": [
+            {
+              "type": "p",
+              "text": "Wer ein Wirbeltier ohne vernünftigen Grund tötet, macht sich nach § 17 Tierschutzgesetz strafbar. Der Strafrahmen reicht bis zu drei Jahren Freiheitsstrafe oder Geldstrafe. Wer weiß, dass in seiner Wiese üblicherweise Kitze liegen, muss zumutbare Vorkehrungen treffen."
+            },
+            {
+              "type": "p",
+              "text": "Vergrämung gilt nach Einschätzung des Sächsischen Landesamts nicht als sicheres Verfahren. Im Projekt WiOPro brachten Wildscheuchen je nach Methode 0 bis höchstens 50 % Erfolg. Empfohlen wird außerdem, von innen nach außen zu mähen. Das Landesrecht kann eigene Vorgaben machen."
+            },
+            {
+              "type": "p",
+              "text": "Für die Drohne gelten die [Regeln für Drohnenflüge](/ratgeber/drohnenflug-regeln-saarland-rheinland-pfalz). Für Tierschutz und Wildtierrettung gibt es seit dem 20.11.2024 zusätzlich eine Allgemeinverfügung des Bundesverkehrsministeriums. Das Luftfahrt Bundesamt führt sie auf seiner Seite. Dieser Text ist eine Übersicht und keine Rechtsberatung. Stand: Dezember 2026."
+            }
+          ]
+        },
+        {
+          "id": "foerderung",
+          "title": "Welche Förderung gibt es für Drohnen zur Kitzrettung?",
+          "content": [
+            {
+              "type": "p",
+              "text": "2026 förderte der Bund Drohnen mit Wärmebildtechnik mit einem Festbetrag von 3.000 Euro je Drohne. Das Bundesministerium für Landwirtschaft, Ernährung und Heimat stellte dafür 2,1 Millionen Euro bereit. Antragsberechtigt waren eingetragene Kreisjagdvereine, Jägervereinigungen und regionale Kitzrettungsvereine, mit einer Drohne je Team."
+            },
+            {
+              "type": "p",
+              "text": "Die Anträge liefen bis zum 30.06.2026 über die Bundesanstalt für Landwirtschaft und Ernährung. Ob es 2027 wieder Mittel gibt, war am 03.12.2026 nicht belegt. Einzelne Landwirte und Unternehmen nennt die Meldung nicht als Antragsteller."
+            }
+          ]
+        },
+        {
+          "id": "kosten-anfrage",
+          "title": "Was kostet die Kitzrettung und wie fragen Sie an?",
+          "content": [
+            {
+              "type": "p",
+              "text": "Kitzrettung ist in Deutschland überwiegend Ehrenamt: Die Teams arbeiten laut Zensus unbezahlt. Auch bei {marke} ist die Kitzrettung kostenlos, im Ehrenamt, nach Verfügbarkeit und in Absprache mit dem Jagdpächter. Einen Termin können wir nicht zusagen."
+            },
+            {
+              "type": "callout",
+              "variant": "tip",
+              "title": "Fläche und Mahdtermin melden",
+              "text": "Fläche, Ort und Zeitraum nennen Sie in der Anfrage: [Preis berechnen](/anfrage?leistung=wild-und-landwirtschaft&variante=kitzrettung). Für die Kitzrettung steht dort „kostenlos“. Wer lieber spricht, fordert einen [Rückruf](/kontakt#rueckruf) an. Haben wir keine Zeit, hilft die Karte der Deutschen Wildtierrettung: Für das Saarland waren dort am 03.12.2026 vier Teams eingetragen, für Rheinland-Pfalz deutlich mehr."
+            },
+            {
+              "type": "p",
+              "text": "Was wir sonst für Landwirte und Jagdpächter fliegen, steht auf der Seite [Wild und Landwirtschaft](/leistungen/wild-und-landwirtschaft). Geflogen wird im [Saarland](/drohnenservice-saarland) und in [Rheinland-Pfalz](/drohnenservice-rheinland-pfalz)."
+            },
+            {
+              "type": "callout",
+              "variant": "warning",
+              "title": "Grenzen der Suche mit dem Wärmebild",
+              "text": "Die Freigabe einer Fläche gilt nur für den Zeitpunkt des Flugs. Im Projekt WiOPro verlegten Ricken ihre Kitze binnen zwei bis drei Stunden um bis zu 60 m. Ab etwa 8:30 Uhr ist der Boden zu warm, bei Nebel und starkem Wind wird nicht geflogen. Auch die Drohne findet nicht jedes Kitz: Im Projekt waren es 92 %, laut Zensus werden weniger als 3 % übersehen."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        { "label": "Flyer Jungwildrettung mit Zahlen des Zensus 2023", "url": "https://www.jagdverband.de/sites/default/files/2026-05/2025-09_Flyer_Jungwildrettung.pdf", "publisher": "Deutscher Jagdverband, Stand 2025", "accessed": "2026-12-03" },
+        { "label": "Kitze mit Drohne effektiver retten (Projekt WiOPro)", "url": "https://www.topagrar.com/jagd-und-wald/news/kitze-mit-drohne-effektiver-retten-20013919.html", "publisher": "top agrar, Fachhochschule Südwestfalen, 30.04.2025", "accessed": "2026-12-03" },
+        { "label": "Grasschnitt: Das müssen Sie zu Kitzrettung, Auflagen und Pflichten wissen", "url": "https://www.topagrar.com/rind/news/grasschnitt-das-muessen-sie-zu-kitzrettung-auflagen-pflichten-wissen-a-13377425.html", "publisher": "top agrar, aktualisiert 27.02.2026", "accessed": "2026-12-03" },
+        { "label": "Nachlese Rehkitzrettung vom 21.01.2026 (Rechtslage und Ablauf)", "url": "https://www.lfulg.sachsen.de/download/Nachlese_LOEB_20260121Rehkitzrettung.pdf", "publisher": "Sächsisches Landesamt für Umwelt, Landwirtschaft und Geologie", "accessed": "2026-12-03" },
+        { "label": "Fragen und Antworten zur Jungwildrettung", "url": "https://deutsche-wildtierrettung.de/fragen-antworten/", "publisher": "Deutsche Wildtierrettung", "accessed": "2026-12-03" },
+        { "label": "Rehkitzrettung wird weiter gestärkt: Förderung für Drohnen mit Wärmebildtechnik", "url": "https://deutsche-wildtierrettung.de/rehkitzrettung-wird-weiter-gestaerkt-foerderung-fuer-drohnen-mit-waermebildtechnik/", "publisher": "Deutsche Wildtierrettung, 25.02.2026", "accessed": "2026-12-03" },
+        { "label": "Kitzrettungsteam finden: Karte der Teams nach Bundesland", "url": "https://deutsche-wildtierrettung.de/kitzrettungsteams/", "publisher": "Deutsche Wildtierrettung", "accessed": "2026-12-03" },
+        { "label": "Drohnen, Allgemeine Informationen (mit Allgemeinverfügung zu Tierschutz und Wildtierrettung)", "url": "https://www.lba.de/DE/Drohnen/Allgemeine_Informationen/Allgemeine_Informationen_node.html", "publisher": "Luftfahrt Bundesamt", "accessed": "2026-12-03" }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "title": "Häufige Fragen zur Kitzrettung mit der Drohne",
+      "items": [
+        {
+          "question": "Wann ist die Saison für die Kitzrettung?",
+          "answer": "Die Saison für die Kitzrettung liegt vor allem im Mai. Im Projekt WiOPro der Fachhochschule Südwestfalen lag die Setzzeit etwa zwischen Ende April und Mitte Juni. Die Drohnenteams leisten laut Zensus im Mai im Schnitt 118 Einsatzstunden, von März bis Juli zusammen 271. Ab einem Alter von etwa vier Wochen flüchten Kitze selbst."
+        },
+        {
+          "question": "Wie früh muss ich den Mahdtermin melden?",
+          "answer": "Den Mahdtermin sollten Sie dem Jagdpächter mindestens 24 Stunden vorher melden. Das Projekt WiOPro rät außerdem, die Flächen früh mit Größe und Koordinaten beim Drohnenteam anzumelden. Kurzfristige Meldungen lassen sich nicht immer einplanen, denn die Teams arbeiten im Ehrenamt."
+        },
+        {
+          "question": "Darf ich als Landwirt selbst mit einer Drohne nach Kitzen suchen?",
+          "answer": "Ja, auch Landwirte suchen selbst mit der Drohne: Laut Zensus sind 30 % der Aktiven Landwirte. Nötig ist die Zustimmung des Jagdausübungsberechtigten, sonst droht der Vorwurf der Jagdwilderei. Fangen dürfen nach Angaben der Deutschen Wildtierrettung nur Inhaber eines Jagdscheins. Dazu kommen die Flugregeln: Registrierung, Nachweis des Piloten und Haftpflichtversicherung."
+        },
+        {
+          "question": "Reicht es, die Wiese am Abend vorher zu vergrämen?",
+          "answer": "Darauf sollten Sie sich nicht verlassen, denn Vergrämung gilt nicht als sicheres Verfahren. Im Projekt WiOPro brachten Wildscheuchen je nach Methode 0 bis höchstens 50 % Erfolg, die Drohne fand 92 % der Kitze. Scheuchen können die Suche ergänzen, ersetzen sie aber nicht."
+        },
+        {
+          "question": "Was kostet die Kitzrettung mit der Drohne?",
+          "answer": "Bei {marke} ist die Kitzrettung mit der Drohne kostenlos: ein Ehrenamt, nach Verfügbarkeit und in Absprache mit dem Jagdpächter. Auch die Teams der Jagdverbände und Vereine arbeiten laut Zensus ehrenamtlich und unbezahlt. Ob ein Team einen Beitrag oder eine Spende erbittet, klären Sie direkt mit ihm."
+        }
+      ],
+      "cta": { "label": "Kitzrettung anfragen", "href": "/anfrage?leistung=wild-und-landwirtschaft&variante=kitzrettung", "intent": "calculator" },
+      "secondaryCta": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" }
+    },
+    {
+      "type": "links",
+      "title": "Weiterlesen: Leistung, Branche und Regeln",
+      "items": [
+        { "label": "Wild und Landwirtschaft", "href": "/leistungen/wild-und-landwirtschaft", "text": "Wildschaden Doku und Kitzrettung." },
+        { "label": "Drohnenservice für Landwirtschaft und Jagd", "href": "/branchen/landwirtschaft-jagd", "text": "Für Landwirte, Jagdpächter und Jagdgenossenschaften." },
+        { "label": "Regeln für Drohnenflüge", "href": "/ratgeber/drohnenflug-regeln-saarland-rheinland-pfalz", "text": "Kategorien, Gebiete und Behörden in beiden Ländern." },
+        { "label": "Alle Preise und Rechner", "href": "/preise", "text": "Pakete, Zuschläge und Kosten der Anfahrt." }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Mahdtermin steht fest? Fläche und Termin früh melden",
+      "text": "Kitzrettung ist bei uns kostenlos, im Ehrenamt und nach Verfügbarkeit. Je früher Sie melden, desto eher können wir einplanen.",
+      "bullets": ["Kostenlos im Ehrenamt", "In Absprache mit dem Jagdpächter", "Nach Verfügbarkeit"],
+      "primary": { "label": "Kitzrettung anfragen", "href": "/anfrage?leistung=wild-und-landwirtschaft&variante=kitzrettung", "intent": "calculator" },
+      "secondary": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" }
+    }
+  ]
+}

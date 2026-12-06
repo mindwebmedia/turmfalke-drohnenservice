@@ -1,0 +1,130 @@
+{
+  "_note": "Stadtseite Homburg vom Copy Agenten Regionen. Quellen je Aussage: 03_content/research-regionen.md, Abschnitte 1, 3 und 6.3. Strecke 20,1 km und 25 Minuten oder 31,1 km und 28 Minuten, je nach Routenrechner. Das Wort Saarpfalz steht hier bewusst als amtlicher Name des Landkreises, im selben Satz mit einer Verneinung (Leitfaden 9.6). Nicht geprüft und deshalb offen formuliert: Genehmigungsstatus des Hubschrauberlandeplatzes am Universitätsklinikum (100 m oder 1,5 km), Reichweite der Kontrollzone Ramstein. Firmennamen der Werke stehen absichtlich nicht auf der Seite. Vor Livegang von Joel auf der Karte der dipul gegenlesen (FAKTEN_OFFEN-regionen.md).",
+  "type": "region",
+  "teaser": "Etwa 20 bis 31 km ab {ort}, Anfahrt inklusive. Mit Hinweisen zu Universitätsklinikum, Industrie, Wald und Autobahnen.",
+  "seo": {
+    "title": "Drohnenservice Homburg (Saar) | {marke}",
+    "description": "Drohnenservice in Homburg (Saar): Industrieinspektion, PV Thermografie und Dachinspektion. Basis {ort}, etwa 20 bis 31 km, Anfahrt inklusive.",
+    "primaryKeyword": "drohnenservice homburg",
+    "secondaryKeywords": ["industrieinspektion homburg", "pv thermografie homburg", "dachinspektion homburg", "drohnenpilot homburg"]
+  },
+  "hero": {
+    "eyebrow": "Einsatzgebiet Saarland",
+    "h1": "Drohnenservice in Homburg",
+    "sub": "Sie erhalten einen Bericht mit Prioritäten zu Hallendach, PV Anlage oder Wohnhaus in Homburg im Saarland. Der Drohnenservice kommt aus {ort}, je nach Route etwa 20 bis 31 km entfernt.",
+    "bullets": ["Etwa 20 bis 31 km ab {ort}", "Erste Anfahrtszone: Anfahrt inklusive", "Festpreis vor dem Flug"],
+    "primaryCta": { "label": "Preis berechnen", "href": "/anfrage?ort=Homburg", "intent": "calculator" },
+    "secondaryCta": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" },
+    "visual": "hero-region-homburg",
+    "note": "Richtpreis in einer Minute. Kontaktdaten erst am Ende."
+  },
+  "sections": [
+    {
+      "type": "trust",
+      "items": [
+        { "icon": "clock", "label": "Antwort am selben Werktag" },
+        { "icon": "report", "label": "Bericht in 3 Werktagen" },
+        { "icon": "shield", "label": "EU Fernpilotenzeugnis A2" }
+      ]
+    },
+    {
+      "type": "useCases",
+      "id": "leistungen",
+      "title": "Drohnenservice in Homburg: Leistungen für Werk, Halle und Haus",
+      "intro": "Homburg ist Industriestandort und Sitz des Universitätsklinikums. Dazu passen diese Leistungen:",
+      "items": [
+        { "icon": "factory", "title": "Industrieinspektion", "text": "Befunde mit Bild und Lage für Hallendach, Schornstein oder Rohrbrücke, ohne Gerüst und Hubsteiger. Ab {preis:industrie-einsatz} je Einsatz.", "href": "/leistungen/industrieinspektion", "linkLabel": "Zur Industrieinspektion" },
+        { "icon": "solar", "title": "PV Thermografie", "text": "Für Dachanlagen auf Werkshallen: Wärmebild, Sichtprüfung und eine Liste der Module, die zuerst geprüft werden sollten. Ab {preis:pv-check-gewerbe} für Anlagen bis 100 kWp.", "href": "/leistungen/pv-thermografie", "linkLabel": "Zur PV Thermografie" },
+        { "icon": "roof", "title": "Dachinspektion", "text": "Für Wohnhäuser und Verwaltungsbauten: Dach und Fassade im Zoom. Ab {preis:dach-check} für Gebäude bis 500 m² Dachfläche.", "href": "/leistungen/dachinspektion", "linkLabel": "Zur Dachinspektion" }
+      ],
+      "cta": { "label": "Preis berechnen", "href": "/anfrage?ort=Homburg", "intent": "calculator" },
+      "secondaryCta": { "label": "Alle Preise ansehen", "href": "/preise", "intent": "link" }
+    },
+    {
+      "type": "richText",
+      "id": "luftraum",
+      "tone": "muted",
+      "title": "Fliegen in Homburg: Klinikum, Werke und viel Wald",
+      "content": [
+        { "type": "p", "text": "Klinikum, Werke, Wald und zwei Autobahnen bestimmen, was in Homburg vor einem Flug zu prüfen ist:" },
+        {
+          "type": "ul",
+          "items": [
+            "**Universitätsklinikum:** Am Klinikum landen Rettungshubschrauber. Um Krankenhäuser gilt ein Abstand von 100 m, um genehmigte Landeplätze können 1,5 km gelten.",
+            "**Industrie:** In Homburg stehen große Werke von Automobilzulieferern. Über Industrieanlagen und im Abstand von 100 m fliegen wir nur mit Zustimmung des Betreibers.",
+            "**Autobahnen und Bahn:** Für A 6, A 8, B 423 und die Bahnanlagen am Hauptbahnhof gilt ein Abstand von 100 m, in dem nur unter Bedingungen geflogen wird.",
+            "**Wald und Naturschutz:** 43 % der Stadtfläche sind Wald. Closenbruch und Jägersburger Wald mit Königsbruch sind Naturschutzgebiete, ein Teil der Stadt gehört zum Biosphärenreservat Bliesgau."
+          ]
+        },
+        { "type": "p", "text": "Was davon für Ihre Anschrift gilt, lesen wir auf der Karte der Digitalen Plattform Unbemannte Luftfahrt (dipul) ab. Vor jedem Einsatz prüfen wir, ob und unter welchen Auflagen am Standort geflogen werden darf. Die Regeln im Einzelnen erklärt der [Ratgeber zu Drohnenflügen](/ratgeber/drohnenflug-regeln-saarland-rheinland-pfalz)." }
+      ]
+    },
+    {
+      "type": "richText",
+      "id": "objekte",
+      "title": "Typische Objekte und Aufgaben in Homburg",
+      "content": [
+        { "type": "p", "text": "Homburg ist mit rund 43.000 Einwohnern die drittgrößte Stadt des Saarlandes und Kreisstadt des Saarpfalz-Kreises, nicht zu verwechseln mit Bad Homburg in Hessen. Typisch sind:" },
+        {
+          "type": "ul",
+          "items": [
+            "Hallendächer und Werksflächen, in Absprache mit dem Betreiber",
+            "Große Dachflächen von Kliniken, Schulen und Verwaltungen",
+            "Wohnhäuser in neun Stadtteilen von Einöd bis Jägersburg",
+            "Felder und Wiesen am Waldrand, für die Wildschaden Doku"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "serviceArea",
+      "id": "anfahrt",
+      "tone": "muted",
+      "title": "Anfahrt nach Homburg: etwa 20 bis 31 km ab {ort}",
+      "intro": "Routenrechner nennen je nach Weg etwa 20 oder 31 km. Beides liegt in der ersten Anfahrtszone.",
+      "hints": ["Fahrzeit: rund 25 bis 30 Minuten", "Anfahrt im Festpreis enthalten"],
+      "showTravelCosts": true,
+      "cta": { "label": "Preis berechnen", "href": "/anfrage?ort=Homburg", "intent": "calculator" }
+    },
+    {
+      "type": "richText",
+      "id": "projekte",
+      "title": "Projekte aus Homburg: Referenzen folgen",
+      "content": [
+        { "type": "p", "text": "Ein Projekt aus Homburg steht hier noch nicht. Das ändert sich mit dem ersten Flug, den wir zeigen dürfen. Wie ein Ergebnis aussieht, zeigt der [Beispielbericht](/projekte#beispielbericht)." }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "tone": "muted",
+      "title": "Häufige Fragen zum Drohnenservice in Homburg",
+      "items": [
+        {
+          "question": "Kostet die Anfahrt nach Homburg extra?",
+          "answer": "Nein. Homburg liegt je nach Route etwa 20 bis 31 km von {ort} entfernt, die Fahrt dauert rund 25 bis 30 Minuten. Damit liegt die Stadt in der ersten Anfahrtszone, die Anfahrt ist im Festpreis enthalten."
+        },
+        {
+          "question": "Darf in der Nähe des Universitätsklinikums geflogen werden?",
+          "answer": "Das zeigt erst die Prüfung Ihres Standorts. Über Krankenhäusern und im Abstand von 100 m braucht es die ausdrückliche Zustimmung des Betreibers. Um genehmigte Hubschrauberlandeplätze können 1,5 km gelten. Welche Regel für Ihre Anschrift greift, klären wir, bevor wir den Festpreis nennen."
+        },
+        {
+          "question": "Fliegen Sie auch im benachbarten Zweibrücken?",
+          "answer": "Ja. Zweibrücken liegt etwa 35 km von {ort} entfernt und damit ebenfalls in der ersten Anfahrtszone. Die Stadt gehört zu Rheinland-Pfalz. Für Genehmigungen ist dort der Landesbetrieb Mobilität zuständig, nicht das saarländische Ministerium."
+        },
+        {
+          "question": "Können Sie die PV Anlage auf unserem Hallendach prüfen?",
+          "answer": "Ja, PV Anlagen auf Hallendächern prüfen wir mit Wärmebild und Sichtprüfung. Der PV Check Gewerbe kostet {preis:pv-check-gewerbe} für Anlagen bis 100 kWp, darüber kommen {preis:pv-kwp-zuschlag} je kWp dazu. Das Wärmebild zeigt Auffälligkeiten. Ursache und Leistungsverlust klärt Ihr Fachbetrieb mit einer elektrischen Messung."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Richtpreis für Ihr Objekt in Homburg in einer Minute",
+      "text": "Der Festpreis folgt, sobald Standort und Luftraum geprüft sind.",
+      "bullets": ["Anfahrt bis 50 km inklusive", "Festpreis vor dem Flug", "Antwort am selben Werktag"],
+      "primary": { "label": "Preis berechnen", "href": "/anfrage?ort=Homburg", "intent": "calculator" },
+      "secondary": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" }
+    }
+  ]
+}

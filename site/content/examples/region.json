@@ -1,0 +1,103 @@
+{
+  "_placeholder": true,
+  "_note": "Beispielseite für den Seitentyp region. Regionale Aussagen nur schreiben, wenn sie stimmen. Keine erfundenen Projekte vor Ort.",
+  "type": "region",
+  "teaser": "Wärmebild, Inspektion und Vermessung in Saarbrücken und Umgebung. Anfahrt ab Ottweiler ohne Aufpreis.",
+  "seo": {
+    "title": "Drohnenservice Saarbrücken | {marke}",
+    "description": "Drohnenservice in Saarbrücken: PV Thermografie, Dachinspektion und Vermessung mit Festpreis. Anfahrt ab {ort} inklusive, Bericht mit Prioritäten.",
+    "primaryKeyword": "drohnenservice saarbrücken",
+    "secondaryKeywords": ["dachinspektion saarbrücken", "pv thermografie saarbrücken", "drohnenvermessung saarbrücken", "luftaufnahmen saarbrücken"]
+  },
+  "hero": {
+    "eyebrow": "Einsatzgebiet Saarbrücken",
+    "h1": "Drohnenservice in Saarbrücken",
+    "sub": "Wärmebild, Inspektion und Vermessung für Unternehmen und Hausbesitzer in Saarbrücken. Wir starten in {ort}.",
+    "bullets": ["Anfahrt im Preis enthalten", "Festpreis vor dem Flug", "Befundbericht in 3 Werktagen"],
+    "primaryCta": { "label": "Preis berechnen", "href": "/anfrage", "intent": "calculator" },
+    "secondaryCta": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" },
+    "visual": "hero-region-saarbruecken"
+  },
+  "sections": [
+    {
+      "type": "trust",
+      "items": [
+        { "icon": "pin", "label": "Basis in Ottweiler" },
+        { "icon": "price", "label": "Festpreis vor dem Flug" },
+        { "icon": "report", "label": "Bericht statt Bilderflut" }
+      ]
+    },
+    {
+      "type": "useCases",
+      "id": "leistungen",
+      "title": "Häufig gefragt in Saarbrücken",
+      "items": [
+        {
+          "icon": "solar",
+          "title": "PV Thermografie",
+          "text": "Wärmebild Check für Dachanlagen auf Hallen und Gewerbebauten.",
+          "href": "/leistungen/pv-thermografie",
+          "linkLabel": "Zur PV Thermografie"
+        },
+        {
+          "icon": "roof",
+          "title": "Dachinspektion",
+          "text": "Zustand von Dach und Fassade ohne Gerüst, mit Zoomaufnahmen.",
+          "href": "/leistungen/dachinspektion",
+          "linkLabel": "Zur Dachinspektion"
+        },
+        {
+          "icon": "ruler",
+          "title": "Vermessung und Aufmaß",
+          "text": "3D Modell von Gebäude oder Grundstück als Grundlage für Planung und Angebot.",
+          "href": "/leistungen/drohnenvermessung",
+          "linkLabel": "Zur Drohnenvermessung"
+        }
+      ]
+    },
+    {
+      "type": "richText",
+      "tone": "muted",
+      "title": "Fliegen in der Stadt: Das klären wir vorab",
+      "content": [
+        {
+          "type": "p",
+          "text": "In Städten gelten für Drohnenflüge besondere Regeln. Vor jedem Einsatz prüfen wir, welche Auflagen am Standort gelten und ob eine Genehmigung nötig ist."
+        },
+        {
+          "type": "ul",
+          "items": ["Lage des Objekts und Abstand zu Verkehrswegen", "Luftraum und Nähe zu Flugplätzen", "Zustimmung der Eigentümer und Nachbarn, wo sie nötig ist"]
+        },
+        {
+          "type": "p",
+          "text": "Mehr dazu steht im Ratgeber [Regeln für Drohnenflüge im Saarland und in Rheinland-Pfalz](/ratgeber/drohnenflug-regeln-saarland-rheinland-pfalz)."
+        }
+      ]
+    },
+    {
+      "type": "serviceArea",
+      "title": "Von Ottweiler nach Saarbrücken",
+      "intro": "Saarbrücken liegt in unserem Kerngebiet. Die Anfahrt ist im Preis enthalten.",
+      "showTravelCosts": true
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "title": "Häufige Fragen aus Saarbrücken",
+      "items": [
+        { "question": "Kostet die Anfahrt nach Saarbrücken extra?", "answer": "Nein. Bis 50 km ab {ort} ist die Anfahrt im Preis enthalten." },
+        {
+          "question": "Wie schnell bekomme ich einen Termin?",
+          "answer": "Auf Ihre Anfrage antworten wir am selben Werktag mit Festpreis und Terminvorschlag. Der Flug selbst hängt vom Wetter ab."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Drohneneinsatz in Saarbrücken anfragen",
+      "text": "Beschreiben Sie Ihr Objekt. Sie sehen sofort den Richtpreis.",
+      "primary": { "label": "Preis berechnen", "href": "/anfrage", "intent": "calculator" },
+      "secondary": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" }
+    }
+  ]
+}

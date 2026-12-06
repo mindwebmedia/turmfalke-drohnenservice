@@ -1,0 +1,156 @@
+{
+  "_placeholder": true,
+  "_note": "Beispielseite für den Seitentyp article. Rechenbeispiele bei Preisänderungen anpassen. Die Quelle IEC TS 62446-3 wurde am 03.12.2026 über den IEC Webstore geprüft (nur Titel und Kurzbeschreibung). Weitere Aussagen aus dem Netz braucht der Copy Agent mit eigenen Quellen.",
+  "type": "article",
+  "label": "PV Thermografie Kosten",
+  "teaser": "Was eine PV Thermografie mit Drohne kostet, wovon der Preis abhängt und wann sich die Prüfung rechnet.",
+  "seo": {
+    "title": "PV Thermografie Kosten und Preise | {marke}",
+    "description": "PV Thermografie Kosten im Überblick: Festpreis {preis:pv-check-gewerbe} bis 100 kWp, darüber {preis:pv-kwp-zuschlag} je kWp. Mit Rechenbeispielen und Tipps.",
+    "primaryKeyword": "pv thermografie kosten",
+    "secondaryKeywords": ["pv thermografie", "pv anlage prüfen", "thermografie kosten", "pv inspektion"]
+  },
+  "hero": {
+    "eyebrow": "Ratgeber",
+    "h1": "PV Thermografie Kosten: Was die Prüfung mit der Drohne kostet",
+    "sub": "Preise, Rechenbeispiele und die Punkte, die den Preis bestimmen.",
+    "primaryCta": { "label": "Preis berechnen", "href": "/anfrage?leistung=pv-thermografie", "intent": "calculator" },
+    "visual": "hero-ratgeber-pv-thermografie-kosten"
+  },
+  "meta": { "publishedAt": "2026-12-03", "updatedAt": "2026-12-03", "author": "Joel Westenburger", "readingMinutes": 4 },
+  "sections": [
+    {
+      "type": "articleBody",
+      "summary": {
+        "title": "Kurz gesagt",
+        "text": "Eine PV Thermografie mit Drohne kostet bei {marke} {preis:pv-check-gewerbe} für Anlagen bis 100 kWp. Größere Anlagen kosten {preis:pv-kwp-zuschlag} je weiterem kWp. Solarparks ab 1 MWp rechnen wir mit {preis:pv-check-gross} je Einsatztag ab. Im Preis sind Flug, Auswertung und Befundbericht enthalten."
+      },
+      "toc": true,
+      "sections": [
+        {
+          "id": "preise",
+          "title": "Was kostet eine PV Thermografie?",
+          "content": [
+            {
+              "type": "p",
+              "text": "Der Preis hängt vor allem von der Größe der Anlage ab. Bis 100 kWp gilt ein Festpreis. Darüber steigt der Preis mit jedem weiteren kWp."
+            },
+            {
+              "type": "table",
+              "caption": "Rechenbeispiele, Preise netto",
+              "head": ["Größe der Anlage", "Rechnung", "Preis"],
+              "rows": [
+                ["30 kWp", "Festpreis", "690 €"],
+                ["100 kWp", "Festpreis", "690 €"],
+                ["250 kWp", "690 € plus 150 mal 1,50 €", "915 €"],
+                ["500 kWp", "690 € plus 400 mal 1,50 €", "1.290 €"],
+                ["ab 1 MWp", "je Einsatztag", "2.500 €"]
+              ]
+            },
+            {
+              "type": "callout",
+              "variant": "tip",
+              "title": "Eigenen Preis berechnen",
+              "text": "Der [Rechner](/preise#rechner) zeigt den Richtpreis für Ihre Anlage in einer Minute."
+            }
+          ]
+        },
+        {
+          "id": "einfluss",
+          "title": "Wovon hängt der Preis ab?",
+          "content": [
+            { "type": "h3", "text": "Größe der Anlage" },
+            { "type": "p", "text": "Je größer die Fläche, desto länger dauern Flug und Auswertung. Deshalb steigt der Preis über 100 kWp je kWp." },
+            { "type": "h3", "text": "Entfernung" },
+            {
+              "type": "p",
+              "text": "Bis 50 km ab {ort} ist die Anfahrt enthalten. Für größere Entfernungen gilt ein fester Aufpreis, der vor dem Flug im Festpreis steht."
+            },
+            { "type": "h3", "text": "Umfang des Berichts" },
+            {
+              "type": "ul",
+              "items": [
+                "Befundbericht mit Prioritätenliste ist immer dabei",
+                "Wärmebild Karte im Online Viewer ist immer dabei",
+                "Zusätzliche Auswertungen nennen wir vorab mit Preis"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bedingungen",
+          "title": "Welche Bedingungen braucht eine gute Messung?",
+          "content": [
+            {
+              "type": "p",
+              "text": "Die Anlage muss in Betrieb sein und die Sonne muss kräftig scheinen. Nur dann erwärmen sich defekte Stellen stärker als ihre Umgebung."
+            },
+            {
+              "type": "p",
+              "text": "Für die Thermografie von PV Anlagen im Freien gibt es die technische Spezifikation IEC TS 62446-3. Sie beschreibt Anforderungen an Messgerät, Umgebungsbedingungen, Ablauf und Bericht."
+            },
+            {
+              "type": "callout",
+              "variant": "info",
+              "title": "Was der Bericht ist und was nicht",
+              "text": "Der Befundbericht liefert Befunde und Hinweise. Er ist kein Sachverständigengutachten."
+            }
+          ]
+        },
+        {
+          "id": "lohnt-es-sich",
+          "title": "Wann lohnt sich die Prüfung?",
+          "content": [
+            {
+              "type": "ol",
+              "items": [
+                "Vor Ablauf der Gewährleistung, um Mängel rechtzeitig zu melden",
+                "Bei unerklärtem Minderertrag",
+                "Nach Hagel oder Sturm",
+                "Vor Kauf oder Verkauf einer Anlage"
+              ]
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "IEC TS 62446-3:2017, Photovoltaic (PV) systems, Part 3: Outdoor infrared thermography",
+          "url": "https://webstore.iec.ch/publication/28628",
+          "publisher": "IEC",
+          "accessed": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "title": "Häufige Fragen zu den Kosten",
+      "items": [
+        {
+          "question": "Gibt es einen Preis für private Dachanlagen?",
+          "answer": "Ja. Für kleine Anlagen gilt derselbe Festpreis von {preis:pv-check-gewerbe}. Privatkunden sehen über den Umschalter auf der Seite [Preise](/preise) den Preis mit Umsatzsteuer."
+        },
+        {
+          "question": "Kommen Kosten für die Anfahrt dazu?",
+          "answer": "Bis 50 km ab {ort} nicht. Von 50 bis 100 km sind es {preis:anfahrt-zone-2}, von 100 bis 150 km {preis:anfahrt-zone-3}."
+        }
+      ]
+    },
+    {
+      "type": "links",
+      "title": "Weiterlesen",
+      "items": [
+        { "label": "PV Thermografie mit Drohne", "href": "/leistungen/pv-thermografie", "text": "Ablauf, Ergebnis und Pakete." },
+        { "label": "Alle Preise", "href": "/preise", "text": "Preisliste und Rechner." }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Was kostet der Check Ihrer Anlage?",
+      "text": "Nennen Sie Größe und Standort. Der Richtpreis steht sofort da.",
+      "primary": { "label": "Preis berechnen", "href": "/anfrage?leistung=pv-thermografie", "intent": "calculator" },
+      "secondary": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" }
+    }
+  ]
+}

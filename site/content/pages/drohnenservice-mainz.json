@@ -1,0 +1,130 @@
+{
+  "_note": "Stadtseite Mainz vom Copy Agenten Regionen. Quellen je Aussage: 03_content/research-regionen.md, Abschnitte 1, 2.2, 3 und 6.8 (Kontrollzone Frankfurt mit vier Zonen seit 06.08.2026 nach NfL 2026-1-3960 der DFS, Flugplatz Mainz-Finthen, Wiesbaden-Erbenheim, Christoph 77, Rhein, Landtag, Naturschutzgebiete und neue Quartiere laut Wikipedia). Strecke 130,8 bis 141,9 km, 1 Stunde 19 Minuten bis 1 Stunde 32 Minuten (zwei Routenrechner). Nicht geprüft und deshalb offen formuliert: ob Mainzer Stadtteile in der Kontrollzone Frankfurt oder Wiesbaden liegen, Genehmigungsstatus des Landeplatzes der Universitätsmedizin. Offen: Berechnung der Anfahrt beim Baustellen Abo (FAKTEN_OFFEN-regionen.md).",
+  "type": "region",
+  "teaser": "Etwa 131 bis 142 km ab {ort}, dritte Anfahrtszone. Mit Hinweisen zu Flughafen Frankfurt, Flugplatz Finthen, Rhein und Landtag.",
+  "seo": {
+    "title": "Drohnenservice Mainz | {marke}",
+    "description": "Drohnenservice in Mainz: Baudokumentation, Dachinspektion und PV Thermografie. Basis {ort}, etwa 131 bis 142 km, Anfahrt plus {preis:anfahrt-zone-3} netto.",
+    "primaryKeyword": "drohnenservice mainz",
+    "secondaryKeywords": ["baudokumentation mainz", "dachinspektion mainz", "pv thermografie mainz", "drohnenpilot mainz"]
+  },
+  "hero": {
+    "eyebrow": "Einsatzgebiet Rheinland-Pfalz",
+    "h1": "Drohnenservice in Mainz",
+    "sub": "Für Baustelle, Wohnanlage oder PV Anlage in Mainz erhalten Sie einen Bericht mit Prioritäten. Der Drohnenservice kommt aus {ort} im Saarland, rund 1,5 Stunden Fahrt entfernt.",
+    "bullets": ["Etwa 131 bis 142 km, rund 1,5 Stunden", "Dritte Anfahrtszone: plus {preis:anfahrt-zone-3}", "Festpreis vor dem Flug"],
+    "primaryCta": { "label": "Preis berechnen", "href": "/anfrage?ort=Mainz", "intent": "calculator" },
+    "secondaryCta": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" },
+    "visual": "hero-region-mainz",
+    "note": "Richtpreis in einer Minute. Kontaktdaten erst am Ende."
+  },
+  "sections": [
+    {
+      "type": "trust",
+      "items": [
+        { "icon": "clock", "label": "Antwort am selben Werktag" },
+        { "icon": "report", "label": "Bericht in 3 Werktagen" },
+        { "icon": "shield", "label": "EU Fernpilotenzeugnis A2" }
+      ]
+    },
+    {
+      "type": "useCases",
+      "id": "leistungen",
+      "title": "Drohnenservice in Mainz: Baustelle, Dach und PV Anlage",
+      "intro": "Mainz ist der entfernteste Kernort. Die Anfahrt der dritten Zone kommt zu jedem Preis dazu.",
+      "items": [
+        { "icon": "construction", "title": "Baudokumentation", "text": "Für Bauunternehmen und Bauträger in neuen Quartieren: der Bautenstand mit Datum belegt. Baustellen Abo ab {preis:baustellen-abo-monatlich} im Monat.", "href": "/leistungen/baudokumentation", "linkLabel": "Zur Baudokumentation" },
+        { "icon": "roof", "title": "Dachinspektion", "text": "Für Hausverwaltungen: Zustand von Dach und Fassade als Grundlage für den Beschluss der Eigentümer. Ab {preis:dach-check} für Gebäude bis 500 m² Dachfläche.", "href": "/leistungen/dachinspektion", "linkLabel": "Zur Dachinspektion" },
+        { "icon": "solar", "title": "PV Thermografie", "text": "Für Betreiber und Solarteure: Wärmebild der Anlage mit Flugbefund. Ab {preis:pv-check-gewerbe} für Anlagen bis 100 kWp.", "href": "/leistungen/pv-thermografie", "linkLabel": "Zur PV Thermografie" }
+      ],
+      "cta": { "label": "Preis berechnen", "href": "/anfrage?ort=Mainz", "intent": "calculator" },
+      "secondaryCta": { "label": "Alle Preise ansehen", "href": "/preise", "intent": "link" }
+    },
+    {
+      "type": "richText",
+      "id": "luftraum",
+      "tone": "muted",
+      "title": "Fliegen in Mainz: drei Flugplätze, Rhein und Landtag",
+      "content": [
+        { "type": "p", "text": "Mainz ist Landeshauptstadt, liegt am Rhein und in der Nähe von drei Flugplätzen. Das ergibt eine lange Prüfliste:" },
+        {
+          "type": "ul",
+          "items": [
+            "**Flughafen Frankfurt:** Er liegt etwa 25 km entfernt. In seiner Kontrollzone gelten seit dem 06.08.2026 vier Zonen mit abgestuften Höhengrenzen.",
+            "**Flugplätze:** Mainz-Finthen liegt etwa 9 km südwestlich der Innenstadt. Im Abstand von 1,5 km braucht ein Flug dort eine Zustimmung. Dazu kommt der Flugplatz der US Armee in Wiesbaden-Erbenheim.",
+            "**Universitätsmedizin:** Dort ist der Hubschrauber Christoph 77 stationiert. Um Kliniken gilt ein Abstand von 100 m, um genehmigte Landeplätze können 1,5 km gelten.",
+            "**Rhein und Bahn:** Der Rhein ist Bundeswasserstraße, zwei der fünf Rheinbrücken tragen Bahngleise. Näher als 100 m darf nur unter Bedingungen geflogen werden.",
+            "**Landtag und Naturschutz:** Im Abstand von 100 m zu Landtag und Staatskanzlei braucht es deren Zustimmung. Dazu kommen acht Naturschutzgebiete im Stadtgebiet, darunter der Mainzer Sand."
+          ]
+        },
+        { "type": "p", "text": "Ihr Objekt gleichen wir mit der Karte der Digitalen Plattform Unbemannte Luftfahrt (dipul) ab. Vor jedem Einsatz prüfen wir, ob und unter welchen Auflagen am Standort geflogen werden darf. Grundlagen im [Ratgeber zu den Regeln für Drohnenflüge](/ratgeber/drohnenflug-regeln-saarland-rheinland-pfalz)." }
+      ]
+    },
+    {
+      "type": "richText",
+      "id": "objekte",
+      "title": "Typische Objekte und Aufgaben in Mainz",
+      "content": [
+        { "type": "p", "text": "Mainz ist mit rund 223.000 Einwohnern die größte Stadt in Rheinland-Pfalz. Auf früheren Hafenflächen und Firmenflächen, etwa am Zollhafen und in Weisenau, sind neue Quartiere entstanden oder im Bau. Typisch sind:" },
+        {
+          "type": "ul",
+          "items": [
+            "Baustellen, jeden Monat mit Orthofoto und Vergleich zum Vormonat",
+            "Dächer und Fassaden großer Wohnanlagen",
+            "PV Anlagen auf Gewerbedächern"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "serviceArea",
+      "id": "anfahrt",
+      "tone": "muted",
+      "title": "Anfahrt nach Mainz: etwa 131 bis 142 km ab {ort}",
+      "intro": "Mainz liegt in der dritten Anfahrtszone von 100 bis 150 km. Für diese Strecke kommen {preis:anfahrt-zone-3} zum Paketpreis dazu.",
+      "hints": ["Strecke: etwa 131 bis 142 km, je nach Route", "Fahrzeit: rund 1,5 Stunden ohne Verkehr"],
+      "showTravelCosts": true,
+      "cta": { "label": "Preis berechnen", "href": "/anfrage?ort=Mainz", "intent": "calculator" }
+    },
+    {
+      "type": "richText",
+      "id": "projekte",
+      "title": "Projekte aus Mainz: Referenzen folgen",
+      "content": [
+        { "type": "p", "text": "Ein Projekt aus Mainz oder Rheinhessen können wir noch nicht zeigen. Sobald es Einsätze gibt und der Kunde zustimmt, stehen sie hier. Vorher zeigt der [Beispielbericht](/projekte#beispielbericht) Aufbau und Inhalt." }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "tone": "muted",
+      "title": "Häufige Fragen zum Drohnenservice in Mainz",
+      "items": [
+        {
+          "question": "Was kostet die Anfahrt nach Mainz?",
+          "answer": "Bei Einsätzen in Mainz kommen {preis:anfahrt-zone-3} für die Anfahrt zum Paketpreis dazu. Die Strecke ab {ort} beträgt je nach Route etwa 131 bis 142 km, die Fahrt dauert rund 1,5 Stunden. Das ist die dritte Anfahrtszone."
+        },
+        {
+          "question": "Darf in Mainz trotz Flughafen Frankfurt geflogen werden?",
+          "answer": "Das hängt vom Standort ab. Näher als der Flughafen Frankfurt liegen der Flugplatz Mainz-Finthen und der Militärflugplatz in Wiesbaden-Erbenheim. Liegt Ihr Objekt in einer Kontrollzone, braucht der Flug eine Freigabe der Flugsicherung. Wir prüfen das vor dem Festpreis."
+        },
+        {
+          "question": "Dokumentieren Sie Baustellen in Mainz jeden Monat?",
+          "answer": "Ja. Im Baustellen Abo befliegen wir Ihre Baustelle einmal im Monat, für {preis:baustellen-abo-monatlich} monatlich. Sie erhalten ein Orthofoto, also ein maßhaltiges Luftbild, den Vergleich mit dem Vormonat und einen kurzen Film. Wie die Anfahrt bei regelmäßigen Flügen berechnet wird, steht im Festpreis."
+        },
+        {
+          "question": "Wer genehmigt Drohnenflüge in Mainz?",
+          "answer": "Für Genehmigungen in geografischen Gebieten ist in Rheinland-Pfalz der Landesbetrieb Mobilität zuständig. Die Freigabe für eine Kontrollzone erteilt die Flugsicherung des jeweiligen Flugplatzes."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Richtpreis für Mainz in einer Minute, Festpreis vor dem Flug",
+      "text": "Der Festpreis enthält die Anfahrt und kommt, bevor wir fliegen.",
+      "bullets": ["Festpreis vor dem Flug", "Antwort am selben Werktag", "Bericht in 3 Werktagen"],
+      "primary": { "label": "Preis berechnen", "href": "/anfrage?ort=Mainz", "intent": "calculator" },
+      "secondary": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" }
+    }
+  ]
+}

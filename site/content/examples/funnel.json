@@ -1,0 +1,35 @@
+{
+  "_placeholder": true,
+  "_note": "Beispielseite für den Seitentyp funnel. Die Anfragestrecke selbst baut der Interaktiv Agent (src/features/funnel). Hier stehen nur die Texte.",
+  "type": "funnel",
+  "label": "Anfrage",
+  "seo": {
+    "title": "Preis berechnen und anfragen | {marke}",
+    "description": "In vier Schritten zum Richtpreis für den Drohneneinsatz in {gebiet}. Leistung wählen, Objekt beschreiben, Festpreis am selben Werktag.",
+    "primaryKeyword": "drohneneinsatz anfragen",
+    "secondaryKeywords": ["drohnenservice anfrage", "drohnenservice kosten"]
+  },
+  "hero": { "h1": "Preis berechnen und Drohneneinsatz anfragen", "sub": "Vier kurze Schritte. Ihre Kontaktdaten brauchen wir erst ganz am Ende." },
+  "sections": [
+    {
+      "type": "funnel",
+      "id": "strecke",
+      "steps": [
+        { "title": "Leistung wählen", "text": "Was sollen wir für Sie prüfen, messen oder aufnehmen?" },
+        { "title": "Objekt beschreiben", "text": "Größe und Art des Objekts. Eine Schätzung reicht." },
+        { "title": "Ort und Zeitraum", "text": "Wo steht das Objekt und bis wann brauchen Sie das Ergebnis?" },
+        { "title": "Richtpreis und Kontakt", "text": "Sie sehen den Richtpreis. Mit Ihren Kontaktdaten fordern Sie den Festpreis an." }
+      ],
+      "assurances": ["Unverbindlich und kostenlos", "Festpreis vor dem Flug", "Antwort am selben Werktag"],
+      "submitLabel": "Festpreis anfordern",
+      "privacyNote": "Wir nutzen Ihre Angaben nur, um Ihre Anfrage zu beantworten. Mehr dazu in der [Datenschutzerklärung](/datenschutz)."
+    },
+    {
+      "type": "trust",
+      "items": [
+        { "icon": "lock", "label": "Kein Konto nötig" },
+        { "icon": "phone", "label": "Lieber telefonieren? {telefon}" }
+      ]
+    }
+  ]
+}

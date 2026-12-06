@@ -1,0 +1,38 @@
+{
+  "_note": "Danke Seite vom Lead Copywriter. Immer noindex. In der Vorschau zeigt die Oberfläche zusätzlich, dass nichts versendet wird. Fristen sind noch nicht bestätigt (FAKTEN_OFFEN.md Z07, Z08).",
+  "type": "thanks",
+  "label": "Danke",
+  "seo": {
+    "title": "Danke für Ihre Anfrage | {marke}",
+    "description": "Ihre Anfrage ist angekommen. Wir prüfen Standort und Luftraum und melden uns mit Festpreis und Terminvorschlag. So geht es jetzt weiter.",
+    "primaryKeyword": "anfrage gesendet",
+    "secondaryKeywords": []
+  },
+  "hero": {
+    "h1": "Danke, Ihre Anfrage ist angekommen",
+    "sub": "Wir melden uns mit Festpreis und Terminvorschlag oder mit einer Rückfrage. Bei Anfragen an Werktagen bis 15 Uhr noch am selben Tag.",
+    "secondaryCta": { "label": "Zur Startseite", "href": "/", "intent": "link" }
+  },
+  "sections": [
+    {
+      "type": "process",
+      "title": "So geht es nach Ihrer Anfrage weiter",
+      "steps": [
+        { "title": "Wir prüfen Ihre Angaben", "text": "Standort, Luftraum und Umfang des Einsatzes. Bei Rückfragen rufen wir kurz an." },
+        { "title": "Sie erhalten den Festpreis", "text": "Schriftlich, mit Terminvorschlag.", "duration": "am selben Werktag" },
+        { "title": "Sie entscheiden", "text": "Erst mit Ihrer Zusage wird daraus ein Auftrag." },
+        { "title": "Flug und Flugbefund", "text": "Nach dem Flug erhalten Sie den Flugbefund als PDF und den Link zum Online Viewer.", "duration": "3 Werktage" }
+      ],
+      "note": "Etwas vergessen oder eilig? Rufen Sie an: {telefon}."
+    },
+    {
+      "type": "links",
+      "title": "Das können Sie in der Zwischenzeit ansehen",
+      "items": [
+        { "label": "Beispielbericht ansehen", "href": "/projekte#beispielbericht", "text": "So ist ein Flugbefund aufgebaut." },
+        { "label": "Technik und Verfahren", "href": "/technik", "text": "Womit wir fliegen und messen." },
+        { "label": "Ratgeber", "href": "/ratgeber", "text": "Antworten zu Kosten, Genauigkeit und Regeln." }
+      ]
+    }
+  ]
+}

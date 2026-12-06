@@ -1,0 +1,306 @@
+/*
+ * Turmfalke Drohnenservice: Design Tokens
+ * Design Agent, Stand 03.12.2026. Begründungen und Kontraste: design-system.md, contrast-report.md.
+ *
+ * Ziel dieser Datei: site/src/styles/tokens.css (der UI Agent trägt die Werte dort ein).
+ * Die Namen des Architekten sind unverändert. Zeilen mit NEU hat der Design Agent ergänzt.
+ * NEU bedeutet: auch in site/src/styles/theme.css abbilden (Abschnitt am Ende dieser Datei).
+ *
+ * Drei Farbwelten, die sich nie mischen:
+ *   Oberfläche = Weiß, Papier und Ultraviolett (kühle Seite der Wärmebild Skala)
+ *   Daten      = Wärmebild Skala thermal-1 bis thermal-5 (nur in Bildern und Diagrammen)
+ *   Handlung   = Signalgelb (action). Gehört nur dem Hauptbutton „Preis berechnen“.
+ */
+
+/* ---------------------------------------------------------------------------
+ * Schriften: selbst gehostet aus npm, kein Aufruf fremder Server.
+ *   npm install @fontsource-variable/sofia-sans @fontsource-variable/sofia-sans-condensed
+ *   (beide SIL OFL 1.1, Version 5.3.0 geprüft am 03.12.2026)
+ *   Danach @fontsource-variable/inter entfernen.
+ * Die folgenden Regeln gehören nach site/src/styles/fonts.css (Pfade wie dort relativ zu node_modules).
+ * Nur latin und latin-ext einbinden. Kursive Schnitte werden nicht gebraucht.
+ * Vorladen im <head> (nur die beiden latin Dateien, zusammen rund 79 KB):
+ *   <link rel="preload" as="font" type="font/woff2" crossorigin href=".../sofia-sans-condensed-latin-wght-normal.woff2">
+ *   <link rel="preload" as="font" type="font/woff2" crossorigin href=".../sofia-sans-latin-wght-normal.woff2">
+ * ------------------------------------------------------------------------- */
+
+@font-face {
+  font-family: 'Sofia Sans Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 1 1000;
+  src: url('../../node_modules/@fontsource-variable/sofia-sans/files/sofia-sans-latin-wght-normal.woff2') format('woff2-variations');
+  unicode-range:
+    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
+    U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Sofia Sans Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 1 1000;
+  src: url('../../node_modules/@fontsource-variable/sofia-sans/files/sofia-sans-latin-ext-wght-normal.woff2') format('woff2-variations');
+  unicode-range:
+    U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020,
+    U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'Sofia Sans Condensed Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 1 1000;
+  src: url('../../node_modules/@fontsource-variable/sofia-sans-condensed/files/sofia-sans-condensed-latin-wght-normal.woff2') format('woff2-variations');
+  unicode-range:
+    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
+    U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Sofia Sans Condensed Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 1 1000;
+  src: url('../../node_modules/@fontsource-variable/sofia-sans-condensed/files/sofia-sans-condensed-latin-ext-wght-normal.woff2') format('woff2-variations');
+  unicode-range:
+    U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020,
+    U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+/*
+ * Ersatzschriften mit angepassten Maßen. Solange die Webschrift lädt, steht der Text schon
+ * fast genau so breit und hoch da. Das hält die Verschiebung des Layouts klein (CLS).
+ * Werte gerechnet aus den Schriftmaßen (capsize Metriken): siehe design-system.md, Abschnitt 4.6.
+ */
+@font-face {
+  font-family: 'Sofia Sans Fallback';
+  src: local('Arial'), local('ArialMT'), local('Liberation Sans'), local('Helvetica');
+  size-adjust: 96.46%;
+  ascent-override: 93.31%;
+  descent-override: 31.1%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: 'Sofia Sans Condensed Fallback';
+  font-weight: 700;
+  src: local('Arial Bold'), local('Arial-BoldMT'), local('Liberation Sans Bold'), local('Helvetica Bold');
+  size-adjust: 72.74%;
+  ascent-override: 123.73%;
+  descent-override: 41.24%;
+  line-gap-override: 0%;
+}
+
+:root {
+  /* ---------- Farben: Flächen ---------- */
+  --ds-color-bg: #ffffff; /* Seitenhintergrund: reines Weiß (Planpapier) */
+  --ds-color-surface: #ffffff; /* Karten, Kopfzeile */
+  --ds-color-surface-muted: #f4f3fb; /* Papierviolett: ruhige Fläche, Blöcke mit tone muted */
+  --ds-color-surface-strong: #e8e6f5; /* betonte Fläche, Tabellenkopf, gesperrte Buttons */
+  --ds-color-contrast: #171234; /* Nachtviolett: dunkle Fläche, Fußzeile. Gleich thermal-1 */
+
+  /* ---------- Farben: Text ---------- */
+  --ds-color-ink: #171234; /* Nachtviolett: Fließtext, Überschriften. 17,91:1 auf Weiß */
+  --ds-color-ink-muted: #474363; /* Nebentext. 9,33:1 auf Weiß */
+  --ds-color-ink-subtle: #625f7e; /* Hinweise, Beschriftungen. 6,07:1 auf Weiß, 4,94:1 auf surface-strong */
+  --ds-color-on-contrast: #ffffff; /* Text auf dunkler Fläche. 17,91:1 */
+  --ds-color-on-contrast-muted: #cecae6; /* 11,27:1 auf Nachtviolett */
+
+  /* ---------- Farben: Linien ---------- */
+  --ds-color-line: #d9d6e9; /* Trennlinien, Kartenrand (Dekor, kein Pflichtkontrast) */
+  --ds-color-line-strong: #8582a0; /* Rand von Eingabefeldern und Kacheln. 3,69:1 auf Weiß (WCAG 1.4.11) */
+
+  /* ---------- Farben: Marke (Ultraviolett) ---------- */
+  --ds-color-brand: #502fb0; /* Primärfarbe: Links, Auswahl, Icons, Vollbutton in Formularen. 8,84:1 auf Weiß */
+  --ds-color-brand-hover: #3e1f8f; /* 11,68:1 auf Weiß */
+  --ds-color-brand-active: #2f1273; /* NEU gedrückt. 14,43:1 auf Weiß */
+  --ds-color-on-brand: #ffffff;
+  --ds-color-brand-soft: #f0eefe; /* helle Markenfläche: gewählte Kachel, Icon Hintergrund. brand darauf 7,73:1 */
+  --ds-color-link: #502fb0; /* Links im Text, immer unterstrichen */
+
+  /* ---------- Farben: Akzent (helles Ultraviolett) ---------- */
+  --ds-color-accent: #7552db; /* Grafik: Höhenlinien, Raster, Punktwolke, Fokusring. 5,27:1 auf Weiß */
+  --ds-color-on-accent: #ffffff; /* 5,27:1 */
+  --ds-color-accent-soft: #e9e4fe;
+
+  /* ---------- NEU Farben: Aktion (Signalgelb). Nur Hauptbutton „Preis berechnen“ ---------- */
+  --ds-color-action: #ffd60f; /* NEU Fläche des Hauptbuttons. Schrift darauf (on-action) 12,69:1 */
+  --ds-color-action-hover: #f2c50c; /* NEU 10,89:1 */
+  --ds-color-action-active: #e6b701; /* NEU 9,50:1 */
+  --ds-color-on-action: #171234; /* NEU Schrift auf Signalgelb */
+  --ds-color-action-edge: rgb(23 18 52 / 0.24); /* NEU Unterkante innen, gibt dem Button auf Weiß eine Kontur */
+
+  /* ---------- Farben: Zustände ---------- */
+  --ds-color-focus: #7552db; /* sichtbarer Tastaturfokus. 5,27:1 auf Weiß, 3,73:1 neben Signalgelb */
+  --ds-color-success: #036d3d; /* 6,44:1 auf Weiß, 5,74:1 auf success-soft */
+  --ds-color-success-soft: #dff8e6;
+  --ds-color-warning: #974c00; /* Hinweis mit Vorsicht. 6,27:1 auf Weiß, 5,48:1 auf warning-soft */
+  --ds-color-warning-soft: #ffedd9;
+  --ds-color-danger: #aa1e25; /* Fehler. 7,19:1 auf Weiß, 6,27:1 auf danger-soft */
+  --ds-color-danger-soft: #ffebea;
+  --ds-color-info: #502fb0; /* Info ist die Markenfarbe, kein eigener Blauton */
+  --ds-color-info-soft: #f0eefe;
+
+  /* ---------- Farben: Wärmebild Skala (Datenfarbe, nie für Oberfläche) ---------- */
+  --ds-color-thermal-1: #171234; /* kalt. OKLCH Helligkeit 0,21 */
+  --ds-color-thermal-2: #5a2391; /* 0,40 */
+  --ds-color-thermal-3: #d0357d; /* 0,59 */
+  --ds-color-thermal-4: #ff9340; /* 0,77 */
+  --ds-color-thermal-5: #ffebd3; /* heiß. 0,95. Bewusst Glutweiß und kein Gelb */
+  --ds-gradient-thermal: linear-gradient(90deg, #171234, #5a2391, #d0357d, #ff9340, #ffebd3); /* NEU Rückfall */
+
+  /* ---------- Schrift ---------- */
+  --ds-font-sans: 'Sofia Sans Variable', 'Sofia Sans Fallback', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --ds-font-display: 'Sofia Sans Condensed Variable', 'Sofia Sans Condensed Fallback', 'Arial Narrow', 'Roboto Condensed', ui-sans-serif, system-ui, sans-serif; /* Überschriften, Buttons, Preise */
+  --ds-font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; /* kein Gestaltungsmittel, nur für Dateinamen und Koordinaten */
+
+  --ds-font-weight-normal: 400;
+  --ds-font-weight-medium: 500;
+  --ds-font-weight-semibold: 600;
+  --ds-font-weight-bold: 700;
+  --ds-font-weight-heading: 700;
+
+  --ds-text-xs: 0.875rem; /* 14 px: kleinste Größe (Bildkennzeichnung, Rechtliches) */
+  --ds-text-sm: 1rem; /* 16 px: Hinweise, Beschriftungen, Tabellenkopf */
+  --ds-text-base: 1.125rem; /* 18 px: Fließtext und Eingabefelder, auf Handy und Desktop gleich */
+  --ds-text-lg: 1.25rem; /* 20 px: Einleitung, Unterzeile im ersten Bildschirm */
+  --ds-text-xl: 1.4375rem; /* 23 px */
+  --ds-text-h3: clamp(1.375rem, 1.275rem + 0.5vw, 1.625rem); /* 22 bis 26 px */
+  --ds-text-h2: clamp(1.75rem, 1.35rem + 2vw, 2.75rem); /* 28 bis 44 px */
+  --ds-text-h1: clamp(1.9375rem, 0.9375rem + 5vw, 3.75rem); /* 31 bis 60 px */
+  --ds-text-price: clamp(2.5rem, 2rem + 2.4vw, 3.5rem); /* NEU Preiszahl: 40 bis 56 px */
+
+  --ds-leading-tight: 1.08; /* H1, H2. Enger berühren sich Unterlängen und Umlautpunkte */
+  --ds-leading-snug: 1.18; /* H3, große Texte in der Überschriftenschrift */
+  --ds-leading-normal: 1.55; /* Fließtext */
+  --ds-tracking-heading: 0em; /* Sofia Sans Condensed braucht keine Unterschneidung */
+  --ds-tracking-button: 0.01em; /* NEU */
+
+  /* ---------- Radius: Flächen sind eckig, rund ist nur der Punkt ---------- */
+  --ds-radius-sm: 0.125rem; /* 2 px: Kennzeichnungen, Tabellenmarken */
+  --ds-radius-md: 0.25rem; /* 4 px: Buttons, Eingabefelder, Kacheln */
+  --ds-radius-lg: 0.375rem; /* 6 px: Karten, Bildrahmen */
+  --ds-radius-xl: 0.625rem; /* 10 px: Rechner, Dialog, Menü auf dem Handy */
+  --ds-radius-pill: 999px; /* nur Punkte: Auswahlpunkt, Befundpunkt, Schrittpunkt */
+
+  /* ---------- Schatten: in Nachtviolett getönt. Karten haben keinen Schatten ---------- */
+  --ds-shadow-sm: 0 1px 2px rgb(23 18 52 / 0.08); /* Kopfzeile nach dem Scrollen */
+  --ds-shadow-md: 0 8px 24px -6px rgb(23 18 52 / 0.16); /* Aufklappmenü */
+  --ds-shadow-lg: 0 24px 56px -12px rgb(23 18 52 / 0.26); /* Dialog, Menü auf dem Handy */
+  --ds-shadow-up: 0 -8px 24px -10px rgb(23 18 52 / 0.2); /* NEU feste Leiste am Handy */
+
+  /* ---------- Abstände und Maße ---------- */
+  --ds-space-gutter: clamp(1rem, 4vw, 2rem); /* Rand links und rechts: 16 bis 32 px */
+  --ds-space-section: clamp(3.5rem, 2.5rem + 5vw, 6.5rem); /* Abstand über und unter einem Block: 56 bis 104 px */
+  --ds-space-section-sm: clamp(2rem, 1.5rem + 2.5vw, 3.5rem);
+  --ds-space-head: clamp(1.75rem, 1.4rem + 1.6vw, 2.75rem); /* Abstand zwischen Blockkopf und Inhalt */
+  --ds-container: 75rem; /* größte Inhaltsbreite: 1200 px */
+  --ds-container-narrow: 36rem; /* Lesebreite: rund 74 Zeichen je Zeile bei 18 px Sofia Sans */
+  --ds-header-h: 4rem; /* Kopfzeile am Handy: 64 px (ab 1024 px: 72 px, siehe unten) */
+  --ds-sticky-h: 4.5rem; /* feste Leiste am Handy: 72 px plus sicherer Bereich */
+  --ds-tap: 3rem; /* kleinste Tippfläche: 48 px */
+  --ds-btn-h-md: 3rem; /* NEU Button normal: 48 px */
+  --ds-btn-h-lg: 3.5rem; /* NEU Button groß: 56 px */
+  --ds-input-h: 3.5rem; /* NEU Eingabefeld: 56 px */
+  --ds-focus-width: 3px; /* NEU */
+  --ds-focus-offset: 2px; /* NEU */
+
+  /* ---------- Bewegung ---------- */
+  --ds-duration-fast: 120ms; /* Zeigen und Drücken */
+  --ds-duration: 200ms; /* Auf und Zuklappen, Auswahl */
+  --ds-duration-slow: 320ms; /* NEU Fortschritt, Leiste, Menü */
+  --ds-duration-draw: 900ms; /* NEU der eine Moment: Linien zeichnen sich um den ruhigen Punkt */
+  --ds-ease: cubic-bezier(0.2, 0, 0, 1);
+  --ds-ease-out: cubic-bezier(0, 0, 0.2, 1); /* NEU für Elemente, die erscheinen */
+}
+
+@media (min-width: 64rem) {
+  :root {
+    --ds-header-h: 4.5rem; /* Kopfzeile am Desktop: 72 px */
+    /* Ab 64rem steht der erste Bildschirm in zwei Spalten. Die H1 wächst dort langsamer: 49 px bei 1024, 57 px bei 1280, 60 px ab 1376. */
+    --ds-text-h1: clamp(2.75rem, 1rem + 3.2vw, 3.75rem);
+  }
+}
+
+/* Verlauf der Wärmebild Skala in OKLab gemischt (gleichmäßige Helligkeit). Ältere Browser nutzen den Rückfall oben. */
+@supports (background: linear-gradient(in oklab, red, blue)) {
+  :root {
+    --ds-gradient-thermal: linear-gradient(in oklab 90deg, #171234, #5a2391, #d0357d, #ff9340, #ffebd3);
+  }
+}
+
+/*
+ * Ton eines Blocks. Blöcke setzen data-tone, die Variablen wechseln im Block.
+ */
+[data-tone='muted'] {
+  --ds-color-bg: var(--ds-color-surface-muted);
+  --ds-color-surface-strong: #dedbee; /* NEU eine Stufe dunkler, damit Tabellenköpfe auf Papierviolett sichtbar bleiben */
+}
+
+[data-tone='contrast'] {
+  --ds-color-bg: var(--ds-color-contrast);
+  --ds-color-surface: #241d47;
+  --ds-color-surface-muted: #241d47;
+  --ds-color-surface-strong: #332d5e;
+  --ds-color-ink: var(--ds-color-on-contrast);
+  --ds-color-ink-muted: var(--ds-color-on-contrast-muted);
+  --ds-color-ink-subtle: #aba6c8; /* 7,69:1 auf Nachtviolett, 6,72:1 auf surface */
+  --ds-color-line: rgb(255 255 255 / 0.16);
+  --ds-color-line-strong: rgb(255 255 255 / 0.5); /* ergibt 5,19:1 auf Nachtviolett */
+  --ds-color-brand: #d4c9fb; /* Flieder: Vollbutton und Icons auf Dunkel. 11,55:1 */
+  --ds-color-brand-hover: #ffffff;
+  --ds-color-brand-active: #c1b3f2; /* NEU */
+  --ds-color-on-brand: #171234;
+  --ds-color-brand-soft: rgb(255 255 255 / 0.08);
+  --ds-color-link: #ffffff;
+  --ds-color-accent: #ad99fb; /* NEU im dunklen Ton. 7,44:1 */
+  --ds-color-on-accent: #171234; /* NEU im dunklen Ton */
+  --ds-color-accent-soft: rgb(255 255 255 / 0.1); /* NEU im dunklen Ton */
+  --ds-color-focus: #d4c9fb;
+  --ds-color-success: #7fe4a5; /* NEU im dunklen Ton. 11,55:1 */
+  --ds-color-success-soft: rgb(127 228 165 / 0.14); /* NEU im dunklen Ton */
+  --ds-color-warning: #ffb079; /* NEU im dunklen Ton. 10,01:1. Bewusst Orange, damit es nicht an Signalgelb heranrückt */
+  --ds-color-warning-soft: rgb(255 176 121 / 0.14); /* NEU im dunklen Ton */
+  --ds-color-danger: #ff9f9f; /* NEU im dunklen Ton. 9,14:1 */
+  --ds-color-danger-soft: rgb(255 159 159 / 0.14); /* NEU im dunklen Ton */
+  --ds-color-info: #d4c9fb; /* NEU im dunklen Ton */
+  --ds-color-info-soft: rgb(255 255 255 / 0.08); /* NEU im dunklen Ton */
+  --ds-color-action-edge: rgb(23 18 52 / 0.3); /* NEU im dunklen Ton */
+  /* action, action-hover, action-active und on-action bleiben gleich: Signalgelb trägt auf Hell und Dunkel. */
+}
+
+/*
+ * NEU für site/src/styles/theme.css, in den Block @theme inline:
+ *
+ *   --color-brand-active: var(--ds-color-brand-active);
+ *   --color-action: var(--ds-color-action);
+ *   --color-action-hover: var(--ds-color-action-hover);
+ *   --color-action-active: var(--ds-color-action-active);
+ *   --color-on-action: var(--ds-color-on-action);
+ *   --text-price: var(--ds-text-price);
+ *   --text-price--line-height: 1;
+ *   --shadow-up: var(--ds-shadow-up);
+ *   --spacing-btn-md: var(--ds-btn-h-md);
+ *   --spacing-btn-lg: var(--ds-btn-h-lg);
+ *   --spacing-input: var(--ds-input-h);
+ *   --ease-ds-out: var(--ds-ease-out);
+ *
+ * Außerdem in theme.css anpassen:
+ *   --text-xs--line-height: 1.4;  --text-sm--line-height: 1.45;  --text-lg--line-height: 1.45;  --text-xl--line-height: 1.3;
+ *   --text-h3--line-height: var(--ds-leading-snug);
+ *
+ * Und in base.css:
+ *   h1, h2, h3, h4 { hyphens: manual; }            (Trennstellen setzt der Inhalt, siehe design-system.md 4.4)
+ *   html { scroll-padding-bottom: calc(var(--ds-sticky-h) + 1rem); }   (Fokus nicht unter der festen Leiste, WCAG 2.4.11)
+ *   :focus-visible { outline: var(--ds-focus-width) solid var(--ds-color-focus); outline-offset: var(--ds-focus-offset); }
+ *   ::selection { background-color: var(--ds-color-brand); color: var(--ds-color-on-brand); }   (bleibt)
+ *   body { hyphens: manual; }
+ *   @media (max-width: 47.99rem) { p, li, dd, td { hyphens: auto; hyphenate-limit-chars: 10 4 4; } }
+ *                                                  (am Handy trennen nur lange Wörter, ab 48rem nur das weiche Trennzeichen)
+ *
+ * Regeln, die keine Tokens sind und in den Komponenten stehen (design-system.md 8.17):
+ *   Erster Bildschirm unter 48rem: Buttons vor den Belegen.
+ *   Erster Bildschirm ab 64rem und höchstens 47.5rem hoch: H1 clamp(2.25rem, 1rem + 2.2vw, 2.75rem), engere Abstände.
+ *   Erster Bildschirm ab 64rem und höchstens 40rem hoch: Buttons vor den Belegen.
+ */

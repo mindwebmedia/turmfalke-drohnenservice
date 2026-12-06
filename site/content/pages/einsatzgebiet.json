@@ -1,0 +1,113 @@
+{
+  "_note": "Übersicht Einsatzgebiet vom Copy Agenten Regionen. Strecken und Fahrzeiten sind Näherungswerte aus zwei Routenrechnern (03_content/research-regionen.md, Abschnitt 3). Die Zonen sind nach Straßenkilometern gerechnet. Offen und in 03_content/FAKTEN_OFFEN-regionen.md geführt: Zonen nach Straße oder Luftlinie (betrifft Kaiserslautern und die Karte), Anfahrt über 150 km, Einsätze jenseits der Grenze. Title nach Muster „Thema im Überblick“ (Leitfaden 10.4), weil das Hauptkeyword mit beiden Ländernamen nicht in 33 Zeichen passt.",
+  "type": "hub",
+  "label": "Einsatzgebiet",
+  "teaser": "Wo wir fliegen und was die Anfahrt kostet: drei Anfahrtszonen ab {ort}, zwei Länder und acht Städte mit eigener Seite.",
+  "seo": {
+    "title": "Einsatzgebiet im Überblick | {marke}",
+    "description": "Drohnenservice im Saarland und in Rheinland-Pfalz: Basis {ort}, Anfahrt bis 50 km inklusive, danach fester Zuschlag. Alle Orte mit Strecke und Zone.",
+    "primaryKeyword": "drohnenservice saarland rheinland-pfalz",
+    "secondaryKeywords": ["drohnen dienstleister saarland", "drohnen dienstleister rheinland-pfalz", "drohnenservice ottweiler"]
+  },
+  "hero": {
+    "eyebrow": "Einsatzgebiet",
+    "h1": "Einsatzgebiet: Drohnenservice im Saarland und in Rheinland-Pfalz",
+    "sub": "Sie sehen auf einen Blick, in welcher Anfahrtszone Ihr Standort liegt und was vor einem Flug am Ort zu klären ist. Der Drohnenservice startet in {ort}.",
+    "bullets": ["Basis {ort} im Landkreis Neunkirchen", "Anfahrt bis 50 km inklusive", "Acht Städte mit eigener Seite"],
+    "primaryCta": { "label": "Preis berechnen", "href": "/anfrage", "intent": "calculator" },
+    "secondaryCta": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" },
+    "visual": "hero-einsatzgebiet",
+    "note": "Richtpreis in einer Minute. Kontaktdaten erst am Ende."
+  },
+  "sections": [
+    {
+      "type": "pageList",
+      "id": "orte",
+      "title": "Zwei Länder und acht Städte mit eigener Seite",
+      "intro": "Jede Seite nennt Strecke und Fahrzeit ab {ort}, die Anfahrtszone und die Besonderheiten des Luftraums am Ort: Flughäfen, Flugplätze, Wasserstraßen, Bahn und Schutzgebiete.",
+      "source": "regions",
+      "layout": "cards"
+    },
+    {
+      "type": "serviceArea",
+      "id": "anfahrt",
+      "tone": "muted",
+      "title": "Drei Anfahrtszonen ab {ort}: so wird gerechnet",
+      "intro": "Die Zone richtet sich nach der Strecke von {ort} bis zu Ihrem Objekt. Sinnvoll sind Einsätze bis etwa 2 Stunden Fahrt.",
+      "hints": [
+        "Erste Zone: weite Teile des Saarlandes, dazu Zweibrücken und Kusel",
+        "Zweite Zone: zum Beispiel Kaiserslautern, Pirmasens, Trier und Merzig",
+        "Dritte Zone: zum Beispiel Mainz, Ludwigshafen und Worms"
+      ],
+      "showTravelCosts": true,
+      "visual": "einsatzgebiet-karte",
+      "note": "Die Kosten der Anfahrt stehen im Festpreis, den Sie vor dem Flug erhalten. Für Standorte über 150 km nennen wir die Anfahrt ebenfalls im Festpreis."
+    },
+    {
+      "type": "richText",
+      "id": "strecken",
+      "title": "Strecke, Fahrzeit und Anfahrt für die acht Städte",
+      "content": [
+        {
+          "type": "table",
+          "caption": "Anfahrt ab {ort} (Näherungswerte aus Routenrechnern, ohne Verkehr)",
+          "head": ["Stadt", "Strecke", "Fahrzeit", "Anfahrt"],
+          "rows": [
+            ["[Neunkirchen](/drohnenservice-neunkirchen)", "etwa 8 km", "rund 10 Minuten", "inklusive"],
+            ["[St. Wendel](/drohnenservice-st-wendel)", "etwa 10 km", "rund 10 Minuten", "inklusive"],
+            ["[Homburg](/drohnenservice-homburg)", "etwa 20 bis 31 km", "rund 25 bis 30 Minuten", "inklusive"],
+            ["[Saarbrücken](/drohnenservice-saarbruecken)", "etwa 32 km", "rund 30 Minuten", "inklusive"],
+            ["[Saarlouis](/drohnenservice-saarlouis)", "etwa 41 bis 49 km", "rund 35 bis 40 Minuten", "inklusive"],
+            ["[Kaiserslautern](/drohnenservice-kaiserslautern)", "etwa 55 bis 64 km", "rund 50 Minuten", "plus {preis:anfahrt-zone-2}"],
+            ["[Trier](/drohnenservice-trier)", "etwa 75 bis 84 km", "gut 1 Stunde", "plus {preis:anfahrt-zone-2}"],
+            ["[Mainz](/drohnenservice-mainz)", "etwa 131 bis 142 km", "rund 1,5 Stunden", "plus {preis:anfahrt-zone-3}"]
+          ]
+        },
+        { "type": "p", "text": "Die Spannen entstehen, weil Routenrechner verschiedene Wege wählen. Maßgeblich ist die Strecke bis zu Ihrem Objekt, nicht bis zur Ortsmitte. Welche Stellen in den beiden Ländern für Genehmigungen zuständig sind, steht auf den Seiten [Drohnenservice im Saarland](/drohnenservice-saarland) und [Drohnenservice in Rheinland-Pfalz](/drohnenservice-rheinland-pfalz)." }
+      ],
+      "cta": { "label": "Preis berechnen", "href": "/anfrage", "intent": "calculator" }
+    },
+    {
+      "type": "benefits",
+      "tone": "muted",
+      "title": "Was an jedem Standort gleich bleibt",
+      "items": [
+        { "icon": "map", "title": "Standort und Luftraum geprüft", "text": "Vor jedem Einsatz prüfen wir, ob und unter welchen Auflagen am Standort geflogen werden darf." },
+        { "icon": "price", "title": "Festpreis vor dem Flug", "text": "Sie erhalten den Festpreis schriftlich, bevor wir fliegen. Er gilt für den vereinbarten Umfang und nennt die Anfahrt." },
+        { "icon": "report", "title": "Bericht statt Bilderflut", "text": "Sie erhalten einen verständlichen Bericht mit Prioritätenliste, als PDF und im Online Viewer." }
+      ],
+      "cta": { "label": "Preis berechnen", "href": "/anfrage", "intent": "calculator" }
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "title": "Häufige Fragen zum Einsatzgebiet",
+      "items": [
+        {
+          "question": "Fliegen Sie auch in Orten ohne eigene Seite?",
+          "answer": "Ja. Die acht Städte mit eigener Seite sind die Kernorte zum Start. Geflogen wird im ganzen Saarland und in Rheinland-Pfalz, sinnvoll bis etwa 2 Stunden Fahrt ab {ort}. Nennen Sie in der Anfrage Ort oder Postleitzahl des Objekts. Die Anfahrtszone steht dann im Festpreis."
+        },
+        {
+          "question": "Wie wird die Anfahrt berechnet?",
+          "answer": "Die Anfahrt richtet sich nach der Strecke von {ort} bis zu Ihrem Objekt. Die Anfahrt bis 50 km ab {ort} ist im Preis enthalten. Von 50 bis 100 km kommen {preis:anfahrt-zone-2} dazu, von 100 bis 150 km {preis:anfahrt-zone-3}. Liegt ein Standort weiter entfernt, steht die Anfahrt im Festpreis, den Sie vor dem Flug erhalten."
+        },
+        {
+          "question": "Dürfen Sie an meinem Standort fliegen?",
+          "answer": "Das lässt sich erst nach einer Prüfung des Standorts sagen. Flugplätze, Kontrollzonen, Bahnanlagen, Bundesfernstraßen, Wasserstraßen, Kliniken und Naturschutzgebiete bringen Abstände oder Auflagen mit sich. Vor jedem Einsatz prüfen wir, ob und unter welchen Auflagen am Standort geflogen werden darf. Die Einzelheiten stehen im [Ratgeber zu den Regeln für Drohnenflüge](/ratgeber/drohnenflug-regeln-saarland-rheinland-pfalz)."
+        },
+        {
+          "question": "Fliegen Sie auch in Frankreich oder Luxemburg?",
+          "answer": "Nein, das Einsatzgebiet sind das Saarland und Rheinland-Pfalz. Jenseits der Grenze legt jedes Land eigene Gebiete mit Auflagen für Drohnen fest. Liegt Ihr Objekt direkt an der Grenze, planen wir Start und Flugweg auf der deutschen Seite."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "In einer Minute zum Richtpreis für Ihren Standort",
+      "text": "Wählen Sie die Leistung und nennen Sie Ort oder Postleitzahl des Objekts. Den Festpreis mit Anfahrt erhalten Sie vor dem Flug.",
+      "bullets": ["Anfahrt bis 50 km inklusive", "Festpreis vor dem Flug", "Antwort am selben Werktag"],
+      "primary": { "label": "Preis berechnen", "href": "/anfrage", "intent": "calculator" },
+      "secondary": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" }
+    }
+  ]
+}

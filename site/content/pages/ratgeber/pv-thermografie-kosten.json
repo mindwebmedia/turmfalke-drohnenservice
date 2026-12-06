@@ -1,0 +1,227 @@
+{
+  "_note": "Ratgeber vom Copy Agenten Ratgeber. Marktpreise mit Quelle in der Tabelle, eigene Preise nur über Platzhalter. Quellen und Einordnung: 03_content/research-ratgeber.md Abschnitt 1. Offene Punkte: 03_content/FAKTEN_OFFEN-ratgeber.md (Autor, Paketinhalt, Aussage zum Wetter). Die Beispielrechnung im Abschnitt lohnt-es-sich ist eine eigene Rechnung aus Zahlen des Fraunhofer ISE und kein Ertragsversprechen. Ein Button mitten im Artikel ist im Schema nicht möglich, deshalb steht der Einstieg in den Rechner als Link im Infokasten (Wunsch in SCHEMA_WUENSCHE-ratgeber.md).",
+  "type": "article",
+  "label": "PV Thermografie Kosten",
+  "teaser": "Was eine PV Thermografie mit Drohne am Markt kostet, wann sie sich lohnt und wie sie sich von Wartung und Reinigung unterscheidet.",
+  "seo": {
+    "title": "PV Thermografie Kosten und Nutzen | {marke}",
+    "description": "PV Thermografie mit Drohne kostet oft 300 bis 700 Euro für kleine und mittlere Anlagen. Wann sie sich lohnt und was Wartung und Reinigung klären.",
+    "primaryKeyword": "pv thermografie kosten",
+    "secondaryKeywords": ["pv anlage wartung", "pv anlage prüfen", "pv thermografie", "pv inspektion", "pv anlage mit drohne prüfen", "photovoltaik wartung"]
+  },
+  "hero": {
+    "eyebrow": "Ratgeber",
+    "h1": "PV Thermografie Kosten: Was die Prüfung kostet und wann sie lohnt",
+    "sub": "Marktpreise mit Quelle, die Punkte, die den Preis bestimmen, und die Abgrenzung zu Wartung und Reinigung. Für Betreiber von Dachanlagen und Solarparks.",
+    "bullets": ["Marktpreise als Spanne mit Quelle", "Vergleich mit Wartung und Reinigung", "Quellenliste, Stand 03.12.2026"],
+    "primaryCta": { "label": "Preis berechnen", "href": "/anfrage?leistung=pv-thermografie", "intent": "calculator" },
+    "secondaryCta": { "label": "Beispielbericht ansehen", "href": "/projekte#beispielbericht", "intent": "sample" },
+    "visual": "hero-ratgeber-pv-thermografie-kosten",
+    "note": "Richtpreis in einer Minute. Kontaktdaten erst am Ende."
+  },
+  "meta": { "publishedAt": "2026-12-03", "readingMinutes": 6 },
+  "sections": [
+    {
+      "type": "articleBody",
+      "summary": {
+        "title": "Kurz gesagt",
+        "text": "Eine PV Thermografie mit Drohne kostet am Markt oft 300 bis 700 Euro für kleine und mittlere Anlagen, Solarparks kosten mehrere Tausend Euro. Sie lohnt sich nach der Installation, bei plötzlichem Ertragsrückgang und bevor Gewährleistung oder Garantie enden. Die Wartung durch den Fachbetrieb und die Reinigung ersetzt sie nicht."
+      },
+      "toc": true,
+      "sections": [
+        {
+          "id": "marktpreise",
+          "title": "Was kostet eine PV Thermografie mit Drohne am Markt?",
+          "content": [
+            {
+              "type": "p",
+              "text": "Am Markt kostet die PV Thermografie mit Drohne für kleine und mittlere Anlagen oft 300 bis 700 Euro. Für ein einzelnes Hausdach nennt ein Fachportal 250 bis 500 Euro. Solarparks werden nach Fläche, Leistung oder Aufwand abgerechnet und kosten mehrere Tausend Euro. Die Quellen sagen nicht immer, ob netto oder brutto gemeint ist."
+            },
+            {
+              "type": "table",
+              "caption": "Marktpreise für PV Thermografie mit Drohne, Stand 03.12.2026",
+              "head": ["Anlage", "Preis am Markt", "Quelle"],
+              "rows": [
+                ["Hausdach", "250 bis 500 Euro", "Fachportal photovoltaik.info, November 2025"],
+                ["Kleine und mittlere Anlagen", "300 bis 700 Euro", "Fachmedium drohnen.de, Juli 2026"],
+                ["Anlagen bis etwa 100 kWp", "Angebote teils ab rund 499 Euro mit begrenzter Anfahrt", "Fachmedium drohnen.de, Juli 2026"],
+                ["Solarpark", "mehrere Tausend Euro", "Fachmedium drohnen.de, Juli 2026"]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "preisfaktoren",
+          "title": "Wovon hängt der Preis einer PV Thermografie ab?",
+          "content": [
+            { "type": "p", "text": "Den Preis bestimmt vor allem die Größe der Anlage, gemessen in kWp. Dazu kommen vier Punkte." },
+            {
+              "type": "ul",
+              "items": [
+                "Auswertung: Der Flug ist der kleinere Teil. Laut drohnen.de kann ein Flug von 15 Minuten zwei bis vier Arbeitsstunden nach sich ziehen.",
+                "Bericht: Eine Liste auffälliger Module mit Lage macht mehr Arbeit als eine Sammlung von Bildern.",
+                "Standort: Flugplätze, Bahnlinien oder Wohnhäuser in der Nähe erhöhen den Aufwand für die Vorbereitung.",
+                "Anfahrt: Angebote enthalten oft nur eine begrenzte Anfahrt."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "eigener-preis",
+          "title": "Was kostet die PV Thermografie bei {marke}?",
+          "content": [
+            {
+              "type": "p",
+              "text": "Bei {marke} kostet der PV Check Gewerbe {preis:pv-check-gewerbe} für Anlagen bis 100 kWp. Darüber kommen {preis:pv-kwp-zuschlag} je kWp über 100 kWp dazu. Für Solarparks ab 1 MWp gilt der PV Check Groß für {preis:pv-check-gross} je Einsatztag."
+            },
+            {
+              "type": "p",
+              "text": "Enthalten sind Wärmebild und Sichtprüfung der Anlage, der Flugbefund und die Befunde im Online Viewer. Der Flugbefund ist ein Bericht mit Bild, Lage und Priorität je Befund. Die Anfahrt bis 50 km ab {ort} ist im Preis enthalten. Von 50 bis 100 km kommen {preis:anfahrt-zone-2} dazu, von 100 bis 150 km {preis:anfahrt-zone-3}."
+            },
+            {
+              "type": "callout",
+              "variant": "tip",
+              "title": "Richtpreis für Ihre Anlage",
+              "text": "Der Rechner nennt in einer Minute den Richtpreis für Ihre Anlage: [Preis berechnen](/anfrage?leistung=pv-thermografie). Unternehmen sehen Nettopreise zzgl. USt. Privatkunden sehen über den Umschalter die Preise inklusive 19 % USt."
+            },
+            {
+              "type": "p",
+              "text": "Ablauf und Ergebnis beschreibt die Seite [PV Thermografie](/leistungen/pv-thermografie). Geflogen wird im [Saarland](/drohnenservice-saarland) und in [Rheinland-Pfalz](/drohnenservice-rheinland-pfalz)."
+            }
+          ]
+        },
+        {
+          "id": "lohnt-es-sich",
+          "title": "Wann lohnt sich eine PV Thermografie?",
+          "content": [
+            {
+              "type": "p",
+              "text": "Eine PV Thermografie lohnt sich, wenn ein unentdeckter Fehler mehr Ertrag kostet als die Prüfung. Das ist bei großen Anlagen schneller der Fall als auf dem Hausdach. Ein Anbieter nennt als Schwelle etwa 50 kW, weil jede Prüfung feste Grundkosten hat. Fachquellen nennen diese Anlässe:"
+            },
+            {
+              "type": "ul",
+              "items": [
+                "Nach der Installation",
+                "Vor Ablauf der Gewährleistung (die Verbraucherzentrale rät zur Prüfung vor Ende der ersten zwei Jahre)",
+                "Bei plötzlichem Ertragsrückgang",
+                "Nach Sturm oder Gewitter, zusammen mit der fälligen Sichtkontrolle (Leitfaden VdS 3145)",
+                "Vor Ende der Garantie des Herstellers",
+                "Auf Gewerbedächern, wenn der Versicherer eine regelmäßige Thermografie verlangt"
+              ]
+            },
+            {
+              "type": "callout",
+              "variant": "example",
+              "title": "Rechenweg statt Versprechen",
+              "text": "Fällt ein Strang mit 10 kWp ein Jahr lang aus, fehlen bei rund 900 Volllaststunden etwa 9.000 kWh. Multiplizieren Sie diese Menge mit Ihrem Wert je kWh. Ob das Wärmebild den Fehler zeigt und was die Reparatur kostet, hängt vom Einzelfall ab."
+            }
+          ]
+        },
+        {
+          "id": "wartung-reinigung",
+          "title": "PV Anlage prüfen, warten, reinigen: Was klärt was?",
+          "content": [
+            {
+              "type": "p",
+              "text": "Die Thermografie ist eine von drei Aufgaben. Sie zeigt auffällige Module. Die Wartung prüft die elektrische Sicherheit. Die Reinigung entfernt Schmutz. Keine ersetzt die andere."
+            },
+            {
+              "type": "table",
+              "caption": "PV Anlage prüfen, warten und reinigen im Vergleich",
+              "head": ["Frage", "Thermografie", "Wartung und Prüfung", "Reinigung"],
+              "rows": [
+                ["Was wird geklärt?", "Welche Module und Stränge sind wärmer als ihre Nachbarn", "Ob die Anlage elektrisch sicher ist und vollständig arbeitet", "Ob Schmutz den Ertrag mindert"],
+                ["Wer macht es?", "Dienstleister mit Wärmebildkamera", "Elektrofachkraft des Fachbetriebs", "Reinigungsbetrieb oder Betreiber"],
+                ["Wie oft?", "Nach Anlass. Ein Versicherer nennt für Gewerbedächer jährlich (schadenprisma 1/2024)", "Sichtprüfung jedes Jahr, wiederkehrende Prüfung mindestens alle 4 Jahre (Leitfaden VdS 3145)", "Nach Bedarf, laut Verbraucherzentrale etwa nach zehn Jahren"],
+                ["Was kostet es am Markt?", "300 bis 700 Euro für kleine und mittlere Anlagen", "200 bis 300 Euro für Wohnhäuser (co2online, 2019)", "1 bis 3 Euro je m² (ADAC, 2026)"]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "Die Verbraucherzentrale empfiehlt, dass spätestens alle 5 Jahre eine Fachperson Sicherheit und Funktion prüft. Der Leitfaden der Versicherer ist strenger. Er hält außerdem fest: Thermografie ergänzt die elektrische Prüfung, ersetzt sie aber nicht."
+            }
+          ]
+        },
+        {
+          "id": "bedingungen",
+          "title": "Welche Bedingungen braucht eine verlässliche Messung?",
+          "content": [
+            {
+              "type": "p",
+              "text": "Gemessen wird an der laufenden Anlage bei Sonne. Die technische Spezifikation IEC TS 62446-3 nennt mindestens 600 W/m² Einstrahlung, Wind unter 28 km/h und wenig Bewölkung. Die Bedingungen müssen einige Minuten stabil sein. Ein Modul braucht 5 bis 15 Minuten, bis sich seine Temperatur eingestellt hat."
+            },
+            {
+              "type": "callout",
+              "variant": "warning",
+              "title": "Grenzen der PV Thermografie",
+              "text": "Nicht jede warme Stelle ist ein Defekt. Verschattung und Schmutz erzeugen ähnliche Bilder. Das Wärmebild zeigt Auffälligkeiten. Ursache und Leistungsverlust klärt Ihr Fachbetrieb mit einer elektrischen Messung. Der Bericht liefert Befunde und Hinweise. Er ist kein Sachverständigengutachten. Ob Hersteller oder Versicherer ihn anerkennen, hängt vom Einzelfall ab."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        { "label": "Drohne für Dach und PV Inspektion 2026: Lohnt sich der Einstieg? (Preisangaben)", "url": "https://www.drohnen.de/86794/drohne-fuer-dach-pv-inspektion-2026-lohnt-sich-der-einstieg/", "publisher": "drohnen.de, 14.07.2026", "accessed": "2026-12-03" },
+        { "label": "Thermografie bei PV Anlagen: Unsichtbare Fehler wie Hotspots aufdecken", "url": "https://www.photovoltaik.info/thermografie-pv-anlagen-fehler-erkennen/", "publisher": "photovoltaik.info, 24.11.2025", "accessed": "2026-12-03" },
+        { "label": "Mit der Drohne erkennen wir früh viele Fehler bei Photovoltaikanlagen (Interview)", "url": "https://www.topagrar.com/energie/news/mit-der-drohne-erkennen-wir-frueh-viele-fehler-bei-photovoltaikanlagen-20001824.html", "publisher": "top agrar, 01.04.2024", "accessed": "2026-12-03" },
+        { "label": "PV Anlage warten: Thermografie erkennt Brandrisiken und Ertragsverluste", "url": "https://www.topagrar.com/energie/news/pv-anlage-warten-thermografie-erkennt-brandrisiken-und-ertragsverluste-20028180.html", "publisher": "top agrar, 13.08.2026", "accessed": "2026-12-03" },
+        { "label": "VdS 3145: Photovoltaikanlagen, Leitfaden der Versicherer, Ausgabe 2025-06", "url": "https://shop.vds.de/download/vds-3145", "publisher": "Gesamtverband der Deutschen Versicherungswirtschaft", "accessed": "2026-12-03" },
+        { "label": "Brandschutztechnische Bewertung von PV Anlagen auf Dächern von Gewerbe und Industrie", "url": "https://www.schadenprisma.de/wp-content/uploads/pdf/1/sp_1_2024_art1.pdf", "publisher": "schadenprisma 1/2024, VGH Versicherungen", "accessed": "2026-12-03" },
+        { "label": "Photovoltaik: Was bei der Planung einer Solaranlage wichtig ist", "url": "https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/photovoltaik-was-bei-der-planung-einer-solaranlage-wichtig-ist-5574", "publisher": "Verbraucherzentrale, Stand 26.08.2026", "accessed": "2026-12-03" },
+        { "label": "Photovoltaik: Bedingungen zu Garantie und Versicherung genau lesen", "url": "https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/solarstromanlage-garantie-und-versicherungsbedingungen-genau-lesen-6700", "publisher": "Verbraucherzentrale, Stand 05.11.2024", "accessed": "2026-12-03" },
+        { "label": "Photovoltaik: Wartung und Entsorgung von Solarmodulen", "url": "https://www.co2online.de/modernisieren-und-bauen/photovoltaik/pflichten-wartung-entsorgung", "publisher": "co2online, 14.05.2019", "accessed": "2026-12-03" },
+        { "label": "PV Anlage reinigen: Ertragseinbußen vermeiden", "url": "https://www.adac.de/rund-ums-haus/energie/versorgung/solaranlage-reinigung/", "publisher": "ADAC, 07.07.2026", "accessed": "2026-12-03" },
+        { "label": "Aktuelle Fakten zur Photovoltaik in Deutschland (Volllaststunden von Dachanlagen)", "url": "https://www.ise.fraunhofer.de/content/dam/ise/de/documents/publications/studies/aktuelle-fakten-zur-photovoltaik-in-deutschland.pdf", "publisher": "Fraunhofer ISE", "accessed": "2026-12-03" },
+        { "label": "IEC TS 62446-3:2017, Photovoltaic (PV) systems, Part 3: Outdoor infrared thermography", "url": "https://webstore.iec.ch/publication/28628", "publisher": "IEC", "accessed": "2026-12-03" },
+        { "label": "Report T13-10:2018, Review on Infrared and Electroluminescence Imaging for PV Field Applications", "url": "https://iea-pvps.org/wp-content/uploads/2020/01/Review_on_IR_and_EL_Imaging_for_PV_Field_Applications_by_Task_13.pdf", "publisher": "IEA PVPS", "accessed": "2026-12-03" },
+        { "label": "Erträge zu niedrig: zwei sichere Wege zur Identifikation leistungsschwacher Module", "url": "https://www.pv-magazine.de/2017/04/21/ertraege-zu-niedrig-zwei-sichere-wege-zur-identifikation-leistungsschwacher-module/", "publisher": "pv magazine, 21.04.2017", "accessed": "2026-12-03" }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "title": "Häufige Fragen zu den Kosten der PV Thermografie",
+      "items": [
+        {
+          "question": "Was kostet eine PV Thermografie für ein Einfamilienhaus?",
+          "answer": "Für ein Einfamilienhaus kostet eine PV Thermografie laut einem Fachportal 250 bis 500 Euro. Bei {marke} gilt der PV Check Gewerbe für {preis:pv-check-gewerbe} auch für kleine Anlagen bis 100 kWp. Privatkunden sehen über den Umschalter die Preise inklusive 19 % USt. Auf dem Hausdach rechnet sich die Prüfung vor allem bei einem konkreten Anlass."
+        },
+        {
+          "question": "Wie oft sollte eine PV Anlage geprüft werden?",
+          "answer": "Eine PV Anlage sollte laut Leitfaden der Versicherer jedes Jahr gesichtet und mindestens alle 4 Jahre elektrisch geprüft werden. Die Verbraucherzentrale nennt spätestens alle 5 Jahre. Für die Thermografie gibt es kein allgemeines Intervall. Für Gewerbedächer nennt ein Versicherer eine jährliche Thermografie."
+        },
+        {
+          "question": "Ersetzt die PV Thermografie die Wartung durch den Fachbetrieb?",
+          "answer": "Nein, die PV Thermografie ersetzt die Wartung nicht. Sie zeigt, welche Module im Betrieb wärmer sind als ihre Nachbarn. Ob Kabel, Stecker, Schutzeinrichtungen und Wechselrichter in Ordnung sind, prüft die Elektrofachkraft mit Messgeräten. Beides ergänzt sich."
+        },
+        {
+          "question": "Reicht der Bericht für eine Reklamation beim Hersteller?",
+          "answer": "Ob der Bericht für eine Reklamation reicht, lässt sich nicht zusagen: Darüber entscheidet der Hersteller oder der Installateur. Der Flugbefund zeigt die auffälligen Module mit Bild und Lage. Er ist kein Sachverständigengutachten. Für den Nachweis eines Mangels braucht es meist zusätzlich die elektrische Messung des Fachbetriebs."
+        },
+        {
+          "question": "Bei welchem Wetter ist eine PV Thermografie möglich?",
+          "answer": "Eine PV Thermografie braucht kräftige Sonne: mindestens 600 W/m² Einstrahlung, wenig Wolken und Wind unter 28 km/h. Die Anlage muss dabei Strom liefern. Bei bedecktem Himmel, Regen oder starkem Wind stimmen wir einen neuen Termin mit Ihnen ab."
+        }
+      ],
+      "cta": { "label": "Preis berechnen", "href": "/anfrage?leistung=pv-thermografie", "intent": "calculator" },
+      "secondaryCta": { "label": "Beispielbericht ansehen", "href": "/projekte#beispielbericht", "intent": "sample" }
+    },
+    {
+      "type": "links",
+      "title": "Weiterlesen: Leistung, Preise und Technik",
+      "items": [
+        { "label": "PV Thermografie per Drohne", "href": "/leistungen/pv-thermografie", "text": "Ablauf, Ergebnis und Pakete der Leistung." },
+        { "label": "Alle Preise und Rechner", "href": "/preise", "text": "Pakete, Zuschläge und Kosten der Anfahrt." },
+        { "label": "Drohnenservice für Solar und PV", "href": "/branchen/solar", "text": "Für Betreiber von PV Anlagen und Solarteure." },
+        { "label": "Technik: Wärmebildkamera und Drohne", "href": "/technik", "text": "Herstellerdaten und was sie für das Ergebnis bedeuten." }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "In einer Minute zum Richtpreis für Ihre PV Anlage",
+      "text": "Nennen Sie Größe und Standort der Anlage. Den Festpreis erhalten Sie schriftlich, bevor wir fliegen.",
+      "bullets": ["Festpreis vor dem Flug", "Bericht in 3 Werktagen", "Antwort am selben Werktag"],
+      "primary": { "label": "Preis berechnen", "href": "/anfrage?leistung=pv-thermografie", "intent": "calculator" },
+      "secondary": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" }
+    }
+  ]
+}

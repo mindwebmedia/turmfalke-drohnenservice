@@ -1,0 +1,99 @@
+{
+  "_note": "ENTWURF des Lead Copywriters, keine Rechtsberatung. Pflichtangaben am 03.12.2026 aus dem Impressum von mindwebmedia.de übernommen (Anbieter, Anschrift, Vertretung, Telefon, Hinweis zur Verbraucherstreitbeilegung). Dort fehlen: Umsatzsteuer Identifikationsnummer und Verantwortlicher nach § 18 Abs. 2 MStV. Achtung: Briefing und site.config.ts nennen als Rechtsträger „MindWebMedia GbR“, das Impressum der Agentur nennt „Westenburger & Weigerding GbR, handelnd unter MINDWEBMEDIA“. Hier steht die Bezeichnung aus dem Impressum der Agentur. Angaben in eckigen Klammern fehlen noch. Vor dem Livegang von Joel bestätigen und rechtlich prüfen lassen, danach den Hinweiskasten entfernen (FAKTEN_OFFEN.md Z02 bis Z06).",
+  "type": "legal",
+  "label": "Impressum",
+  "seo": {
+    "title": "Impressum und Anbieterangaben | {marke}",
+    "description": "Impressum des Drohnenservice aus Ottweiler im Saarland: Anbieter, Anschrift, Kontakt, vertretungsberechtigte Gesellschafter und rechtliche Hinweise.",
+    "primaryKeyword": "impressum",
+    "secondaryKeywords": []
+  },
+  "hero": {
+    "h1": "Impressum",
+    "sub": "Angaben zum Anbieter dieser Website."
+  },
+  "sections": [
+    {
+      "type": "legalText",
+      "updatedAt": "2026-12-03",
+      "sections": [
+        {
+          "title": "Hinweis zum Stand dieses Textes",
+          "content": [
+            { "type": "callout", "variant": "warning", "title": "Entwurf, vor Livegang rechtlich prüfen", "text": "Dieser Text ist ein Entwurf. Die Angaben stammen aus dem Impressum der Agentur (mindwebmedia.de, abgerufen am 03.12.2026). Angaben in eckigen Klammern fehlen noch. Vor dem Livegang müssen alle Angaben bestätigt und rechtlich geprüft werden." }
+          ]
+        },
+        {
+          "title": "Angaben gemäß § 5 DDG",
+          "content": [
+            { "type": "p", "text": "{marke} ist eine Marke der Westenburger & Weigerding GbR, handelnd unter MINDWEBMEDIA." },
+            { "type": "p", "text": "Westenburger & Weigerding GbR, handelnd unter MINDWEBMEDIA, Ottweilerstraße 18, 66564 Ottweiler, Deutschland" }
+          ]
+        },
+        {
+          "title": "Vertreten durch",
+          "content": [
+            { "type": "p", "text": "Joel Westenburger und Luca Weigerding (vertretungsberechtigte Gesellschafter)" }
+          ]
+        },
+        {
+          "title": "Kontakt",
+          "content": [
+            { "type": "ul", "items": ["Telefon: [{telefon}](tel:{telefon})", "E-Mail: [{email}](mailto:{email})"] }
+          ]
+        },
+        {
+          "title": "Umsatzsteuer",
+          "content": [
+            { "type": "p", "text": "[Umsatzsteuer Identifikationsnummer nach § 27a Umsatzsteuergesetz eintragen, falls vorhanden.]" }
+          ]
+        },
+        {
+          "title": "Verantwortlich für den Inhalt",
+          "content": [
+            { "type": "p", "text": "[Name und Anschrift der verantwortlichen Person nach § 18 Abs. 2 MStV eintragen, zum Beispiel Joel Westenburger, Anschrift wie oben.]" }
+          ]
+        },
+        {
+          "title": "Haftpflichtversicherung",
+          "content": [
+            { "type": "p", "text": "[Angaben zur Haftpflichtversicherung eintragen, falls rechtlich erforderlich: Name und Anschrift des Versicherers, räumlicher Geltungsbereich.]" }
+          ]
+        },
+        {
+          "title": "Verbraucherstreitbeilegung",
+          "content": [
+            { "type": "p", "text": "Wir sind nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen." }
+          ]
+        },
+        {
+          "title": "Hinweise zu unseren Leistungen",
+          "content": [
+            { "type": "p", "text": "Unsere Berichte liefern Befunde und Hinweise. Sie sind kein Sachverständigengutachten." },
+            { "type": "p", "text": "Vermessung per Drohne ist keine amtliche Vermessung. Katastervermessung bleibt den Vermessungsämtern und den Öffentlich bestellten Vermessungsingenieuren vorbehalten." },
+            { "type": "p", "text": "Preise auf dieser Website sind Nettopreise für Unternehmen zuzüglich Umsatzsteuer. Privatkunden sehen über den Umschalter die Preise inklusive 19 % Umsatzsteuer. Der Rechner nennt einen unverbindlichen Richtpreis. Verbindlich ist der Festpreis, den wir vor dem Flug schriftlich nennen." }
+          ]
+        },
+        {
+          "title": "Haftung für Inhalte",
+          "content": [
+            { "type": "p", "text": "Wir erstellen die Inhalte dieser Website mit Sorgfalt und halten sie aktuell. Für Richtigkeit und Vollständigkeit der Inhalte übernehmen wir dennoch keine Gewähr. Die Ratgeber sind allgemeine Informationen und keine Rechtsberatung." }
+          ]
+        },
+        {
+          "title": "Haftung für Links",
+          "content": [
+            { "type": "p", "text": "Diese Website verweist auf Seiten anderer Anbieter, zum Beispiel auf Quellen in den Ratgebern. Auf deren Inhalte haben wir keinen Einfluss. Für sie ist der jeweilige Anbieter verantwortlich. Erfahren wir von einem Rechtsverstoß auf einer verlinkten Seite, entfernen wir den Link." }
+          ]
+        },
+        {
+          "title": "Urheberrecht und Bildnachweise",
+          "content": [
+            { "type": "p", "text": "Texte, Bilder und Grafiken dieser Website sind urheberrechtlich geschützt. Wer sie verwenden möchte, braucht unsere Zustimmung." },
+            { "type": "p", "text": "Beispielabbildungen sind als Beispiel gekennzeichnet. Mit KI erzeugte Bilder sind als solche gekennzeichnet. [Bildnachweise vor dem Livegang eintragen.]" }
+          ]
+        }
+      ]
+    }
+  ]
+}

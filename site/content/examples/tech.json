@@ -1,0 +1,120 @@
+{
+  "_placeholder": true,
+  "_note": "Beispielseite für den Seitentyp tech. Technische Daten stammen aus dem Briefing Abschnitt 3 (Herstellerangaben). Die Drohne wird geleast und ist noch nicht im Haus, deshalb „geplant“.",
+  "type": "tech",
+  "label": "Technik",
+  "teaser": "Womit wir fliegen und messen: Wärmebild, drei Kameras, RTK Positionierung und die Auswertung danach.",
+  "seo": {
+    "title": "Technik: Wärmebild und RTK | {marke}",
+    "description": "Womit wir fliegen: Wärmebild mit 1280 × 1024 Pixeln, drei 50 Megapixel Kameras, RTK Positionierung. So entstehen Befundbericht und 3D Modell.",
+    "primaryKeyword": "thermografie drohne",
+    "secondaryKeywords": ["wärmebild drohne", "photogrammetrie drohne", "rtk drohne"]
+  },
+  "hero": {
+    "eyebrow": "Technik",
+    "h1": "Thermografie Drohne mit Zoom und RTK: unsere Technik",
+    "sub": "Gute Befunde brauchen gute Daten. Hier steht, womit wir fliegen, wie wir auswerten und was die Zahlen für Sie bedeuten.",
+    "primaryCta": { "label": "Preis berechnen", "href": "/anfrage", "intent": "calculator" },
+    "visual": "hero-technik"
+  },
+  "sections": [
+    {
+      "type": "stats",
+      "title": "Die wichtigsten Werte",
+      "items": [
+        { "value": "1280 × 1024", "label": "Pixel Auflösung der Wärmebildkamera", "source": "Herstellerangabe DJI Matrice 5T" },
+        { "value": "≤ 50 mK", "label": "Thermische Empfindlichkeit", "source": "Herstellerangabe DJI Matrice 5T" },
+        { "value": "1 cm + 1 ppm", "label": "RTK Positionierung", "source": "Herstellerangabe DJI Matrice 5T" },
+        { "value": "59 Minuten", "label": "Flugzeit, maximal", "source": "Herstellerangabe DJI Matrice 5T" }
+      ],
+      "note": "Herstellerangaben. Werte im Einsatz hängen von Wetter und Flughöhe ab."
+    },
+    {
+      "type": "tech",
+      "id": "daten",
+      "tone": "muted",
+      "title": "Drohne und Sensoren im Detail",
+      "intro": "Geplant ist der Einsatz der DJI Matrice 5T.",
+      "groups": [
+        {
+          "title": "Wärmebildkamera",
+          "specs": [
+            { "label": "Auflösung", "value": "1280 × 1024 Pixel", "note": "Mit Superauflösung 2560 × 2048 Pixel." },
+            { "label": "Thermische Empfindlichkeit", "value": "≤ 50 mK", "note": "Kleine Temperaturunterschiede werden sichtbar." },
+            { "label": "Messgenauigkeit", "value": "±2 °C" },
+            { "label": "Fokus", "value": "ab 10 m" }
+          ]
+        },
+        {
+          "title": "Kameras für Foto und Zoom",
+          "specs": [
+            { "label": "Weitwinkel", "value": "50 Megapixel, 23,5 mm" },
+            { "label": "Tele", "value": "50 Megapixel, 70 mm" },
+            { "label": "Tele", "value": "50 Megapixel, 252 mm", "note": "Bis 176 fach Hybridzoom für Details aus sicherem Abstand." },
+            { "label": "Video", "value": "4K mit 30 Bildern" }
+          ]
+        },
+        {
+          "title": "Position und Sicherheit",
+          "specs": [
+            { "label": "RTK Positionierung", "value": "1 cm + 1 ppm", "note": "Grundlage für maßhaltige Modelle." },
+            { "label": "Laser Entfernungsmesser", "value": "bis 3.000 m" },
+            { "label": "Hinderniserkennung", "value": "LiDAR und Radar", "note": "Dient der Sicherheit im Flug. Es ist kein Vermessungs LiDAR." },
+            { "label": "Schutzart", "value": "IP55" },
+            { "label": "Gewicht", "value": "2.239 g", "note": "Klasse C2." }
+          ]
+        }
+      ],
+      "note": "Herstellerangaben."
+    },
+    {
+      "type": "richText",
+      "id": "verfahren",
+      "title": "Vom Flug zum Ergebnis",
+      "content": [
+        {
+          "type": "p",
+          "text": "Nach dem Flug werten wir die Daten mit DJI Terra aus. Aus den Einzelbildern entstehen Wärmebild Karten, Orthofotos, Punktwolken und 3D Modelle."
+        },
+        {
+          "type": "table",
+          "caption": "Welches Ergebnis wofür",
+          "head": ["Ergebnis", "Wofür"],
+          "rows": [
+            ["Wärmebild Karte", "Auffällige Stellen an PV Anlage, Dach und Fassade finden"],
+            ["Orthofoto", "Maßhaltiges Luftbild für Planung und Dokumentation"],
+            ["Punktwolke und 3D Modell", "Aufmaß, Volumen und Visualisierung"]
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Was die Vermessung nicht ist",
+          "text": "Vermessung per Drohne ist keine amtliche Vermessung. Katastervermessung bleibt Vermessungsämtern und öffentlich bestellten Vermessungsingenieuren vorbehalten."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "title": "Häufige Fragen zur Technik",
+      "items": [
+        {
+          "question": "Fliegen Sie auch bei Regen?",
+          "answer": "Die Drohne hat die Schutzart IP55. Für gute Bilder und Wärmebilder fliegen wir trotzdem nur bei trockenem Wetter."
+        },
+        {
+          "question": "Wie genau ist die Vermessung?",
+          "answer": "Die RTK Positionierung arbeitet laut Hersteller mit 1 cm + 1 ppm. Die Genauigkeit des fertigen Modells hängt zusätzlich von Flughöhe, Überlappung und Passpunkten ab. Mehr dazu im Ratgeber [Genauigkeit und Kosten der Drohnenvermessung](/ratgeber/drohnenvermessung-genauigkeit-kosten)."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Technik ist Mittel zum Zweck",
+      "text": "Am Ende zählt der Befund. Berechnen Sie, was er für Ihr Objekt kostet.",
+      "primary": { "label": "Preis berechnen", "href": "/anfrage", "intent": "calculator" },
+      "secondary": { "label": "Beispielbericht ansehen", "href": "/projekte#beispielbericht", "intent": "sample" }
+    }
+  ]
+}

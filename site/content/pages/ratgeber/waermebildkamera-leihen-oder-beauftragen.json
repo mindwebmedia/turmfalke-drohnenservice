@@ -1,0 +1,223 @@
+{
+  "_note": "Ratgeber vom Copy Agenten Ratgeber. WICHTIG: Mietpreise für Wärmebildkameras konnten nicht belegt werden (Suchkontingent erschöpft). Deshalb nennt die Tabelle für das Leihen keinen Betrag, und die Antwort auf die Frage nach dem Vermieter bleibt allgemein. Vor Livegang eine Preisspanne mit Quelle und regionale Verleihstellen ergänzen (03_content/FAKTEN_OFFEN-ratgeber.md). Die Grenze der Aufnahme von außen und aus der Luft steht bewusst deutlich im Text (voice-guide.md F14, F15). Die Norm DIN EN ISO 6781-1 steht nur in einem Satz mit Verneinung. Quellen: 03_content/research-ratgeber.md Abschnitt 4.",
+  "type": "article",
+  "label": "Wärmebildkamera leihen?",
+  "teaser": "Wann sich eine geliehene Wärmebildkamera lohnt, welche Voraussetzungen das Bild braucht und wann Sie die Thermografie beauftragen sollten.",
+  "seo": {
+    "title": "Wärmebildkamera leihen und mieten | {marke}",
+    "description": "Eine geliehene Wärmebildkamera liefert nur bei mindestens 15 Kelvin Unterschied brauchbare Bilder. Voraussetzungen, Fehler und Kosten im Vergleich.",
+    "primaryKeyword": "wärmebildkamera leihen",
+    "secondaryKeywords": ["wärmebildkamera mieten", "wärmebildkamera haus", "thermografie haus kosten", "thermografie kosten", "thermografie haus", "gebäudethermografie"]
+  },
+  "hero": {
+    "eyebrow": "Ratgeber",
+    "h1": "Wärmebildkamera leihen oder Thermografie beauftragen?",
+    "sub": "Ein ehrlicher Vergleich für Hausbesitzer und Verwalter: was Sie selbst erkennen, was die Messung braucht und wo Laien sich täuschen. Mit Kosten und Quellen.",
+    "bullets": ["Voraussetzungen in einer Tabelle", "Sechs typische Fehler beim Deuten", "Quellenliste, Stand 03.12.2026"],
+    "primaryCta": { "label": "Preis berechnen", "href": "/anfrage?leistung=gebaeudethermografie", "intent": "calculator" },
+    "secondaryCta": { "label": "Beispielbericht ansehen", "href": "/projekte#beispielbericht", "intent": "sample" },
+    "visual": "hero-ratgeber-waermebildkamera-leihen-oder-beauftragen",
+    "note": "Richtpreis in einer Minute. Kontaktdaten erst am Ende."
+  },
+  "meta": { "publishedAt": "2026-12-03", "readingMinutes": 6 },
+  "sections": [
+    {
+      "type": "articleBody",
+      "summary": {
+        "title": "Kurz gesagt",
+        "text": "Eine Wärmebildkamera zu leihen lohnt sich für den ersten Blick auf einzelne Stellen im Haus. Brauchbar sind die Bilder nur bei mindestens 15 Kelvin (15 Grad Unterschied) zwischen innen und außen, ohne Sonne und bei trockenem Wetter. Für Entscheidungen über eine Sanierung brauchen Sie eine Energieberatung oder eine fachgerechte Thermografie, die ab etwa 300 Euro kostet."
+      },
+      "toc": true,
+      "sections": [
+        {
+          "id": "lohnt-es-sich",
+          "title": "Lohnt es sich, eine Wärmebildkamera zu leihen?",
+          "content": [
+            {
+              "type": "p",
+              "text": "Ja, für einen ersten Blick auf einzelne Stellen: Fenster, Rollladenkästen, Heizleitungen in der Wand oder eine Wärmebrücke an der Decke. Dort zeigt auch eine einfache Kamera Unterschiede, wenn die Bedingungen stimmen."
+            },
+            {
+              "type": "p",
+              "text": "Nein, als Grundlage für eine Sanierung. Wärmebilder zeigen nicht, wie viel Wärme verloren geht oder wie viel eine Dämmung spart. Die Auswertung braucht Fachwissen, sagt die Verbraucherzentrale Rheinland-Pfalz. Fachleute von Zukunft Altbau halten fest, dass Laien die Bilder nicht professionell erstellen und deuten können."
+            }
+          ]
+        },
+        {
+          "id": "kosten",
+          "title": "Was kostet leihen und was kostet beauftragen?",
+          "content": [
+            {
+              "type": "p",
+              "text": "Eine fachgerechte Thermografie kostet nach Angaben der Verbraucherzentrale Rheinland-Pfalz mindestens 300 Euro. Fachportale nennen 400 bis 600 Euro. Beim Leihen bekommen Sie nur Bilder und keine Auswertung."
+            },
+            {
+              "type": "table",
+              "caption": "Wege zum Wärmebild vom Haus im Vergleich",
+              "head": ["Weg", "Kosten", "Was Sie bekommen"],
+              "rows": [
+                ["Wärmebildkamera leihen oder mieten", "Tagespreis und Kaution je nach Vermieter und Gerät", "Bilder ohne Auswertung"],
+                ["Aufsatz für das Handy kaufen", "unter 250 Euro (Zukunft Altbau, 2019)", "Meist zu geringe Auflösung für Aussagen zum Gebäude"],
+                ["Billigangebot", "um 100 Euro für vier Bilder (energie-fachberater.de)", "Wenige Bilder, laut Fachleuten meist unseriös"],
+                ["Fachgerechte Thermografie", "ab 300 Euro, üblich 400 bis 600 Euro", "Aufnahmen innen und außen, Bericht mit Empfehlungen"],
+                ["Energieberatung der Verbraucherzentrale", "kostenfrei (Rheinland-Pfalz, Stand 2024)", "Beratung, welche Sanierung sich lohnt"]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "Mietpreise unterscheiden sich je nach Gerät und Vermieter. Fragen Sie vor dem Leihen nach Tagespreis, Kaution und Auflösung der Kamera. Städte, Stadtwerke und Verbraucherzentralen bieten in der Heizperiode oft eigene Aktionen an."
+            }
+          ]
+        },
+        {
+          "id": "voraussetzungen",
+          "title": "Welche Voraussetzungen braucht ein brauchbares Wärmebild?",
+          "content": [
+            {
+              "type": "p",
+              "text": "Ein Wärmebild vom Haus braucht Kälte draußen, Wärme drinnen und Dunkelheit. Fehlt eine der Bedingungen, zeigt das Bild vor allem das Wetter."
+            },
+            {
+              "type": "table",
+              "caption": "Voraussetzungen für Wärmebilder vom Gebäude",
+              "head": ["Voraussetzung", "Richtwert", "Quelle"],
+              "rows": [
+                ["Unterschied zwischen innen und außen", "mindestens 15 Kelvin, zum Beispiel 20 °C innen und 5 °C außen", "energie-fachberater.de, Land Oberösterreich"],
+                ["Dauer des Unterschieds", "mindestens 12 Stunden stabil", "Testo"],
+                ["Tageszeit", "bei Dunkelheit, abends 18 bis 22 Uhr oder früh 5 bis 7 Uhr", "Zukunft Altbau"],
+                ["Sonne", "keine Sonne auf der Fassade, frühestens 12 Stunden danach", "Deutsche Handwerks Zeitung, Land Oberösterreich"],
+                ["Wetter", "trocken, kein Regen, Schnee oder Nebel, Wind unter 5 m/s", "Testo"],
+                ["Heizung", "24 Stunden durchgehend 20 bis 22 °C, Nachtabsenkung aus", "Zukunft Altbau"],
+                ["Fenster und Rollläden", "Fenster geschlossen, Rollläden oben", "Zukunft Altbau"]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fehler",
+          "title": "Welche Fehler machen Laien mit der Wärmebildkamera?",
+          "content": [
+            { "type": "p", "text": "Die meisten Fehler entstehen beim Deuten, nicht beim Aufnehmen. Sechs kommen besonders oft vor." },
+            {
+              "type": "ol",
+              "items": [
+                "Falsche Zeit: Aufnahmen am Tag, nach Sonne auf der Fassade oder bei mildem Wetter zeigen vor allem die Wärme der Sonne.",
+                "Spiegelungen: Glas und andere glatte Flächen spiegeln Wärme aus der Umgebung. Im Bild sieht das aus wie eine warme Stelle.",
+                "Farbskala: Die Farben hängen von der eingestellten Skala ab. Vergleichbar sind nur Bilder mit derselben Skala.",
+                "Nur von außen: Hinterlüftete Fassaden und die meisten Dachflächen lassen sich von außen nicht sicher beurteilen.",
+                "Innen und außen verwechselt: Außen fallen die warmen Farben auf, innen die kalten.",
+                "Falscher Schluss: Aus den Farben lässt sich nicht ablesen, wie viel Energie verloren geht oder wie gut eine Wand dämmt."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "beauftragen",
+          "title": "Wann sollten Sie eine Thermografie beauftragen?",
+          "content": [
+            {
+              "type": "p",
+              "text": "Beauftragen sollten Sie die Thermografie, sobald eine Entscheidung daran hängt: vor einer Sanierung, zur Kontrolle danach, bei Schimmel oder Zugluft."
+            },
+            {
+              "type": "p",
+              "text": "Eine fachgerechte Untersuchung dauert für ein Einfamilienhaus mindestens zwei Stunden. Dazu gehören bis zu 30 Aufnahmen, die meisten von innen. Der Bericht nennt Temperaturen und Wetter, zeigt Wärmebild und Foto mit einheitlicher Skala und endet mit Empfehlungen."
+            },
+            {
+              "type": "p",
+              "text": "Die Norm DIN EN ISO 6781-1 beschreibt dafür ein qualitatives Verfahren: Es zeigt Unregelmäßigkeiten, aber keine Messwerte der Dämmung."
+            }
+          ]
+        },
+        {
+          "id": "aus-der-luft",
+          "title": "Was leistet ein Wärmebild vom Gebäude aus der Luft?",
+          "content": [
+            {
+              "type": "p",
+              "text": "Aus der Luft sieht die Wärmebildkamera, was vom Boden aus verborgen bleibt: Dachflächen, Gauben, obere Geschosse und große Hallen. Die Grenzen bleiben dieselben. Ein Fachportal schrieb 2014 sogar, Aufnahmen aus der Luft brächten Hausbesitzern keine neuen Erkenntnisse."
+            },
+            {
+              "type": "p",
+              "text": "Der Wärme Check Gebäude von {marke} ist deshalb ein Blick von außen und von oben, der Hinweise liefert. Aufnahmen von innen gehören fachgerecht dazu und kommen von Ihrem Energieberater. Der Wärme Check Gebäude kostet {preis:waerme-check} und ist nur in der Heizperiode früh morgens sinnvoll. Er ersetzt keine Energieberatung."
+            },
+            {
+              "type": "callout",
+              "variant": "tip",
+              "title": "Richtpreis für Ihr Gebäude",
+              "text": "Der Rechner nennt in einer Minute den Richtpreis für Ihr Gebäude: [Preis berechnen](/anfrage?leistung=gebaeudethermografie). Unternehmen sehen Nettopreise zzgl. USt. Privatkunden sehen über den Umschalter die Preise inklusive 19 % USt."
+            },
+            {
+              "type": "p",
+              "text": "Was die Leistung umfasst, steht auf der Seite [Gebäudethermografie](/leistungen/gebaeudethermografie). Geflogen wird im [Saarland](/drohnenservice-saarland) und in [Rheinland-Pfalz](/drohnenservice-rheinland-pfalz)."
+            },
+            {
+              "type": "callout",
+              "variant": "warning",
+              "title": "Grenzen von Wärmebildern",
+              "text": "Wärmebilder zeigen, wo die Gebäudehülle auffällig ist. Sie zeigen nicht, wie viel Energie verloren geht. Dämmwerte lassen sich damit nicht bestimmen. Hinterlüftete Fassaden und die meisten Dachflächen lassen sich von außen nicht sicher beurteilen. Der Bericht liefert Befunde und Hinweise. Er ist kein Sachverständigengutachten."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        { "label": "Energietipp: Experte oder buntes Bild?", "url": "https://www.vg-asbach.de/klima-umweltschutz/energieberatung-und-energietipps/2024/asbach-240227-ent-experte-oder-buntes-bild-vzrlp.pdf?cid=yg1", "publisher": "Verbraucherzentrale Rheinland-Pfalz, 27.02.2024", "accessed": "2026-12-03" },
+        { "label": "Ratgeber Thermografie und Blower Door", "url": "https://www.energie-fachberater.de/ratgeber/ratgeber-thermografie-blower-door/", "publisher": "energie-fachberater.de", "accessed": "2026-12-03" },
+        { "label": "Kosten für eine Thermografie", "url": "https://www.energie-fachberater.de/ratgeber/ratgeber-thermografie-blower-door/kosten-und-foerderung-fuer-eine-thermografie.php", "publisher": "energie-fachberater.de", "accessed": "2026-12-03" },
+        { "label": "Checkliste Thermografie", "url": "https://www.energie-fachberater.de/presse/PI-checkliste-thermografie.php", "publisher": "energie-fachberater.de, 11.12.2014", "accessed": "2026-12-03" },
+        { "label": "Röntgenblick fürs Haus: Wann sich eine Thermografie lohnt", "url": "https://www.energie-fachberater.de/news/roentgenblick-fuers-haus-wann-sich-eine-thermografie-lohnt.php", "publisher": "energie-fachberater.de mit Zukunft Altbau, 24.01.2019", "accessed": "2026-12-03" },
+        { "label": "Fachleute klagen über „billige bunte Bildchen“", "url": "https://www.deutsche-handwerks-zeitung.de/?p=87199", "publisher": "Deutsche Handwerks Zeitung", "accessed": "2026-12-03" },
+        { "label": "Practical guide: Thermography for building contractors", "url": "https://www.testo.com/en-US/downloads/thermal-imager-practical-guide-building-registration", "publisher": "Testo", "accessed": "2026-12-03" },
+        { "label": "Bauthermografie: Den Energieverlusten auf der Spur", "url": "https://www.land-oberoesterreich.gv.at/files/publikationen/US_Bauthermografie.pdf", "publisher": "Land Oberösterreich, September 2022", "accessed": "2026-12-03" },
+        { "label": "Infrarotverfahren zur Feststellung von Unregelmäßigkeiten in Gebäuden, Teil 1, Ausgabe 2023-11", "url": "https://www.dinmedia.de/de/norm/din-en-iso-6781-1/372148116", "publisher": "DIN Media", "accessed": "2026-12-03" }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "title": "Häufige Fragen zum Leihen und Beauftragen",
+      "items": [
+        {
+          "question": "Wo kann ich eine Wärmebildkamera leihen?",
+          "answer": "Eine Wärmebildkamera leihen Sie bei Mietparks für Werkzeug oder beim Mietservice mancher Baumärkte. Fragen Sie vorab nach Tagespreis, Kaution und Auflösung der Kamera. Aufsätze für das Handy gibt es für unter 250 Euro. Fachleute raten davon ab, weil die Auflösung für Aussagen zum Gebäude meist nicht reicht."
+        },
+        {
+          "question": "Was kostet eine Thermografie vom Haus?",
+          "answer": "Eine fachgerechte Thermografie vom Haus kostet mindestens 300 Euro, sagt die Verbraucherzentrale Rheinland-Pfalz. Fachportale nennen 400 bis 600 Euro. Angebote ab rund 100 Euro halten Fachleute meist für unseriös, denn Vorbereitung, Messung und Auswertung dauern mehrere Stunden. Der Wärme Check Gebäude von {marke} kostet {preis:waerme-check}."
+        },
+        {
+          "question": "Wann ist die richtige Zeit für Wärmebilder vom Haus?",
+          "answer": "Die richtige Zeit für Wärmebilder vom Haus ist die Heizperiode, meist von November bis Februar, bei Dunkelheit und trockenem Wetter. Zwischen innen und außen sollten mindestens 15 Kelvin liegen. Ist es draußen wärmer als etwa 5 °C, raten Fachleute vom Messen ab. Günstig sind die Stunden von 18 bis 22 Uhr und von 5 bis 7 Uhr."
+        },
+        {
+          "question": "Zeigt ein Wärmebild, wie viel Heizkosten ich sparen kann?",
+          "answer": "Nein, ein Wärmebild zeigt nicht, wie viel Heizkosten Sie sparen können. Es zeigt Temperaturen an der Oberfläche und damit Stellen, die auffallen. Wie viel Wärme dort verloren geht und was eine Dämmung bringt, lässt sich aus den Farben nicht ablesen. Dafür braucht es die Berechnung eines Energieberaters."
+        },
+        {
+          "question": "Ersetzt ein Wärmebild die Energieberatung?",
+          "answer": "Nein, ein Wärmebild ersetzt die Energieberatung nicht. Nach Ansicht der Verbraucherzentrale Rheinland-Pfalz kann die Beratung vor Ort die bessere Wahl sein. Erfahrene Berater erkennen beim Rundgang häufig, wo am meisten Wärme entweicht. Das Wärmebild kann die Beratung ergänzen und einzelne Stellen zeigen."
+        }
+      ],
+      "cta": { "label": "Preis berechnen", "href": "/anfrage?leistung=gebaeudethermografie", "intent": "calculator" },
+      "secondaryCta": { "label": "Beispielbericht ansehen", "href": "/projekte#beispielbericht", "intent": "sample" }
+    },
+    {
+      "type": "links",
+      "title": "Weiterlesen: Leistung, Dach und Preise",
+      "items": [
+        { "label": "Gebäudethermografie mit der Drohne", "href": "/leistungen/gebaeudethermografie", "text": "Wärme Check Gebäude: Ablauf, Ergebnis, Grenzen." },
+        { "label": "Dachinspektion mit Drohne: Kosten", "href": "/ratgeber/dachinspektion-drohne-kosten", "text": "Ratgeber zu Kosten, Ablauf und Grenzen." },
+        { "label": "Drohnenservice für Energieberater", "href": "/branchen/energieberater", "text": "Wärmebilder als Ergänzung der Beratung." },
+        { "label": "Alle Preise und Rechner", "href": "/preise", "text": "Pakete, Zuschläge und Kosten der Anfahrt." }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "In einer Minute zum Richtpreis für Ihr Gebäude",
+      "text": "Nennen Sie Gebäude und Ort. Den Festpreis erhalten Sie schriftlich, bevor wir fliegen.",
+      "bullets": ["Festpreis vor dem Flug", "Nur in der Heizperiode", "Antwort am selben Werktag"],
+      "primary": { "label": "Preis berechnen", "href": "/anfrage?leistung=gebaeudethermografie", "intent": "calculator" },
+      "secondary": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" }
+    }
+  ]
+}

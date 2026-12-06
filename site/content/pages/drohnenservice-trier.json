@@ -1,0 +1,130 @@
+{
+  "_note": "Stadtseite Trier vom Copy Agenten Regionen. Quellen je Aussage: 03_content/research-regionen.md, Abschnitte 1, 2.2, 3 und 6.7 (Welterbe, Mosel, Hafen, Bahnstrecken, Mattheiser Wald und Grenze laut Wikipedia, Schleuse Trier laut Wasserstraßenverwaltung). Strecke 75 bis 84 km, 1 Stunde 1 Minute bis 1 Stunde 9 Minuten (zwei Routenrechner). Nicht geprüft und deshalb offen formuliert: Ausdehnung der Kontrollzonen von Spangdahlem und Luxemburg, Hubschrauberlandeplätze der Kliniken. Die Aussage, dass Pflanzenschutz aus der Luft nicht angeboten wird, folgt aus der Leistungsliste im Briefing und steht in FAKTEN_OFFEN-regionen.md.",
+  "type": "region",
+  "teaser": "Etwa 75 bis 84 km ab {ort}, zweite Anfahrtszone. Mit Hinweisen zu Welterbe, Mosel, Schleuse, Hafen und Weinbergen.",
+  "seo": {
+    "title": "Drohnenservice Trier | {marke}",
+    "description": "Drohnenservice in Trier: Dachinspektion, Vermessung und Luftaufnahmen mit Festpreis. Basis {ort}, etwa 75 bis 84 km, Anfahrt plus {preis:anfahrt-zone-2} netto.",
+    "primaryKeyword": "drohnenservice trier",
+    "secondaryKeywords": ["dachinspektion trier", "drohnenvermessung trier", "luftaufnahmen trier", "drohnenpilot trier"]
+  },
+  "hero": {
+    "eyebrow": "Einsatzgebiet Rheinland-Pfalz",
+    "h1": "Drohnenservice in Trier",
+    "sub": "Sie erhalten Bericht, Aufmaß oder Luftbilder zu Ihrem Objekt in Trier und kennen den Preis vor dem Flug. Der Drohnenservice reist aus {ort} im Saarland an, gut 1 Stunde Fahrt.",
+    "bullets": ["Etwa 75 bis 84 km, gut 1 Stunde Fahrt", "Zweite Anfahrtszone: plus {preis:anfahrt-zone-2}", "Festpreis vor dem Flug"],
+    "primaryCta": { "label": "Preis berechnen", "href": "/anfrage?ort=Trier", "intent": "calculator" },
+    "secondaryCta": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" },
+    "visual": "hero-region-trier",
+    "note": "Richtpreis in einer Minute. Kontaktdaten erst am Ende."
+  },
+  "sections": [
+    {
+      "type": "trust",
+      "items": [
+        { "icon": "clock", "label": "Antwort am selben Werktag" },
+        { "icon": "report", "label": "Bericht in 3 Werktagen" },
+        { "icon": "shield", "label": "EU Fernpilotenzeugnis A2" }
+      ]
+    },
+    {
+      "type": "useCases",
+      "id": "leistungen",
+      "title": "Drohnenservice in Trier: Dach, Aufmaß und Luftaufnahmen",
+      "intro": "Alte Bausubstanz, Hanglagen und Weinbau prägen die Aufgaben in Trier.",
+      "items": [
+        { "icon": "roof", "title": "Dachinspektion", "text": "Für Altbauten, an denen ein Gerüst aufwendig ist: Dach und Fassade in Zoomaufnahmen. Ab {preis:dach-check} für Gebäude bis 500 m² Dachfläche.", "href": "/leistungen/dachinspektion", "linkLabel": "Zur Dachinspektion" },
+        { "icon": "ruler", "title": "Drohnenvermessung", "text": "Bestand und Gelände am Hang als 3D Modell mit Orthofoto, dem maßhaltigen Luftbild. Ab {preis:aufmass-3d} für ein Gebäude oder bis 1 Hektar.", "href": "/leistungen/drohnenvermessung", "linkLabel": "Zur Drohnenvermessung" },
+        { "icon": "camera", "title": "Luftaufnahmen", "text": "Fotos und Film für Weingüter, Hotels und Betriebe, in Absprache mit dem Eigentümer. Ab {preis:luftaufnahmen-foto} für das Fotopaket.", "href": "/leistungen/luftaufnahmen", "linkLabel": "Zu den Luftaufnahmen" }
+      ],
+      "cta": { "label": "Preis berechnen", "href": "/anfrage?ort=Trier", "intent": "calculator" },
+      "secondaryCta": { "label": "Alle Preise ansehen", "href": "/preise", "intent": "link" }
+    },
+    {
+      "type": "richText",
+      "id": "luftraum",
+      "tone": "muted",
+      "title": "Fliegen in Trier: Welterbe, Mosel und Flugplätze",
+      "content": [
+        { "type": "p", "text": "Trier ist Welterbestadt, Moselhafen und Weinort zugleich. Entsprechend viel ist für einen Standort abzugleichen:" },
+        {
+          "type": "ul",
+          "items": [
+            "**Welterbe:** Porta Nigra, Dom, Kaiserthermen und fünf weitere Bauten gehören seit 1986 zum Welterbe der UNESCO. Menschenansammlungen überfliegen wir nicht.",
+            "**Mosel:** Der Fluss ist Bundeswasserstraße mit Schleuse und einem Hafen in Ehrang. Im Abstand von 100 m ist ein Flug nur unter Bedingungen zulässig, Schleusen und Schiffe überfliegen wir nicht.",
+            "**Flugplätze:** Der Verkehrslandeplatz Trier-Föhren liegt nordöstlich der Stadt, die Air Base Spangdahlem in der Eifel. Kontrollzonen und der Umkreis von 1,5 km um Flugplätze sind zu prüfen.",
+            "**Bahn und Autobahn:** Fünf Bahnstrecken sowie A 602 und A 64 führen in die Stadt. Für sie gilt der Abstand von 100 m.",
+            "**Naturschutz und Grenze:** Der Mattheiser Wald ist Naturschutzgebiet. Die Grenze zu Luxemburg liegt etwa 15 km von der Stadtmitte entfernt."
+          ]
+        },
+        { "type": "p", "text": "Welche Gebiete Ihr Objekt betreffen, zeigt die Karte der Digitalen Plattform Unbemannte Luftfahrt (dipul). Vor jedem Einsatz prüfen wir, ob und unter welchen Auflagen am Standort geflogen werden darf. Zum Nachlesen: [Ratgeber zu den Regeln für Drohnenflüge](/ratgeber/drohnenflug-regeln-saarland-rheinland-pfalz)." }
+      ]
+    },
+    {
+      "type": "richText",
+      "id": "objekte",
+      "title": "Typische Objekte und Aufgaben in Trier",
+      "content": [
+        { "type": "p", "text": "Trier hat rund 113.000 Einwohner und gilt als älteste Stadt Deutschlands. An den Hängen des Moseltals wächst Wein. Typisch sind:" },
+        {
+          "type": "ul",
+          "items": [
+            "Dächer und Fassaden von Altbauten in engen Straßen",
+            "Weingüter und Weinberge im Anbaugebiet Mosel, für Luftaufnahmen und Aufmaß",
+            "Baustellen und Bestandsbauten auf früheren Kasernenflächen"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "serviceArea",
+      "id": "anfahrt",
+      "tone": "muted",
+      "title": "Anfahrt nach Trier: etwa 75 bis 84 km ab {ort}",
+      "intro": "Bis Trier sind es mehr als 50 km. Für die zweite Anfahrtszone kommen {preis:anfahrt-zone-2} zum Paketpreis dazu.",
+      "hints": ["Strecke: etwa 75 bis 84 km, je nach Route", "Fahrzeit: gut 1 Stunde ohne Verkehr"],
+      "showTravelCosts": true,
+      "cta": { "label": "Preis berechnen", "href": "/anfrage?ort=Trier", "intent": "calculator" }
+    },
+    {
+      "type": "richText",
+      "id": "projekte",
+      "title": "Projekte aus Trier: Referenzen folgen",
+      "content": [
+        { "type": "p", "text": "Aus Trier und von der Mosel haben wir noch nichts zu zeigen. Echte Projekte folgen, wenn der Kunde zustimmt. Bis dahin gibt es den [Beispielbericht](/projekte#beispielbericht)." }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "tone": "muted",
+      "title": "Häufige Fragen zum Drohnenservice in Trier",
+      "items": [
+        {
+          "question": "Was kostet die Anfahrt nach Trier?",
+          "answer": "Für Trier kommen {preis:anfahrt-zone-2} zum Paketpreis dazu. Die Strecke ab {ort} beträgt je nach Route etwa 75 bis 84 km, die Fahrt dauert gut 1 Stunde. Damit liegt Trier in der zweiten Anfahrtszone von 50 bis 100 km."
+        },
+        {
+          "question": "Können Sie Porta Nigra oder Dom aus der Luft aufnehmen?",
+          "answer": "Das lässt sich erst nach einer Prüfung sagen. Menschenansammlungen dürfen nicht überflogen werden, und rund um die Welterbestätten ist damit zu rechnen. Dazu kommen die Zustimmung für Wohngrundstücke und der Abstand zur Bahn. Wir nehmen nur beauftragte Objekte auf."
+        },
+        {
+          "question": "Fliegen Sie auch in Weinbergen an Mosel und Ruwer?",
+          "answer": "Ja, Weinberge und Weingüter nehmen wir für Luftaufnahmen und Aufmaß auf. Ab {preis:luftaufnahmen-foto} gibt es das Fotopaket, das Paket Aufmaß und 3D Modell kostet {preis:aufmass-3d} für ein Gebäude oder bis 1 Hektar. Pflanzenschutz aus der Luft gehört nicht zu unseren Leistungen."
+        },
+        {
+          "question": "Fliegen Sie auch in Luxemburg?",
+          "answer": "Nein, das Einsatzgebiet endet an der Grenze. Sie liegt bei Wasserbillig etwa 15 km von der Trierer Stadtmitte entfernt. Liegt Ihr Objekt nahe der Grenze, planen wir Start und Flugweg auf deutscher Seite."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Richtpreis für Ihr Objekt in Trier, Anfahrt im Festpreis",
+      "text": "Sie sehen sofort, womit Sie rechnen können. Der Festpreis nennt auch die Anfahrt.",
+      "bullets": ["Festpreis vor dem Flug", "Antwort am selben Werktag", "Bericht in 3 Werktagen"],
+      "primary": { "label": "Preis berechnen", "href": "/anfrage?ort=Trier", "intent": "calculator" },
+      "secondary": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" }
+    }
+  ]
+}

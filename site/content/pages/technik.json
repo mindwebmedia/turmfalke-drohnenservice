@@ -1,0 +1,175 @@
+{
+  "_note": "Seite Technik vom Lead Copywriter. Alle technischen Werte sind Herstellerangaben, am 03.12.2026 geprüft (enterprise.dji.com/matrice-5t/specs). Die Drohne ist geleast und noch nicht im Haus: Die Aussage „Geflogen wird mit der DJI Matrice 5T“ gilt erst ab Lieferung (FAKTEN_OFFEN.md Z13). UI Agent 04.12.2026 (Apple Fassung nach Joels Rückmeldung): Bilder der eigenen neutralen Drohne (drohne-hero-hell, drohne-gondel, drohne-draufsicht) mit der Zeile „Symbolbild. Echte Aufnahmen der eigenen Maschine folgen.“, Satz zur Leasing Drohne in der Einleitung des Technikblocks, „≤“ durch „bis“ ersetzt (Zeichen fehlt in der Schrift). Zeugnis, Versicherung und Registrierung sind noch zu bestätigen (Z10 bis Z12). Fachaussagen stammen aus der Faktenliste im Leitfaden (F02, F06, F11 bis F15, F20 bis F24, F32).",
+  "type": "tech",
+  "label": "Technik",
+  "teaser": "Womit wir fliegen und messen: Wärmebild, drei Kameras, RTK Positionierung und die Auswertung danach.",
+  "seo": {
+    "title": "Thermografie Drohne: Technik | {marke}",
+    "description": "Womit wir fliegen und messen: Wärmebild mit 1280 × 1024 Pixeln, drei Kameras mit 50 Megapixeln, RTK Positionierung. Herstellerangaben, kurz erklärt.",
+    "primaryKeyword": "thermografie drohne",
+    "secondaryKeywords": ["wärmebild drohne", "photogrammetrie drohne", "photogrammetrie", "punktwolke"]
+  },
+  "hero": {
+    "eyebrow": "Technik",
+    "h1": "Thermografie Drohne mit Zoom und RTK: unsere Technik",
+    "sub": "Gute Befunde brauchen gute Daten. Hier steht, womit wir fliegen, wie wir auswerten und was die Zahlen für Ihr Ergebnis bedeuten.",
+    "bullets": ["Wärmebild mit 1280 × 1024 Pixeln", "Drei Kameras mit 50 Megapixeln", "RTK Positionierung für das Aufmaß"],
+    "primaryCta": { "label": "Preis berechnen", "href": "/anfrage", "intent": "calculator" },
+    "secondaryCta": { "label": "Beispielbericht ansehen", "href": "/projekte#beispielbericht", "intent": "sample" },
+    "visual": "drohne-hero-hell"
+  },
+  "sections": [
+    {
+      "type": "stats",
+      "title": "Die vier wichtigsten Werte der Drohne",
+      "items": [
+        { "value": "1280 × 1024", "label": "Bildpunkte der Wärmebildkamera", "source": "Herstellerangabe DJI, Matrice 5T", "sourceUrl": "https://enterprise.dji.com/matrice-5t/specs" },
+        { "value": "bis 50 mK", "label": "thermische Empfindlichkeit", "source": "Herstellerangabe DJI, Matrice 5T", "sourceUrl": "https://enterprise.dji.com/matrice-5t/specs" },
+        { "value": "1 cm + 1 ppm", "label": "RTK Positionierung in der Lage", "source": "Herstellerangabe DJI, Matrice 5T", "sourceUrl": "https://enterprise.dji.com/matrice-5t/specs" },
+        { "value": "59 Minuten", "label": "Flugzeit, höchstens und ohne Wind", "source": "Herstellerangabe DJI, Matrice 5T", "sourceUrl": "https://enterprise.dji.com/matrice-5t/specs" }
+      ],
+      "note": "Herstellerangaben, abgerufen am 03.12.2026. Im Einsatz hängen die Werte von Wetter, Flughöhe und Objekt ab."
+    },
+    {
+      "type": "tech",
+      "id": "daten",
+      "tone": "muted",
+      "title": "DJI Matrice 5T: Drohne und Sensoren im Detail",
+      "intro": "Geflogen wird mit der DJI Matrice 5T. Die Maschine ist geleast und noch nicht im Einsatz. Zu jedem Wert steht, was er für Ihr Ergebnis bedeutet.",
+      "groups": [
+        {
+          "title": "Wärmebildkamera",
+          "specs": [
+            { "label": "Auflösung", "value": "1280 × 1024 Pixel", "note": "Viermal so viele Bildpunkte wie bei üblichen 640 × 512 Pixeln. Mit Superauflösung 2560 × 2048 Pixel." },
+            { "label": "Thermische Empfindlichkeit", "value": "bis 50 mK", "note": "Kleine Temperaturunterschiede werden sichtbar." },
+            { "label": "Messgenauigkeit", "value": "±2 °C oder ±2 %", "note": "Der größere Wert gilt. Absolute Temperaturen sind Richtwerte. Für den Befund zählt der Unterschied zur Umgebung." },
+            { "label": "Fokus", "value": "ab 10 m", "note": "Wärmebilder entstehen aus mindestens 10 m Entfernung zum Objekt." }
+          ]
+        },
+        {
+          "title": "Kameras für Foto und Zoom",
+          "specs": [
+            { "label": "Weitwinkel", "value": "50 Megapixel, 23,5 mm", "note": "Übersicht über das ganze Objekt." },
+            { "label": "Tele", "value": "50 Megapixel, 70 mm", "note": "Bauteile im Zusammenhang, zum Beispiel ein ganzer Kaminanschluss." },
+            { "label": "Tele", "value": "50 Megapixel, 252 mm", "note": "Details aus sicherem Abstand, bis 176 fach Hybridzoom." },
+            { "label": "Video", "value": "4K mit 30 Bildern je Sekunde", "note": "Material für Film und Dokumentation." }
+          ]
+        },
+        {
+          "title": "Position und Sicherheit",
+          "specs": [
+            { "label": "RTK Positionierung", "value": "Lage 1 cm + 1 ppm, Höhe 1,5 cm + 1 ppm", "note": "Position der Drohne. Grundlage für maßhaltige Modelle, aber nicht die Genauigkeit des Modells selbst." },
+            { "label": "Laser Entfernungsmesser", "value": "bis 3.000 m", "note": "Entfernung zu einem Punkt im Bild." },
+            { "label": "Hinderniserkennung", "value": "rotierendes LiDAR und Millimeterwellenradar", "note": "Dient der Sicherheit im Flug. Es ist kein Vermessungs LiDAR." },
+            { "label": "Schutzart", "value": "IP55", "note": "Für gute Bilder fliegen wir trotzdem nur bei trockenem Wetter." },
+            { "label": "Startgewicht", "value": "2.239 g, höchstens 2.639 g", "note": "Klasse C2. Einsatz in der Unterkategorie A2 mit Abstand zu unbeteiligten Personen." }
+          ]
+        }
+      ],
+      "visual": "drohne-gondel",
+      "note": "Herstellerangaben, abgerufen am 03.12.2026."
+    },
+    {
+      "type": "richText",
+      "id": "verfahren",
+      "band": "drohne-draufsicht",
+      "title": "Vom Flug zum Ergebnis: so werten wir aus",
+      "content": [
+        { "type": "p", "text": "Nach dem Flug werten wir die Aufnahmen mit DJI Terra aus. Aus den Einzelbildern entstehen Wärmebildkarten, Orthofotos, Punktwolken und 3D Modelle. Die Befunde ordnen wir im Flugbefund nach Priorität: Zuerst prüfen, Beobachten, Unauffällig." },
+        {
+          "type": "table",
+          "caption": "Welches Ergebnis wofür",
+          "head": ["Ergebnis", "Wofür"],
+          "rows": [
+            ["Wärmebildkarte", "Auffällige Stellen an PV Anlage, Dach und Fassade finden"],
+            ["Zoomaufnahme", "Schäden und Details aus der Nähe beurteilen"],
+            ["Orthofoto", "Maßhaltiges Luftbild für Aufmaß, Planung und Dokumentation"],
+            ["Punktwolke und 3D Modell", "Flächen, Höhen, Volumen und Visualisierung"],
+            ["Flugbefund", "Alle Befunde mit Bild, Lage und Priorität in einem Bericht"]
+          ]
+        },
+        { "type": "h3", "text": "Wie genau ist ein 3D Modell?" },
+        { "type": "p", "text": "Die Genauigkeit hängt von der Bodenauflösung ab. Das ist der Abstand zweier Bildpunkte am Boden: Bei 2 cm Bodenauflösung zeigt ein Bildpunkt 2 cm. Je niedriger der Flug, desto feiner." },
+        { "type": "p", "text": "Als Faustregel des Softwareherstellers Pix4D gilt für ein sauber berechnetes und genau verortetes Projekt: Lagegenauigkeit 1 bis 2 mal Bodenauflösung, Höhengenauigkeit 1 bis 3 mal Bodenauflösung. Für Genauigkeit im Zentimeterbereich braucht es RTK an der Drohne oder eingemessene Passpunkte am Boden. Kontrollpunkte zeigen, welche Genauigkeit erreicht wurde." },
+        { "type": "callout", "variant": "info", "title": "Was die Vermessung nicht ist", "text": "Vermessung per Drohne ist keine amtliche Vermessung. Katastervermessung bleibt den Vermessungsämtern und den Öffentlich bestellten Vermessungsingenieuren vorbehalten." }
+      ]
+    },
+    {
+      "type": "richText",
+      "id": "bedingungen",
+      "tone": "muted",
+      "title": "Wetter und Jahreszeit: wann welche Aufnahme gelingt",
+      "content": [
+        { "type": "p", "text": "Wärmebilder sind nur so gut wie die Bedingungen, unter denen sie entstehen. Deshalb legen wir den Termin nach dem Wetter und nicht umgekehrt." },
+        {
+          "type": "ul",
+          "items": [
+            "Wärmebild einer PV Anlage: Die Anlage ist in Betrieb, die Einstrahlung liegt bei mindestens 600 W/m², dazu wenig Wind und wenig Bewölkung. Diese Werte nennt die Spezifikation IEC TS 62446-3.",
+            "Wärmebild eines Gebäudes: Heizperiode, mindestens 10 Kelvin (10 Grad Unterschied) zwischen innen und außen, keine Sonne auf den Flächen, trockenes Wetter. Deshalb fliegen wir früh morgens.",
+            "Zoomaufnahmen und Vermessung: trockenes Wetter, gute Sicht, wenig Wind."
+          ]
+        },
+        { "type": "h3", "text": "Was ein Wärmebild zeigt und was nicht" },
+        { "type": "p", "text": "Das Wärmebild zeigt Temperaturunterschiede an der Oberfläche. Bei PV Anlagen sind das Auffälligkeiten an Zellen, Modulen oder Strängen. Nicht jede warme Stelle ist ein Defekt, denn Verschattung und Schmutz erzeugen ähnliche Bilder. Ursache und Leistungsverlust klärt Ihr Fachbetrieb mit einer elektrischen Messung." },
+        { "type": "p", "text": "Bei Gebäuden zeigen Wärmebilder, wo die Hülle von außen auffällig ist. Sie zeigen nicht, wie viel Energie verloren geht. Hinterlüftete Fassaden und die meisten Dachflächen lassen sich von außen nicht sicher beurteilen. Fachleute empfehlen deshalb, Aufnahmen von außen mit Aufnahmen von innen zu verbinden." },
+        { "type": "callout", "variant": "info", "title": "Bericht, kein Gutachten", "text": "Der Bericht liefert Befunde und Hinweise. Er ist kein Sachverständigengutachten." }
+      ]
+    },
+    {
+      "type": "richText",
+      "id": "sicherheit",
+      "title": "Sicherheit und Regeln: so fliegen wir",
+      "content": [
+        { "type": "p", "text": "Für Drohnenflüge gilt in der EU die Durchführungsverordnung (EU) 2019/947. Eine Drohne der Klasse C2 fliegt in der Unterkategorie A2. Daraus folgt für jeden Einsatz:" },
+        {
+          "type": "ul",
+          "items": [
+            "Geflogen wird mit EU Fernpilotenzeugnis A2.",
+            "Jeder Flug ist haftpflichtversichert, wie es das Luftverkehrsgesetz vorschreibt.",
+            "Wir sind als Betreiber beim Luftfahrt Bundesamt registriert.",
+            "Zu unbeteiligten Personen halten wir mindestens 30 m Abstand, im Langsamflugmodus mindestens 5 m. Überflogen werden sie nicht.",
+            "Vor jedem Einsatz prüfen wir, ob und unter welchen Auflagen am Standort geflogen werden darf.",
+            "Wir nehmen das beauftragte Objekt auf. Nachbargrundstücke überfliegen wir nur mit Zustimmung."
+          ]
+        },
+        { "type": "p", "text": "Welche Gebiete besondere Auflagen haben, steht im [Ratgeber zu den Regeln für Drohnenflüge](/ratgeber/drohnenflug-regeln-saarland-rheinland-pfalz)." }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "tone": "muted",
+      "title": "Häufige Fragen zu Technik und Verfahren",
+      "items": [
+        {
+          "question": "Mit welcher Drohne fliegen Sie?",
+          "answer": "Wir fliegen mit der DJI Matrice 5T. Sie trägt eine Wärmebildkamera mit 1280 × 1024 Pixeln, drei Kameras mit 50 Megapixeln und einen Laser Entfernungsmesser. Alle Werte auf dieser Seite sind Herstellerangaben."
+        },
+        {
+          "question": "Fliegen Sie auch bei Regen?",
+          "answer": "Nein, für Aufnahmen fliegen wir nur bei trockenem Wetter. Die Drohne hat zwar die Schutzart IP55, aber Regen verfälscht Wärmebilder und verschlechtert die Sicht. Bei Regen, Nebel oder starkem Wind stimmen wir einen neuen Termin mit Ihnen ab."
+        },
+        {
+          "question": "Wie genau ist die Vermessung mit der Drohne?",
+          "answer": "Die Genauigkeit hängt von der Bodenauflösung ab. Als Faustregel gilt: Lage 1 bis 2 mal Bodenauflösung, Höhe 1 bis 3 mal Bodenauflösung. Bei 2 cm Bodenauflösung sind das 2 bis 4 cm in der Lage. Dafür braucht es RTK an der Drohne oder eingemessene Passpunkte. Mehr dazu im [Ratgeber zur Genauigkeit](/ratgeber/drohnenvermessung-genauigkeit-kosten)."
+        },
+        {
+          "question": "Ist das LiDAR der Drohne ein Vermessungs LiDAR?",
+          "answer": "Nein. LiDAR und Radar der Drohne dienen der Hinderniserkennung im Flug. 3D Modelle entstehen bei uns aus Fotos. Das Verfahren heißt Photogrammetrie: Aus vielen überlappenden Bildern berechnet die Software Punktwolke, Orthofoto und 3D Modell."
+        },
+        {
+          "question": "Erkennt die Wärmebildkamera jeden Defekt?",
+          "answer": "Nein, die Wärmebildkamera zeigt Temperaturunterschiede an der Oberfläche und nicht jeden Defekt. Nicht jede warme Stelle ist ein Schaden, und manche Fehler zeigen sich nur unter bestimmten Bedingungen. Deshalb ergänzt die Thermografie die Sichtkontrolle und die Messungen des Fachbetriebs. Sie ersetzt sie nicht."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Technik ist Mittel zum Zweck: am Ende zählt der Befund",
+      "text": "Berechnen Sie in einer Minute, was der Einsatz für Ihr Objekt kostet.",
+      "bullets": ["Festpreis vor dem Flug", "Bericht in 3 Werktagen"],
+      "primary": { "label": "Preis berechnen", "href": "/anfrage", "intent": "calculator" },
+      "secondary": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" }
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "_note": "ENTWURF des Lead Copywriters, keine Rechtsberatung. Beschreibt nur, was die Website technisch tut (Stand 03.12.2026, geprüft am Quellcode): kein Tracker (src/lib/track.ts ist leer), Schriften vom eigenen Server (fontsource), Formulare mit Honeypot und Zeitprüfung statt Captcha, ein Eintrag im lokalen Speicher des Browsers für die Preisanzeige (Schlüssel preisanzeige), Versand der Formulare noch nicht eingerichtet (forms.endpoint ist null). Angaben in eckigen Klammern fehlen noch: Hosting Anbieter, Dienst für den Formularversand, Speicherdauern, Felder des fertigen Formulars. Verantwortlicher aus der Datenschutzerklärung von mindwebmedia.de übernommen. Vor dem Livegang rechtlich prüfen lassen, danach den Hinweiskasten entfernen (FAKTEN_OFFEN.md).",
+  "type": "legal",
+  "label": "Datenschutz",
+  "seo": {
+    "title": "Datenschutzerklärung | {marke}",
+    "description": "Datenschutzerklärung des Drohnenservice aus Ottweiler: Hosting, Anfrage, keine Analyse ohne Einwilligung, Schriften vom eigenen Server und Ihre Rechte.",
+    "primaryKeyword": "datenschutz",
+    "secondaryKeywords": []
+  },
+  "hero": {
+    "h1": "Datenschutzerklärung",
+    "sub": "Welche Daten diese Website verarbeitet, wofür und welche Rechte Sie haben."
+  },
+  "sections": [
+    {
+      "type": "legalText",
+      "updatedAt": "2026-12-03",
+      "sections": [
+        {
+          "title": "Hinweis zum Stand dieses Textes",
+          "content": [
+            { "type": "callout", "variant": "warning", "title": "Entwurf, vor Livegang rechtlich prüfen", "text": "Dieser Text ist ein Entwurf. Er beschreibt, was diese Website technisch tut (Stand 03.12.2026). Angaben in eckigen Klammern fehlen noch. Vor dem Livegang muss der Text rechtlich geprüft werden." }
+          ]
+        },
+        {
+          "title": "Das Wichtigste in Kürze",
+          "content": [
+            {
+              "type": "ul",
+              "items": [
+                "Diese Website setzt keine Analyse und keine Werbung ein. Sollte sich das ändern, geschieht es nur mit Ihrer ausdrücklichen Einwilligung.",
+                "Schriften und Bilder werden vom eigenen Server geladen. Es gibt keine Verbindung zu Schriftdiensten, Kartendiensten oder sozialen Netzwerken.",
+                "Ihre Angaben aus der Anfrage und aus dem Rückruf nutzen wir nur, um Ihr Anliegen zu beantworten.",
+                "Ihre Kontaktdaten übertragen wir erst, wenn Sie eine Anfrage oder einen Rückruf absenden."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Verantwortlicher",
+          "content": [
+            { "type": "p", "text": "Verantwortlich für die Verarbeitung Ihrer Daten auf dieser Website ist: Westenburger & Weigerding GbR, handelnd unter MINDWEBMEDIA, Ottweilerstraße 18, 66564 Ottweiler. {marke} ist eine Marke dieser Gesellschaft." },
+            { "type": "ul", "items": ["Telefon: [{telefon}](tel:{telefon})", "E-Mail: [{email}](mailto:{email})"] },
+            { "type": "p", "text": "Ein Datenschutzbeauftragter ist nicht benannt. [Prüfen, ob eine Pflicht zur Benennung besteht.]" }
+          ]
+        },
+        {
+          "title": "Hosting und Serverprotokolle",
+          "content": [
+            { "type": "p", "text": "Diese Website liegt bei [Name und Anschrift des Hosting Anbieters eintragen]. Beim Aufruf einer Seite verarbeitet der Anbieter technisch notwendige Daten, um die Seite auszuliefern und den Betrieb zu sichern: IP Adresse, Datum und Uhrzeit, aufgerufene Adresse, übertragene Datenmenge, Browser und Betriebssystem." },
+            { "type": "p", "text": "Rechtsgrundlage ist Art. 6 Abs. 1 Buchst. f DSGVO. Unser berechtigtes Interesse ist der sichere und stabile Betrieb der Website. Mit dem Anbieter schließen wir einen Vertrag über die Auftragsverarbeitung nach Art. 28 DSGVO. [Vertrag abschließen. Speicherdauer der Protokolle eintragen.]" },
+            { "type": "p", "text": "[Falls der Anbieter Daten außerhalb der Europäischen Union verarbeitet: Angaben zur Übermittlung in Drittländer ergänzen.]" }
+          ]
+        },
+        {
+          "title": "Preisrechner und Anfrage",
+          "content": [
+            { "type": "p", "text": "Der Preisrechner rechnet in Ihrem Browser. Angaben zum Objekt, zum Beispiel Leistung und Größe, können in der Adresse der Seite stehen und werden dann wie jeder Seitenaufruf an den Server übertragen. Diese Angaben enthalten keine Kontaktdaten." },
+            { "type": "p", "text": "Wenn Sie eine Anfrage absenden, verarbeiten wir: die gewählte Leistung, Ihre Angaben zum Objekt (Art und Größe), Ort und Wunschzeitraum, den Richtpreis aus dem Rechner und Ihre Kontaktdaten (Name, Telefonnummer, E-Mail Adresse). [Mit den Feldern des fertigen Formulars abgleichen.]" },
+            { "type": "p", "text": "Wir nutzen diese Angaben, um Ihre Anfrage zu beantworten, den Festpreis zu nennen und einen Termin abzustimmen. Rechtsgrundlage ist Art. 6 Abs. 1 Buchst. b DSGVO (Schritte vor einem Vertrag auf Ihre Anfrage)." },
+            { "type": "p", "text": "[Dienst für den Versand der Formulare eintragen, sobald er eingerichtet ist. Zurzeit ist der Versand noch nicht eingerichtet.] [Speicherdauer festlegen, zum Beispiel Löschung nach Abschluss der Anfrage, soweit keine gesetzlichen Aufbewahrungspflichten bestehen.]" },
+            { "type": "p", "text": "Zum Schutz vor automatischen Eingaben nutzt das Formular ein verstecktes Feld und eine Zeitprüfung. Dafür ist kein Dienst eines Dritten eingebunden. Es werden dafür keine zusätzlichen Daten über Sie erhoben." }
+          ]
+        },
+        {
+          "title": "Rückruf, Telefon und E-Mail",
+          "content": [
+            { "type": "p", "text": "Wenn Sie einen Rückruf anfordern, verarbeiten wir Ihre Telefonnummer, Ihre Wunschzeit und Ihre Angaben zum Anliegen, um Sie zurückzurufen. Wenn Sie uns anrufen oder schreiben, verarbeiten wir Ihre Angaben, um Ihr Anliegen zu bearbeiten." },
+            { "type": "p", "text": "Rechtsgrundlage ist Art. 6 Abs. 1 Buchst. b DSGVO, wenn es um ein Angebot oder einen Auftrag geht, sonst Art. 6 Abs. 1 Buchst. f DSGVO. [Speicherdauer festlegen.]" }
+          ]
+        },
+        {
+          "title": "Speicher in Ihrem Browser",
+          "content": [
+            { "type": "p", "text": "Die Website speichert in Ihrem Browser eine einzige Einstellung: ob Sie Preise netto oder brutto sehen möchten (lokaler Speicher des Browsers, Eintrag „preisanzeige“). Der Eintrag bleibt auf Ihrem Gerät und wird nicht an uns übertragen. Er dient nur dazu, Ihre Auswahl beim nächsten Seitenaufruf beizubehalten. Sie können ihn jederzeit in den Einstellungen Ihres Browsers löschen." },
+            { "type": "p", "text": "Rechtsgrundlage ist § 25 Abs. 2 Nr. 2 TDDDG, weil der Eintrag für die von Ihnen gewählte Preisanzeige nötig ist. [Einordnung rechtlich prüfen.]" },
+            { "type": "p", "text": "Cookies setzt die Website nicht. [Mit der fertigen Website und dem Hosting Anbieter abgleichen.]" }
+          ]
+        },
+        {
+          "title": "Keine Analyse, keine Werbung, keine Dienste Dritter",
+          "content": [
+            { "type": "p", "text": "Auf dieser Website ist kein Dienst zur Analyse des Nutzerverhaltens und kein Dienst für Werbung eingebaut. Sollten wir das ändern, geschieht es nur mit Ihrer ausdrücklichen Einwilligung. Diese Erklärung passen wir vorher an." },
+            { "type": "p", "text": "Schriften werden vom eigenen Server geladen. Es besteht keine Verbindung zu Google Fonts oder zu anderen Schriftdiensten. Die Karte des Einsatzgebiets, die 3D Ansicht und der Vergleich von Foto und Wärmebild laufen ohne Dienste Dritter." },
+            { "type": "p", "text": "Links zu anderen Websites, zum Beispiel zu Quellen in den Ratgebern, sind einfache Verweise. Daten werden erst übertragen, wenn Sie einen solchen Link anklicken." }
+          ]
+        },
+        {
+          "title": "Ihre Rechte",
+          "content": [
+            { "type": "p", "text": "Sie haben gegenüber uns folgende Rechte nach der DSGVO:" },
+            {
+              "type": "ul",
+              "items": [
+                "Auskunft über Ihre gespeicherten Daten (Art. 15)",
+                "Berichtigung unrichtiger Daten (Art. 16)",
+                "Löschung Ihrer Daten (Art. 17)",
+                "Einschränkung der Verarbeitung (Art. 18)",
+                "Herausgabe Ihrer Daten in einem gängigen Format (Art. 20)",
+                "Widerspruch gegen eine Verarbeitung, die auf berechtigten Interessen beruht (Art. 21)"
+              ]
+            },
+            { "type": "p", "text": "Dafür genügt eine Nachricht an [{email}](mailto:{email})." }
+          ]
+        },
+        {
+          "title": "Beschwerde bei der Aufsichtsbehörde",
+          "content": [
+            { "type": "p", "text": "Sie können sich bei einer Datenschutzaufsichtsbehörde beschweren (Art. 77 DSGVO). Für uns zuständig ist: Unabhängiges Datenschutzzentrum Saarland, Die Landesbeauftragte für Datenschutz und Informationsfreiheit, Fritz-Dobisch-Straße 12, 66111 Saarbrücken, E-Mail poststelle@datenschutz.saarland.de." }
+          ]
+        },
+        {
+          "title": "Stand und Änderungen",
+          "content": [
+            { "type": "p", "text": "Stand: 03.12.2026 (Entwurf). Wir passen diese Erklärung an, wenn sich die Website oder die Rechtslage ändert." }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "_note": "Ratgeber vom Copy Agenten Ratgeber. Genauigkeit aus zwei Untersuchungen (Hochschule Bochum 2020, TU Dresden 2022), Marktpreise mit Quelle, eigene Preise nur über Platzhalter. Die Preis ID aufmass-volumen wird nicht verwendet (voice-guide.md Abschnitt 8). Der Lageplan zum Bauantrag in Rheinland-Pfalz ließ sich nicht belegen, deshalb steht dort nur der Verweis auf die Bauaufsicht. Quellen: 03_content/research-ratgeber.md Abschnitt 3. Offene Punkte: 03_content/FAKTEN_OFFEN-ratgeber.md.",
+  "type": "article",
+  "label": "Genauigkeit der Vermessung",
+  "teaser": "Wie genau eine Vermessung mit Drohne ist, was sie kostet und wann Sie ein Vermessungsbüro oder die Katasterbehörde brauchen.",
+  "seo": {
+    "title": "Drohnenvermessung Kosten, Grenzen | {marke}",
+    "description": "Drohnenvermessung erreicht in Tests mit RTK und einem Passpunkt 1 bis 3 cm. Was sie kostet und wann Sie ein Vermessungsbüro oder das Katasteramt brauchen.",
+    "primaryKeyword": "drohnenvermessung kosten",
+    "secondaryKeywords": ["drohnenvermessung", "vermessung mit drohne", "photogrammetrie drohne", "aufmaß drohne", "dachaufmaß", "geländevermessung", "3d vermessung"]
+  },
+  "hero": {
+    "eyebrow": "Ratgeber",
+    "h1": "Drohnenvermessung: Genauigkeit, Kosten und Grenzen",
+    "sub": "Was Untersuchungen deutscher Hochschulen zur Genauigkeit zeigen, was ein Aufmaß aus der Luft kostet und welche Vermessung den Vermessungsstellen vorbehalten ist.",
+    "bullets": ["Messwerte aus zwei Hochschulstudien", "Marktpreise als Spanne mit Quelle", "Quellenliste, Stand 03.12.2026"],
+    "primaryCta": { "label": "Preis berechnen", "href": "/anfrage?leistung=drohnenvermessung", "intent": "calculator" },
+    "secondaryCta": { "label": "Beispielbericht ansehen", "href": "/projekte#beispielbericht", "intent": "sample" },
+    "visual": "hero-ratgeber-drohnenvermessung-genauigkeit-kosten",
+    "note": "Richtpreis in einer Minute. Kontaktdaten erst am Ende."
+  },
+  "meta": { "publishedAt": "2026-12-03", "readingMinutes": 6 },
+  "sections": [
+    {
+      "type": "articleBody",
+      "summary": {
+        "title": "Kurz gesagt",
+        "text": "Mit RTK und einem Passpunkt erreicht die Drohnenvermessung in Tests 1 bis 2 cm in der Lage und 1,5 bis 3 cm in der Höhe. Ein Dachaufmaß kostet am Markt ab rund 250 Euro, komplexe Vermessungen 800 bis 2.500 Euro. Grenzen feststellen und Gebäude für das Kataster einmessen dürfen nur die Vermessungsstellen der Länder."
+      },
+      "toc": true,
+      "sections": [
+        {
+          "id": "genauigkeit",
+          "title": "Wie genau ist eine Vermessung mit der Drohne?",
+          "content": [
+            {
+              "type": "p",
+              "text": "Mit RTK und einem eingemessenen Passpunkt am Boden liegt die Genauigkeit bei 1 bis 3 cm. Das zeigen Untersuchungen der Hochschule Bochum und der Technischen Universität Dresden. Ohne Passpunkt stimmt die Lage ebenfalls auf 1 bis 2 cm. Die Höhe kann dann aber um 10 cm und mehr abweichen."
+            },
+            {
+              "type": "table",
+              "caption": "Abweichung an Kontrollpunkten bei 50 bis 70 m Flughöhe und 1,2 bis 1,9 cm Bodenauflösung",
+              "head": ["Verortung", "Lage", "Höhe", "Quelle"],
+              "rows": [
+                ["Nur RTK, nur senkrechte Aufnahmen", "1 bis 2 cm", "bis 19 cm", "Bochum 2020, Dresden 2022"],
+                ["Nur RTK, Kreuzbefliegung", "bis 1,2 cm", "8,8 cm", "Dresden 2022"],
+                ["Nur RTK, zusätzlich Schrägaufnahmen", "bis 1,2 cm", "1,0 cm", "Dresden 2022"],
+                ["RTK und 1 Passpunkt", "1 bis 2 cm", "1,5 bis 3 cm", "Bochum 2020, Dresden 2022"],
+                ["RTK und 4 Passpunkte", "bis 1,2 cm", "1,4 cm", "Dresden 2022"]
+              ]
+            },
+            { "type": "p", "text": "Die Werte stammen von einem Testfeld und von einem Bahnhaltepunkt. Sie gelten nicht für jedes Projekt." }
+          ]
+        },
+        {
+          "id": "einfluss",
+          "title": "Wovon hängt die Genauigkeit einer Drohnenvermessung ab?",
+          "content": [
+            { "type": "p", "text": "Drei Dinge bestimmen die Genauigkeit: die Bodenauflösung, die Verortung und das Flugmuster." },
+            { "type": "h3", "text": "Bodenauflösung" },
+            {
+              "type": "p",
+              "text": "Die Bodenauflösung ist der Abstand zweier Bildpunkte am Boden. 2 cm Bodenauflösung heißt: Ein Bildpunkt zeigt 2 cm. Je niedriger der Flug, desto feiner. Als Faustregel nennt der Softwarehersteller Pix4D für die Lage das 1 bis 2 fache der Bodenauflösung, für die Höhe das 1 bis 3 fache."
+            },
+            { "type": "h3", "text": "Verortung" },
+            {
+              "type": "p",
+              "text": "Die absolute Genauigkeit kann nie besser sein als die Verortung der Bilder oder der Passpunkte. Die RTK Positionierung der DJI Matrice 5T arbeitet laut Hersteller mit 1 cm + 1 ppm in der Lage. In der Höhe sind es 1,5 cm + 1 ppm. Das ist die Position der Drohne, nicht die Genauigkeit des fertigen Modells. Kontrollpunkte zeigen, welche Genauigkeit erreicht wurde."
+            },
+            { "type": "h3", "text": "Flugmuster und Oberfläche" },
+            {
+              "type": "p",
+              "text": "Kreuzbefliegung und Schrägaufnahmen verbessern vor allem die Höhe. Schatten von Bäumen und Masten erzeugten in der Dresdner Untersuchung örtliche Abweichungen bis 5 cm."
+            }
+          ]
+        },
+        {
+          "id": "marktpreise",
+          "title": "Was kostet eine Drohnenvermessung am Markt?",
+          "content": [
+            {
+              "type": "p",
+              "text": "Am Markt kostet ein einfaches Dachaufmaß mit Drohne ab rund 250 Euro, komplexe Vermessungen kosten 800 bis 2.500 Euro. Der Preis folgt der Fläche, der geforderten Genauigkeit und den Daten, die Sie am Ende brauchen."
+            },
+            {
+              "type": "table",
+              "caption": "Marktpreise für Vermessung mit Drohne, Stand 03.12.2026",
+              "head": ["Leistung", "Preis am Markt", "Quelle"],
+              "rows": [
+                ["Dachaufmaß, bis und über 500 m² Dachfläche", "249 bis 499 Euro zuzüglich Mehrwertsteuer", "Hersteller Wienerberger, Januar 2026"],
+                ["Industriedach oder komplexe Vermessung", "800 bis 2.500 Euro", "Fachmedium drohnen.de, Juli 2026"]
+              ]
+            },
+            { "type": "p", "text": "Der Hersteller erlässt den Preis, wenn er den Auftrag für das Material erhält. Sein Angebot ist deshalb kein reiner Marktpreis." }
+          ]
+        },
+        {
+          "id": "eigener-preis",
+          "title": "Was kostet das Aufmaß bei {marke}?",
+          "content": [
+            {
+              "type": "p",
+              "text": "Bei {marke} kostet das Paket Aufmaß und 3D Modell {preis:aufmass-3d} für ein Gebäude oder bis 1 Hektar Fläche. Jeder weitere Hektar kostet {preis:aufmass-hektar-zuschlag}. Enthalten sind das Aufmaß von Dach oder Gelände, die Volumenberechnung und das 3D Modell im Online Viewer mit Messfunktion."
+            },
+            {
+              "type": "callout",
+              "variant": "tip",
+              "title": "Richtpreis für Ihr Projekt",
+              "text": "Der Rechner nennt in einer Minute den Richtpreis für Ihre Fläche: [Preis berechnen](/anfrage?leistung=drohnenvermessung). Unternehmen sehen Nettopreise zzgl. USt. Privatkunden sehen über den Umschalter die Preise inklusive 19 % USt."
+            },
+            {
+              "type": "p",
+              "text": "Ausgewertet wird mit DJI Terra. Ergebnisse sind Orthofoto (ein maßhaltiges Luftbild), Punktwolke und 3D Modell. Mehr dazu steht auf der Seite [Drohnenvermessung](/leistungen/drohnenvermessung). Geflogen wird im [Saarland](/drohnenservice-saarland) und in [Rheinland-Pfalz](/drohnenservice-rheinland-pfalz)."
+            }
+          ]
+        },
+        {
+          "id": "vermessungsstelle",
+          "title": "Wann braucht es ein Vermessungsbüro oder die amtliche Vermessung?",
+          "content": [
+            {
+              "type": "p",
+              "text": "Sobald eine Vermessung ins Liegenschaftskataster eingeht oder eine Grenze festlegt, ist sie den Vermessungsstellen der Länder vorbehalten. Das sind die Vermessungsbehörden und die Öffentlich bestellten Vermessungsingenieure, kurz ÖbVI. Vermessung per Drohne ist keine amtliche Vermessung. Katastervermessung bleibt den Vermessungsämtern und den Öffentlich bestellten Vermessungsingenieuren vorbehalten."
+            },
+            {
+              "type": "table",
+              "caption": "Wer im Saarland und in Rheinland-Pfalz was vermisst",
+              "head": ["Aufgabe", "Saarland", "Rheinland-Pfalz"],
+              "rows": [
+                ["Grenze feststellen, wiederherstellen oder abmarken", "Landesamt oder ÖbVI", "Katasterbehörde oder ÖbVI"],
+                ["Gebäude für das Kataster einmessen", "Landesamt oder ÖbVI", "Katasterbehörde oder ÖbVI, Antrag spätestens 1 Monat nach Fertigstellung des Rohbaus"],
+                ["Lageplan zum Bauantrag", "Lageplan nach § 3 Abs. 2 BauVorlVO von Landesamt oder ÖbVI, Bedarf klärt die Bauaufsicht", "Anforderung bei der Bauaufsicht erfragen"],
+                ["Bestand, Dachaufmaß, Erdmassen, Planungsgrundlage", "Auch mit der Drohne möglich", "Auch mit der Drohne möglich"]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "Die Gebühren der Vermessungsstellen regeln die Länder. Im Saarland gilt dasselbe Gebührenverzeichnis für Landesamt und ÖbVI. Rheinland-Pfalz nennt für eine durchschnittliche Gebäudeeinmessung rund 1.100 Euro. Dieser Text ist eine Übersicht und keine Rechtsberatung. Stand: Dezember 2026."
+            },
+            {
+              "type": "callout",
+              "variant": "warning",
+              "title": "Grenzen der Drohnenvermessung",
+              "text": "Die Kamera misst nur, was sie sieht. Unter dichtem Bewuchs erfasst sie den Boden nicht. Senkrechte Wände und dünne Leitungen lassen sich schwer modellieren. Das LiDAR der DJI Matrice 5T dient der Hinderniserkennung und ist kein Vermessungs LiDAR. Eine feste Genauigkeit für jedes Projekt lässt sich nicht zusagen. Kontrollpunkte zeigen, was erreicht wurde."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        { "label": "Untersuchungen zur Qualität des Realtime Kinematic GNSS Systems der DJI Phantom 4 RTK", "url": "https://www.dgpf.de/src/tagung/jt2020/proceedings/proceedings/papers/08_DGPF2020_Przybilla_Baeumker.pdf", "publisher": "Przybilla, Bäumker, Hochschule Bochum, DGPF 2020", "accessed": "2026-12-03" },
+        { "label": "Genauigkeitspotential direkt georeferenzierter UAS Messungen am Beispiel eines Bahnhaltepunktes", "url": "https://www.dgpf.de/src/tagung/jt2022/proceedings/proceedings/paper/22_DLT2022_Schulze_et_al.pdf", "publisher": "Schulze, Mader, Eltner, TU Dresden, DGPF 2022", "accessed": "2026-12-03" },
+        { "label": "Accuracy of Pix4D outputs", "url": "https://support.pix4d.com/hc/en-us/articles/202558889", "publisher": "Pix4D Support", "accessed": "2026-12-03" },
+        { "label": "Differences in ground resolution in aerial mapping", "url": "https://www.pix4d.com/blog/accuracy-aerial-mapping", "publisher": "Pix4D", "accessed": "2026-12-03" },
+        { "label": "Matrice 5T, Technische Daten", "url": "https://enterprise.dji.com/matrice-5t/specs", "publisher": "DJI", "accessed": "2026-12-03" },
+        { "label": "Ist die Drohnen Fotogrammetrie eine Alternative zu klassischen Vermessungstechniken?", "url": "https://enterprise-insights.dji.com/de/blog/drohnen-photogrammetrie-fur-die-terrestrische-vermessung", "publisher": "DJI Enterprise, März 2021", "accessed": "2026-12-03" },
+        { "label": "Flyer Drohnenservice: Dachaufmaß per Drohne mit Preisen", "url": "https://www.wienerberger.de/content/dam/wienerberger/germany/marketing/documents-magazines/flyer/photovoltaic/Wevolt_Flyer_Drohnenservice_2026-02.pdf", "publisher": "Wienerberger, Januar 2026", "accessed": "2026-12-03" },
+        { "label": "Drohne für Dach und PV Inspektion 2026: Lohnt sich der Einstieg? (Preisangaben)", "url": "https://www.drohnen.de/86794/drohne-fuer-dach-pv-inspektion-2026-lohnt-sich-der-einstieg/", "publisher": "drohnen.de, 14.07.2026", "accessed": "2026-12-03" },
+        { "label": "Saarländisches Gesetz über die Landesvermessung und das Liegenschaftskataster", "url": "https://umwelt-online.de/recht/bau/laender/saarland/vermg.htm", "publisher": "Saarland, zuletzt geändert 27.08.2025", "accessed": "2026-12-03" },
+        { "label": "Besonderes Gebührenverzeichnis für Landesamt und ÖbVI des Saarlandes vom 18.05.2024", "url": "https://umwelt-online.de/recht/bau/laender/saarland/gebverzverm24.htm", "publisher": "Saarland", "accessed": "2026-12-03" },
+        { "label": "LGVerm Rheinland-Pfalz: Vermessungsstellen, Grenzen, Gebäudeeinmessung (§§ 2, 3, 15, 16, 18)", "url": "https://vermka-rheinhessen-nahe.rlp.de/fileadmin/lvermgeo/pdf/rechtsgrundlagen/lgverm.pdf", "publisher": "Rheinland-Pfalz", "accessed": "2026-12-03" },
+        { "label": "Leistungsbeschreibung Gebäudeeinmessung", "url": "https://fimportal.de/api/v0/xzufi-services/L100039/8963551/de/pdf", "publisher": "Rheinland-Pfalz, FIM Portal", "accessed": "2026-12-03" }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "title": "Häufige Fragen zu Genauigkeit und Kosten der Vermessung",
+      "items": [
+        {
+          "question": "Ist die Drohnenvermessung eine amtliche Vermessung?",
+          "answer": "Nein, die Drohnenvermessung ist keine amtliche Vermessung. Grenzen feststellen und Gebäude für das Liegenschaftskataster einmessen dürfen im Saarland und in Rheinland-Pfalz nur die Vermessungsbehörden und die Öffentlich bestellten Vermessungsingenieure. Für Bestandsaufnahme, Dachaufmaß, Erdmassen und Planung lässt sich die Drohne dagegen einsetzen."
+        },
+        {
+          "question": "Was kostet eine Drohnenvermessung je Hektar?",
+          "answer": "Bei {marke} ist der erste Hektar im Paket Aufmaß und 3D Modell für {preis:aufmass-3d} enthalten. Jeder weitere Hektar kostet {preis:aufmass-hektar-zuschlag}. Die Volumenberechnung ist inklusive. Privatkunden sehen über den Umschalter die Preise inklusive 19 % USt. Den Richtpreis für Ihre Fläche nennt der [Rechner](/preise#rechner)."
+        },
+        {
+          "question": "Braucht eine Drohnenvermessung Passpunkte am Boden?",
+          "answer": "Ja, mindestens ein eingemessener Punkt am Boden ist für eine Drohnenvermessung ratsam, auch mit RTK. In zwei Untersuchungen brachte schon ein Passpunkt die Abweichung der Höhe von 10 cm und mehr auf 1,5 bis 3 cm. Mit zusätzlichen Schrägaufnahmen gelang das in Dresden auch ohne Passpunkt. Kontrollpunkte zeigen in jedem Fall, welche Genauigkeit erreicht wurde."
+        },
+        {
+          "question": "Wie genau ist ein Dachaufmaß mit der Drohne?",
+          "answer": "Ein Dachaufmaß mit der Drohne liegt im Bereich weniger Zentimeter, abhängig von Flughöhe, Verortung und Dachform. Eine feste Zahl für jedes Dach lässt sich vorab nicht zusagen. Ein Kontrollmaß, das am Gebäude von Hand genommen wird, zeigt, wie gut das Modell stimmt."
+        },
+        {
+          "question": "Kann die Drohne durch Bäume hindurch den Boden vermessen?",
+          "answer": "Nein, durch dichte Bäume und Sträucher hindurch misst die Kamera den Boden nicht. Das Modell zeigt dort die Oberfläche des Bewuchses. Für solche Flächen braucht es eine Messung am Boden oder ein Vermessungs LiDAR. Das LiDAR der DJI Matrice 5T dient nur der Hinderniserkennung."
+        }
+      ],
+      "cta": { "label": "Preis berechnen", "href": "/anfrage?leistung=drohnenvermessung", "intent": "calculator" },
+      "secondaryCta": { "label": "Beispielbericht ansehen", "href": "/projekte#beispielbericht", "intent": "sample" }
+    },
+    {
+      "type": "links",
+      "title": "Weiterlesen: Leistung, 3D Modell und Preise",
+      "items": [
+        { "label": "Drohnenvermessung und Aufmaß", "href": "/leistungen/drohnenvermessung", "text": "Ablauf, Ergebnis und Paket der Leistung." },
+        { "label": "3D Modell von Gebäude und Gelände", "href": "/leistungen/3d-modell", "text": "Das Modell im Online Viewer mit Messfunktion." },
+        { "label": "Drohnenservice für Architekten und Planer", "href": "/branchen/architekten", "text": "Bestand als Grundlage für die Planung." },
+        { "label": "Alle Preise und Rechner", "href": "/preise", "text": "Pakete, Zuschläge und Kosten der Anfahrt." }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "In einer Minute zum Richtpreis für Ihr Aufmaß",
+      "text": "Nennen Sie Objekt, Fläche und Ort. Den Festpreis erhalten Sie schriftlich, bevor wir fliegen.",
+      "bullets": ["Festpreis vor dem Flug", "Volumenberechnung inklusive", "Antwort am selben Werktag"],
+      "primary": { "label": "Preis berechnen", "href": "/anfrage?leistung=drohnenvermessung", "intent": "calculator" },
+      "secondary": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" }
+    }
+  ]
+}

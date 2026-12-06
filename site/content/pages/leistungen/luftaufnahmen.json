@@ -1,0 +1,411 @@
+{
+  "_note": "Leistungsseite Luftaufnahmen und Drohnenvideo für Unternehmen, Copy Agent Leistungen B. Reihenfolge nach Auftrag: erster Bildschirm, Belege, Problem, Ergebnis, Ablauf, Preise mit Rechner, Vergleich, Technik, Für wen, Fragen, verwandte Leistungen, Abschluss. Kein Block viewer, weil es keine passende Demo gibt. Zweite Aktion nach Leitfaden 5.2: Rückruf anfordern. Die Seite spricht auch Privatkunden an, der Umschalter ist im Preisblock und in den Fragen genannt (Leitfaden 8.3). Quellen außerhalb der Faktenliste: Video nur 4K und Full HD mit 30 Bildern je Sekunde, Fotos als JPEG und DNG, Wind bei Start und Landung 12 m/s: https://enterprise.dji.com/matrice-5t/specs. Einwilligung bei Bildnissen: https://www.gesetze-im-internet.de/kunsturhg/__22.html. Zustimmung des Betreibers bei Industrieanlagen: https://www.gesetze-im-internet.de/luftvo_2015/__21h.html. Urteil des Bundesgerichtshofs zu Luftaufnahmen von Kunstwerken: https://www.lto.de/recht/nachrichten/n/izr6723-bgh-drohnen-urheberrecht-bilder-vg-bild-kunst. Alles Weitere in 03_content/research-leistungen-b.md. Offene Annahmen (Zahl der Bilder, Formate, Lieferfrist der Fotos, Nutzungsrechte, Leistungen der Agentur) in 03_content/FAKTEN_OFFEN-leistungen-b.md.",
+  "type": "service",
+  "teaser": "Luftaufnahmen und Film von Ihrem Standort, geplant vom Einsatzzweck her und bearbeitet von einer Agentur für Marketing, Film und Web.",
+  "seo": {
+    "title": "Luftaufnahmen mit Drohne und Film | {marke}",
+    "description": "Luftaufnahmen mit Drohne im Saarland und in Rheinland-Pfalz: Fotos und Film für Website, Vertrieb und Stellenanzeigen. Fotopaket ab {preis:luftaufnahmen-foto} netto.",
+    "primaryKeyword": "luftaufnahmen drohne",
+    "secondaryKeywords": [
+      "luftaufnahmen",
+      "drohnenaufnahmen",
+      "drohnenvideo",
+      "drohnenfotografie",
+      "drohnenaufnahmen immobilien",
+      "drohnenaufnahmen kosten",
+      "imagefilm"
+    ]
+  },
+  "hero": {
+    "eyebrow": "Luftaufnahmen für Unternehmen",
+    "h1": "Luftaufnahmen und Drohnenvideo im Saarland und in Rheinland-Pfalz",
+    "sub": "Ihr Standort in Bildern für Website, Vertrieb und Stellenanzeigen. Die Luftaufnahmen mit der Drohne plant und bearbeitet eine Agentur für Marketing, Film und Web.",
+    "bullets": [
+      "Fotopaket und Film mit Festpreis vor dem Flug",
+      "Flug, Schnitt und Marketing aus einem Haus",
+      "Anfahrt bis 50 km inklusive"
+    ],
+    "primaryCta": {
+      "label": "Preis berechnen",
+      "href": "/anfrage?leistung=luftaufnahmen",
+      "intent": "calculator"
+    },
+    "secondaryCta": {
+      "label": "Rückruf anfordern",
+      "href": "/kontakt#rueckruf",
+      "intent": "callback"
+    },
+    "visual": "hero-luftaufnahmen",
+    "priceFrom": "luftaufnahmen-foto",
+    "note": "Richtpreis in einer Minute. Kontaktdaten erst am Ende."
+  },
+  "sections": [
+    {
+      "type": "trust",
+      "items": [
+        {
+          "icon": "price",
+          "label": "Festpreis vor dem Flug"
+        },
+        {
+          "icon": "film",
+          "label": "Film und Foto im eigenen Haus"
+        },
+        {
+          "icon": "camera",
+          "label": "50 Megapixel, Video in 4K"
+        },
+        {
+          "icon": "shield",
+          "label": "EU Fernpilotenzeugnis A2"
+        }
+      ]
+    },
+    {
+      "type": "problem",
+      "title": "Woran Luftaufnahmen für Unternehmen oft scheitern",
+      "items": [
+        {
+          "icon": "building",
+          "title": "Der Standort passt in kein Foto vom Boden",
+          "text": "Halle, Hof, Lager und Zufahrt zeigt erst der Blick von oben in einem Bild. Auf der Website steht stattdessen der Eingang."
+        },
+        {
+          "icon": "image",
+          "title": "Viele Aufnahmen, kein Plan",
+          "text": "Mancher Flug endet mit einem Ordner voller Clips. Welches Bild auf die Startseite, in die Stellenanzeige oder ins Angebot gehört, hat vorher niemand festgelegt."
+        },
+        {
+          "icon": "scale",
+          "title": "Rechte erst nach dem Dreh geklärt",
+          "text": "Beschäftigte, Nachbargrundstücke und Kunstwerke im Bild brauchen eine Klärung, bevor ein Film online geht. Wer das zu spät merkt, schneidet neu."
+        }
+      ],
+      "conclusion": "Wir planen jede Aufnahme vom Einsatz her: erst die Liste der Motive, dann der Flug."
+    },
+    {
+      "type": "deliverables",
+      "id": "ergebnis",
+      "tone": "muted",
+      "title": "Das bekommen Sie: Bilder und Film, fertig für den Einsatz",
+      "intro": "Hinter {marke} steht eine Agentur für Marketing und Web. Film, Foto und Schnitt entstehen im eigenen Haus.",
+      "items": [
+        {
+          "icon": "camera",
+          "title": "Fotopaket",
+          "text": "Ausgewählte und bearbeitete Luftbilder Ihres Standorts mit 50 Megapixeln. Die Zahl der Bilder steht im Festpreis.",
+          "format": "Bilddateien"
+        },
+        {
+          "icon": "film",
+          "title": "Film",
+          "text": "Ein geschnittener Film aus Luftaufnahmen in 4K. Aufnahmen vom Boden dreht die Agentur auf Wunsch mit eigenen Kameras dazu.",
+          "format": "Video in 4K"
+        },
+        {
+          "icon": "monitor",
+          "title": "Formate für Ihre Kanäle",
+          "text": "Querformat für Website und Präsentation, Hochformat für Social Media. Sie sagen vorher, wo die Bilder laufen sollen."
+        },
+        {
+          "icon": "idea",
+          "title": "Einsatz im Marketing",
+          "text": "Auf Wunsch baut die Agentur die Bilder ein: in Website, Stellenanzeige oder Kampagne. Das ist ein eigener Auftrag."
+        }
+      ],
+      "cta": {
+        "label": "Preis berechnen",
+        "href": "/anfrage?leistung=luftaufnahmen",
+        "intent": "calculator"
+      },
+      "secondaryCta": {
+        "label": "Rückruf anfordern",
+        "href": "/kontakt#rueckruf",
+        "intent": "callback"
+      }
+    },
+    {
+      "type": "process",
+      "id": "ablauf",
+      "title": "So laufen Luftaufnahmen mit der Drohne ab: vier Schritte",
+      "steps": [
+        {
+          "title": "Preis berechnen",
+          "text": "Sie wählen Fotopaket oder Film und nennen den Standort. Der Rechner zeigt sofort den Richtpreis.",
+          "duration": "1 Minute"
+        },
+        {
+          "title": "Festpreis und Termin",
+          "text": "Wir prüfen Standort und Luftraum, legen mit Ihnen die Liste der Motive fest und nennen Festpreis und Termin.",
+          "duration": "am selben Werktag"
+        },
+        {
+          "title": "Flug vor Ort",
+          "text": "Geflogen wird bei trockenem Wetter. Die Tageszeit richtet sich nach dem Sonnenstand an Ihrem Gebäude."
+        },
+        {
+          "title": "Ergebnis erhalten",
+          "text": "Die Fotos erhalten Sie bearbeitet über einen Link. Für den Film nennen wir den Liefertermin im Festpreis.",
+          "duration": "Fotos in 3 Werktagen"
+        }
+      ],
+      "note": "Die Antwort am selben Werktag gilt für Anfragen an Werktagen bis 15 Uhr."
+    },
+    {
+      "type": "pricing",
+      "id": "preise",
+      "tone": "muted",
+      "title": "Was kosten Luftaufnahmen und Drohnenvideo?",
+      "intro": "Zwei Pakete, beide mit Festpreis vor dem Flug. Der Preis richtet sich nach Zahl der Standorte und Motive, beim Film auch nach dem Schnitt.",
+      "packages": [
+        {
+          "name": "Fotopaket",
+          "priceId": "luftaufnahmen-foto",
+          "description": "Luftbilder eines Standorts für Website, Druck und Vertrieb.",
+          "features": [
+            "Flug an einem Standort",
+            "Ausgewählte, bearbeitete Luftbilder",
+            "Dateien für Web und Druck",
+            "Anfahrt bis 50 km ab {ort}"
+          ],
+          "cta": {
+            "label": "Preis berechnen",
+            "href": "/anfrage?leistung=luftaufnahmen&variante=foto",
+            "intent": "calculator"
+          }
+        },
+        {
+          "name": "Film",
+          "priceId": "luftaufnahmen-film",
+          "description": "Geschnittener Film aus Luftaufnahmen eines Standorts.",
+          "features": [
+            "Flug an einem Standort",
+            "Geschnittener Film in 4K",
+            "Fassung im Hochformat für Social Media",
+            "Liefertermin im Festpreis"
+          ],
+          "highlight": true,
+          "cta": {
+            "label": "Preis berechnen",
+            "href": "/anfrage?leistung=luftaufnahmen&variante=film",
+            "intent": "calculator"
+          }
+        }
+      ],
+      "note": "Unternehmen sehen Nettopreise zzgl. USt. Privatkunden sehen über den Umschalter die Preise inklusive 19 % USt. Die Anfahrt bis 50 km ab {ort} ist enthalten.",
+      "cta": {
+        "label": "Preis berechnen",
+        "href": "/anfrage?leistung=luftaufnahmen",
+        "intent": "calculator"
+      }
+    },
+    {
+      "type": "calculator",
+      "id": "rechner",
+      "title": "Richtpreis für Ihre Luftaufnahmen in einer Minute",
+      "intro": "Wählen Sie Fotopaket oder Film.",
+      "service": "luftaufnahmen",
+      "note": "Richtpreis nach Ihren Angaben. Der Festpreis folgt, wenn Standort, Luftraum und Motive geklärt sind."
+    },
+    {
+      "type": "compare",
+      "title": "Drohne, Hubsteiger oder Foto vom Boden",
+      "intro": "Drei Wege zu einem Bild von Ihrem Standort.",
+      "criterionLabel": "Kriterium",
+      "columns": [
+        "Drohne",
+        "Hubsteiger",
+        "Foto vom Boden"
+      ],
+      "highlightColumn": 0,
+      "rows": [
+        {
+          "label": "Höhe",
+          "values": [
+            "Bis 120 m über Grund",
+            "So hoch, wie der Korb reicht",
+            "Augenhöhe"
+          ]
+        },
+        {
+          "label": "Standpunkt wechseln",
+          "values": [
+            "Im Flug",
+            "Fahrzeug umsetzen",
+            "Zu Fuß"
+          ]
+        },
+        {
+          "label": "Ganzes Gelände im Bild",
+          "values": [
+            "Ja",
+            "Selten",
+            "Nein"
+          ]
+        },
+        {
+          "label": "Bewegtbild",
+          "values": [
+            "Kamerafahrten in 4K",
+            "Schwenk vom festen Punkt",
+            "Fahrten nur mit Zusatztechnik"
+          ]
+        },
+        {
+          "label": "Grenze",
+          "values": [
+            "Kein Flug bei Regen, Nebel, starkem Wind",
+            "Stellfläche und Reichweite",
+            "Kein Überblick"
+          ]
+        }
+      ],
+      "note": "Eigene Einschätzung für typische Betriebsgelände. Die Bedingungen vor Ort können abweichen."
+    },
+    {
+      "type": "tech",
+      "tone": "muted",
+      "title": "Technik für Luftaufnahmen in Kürze",
+      "intro": "Geflogen wird mit der DJI Matrice 5T.",
+      "groups": [
+        {
+          "specs": [
+            {
+              "label": "Fotos",
+              "value": "50 Megapixel, drei Brennweiten",
+              "note": "Weitwinkel 23,5 mm für den Überblick, Tele 70 mm und 252 mm für Details aus Abstand."
+            },
+            {
+              "label": "Dateien",
+              "value": "JPEG und Rohformat DNG",
+              "note": "Rohdaten lassen bei der Bearbeitung mehr Spielraum."
+            },
+            {
+              "label": "Video",
+              "value": "4K mit 30 Bildern je Sekunde",
+              "note": "Für Film, Website und Social Media. Für starke Zeitlupe reicht diese Bildrate nicht."
+            },
+            {
+              "label": "Flugzeit",
+              "value": "bis 59 Minuten ohne Wind",
+              "note": "Zeit für mehrere Motive in einem Flug."
+            }
+          ]
+        }
+      ],
+      "note": "Herstellerangaben, abgerufen am 03.12.2026. Alle Werte stehen auf der Seite [Technik](/technik)."
+    },
+    {
+      "type": "useCases",
+      "title": "Für wen sich Luftaufnahmen mit der Drohne lohnen",
+      "items": [
+        {
+          "icon": "factory",
+          "title": "Industrie und Gewerbe",
+          "text": "Standort, Halle und Fuhrpark für Website, Vertrieb und Stellenanzeigen.",
+          "href": "/branchen/industrie",
+          "linkLabel": "Zur Branche Industrie"
+        },
+        {
+          "icon": "construction",
+          "title": "Bauunternehmen und Bauträger",
+          "text": "Fertige Projekte als Referenz, Bauabschnitte als Film.",
+          "href": "/branchen/bauunternehmen",
+          "linkLabel": "Zur Branche Bauunternehmen"
+        },
+        {
+          "icon": "building",
+          "title": "Hausverwaltung und Immobilien",
+          "text": "Objekt, Lage und Umfeld für Exposé und Vermietung.",
+          "href": "/branchen/hausverwaltung",
+          "linkLabel": "Zur Branche Hausverwaltung"
+        },
+        {
+          "icon": "solar",
+          "title": "Solar und PV",
+          "text": "Fertige Anlagen als Referenz für Ihren Vertrieb.",
+          "href": "/branchen/solar",
+          "linkLabel": "Zur Branche Solar"
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "tone": "muted",
+      "title": "Häufige Fragen zu Luftaufnahmen und Drohnenvideo",
+      "items": [
+        {
+          "question": "Was kosten Luftaufnahmen mit der Drohne?",
+          "answer": "Luftaufnahmen mit der Drohne kosten als Fotopaket ab {preis:luftaufnahmen-foto}, ein geschnittener Film kostet ab {preis:luftaufnahmen-film}. „Ab“ heißt: Zahl der Standorte und Motive bestimmen den Preis, beim Film auch der Schnitt. Den Festpreis erhalten Sie schriftlich vor dem Flug. Die Anfahrt bis 50 km ab {ort} ist enthalten. Alle Preise stehen auf der Seite [Preise](/preise)."
+        },
+        {
+          "question": "Welches Wetter und welches Licht brauchen die Aufnahmen?",
+          "answer": "Luftaufnahmen brauchen trockenes Wetter und gute Sicht. Bei Regen, Nebel oder starkem Wind fliegen wir nicht und stimmen einen neuen Termin mit Ihnen ab. Die Tageszeit legen wir nach dem Sonnenstand fest, damit die wichtige Seite Ihres Gebäudes im Licht liegt. Der Hersteller nennt für Start und Landung der Drohne höchstens 12 m/s Wind."
+        },
+        {
+          "question": "Dürfen Sie über unserem Firmengelände fliegen?",
+          "answer": "Ja, mit Ihrer Zustimmung als Betreiber und wenn der Luftraum es zulässt. Im Abstand von 100 m zu Industrieanlagen darf nur mit ausdrücklicher Zustimmung des Betreibers geflogen werden. Zu Bundesfernstraßen und Bahnanlagen gilt mit engen Ausnahmen ein seitlicher Abstand von 100 m. Vor jedem Einsatz prüfen wir, ob und unter welchen Auflagen am Standort geflogen werden darf. Mehr dazu steht im [Ratgeber zu den Regeln für Drohnenflüge](/ratgeber/drohnenflug-regeln-saarland-rheinland-pfalz)."
+        },
+        {
+          "question": "Was gilt für Beschäftigte, Nachbarn und Kunstwerke im Bild?",
+          "answer": "Für alle drei braucht es eine Klärung, bevor Aufnahmen veröffentlicht werden. Bilder, auf denen Personen zu erkennen sind, dürfen mit engen Ausnahmen nur mit deren Einwilligung verbreitet werden. Wir nehmen das beauftragte Objekt auf. Nachbargrundstücke überfliegen wir nur mit Zustimmung.\n\nLuftaufnahmen geschützter Kunstwerke fallen nicht unter die Panoramafreiheit. Das hat der Bundesgerichtshof am 23.10.2024 entschieden. Steht ein Kunstwerk auf Ihrem Gelände, klären Sie die Rechte vor dem Dreh."
+        },
+        {
+          "question": "Wofür dürfen wir die Aufnahmen verwenden?",
+          "answer": "Sie verwenden die Aufnahmen für die Zwecke, die im Festpreis vereinbart sind. Üblich sind Website, Druck, Vertrieb, Stellenanzeigen und Ihre eigenen Kanäle. Nennen Sie uns vor dem Flug, wo die Bilder laufen sollen. Danach richten sich Motive, Formate und Schnitt."
+        },
+        {
+          "question": "Was können Luftaufnahmen mit dieser Drohne nicht?",
+          "answer": "Die Drohne fliegt nicht über Menschenansammlungen und höchstens 120 m über Grund. Sie filmt in 4K mit 30 Bildern je Sekunde, für starke Zeitlupe reicht das nicht. Aufnahmen in Innenräumen und vom Boden macht die Agentur mit eigenen Kameras. Luftaufnahmen sind Bilder für Ihre Kommunikation. Sie sind kein Aufmaß und keine Inspektion, dafür gibt es eigene Leistungen."
+        },
+        {
+          "question": "Fliegen Sie auch für Privatkunden?",
+          "answer": "Ja, wir fliegen auch für Privatkunden, zum Beispiel für Luftbilder vom eigenen Haus oder Grundstück. Über Wohngrundstücken fliegen wir nur mit Zustimmung des Eigentümers oder Nutzungsberechtigten. Privatkunden sehen über den Umschalter alle Preise inklusive 19 % USt."
+        }
+      ]
+    },
+    {
+      "type": "links",
+      "source": "related",
+      "title": "Verwandte Leistungen, Branchen und Regionen",
+      "items": [
+        {
+          "label": "3D Visualisierung",
+          "href": "/leistungen/3d-visualisierung",
+          "text": "Das geplante Gebäude zeigen, bevor es steht."
+        },
+        {
+          "label": "Baudokumentation",
+          "href": "/leistungen/baudokumentation",
+          "text": "Bauabschnitte jeden Monat aus demselben Blickwinkel."
+        },
+        {
+          "label": "Regeln für Drohnenflüge",
+          "href": "/ratgeber/drohnenflug-regeln-saarland-rheinland-pfalz",
+          "text": "Was im Saarland und in Rheinland-Pfalz beim Flug gilt."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "In einer Minute zum Richtpreis für Ihre Luftaufnahmen",
+      "text": "Wählen Sie Fotopaket oder Film und nennen Sie den Standort. Den Festpreis erhalten Sie vor dem Flug.",
+      "bullets": [
+        "Unverbindlich und kostenlos",
+        "Festpreis vor dem Flug",
+        "Antwort am selben Werktag"
+      ],
+      "primary": {
+        "label": "Preis berechnen",
+        "href": "/anfrage?leistung=luftaufnahmen",
+        "intent": "calculator"
+      },
+      "secondary": {
+        "label": "Rückruf anfordern",
+        "href": "/kontakt#rueckruf",
+        "intent": "callback"
+      }
+    }
+  ]
+}

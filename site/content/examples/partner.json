@@ -1,0 +1,85 @@
+{
+  "_placeholder": true,
+  "_note": "Beispielseite für den Seitentyp partner. Das Briefing nennt nur die Preise der Partner Abos. Der Leistungsumfang hier ist ein Vorschlag und muss von Joel bestätigt werden (site/FAKTEN_OFFEN.md).",
+  "type": "partner",
+  "label": "Partnerprogramm",
+  "teaser": "Für Dachdecker, Solarteure und Verwalter: feste Flugkontingente zum Monatspreis und Berichte für Ihre Kunden.",
+  "seo": {
+    "title": "Partner Abo für Handwerker | {marke}",
+    "description": "Drohnenservice im Abo für Dachdecker, Solarteure und Hausverwaltungen in {gebiet}. Partner Abo Basis für {preis:partner-abo-basis} im Monat.",
+    "primaryKeyword": "drohnenservice partner",
+    "secondaryKeywords": ["dachinspektion drohne", "pv inspektion", "dachaufmaß"]
+  },
+  "hero": {
+    "eyebrow": "Partnerprogramm",
+    "h1": "Drohnenservice als Partner für Dachdecker, Solarteure und Verwalter",
+    "sub": "Sie brauchen regelmäßig Luftbilder, Wärmebilder oder ein Aufmaß? Im Abo fliegen wir zum festen Monatspreis für Sie.",
+    "bullets": ["Fester Monatspreis", "Berichte für Ihre Kunden", "Ein Ansprechpartner"],
+    "primaryCta": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" },
+    "secondaryCta": { "label": "Beispielbericht ansehen", "href": "/projekte#beispielbericht", "intent": "sample" },
+    "visual": "hero-partner"
+  },
+  "sections": [
+    {
+      "type": "problem",
+      "title": "Eine eigene Drohne rechnet sich selten",
+      "items": [
+        { "icon": "coins", "title": "Anschaffung und Schulung", "text": "Wärmebilddrohne, Führerschein, Versicherung und Software binden Geld und Zeit." },
+        { "icon": "clock", "title": "Auswertung nach Feierabend", "text": "Die Bilder sind schnell gemacht. Der Bericht kostet die Stunden, die im Betrieb fehlen." }
+      ],
+      "conclusion": "Im Partnerprogramm nutzen Sie die Technik, ohne sie zu besitzen."
+    },
+    {
+      "type": "pricing",
+      "id": "abos",
+      "tone": "muted",
+      "title": "Zwei Abos für regelmäßige Einsätze",
+      "packages": [
+        {
+          "name": "Partner Abo Basis",
+          "priceId": "partner-abo-basis",
+          "description": "Für Betriebe mit einigen Einsätzen im Monat.",
+          "features": ["Festes Kontingent an Flügen im Monat", "Befundbericht je Einsatz", "Zugang zum Online Viewer für Ihre Kunden"],
+          "cta": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" }
+        },
+        {
+          "name": "Partner Abo Plus",
+          "priceId": "partner-abo-plus",
+          "description": "Für Betriebe, die jede Woche Einsätze haben.",
+          "features": ["Größeres Kontingent an Flügen im Monat", "Bevorzugte Termine", "Berichte in neutraler Form zur Weitergabe"],
+          "highlight": true,
+          "cta": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" }
+        }
+      ],
+      "note": "Den genauen Umfang stimmen wir im Gespräch auf Ihren Betrieb ab."
+    },
+    {
+      "type": "process",
+      "title": "So starten wir",
+      "steps": [
+        { "title": "Gespräch", "text": "Wir klären, welche Einsätze bei Ihnen anfallen.", "duration": "20 Minuten" },
+        { "title": "Erster Einsatz", "text": "Sie testen Ablauf und Bericht an einem echten Objekt." },
+        { "title": "Abo", "text": "Wenn es passt, fliegen wir regelmäßig für Sie." }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "title": "Häufige Fragen zum Partnerprogramm",
+      "items": [
+        { "question": "Gibt es eine Mindestlaufzeit?", "answer": "Die Laufzeit klären wir im Gespräch. Sie steht im Angebot, bevor Sie sich entscheiden." },
+        {
+          "question": "Für wen ist das Partnerprogramm gedacht?",
+          "answer": "Für Dachdecker, Zimmerer, Solarteure und Hausverwaltungen, die regelmäßig Inspektionen, Aufmaße oder Wärmebilder brauchen."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Passt das Abo zu Ihrem Betrieb?",
+      "text": "Das klären wir in 20 Minuten am Telefon.",
+      "primary": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" },
+      "secondary": { "label": "Preis berechnen", "href": "/anfrage", "intent": "calculator" }
+    }
+  ]
+}

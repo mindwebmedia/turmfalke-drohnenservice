@@ -1,0 +1,115 @@
+{
+  "_note": "Branchenseite Architekten und Planer (Copy Agent Branchen). Recherche und Quellen: 03_content/research-branchen.md, Abschnitt 4. Belege außerhalb der Faktenliste: Bestandsaufnahme als Besondere Leistung der Leistungsphase 1, perspektivische Darstellungen und Animation als Besondere Leistungen der Leistungsphase 2, Dokumentation des Bauablaufs als Grundleistung der Leistungsphase 8 (HOAI Anlage 10: https://www.gesetze-im-internet.de/hoai_2013/anlage_10.html). Lageplan durch eine Vermessungsstelle bei unübersichtlichen Grenzen (Bauvorlagenverordnung des Saarlandes § 3 Abs. 2: https://sadaba.de/GSLT_BauVorlVO.html, Rheinland-Pfalz nicht eigens geprüft, deshalb allgemein formuliert). Boden unter Bewuchs und Wände werden aus der Luft schlecht abgebildet (https://enterprise-insights.dji.com/de/blog/drohnen-photogrammetrie-fur-die-terrestrische-vermessung). Genauigkeit F20 bis F23, Abstände F32, Zustimmung F36, Auswertung F25. Grundstück und Gebäude im Rechenbeispiel sind Beispielwerte. Offen und in 03_content/FAKTEN_OFFEN-branchen.md geführt: Dateiformate für die Planung.",
+  "type": "industry",
+  "teaser": "Für Architekten und Planer: Bestand als 3D Modell, Orthofoto und Punktwolke, dazu der Entwurf in echter Umgebung.",
+  "seo": {
+    "title": "Drohnenvermessung für Architekten | {marke}",
+    "description": "Drohnenvermessung für Architekten und Planer im Saarland und in Rheinland-Pfalz: Bestand als 3D Modell, Orthofoto und Punktwolke für {preis:aufmass-3d} netto.",
+    "primaryKeyword": "drohnenvermessung architekten",
+    "secondaryKeywords": ["3d modell gebäude", "3d scan gebäude", "digitales aufmaß", "architekturvisualisierung", "geländevermessung"]
+  },
+  "hero": {
+    "eyebrow": "Für Architekten und Planer",
+    "h1": "Drohnenvermessung für Architekten und Planer: Bestand in 3D",
+    "sub": "Bestandspläne fehlen oder stimmen nicht mehr. Mit der Drohnenvermessung für Architekten planen Sie auf einem maßhaltigen 3D Modell des Bestands, mit Orthofoto und Punktwolke.",
+    "bullets": ["3D Modell, Orthofoto und Punktwolke", "Online Viewer mit Messfunktion", "Im Saarland und in Rheinland-Pfalz"],
+    "primaryCta": { "label": "Preis berechnen", "href": "/anfrage?leistung=drohnenvermessung", "intent": "calculator" },
+    "secondaryCta": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" },
+    "visual": "hero-branche-architekten",
+    "priceFrom": "aufmass-3d",
+    "note": "Richtpreis in einer Minute. Kontaktdaten erst am Ende."
+  },
+  "sections": [
+    {
+      "type": "problem",
+      "title": "Woran die Bestandsaufnahme im Büro hängt",
+      "items": [
+        { "icon": "clipboard", "title": "Pläne passen nicht zum Bau", "text": "Archivpläne zeigen den Stand der Genehmigung. Was seither an Anbauten, Dachaufbauten und Gelände verändert wurde, fehlt darin." },
+        { "icon": "roof", "title": "Dach und Gelände schwer zu messen", "text": "Dachflächen, Traufhöhen und Geländeverlauf lassen sich vom Boden aus nur mit viel Aufwand aufnehmen." },
+        { "icon": "briefcase", "title": "Besondere Leistung", "text": "Die Bestandsaufnahme zählt in der HOAI zu den Besonderen Leistungen der Leistungsphase 1 und wird eigens beauftragt." }
+      ],
+      "conclusion": "Ein Flug erfasst Dach, Fassaden und Gelände von außen. Innenräume misst weiter Ihr Aufmaß vor Ort."
+    },
+    {
+      "type": "useCases",
+      "id": "einsaetze",
+      "title": "Typische Einsätze: Bestand, 3D Modell und Visualisierung",
+      "items": [
+        { "icon": "ruler", "title": "Bestand als Punktwolke", "text": "Dach, Fassaden und Gelände als Punktwolke und Orthofoto, dem maßhaltigen Luftbild: Grundlage für Ihre Bestandspläne.", "href": "/leistungen/drohnenvermessung", "linkLabel": "Zur Drohnenvermessung" },
+        { "icon": "cube", "title": "3D Modell zum Nachmessen", "text": "Bauherr und Fachplaner öffnen den Bestand im Online Viewer und messen selbst nach. Der Link lässt sich teilen.", "href": "/leistungen/3d-modell", "linkLabel": "Zum 3D Modell" },
+        { "icon": "layers", "title": "Entwurf in echter Umgebung", "text": "Ihr Neubau oder Anbau im 3D Modell der Umgebung, mit Blender visualisiert, in fünf Ansichten.", "href": "/leistungen/3d-visualisierung", "linkLabel": "Zur 3D Visualisierung" },
+        { "icon": "thermal", "title": "Wärmebild vor der Sanierung", "text": "Wärmebilder von Dach und Außenhülle in der Heizperiode zeigen, wo die Gebäudehülle auffällig ist.", "href": "/leistungen/gebaeudethermografie", "linkLabel": "Zur Gebäudethermografie" }
+      ],
+      "cta": { "label": "Preis berechnen", "href": "/anfrage?leistung=drohnenvermessung", "intent": "calculator" }
+    },
+    {
+      "type": "process",
+      "id": "ablauf",
+      "tone": "muted",
+      "title": "So passt die Drohnenvermessung in Ihre Leistungsphasen",
+      "steps": [
+        { "title": "Grundlagen", "text": "Der Flug liefert die Bestandsaufnahme von außen: Punktwolke, Orthofoto und 3D Modell für Ihre Pläne." },
+        { "title": "Vorplanung", "text": "Varianten stehen im Modell der Umgebung. Perspektiven und Animation zählen in der HOAI zu den Besonderen Leistungen der Leistungsphase 2." },
+        { "title": "Abstimmung", "text": "Bauherr und Gremien sehen den Entwurf in fünf Ansichten dort, wo er später steht." },
+        { "title": "Objektüberwachung", "text": "Flüge während der Bauzeit halten den Bauablauf fest. Seine Dokumentation ist Grundleistung der Leistungsphase 8." }
+      ],
+      "note": "Unser Ablauf: Preis berechnen, Festpreis und Termin, Flug vor Ort, Ergebnis erhalten."
+    },
+    {
+      "type": "richText",
+      "id": "rechenbeispiel",
+      "title": "Rechenbeispiel: Bestand eines Wohnhauses mit Grundstück",
+      "content": [
+        {
+          "type": "table",
+          "head": ["Posten", "Beispiel"],
+          "rows": [
+            ["Objekt", "Wohnhaus mit 2.000 m² Grundstück (Beispielwerte)"],
+            ["Paket", "Aufmaß und 3D Modell: {preis:aufmass-3d} für ein Gebäude oder bis 1 Hektar"],
+            ["Enthalten", "3D Modell im Online Viewer mit Messfunktion, Volumenberechnung, Daten für die Planung"],
+            ["Größere Flächen", "{preis:aufmass-hektar-zuschlag} je weiterem Hektar"],
+            ["Visualisierung", "ab {preis:visualisierung} als Projektpreis, fünf Ansichten"],
+            ["Festpreis", "Antwort am selben Werktag bei Anfragen bis 15 Uhr"],
+            ["Ergebnis", "Aufmaß innerhalb von 3 Werktagen nach dem Flug, Visualisierung nach Termin im Festpreis"]
+          ]
+        }
+      ],
+      "cta": { "label": "Preis berechnen", "href": "/anfrage?leistung=drohnenvermessung&hektar=1", "intent": "calculator" }
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "title": "Häufige Fragen von Architekten zur Drohnenvermessung",
+      "items": [
+        {
+          "question": "Reicht die Genauigkeit für die Entwurfsplanung?",
+          "answer": "Die Genauigkeit liegt im Bereich weniger Zentimeter und hängt von Flughöhe und Passpunkten ab. Als Faustregel nennt der Softwarehersteller Pix4D für die Lage 1 bis 2 mal die Bodenauflösung, für die Höhe 1 bis 3 mal. Kontrollpunkte zeigen, welche Genauigkeit erreicht wurde. Maße für die Ausführung prüfen Sie am Bau."
+        },
+        {
+          "question": "Können wir das Modell für den Lageplan zum Bauantrag verwenden?",
+          "answer": "Nein, dafür ist das Modell nicht gedacht. Vermessung per Drohne ist keine amtliche Vermessung. Grenzen und der Lageplan richten sich nach dem Liegenschaftskataster und den Vorschriften des Landes über Bauvorlagen. Absteckung und Grenzpunkte bleiben beim Vermessungsbüro. Der Flug liefert dazu die Fläche: Dach, Fassaden und Gelände als ein Modell."
+        },
+        {
+          "question": "In welchem Format bekommen wir die Daten?",
+          "answer": "Sie erhalten Punktwolke, Orthofoto und 3D Modell, dazu den Link zum Online Viewer. Ausgewertet wird mit DJI Terra. Welches Dateiformat Ihr CAD Programm braucht, klären wir vor dem Flug und nennen es im Festpreis."
+        },
+        {
+          "question": "Erfasst die Drohne auch Innenräume?",
+          "answer": "Nein. Der Flug erfasst, was von außen und von oben sichtbar ist: Dach, Fassaden, Gelände und Umgebung. Innenräume, Wandstärken und verdeckte Bauteile gehören zu Ihrem Aufmaß vor Ort. Wände und Boden unter dichtem Bewuchs bildet das Verfahren aus der Luft weniger verlässlich ab als Dach und Gelände."
+        },
+        {
+          "question": "Geht das auch in enger Bebauung?",
+          "answer": "Oft ja, aber mit Grenzen. Zu unbeteiligten Personen hält die Drohne mindestens 30 m Abstand, im Langsamflug mindestens 5 m, und sie überfliegt sie nicht. Über Wohngrundstücken braucht es die Zustimmung des Eigentümers. Vor jedem Einsatz prüfen wir, ob und unter welchen Auflagen am Standort geflogen werden darf."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "In einer Minute zum Richtpreis für Ihre Bestandsaufnahme",
+      "text": "Nennen Sie Objekt, Fläche und Ort im Saarland oder in Rheinland-Pfalz. Den Festpreis nennen wir, nachdem wir Standort und Luftraum geprüft haben.",
+      "bullets": ["Unverbindlich und kostenlos", "Festpreis vor dem Flug", "Antwort am selben Werktag"],
+      "primary": { "label": "Preis berechnen", "href": "/anfrage?leistung=drohnenvermessung", "intent": "calculator" },
+      "secondary": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" }
+    }
+  ]
+}

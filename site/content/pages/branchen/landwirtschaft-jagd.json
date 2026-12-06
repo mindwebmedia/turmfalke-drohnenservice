@@ -1,0 +1,117 @@
+{
+  "_note": "Branchenseite Landwirtschaft und Jagd (Copy Agent Branchen). Recherche und Quellen: 03_content/research-branchen.md, Abschnitt 7 und Fund X1. WICHTIG: Die Meldefrist für Wildschaden weicht in beiden Ländern vom Bundesrecht ab (Faktenliste F50 nennt nur 1 Woche). Saarland: 2 Wochen (§ 66 Abs. 1 DV-SJG: https://lexaris.de/book/version/documentflat/head/1370397). Rheinland-Pfalz: 1 Woche nach § 43 Landesjagdgesetz von 2010 (Merkblatt einer Verbandsgemeinde: https://www.hachenburg-vg.de/fuer-die-buerger/antraege-formulare/formulare-zur-regulierung-von-wildschaeden/merkblatt-zur-regulierung-von-wildschaeden.pdf?cid=10mv), ab 01.04.2027 2 Wochen (§§ 40 und 58 des Landesjagdgesetzes vom 09.07.2025: https://mkuem.rlp.de/fileadmin/14/Service/FAQs/Landesjagdgesetz-Positionspapier/Landesjagdgesetz_09.07.2025.pdf). Die Angaben auf der Seite müssen zum 01.04.2027 angepasst werden. Geldstrafe von 800 Euro wegen nur teilweise abgesuchter Wiese (AG Memmingen, top agrar vom 30.03.2026: https://www.topagrar.com/betriebsleitung/news/vor-dem-mahen-des-grunlands-ist-die-kitzsuche-pflicht-20024394.html). Inhalt der Schätzung F51, Mahd F52 bis F55, Naturschutzgebiete F39. Fläche und Kultur im Rechenbeispiel sind Beispielwerte. Persönliche Angabe „Joel Westenburger ist selbst Jäger“ steht in FAKTEN_OFFEN.md (Z19) und zusätzlich in 03_content/FAKTEN_OFFEN-branchen.md. Weitere Annahmen dort: keine Flüge zur Jagd selbst, Anfrage zur Kitzrettung per Telefon oder Rückruf.",
+  "type": "industry",
+  "teaser": "Für Landwirte, Jagdpächter und Jagdgenossenschaften: Wildschaden vermessen und belegen, Kitzrettung im Ehrenamt.",
+  "seo": {
+    "title": "Wärmebilddrohne für Jagd und Feld | {marke}",
+    "description": "Wärmebilddrohne für Jagd und Landwirtschaft im Saarland und in Rheinland-Pfalz: Wildschaden vermessen für {preis:wildschaden-doku} netto, Kitzrettung im Ehrenamt.",
+    "primaryKeyword": "wärmebilddrohne jagd",
+    "secondaryKeywords": ["kitzrettung drohne", "rehkitzrettung drohne", "wildschaden", "wildschaden mais", "wildschaden melden"]
+  },
+  "hero": {
+    "eyebrow": "Für Landwirte und Jagdpächter",
+    "h1": "Wärmebilddrohne für Jagd und Landwirtschaft: Wildschaden und Kitze",
+    "sub": "Wildschaden muss schnell gemeldet und belegt werden, vor der Mahd liegen Kitze in der Wiese. Mit der Wärmebilddrohne für Jagd und Feld vermessen wir Schadflächen und suchen Kitze.",
+    "bullets": ["Wildschaden Doku bis 5 Hektar", "Kitzrettung kostenlos, nach Verfügbarkeit", "Im Saarland und in Rheinland-Pfalz"],
+    "primaryCta": { "label": "Preis berechnen", "href": "/anfrage?leistung=wild-und-landwirtschaft", "intent": "calculator" },
+    "secondaryCta": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" },
+    "visual": "hero-branche-landwirtschaft-jagd",
+    "priceFrom": "wildschaden-doku",
+    "note": "Richtpreis in einer Minute. Kontaktdaten erst am Ende."
+  },
+  "sections": [
+    {
+      "type": "problem",
+      "title": "Was bei Wildschaden und Mahd drängt",
+      "items": [
+        { "icon": "clock", "title": "Kurze Meldefrist", "text": "Wildschaden ist bei der Gemeinde anzumelden, je nach Land binnen 1 oder 2 Wochen ab Kenntnis. Danach erlischt der Anspruch." },
+        { "icon": "wheat", "title": "Schadfläche nur geschätzt", "text": "Zur Schätzung gehören Lage und Größe der Schadfläche, die Kultur und das Ausmaß. Ohne Vermessung bleibt die Größe eine Schätzung." },
+        { "icon": "leaf", "title": "Kitze vor der Mahd", "text": "Wer mäht, muss dafür sorgen, dass kein Jungwild in der Fläche liegt. Ein Amtsgericht verhängte 800 Euro Geldstrafe, weil eine Wiese nur teilweise abgesucht war." }
+      ],
+      "conclusion": "Wildschaden wird sachlich belegt statt geschätzt. Zur Mahd suchen wir im Ehrenamt Wiesen ab, soweit Zeit ist."
+    },
+    {
+      "type": "useCases",
+      "id": "einsaetze",
+      "title": "Typische Einsätze: Wildschaden, Kitzrettung mit Drohne, Flächen",
+      "items": [
+        { "icon": "wheat", "title": "Wildschaden Doku", "text": "Wir vermessen die Schadfläche und liefern einen Bildbericht als Unterlage für den Wildschadensschätzer. Paket für Flächen bis 5 Hektar.", "href": "/leistungen/wild-und-landwirtschaft", "linkLabel": "Zu Wild und Landwirtschaft" },
+        { "icon": "thermal", "title": "Kitzrettung vor der Mahd", "text": "Am Morgen der Mahd suchen wir die Wiese bei erstem Licht mit der Wärmebildkamera ab. Kostenlos, im Ehrenamt, nach Verfügbarkeit.", "href": "/leistungen/wild-und-landwirtschaft#kitzrettung", "linkLabel": "Zur Kitzrettung" },
+        { "icon": "ruler", "title": "Flächen vermessen", "text": "Schläge, Wege und Lagerflächen als maßhaltiges Luftbild und 3D Modell, im Paket bis 1 Hektar.", "href": "/leistungen/drohnenvermessung", "linkLabel": "Zur Drohnenvermessung" },
+        { "icon": "camera", "title": "Hof und Revier von oben", "text": "Luftaufnahmen von Hof oder Revier für Website, Direktvermarktung und die Versammlung der Jagdgenossenschaft.", "href": "/leistungen/luftaufnahmen", "linkLabel": "Zu den Luftaufnahmen" }
+      ],
+      "cta": { "label": "Preis berechnen", "href": "/anfrage?leistung=wild-und-landwirtschaft", "intent": "calculator" }
+    },
+    {
+      "type": "process",
+      "id": "ablauf",
+      "tone": "muted",
+      "title": "So passt der Flug in Meldung, Schätzung und Mahd",
+      "steps": [
+        { "title": "Schaden melden", "text": "Melden Sie den Schaden fristgerecht bei der Gemeinde, schriftlich oder zur Niederschrift." },
+        { "title": "Fläche vermessen", "text": "Wir fliegen, bevor geerntet oder nachgesät wird. Danach ist der Schaden kaum noch zu sehen." },
+        { "title": "Ortstermin", "text": "Zum Termin am Schadensort bringen Sie den Bildbericht mit: Lage und Größe der Schadfläche, Luftbild mit Datum. Die Höhe schätzt der Wildschadensschätzer." },
+        { "title": "Vor der Mahd", "text": "Nennen Sie uns den Mahdtermin früh. Der Jagdpächter soll mindestens 24 Stunden vorher davon erfahren. Ohne seine Zustimmung fliegen wir nicht." }
+      ],
+      "note": "Unser Ablauf: Preis berechnen, Festpreis und Termin, Flug vor Ort, Ergebnis erhalten."
+    },
+    {
+      "type": "richText",
+      "id": "rechenbeispiel",
+      "title": "Rechenbeispiel: Wildschaden im Mais auf 3 Hektar",
+      "content": [
+        {
+          "type": "table",
+          "head": ["Posten", "Beispiel"],
+          "rows": [
+            ["Fläche", "Maisschlag mit 3 Hektar, Schaden durch Schwarzwild (Beispielwerte)"],
+            ["Paket", "Wildschaden Doku für {preis:wildschaden-doku} bis 5 Hektar"],
+            ["Enthalten", "Schadfläche vermessen, Bildbericht für den Wildschadensschätzer"],
+            ["Meldefrist Saarland", "2 Wochen ab Kenntnis"],
+            ["Meldefrist Rheinland-Pfalz", "1 Woche ab Kenntnis, ab 01.04.2027 2 Wochen"],
+            ["Festpreis", "Antwort am selben Werktag bei Anfragen bis 15 Uhr"],
+            ["Bildbericht", "innerhalb von 3 Werktagen nach dem Flug"],
+            ["Kitzrettung", "kostenlos, im Ehrenamt, nach Verfügbarkeit"]
+          ]
+        },
+        { "type": "p", "text": "Stand der Fristen: Dezember 2026. Maßgeblich ist die Auskunft Ihrer Gemeinde. Ob und wie viel Ersatz gezahlt wird, entscheiden die Beteiligten, die Gemeinde oder das Gericht." }
+      ],
+      "cta": { "label": "Preis berechnen", "href": "/anfrage?leistung=wild-und-landwirtschaft&variante=wildschaden", "intent": "calculator" }
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "title": "Häufige Fragen zur Wärmebilddrohne für Jagd und Landwirtschaft",
+      "items": [
+        {
+          "question": "Schaffen Sie den Flug innerhalb der Meldefrist?",
+          "answer": "Die Meldung hängt nicht vom Flug ab: Melden Sie den Wildschaden zuerst, fristgerecht und schriftlich. Auf Anfragen, die an einem Werktag bis 15 Uhr eingehen, antworten wir am selben Tag mit Festpreis oder einer Rückfrage. Den Flug legen wir so früh, wie Wetter und Luftraum es zulassen. Einen festen Tag können wir vorab nicht zusagen."
+        },
+        {
+          "question": "Erkennt der Wildschadensschätzer den Bildbericht an?",
+          "answer": "Das entscheidet der Schätzer, zusagen können wir es nicht. Der Bildbericht ist kein Gutachten. Er liefert Lage und Größe der Schadfläche mit Luftbild und Datum. Kultur, Ausmaß und Höhe des Schadens beurteilt der Wildschadensschätzer vor Ort."
+        },
+        {
+          "question": "Wer bezahlt die Wildschaden Doku?",
+          "answer": "Die Wildschaden Doku bezahlt, wer sie beauftragt: Landwirt, Jagdpächter oder Jagdgenossenschaft. Sie kostet {preis:wildschaden-doku} für Flächen bis 5 Hektar. Rechnen Sie damit, dass Sie diese Kosten selbst tragen. Ob sie später ersetzt werden, können wir nicht zusagen."
+        },
+        {
+          "question": "Können Sie einen Termin für die Kitzrettung fest zusagen?",
+          "answer": "Nein. Kitzrettung ist bei uns ein Ehrenamt und nur nach Verfügbarkeit möglich. Abgesucht wird am Morgen der Mahd bei erstem Licht, weil sich die warmen Körper dann am deutlichsten vom kühlen Boden abheben. Den Ablauf beschreibt der [Ratgeber zur Kitzrettung mit der Drohne](/ratgeber/kitzrettung-drohne-ablauf)."
+        },
+        {
+          "question": "Setzen Sie die Wärmebilddrohne auch zur Jagd selbst ein?",
+          "answer": "Nein. Im Revier dokumentieren wir Wildschaden und suchen vor der Mahd nach Kitzen, immer in Absprache mit dem Jagdpächter. Wild aufspüren, um es zu bejagen, bieten wir nicht an. Geflogen wird von Joel Westenburger, der selbst Jäger ist."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "In einer Minute zum Richtpreis für die Wildschaden Doku",
+      "text": "Nennen Sie Fläche, Kultur und Ort im Saarland oder in Rheinland-Pfalz. Die Kitzrettung wählen Sie in derselben Anfrage, kostenlos.",
+      "bullets": ["Unverbindlich und kostenlos", "Festpreis vor dem Flug", "Antwort am selben Werktag"],
+      "primary": { "label": "Preis berechnen", "href": "/anfrage?leistung=wild-und-landwirtschaft", "intent": "calculator" },
+      "secondary": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" }
+    }
+  ]
+}

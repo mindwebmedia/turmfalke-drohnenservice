@@ -1,0 +1,30 @@
+{
+  "_placeholder": true,
+  "_note": "Fehlerseite. Wird in der Next Hülle von not-found.tsx gezeigt, in der Vorschau bei unbekanntem Hash. Immer noindex.",
+  "type": "notFound",
+  "label": "Seite nicht gefunden",
+  "seo": {
+    "title": "Seite nicht gefunden | {marke}",
+    "description": "Diese Seite gibt es nicht oder nicht mehr. Hier finden Sie die wichtigsten Einstiege: Leistungen, Preise und den Kontakt zu {kurzmarke} in {ort}.",
+    "primaryKeyword": "seite nicht gefunden",
+    "secondaryKeywords": []
+  },
+  "hero": {
+    "eyebrow": "Fehler 404",
+    "h1": "Diese Seite gibt es nicht",
+    "sub": "Vielleicht ist der Link veraltet oder es hat sich ein Tippfehler eingeschlichen.",
+    "primaryCta": { "label": "Preis berechnen", "href": "/anfrage", "intent": "calculator" },
+    "secondaryCta": { "label": "Zur Startseite", "href": "/", "intent": "link" }
+  },
+  "sections": [
+    {
+      "type": "links",
+      "title": "Hier geht es weiter",
+      "items": [
+        { "label": "Leistungen", "href": "/leistungen", "text": "Alle zehn Leistungen im Überblick." },
+        { "label": "Preise", "href": "/preise", "text": "Festpreise und Rechner." },
+        { "label": "Kontakt", "href": "/kontakt", "text": "Telefon, E-Mail und Rückruf." }
+      ]
+    }
+  ]
+}

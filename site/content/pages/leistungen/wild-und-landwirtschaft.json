@@ -1,0 +1,419 @@
+{
+  "_note": "Leistungsseite Wild und Landwirtschaft, Copy Agent Leistungen B. Zwei Leistungen auf einer Seite: Kitzrettung (kostenlos, Ehrenamt, nach Verfügbarkeit) und Wildschaden Doku (bezahlt). Die H1 nennt beide und die Region, deshalb ist sie länger als empfohlen. Der Title nennt nur die Kitzrettung, weil beide Leistungen nicht in 33 Zeichen passen. Die Wildschaden Doku steht in der Description. Reihenfolge: erster Bildschirm, Belege, Problem, Kitzrettung als eigener Block, Ergebnis der Wildschaden Doku, Ablauf, Preise mit Rechner, Vergleich, Technik, Für wen, Fragen, verwandte Seiten, Abschluss. Kein Block viewer, weil es keine passende Demo gibt. ACHTUNG FRISTEN: Die Seite nennt die Fristen der Länder und geht damit über F50 hinaus. Saarland zwei Wochen: § 66 Abs. 1 DV-SJG, https://lexaris.de/book/version/documentflat/head/1370397. Rheinland-Pfalz eine Woche bis 31.03.2027: § 43 Landesjagdgesetz von 2010, https://lwk-rlp.de/fileadmin/lwk/Beratung/SV/Wildschaden/Rechtliche_Grundlagen_Wildschadensersatz.pdf. Rheinland-Pfalz zwei Wochen ab 01.04.2027: § 40 Landesjagdgesetz vom 09.07.2025, https://mkuem.rlp.de/fileadmin/14/Service/FAQs/Landesjagdgesetz-Positionspapier/Landesjagdgesetz_09.07.2025.pdf. Die Texte zu den Fristen müssen zum 01.04.2027 angepasst werden. Eigene Kosten werden im Saarland nicht erstattet: https://www.landkreis-st-wendel.de/fileadmin/user_upload/Leitfaden_Wildschadensersatz_Stand_2026.pdf. Alle weiteren Quellen (Setzzeit, Verhalten der Kitze, früher Morgen, Sichern und Mähen, Jagdausübung, Kreisgruppen, Schwarzwild im Mais, Messrad und Abschreiten): 03_content/research-leistungen-b.md, Abschnitt 5, W1 bis W30. Offene Annahmen (Joel ist Jäger, Bedingungen der Kitzrettung, Inhalt des Bildberichts, Flächen über 5 Hektar): 03_content/FAKTEN_OFFEN-leistungen-b.md.",
+  "type": "service",
+  "teaser": "Kitzrettung im Ehrenamt und Wildschaden Doku zum Festpreis: Schadfläche vermessen, mit Luftbild und Bildbericht für den Wildschadensschätzer.",
+  "seo": {
+    "title": "Kitzrettung mit Drohne | {marke}",
+    "description": "Kitzrettung mit Drohne im Saarland und in Rheinland-Pfalz: im Ehrenamt, kostenlos, nach Verfügbarkeit. Wildschaden Doku bis 5 Hektar für {preis:wildschaden-doku} netto.",
+    "primaryKeyword": "kitzrettung drohne",
+    "secondaryKeywords": [
+      "rehkitzrettung",
+      "kitzrettung",
+      "rehkitzrettung drohne",
+      "wildschaden",
+      "wildschaden mais",
+      "wildschaden melden",
+      "wärmebilddrohne jagd"
+    ]
+  },
+  "hero": {
+    "eyebrow": "Wild und Landwirtschaft",
+    "h1": "Kitzrettung mit Drohne und Wildschaden Doku im Saarland und in Rheinland-Pfalz",
+    "sub": "Vor der Mahd suchen wir Wiesen mit der Wärmebilddrohne nach Kitzen ab, kostenlos und im Ehrenamt. Wildschaden vermessen wir aus der Luft und belegen ihn im Bildbericht.",
+    "bullets": [
+      "Kitzrettung kostenlos, nach Verfügbarkeit",
+      "Wildschaden Doku bis 5 Hektar zum Festpreis",
+      "Bericht in 3 Werktagen"
+    ],
+    "primaryCta": {
+      "label": "Preis berechnen",
+      "href": "/anfrage?leistung=wild-und-landwirtschaft",
+      "intent": "calculator"
+    },
+    "secondaryCta": {
+      "label": "Rückruf anfordern",
+      "href": "/kontakt#rueckruf",
+      "intent": "callback"
+    },
+    "visual": "hero-wild-und-landwirtschaft",
+    "priceFrom": "wildschaden-doku",
+    "note": "Richtpreis in einer Minute. Kontaktdaten erst am Ende."
+  },
+  "sections": [
+    {
+      "type": "trust",
+      "items": [
+        {
+          "icon": "leaf",
+          "label": "Kitzrettung im Ehrenamt"
+        },
+        {
+          "icon": "price",
+          "label": "Festpreis vor dem Flug"
+        },
+        {
+          "icon": "report",
+          "label": "Bericht in 3 Werktagen"
+        },
+        {
+          "icon": "thermal",
+          "label": "Wärmebild mit 1280 × 1024 Pixeln"
+        }
+      ]
+    },
+    {
+      "type": "problem",
+      "title": "Wo auf Wiese und Acker die Zeit drängt",
+      "items": [
+        {
+          "icon": "leaf",
+          "title": "Kitze bleiben liegen",
+          "text": "Kitze kommen im Mai und Juni zur Welt. In den ersten Lebenswochen ducken sie sich bei Gefahr und bleiben liegen, auch vor dem Mähwerk."
+        },
+        {
+          "icon": "calendar",
+          "title": "Die Meldefrist läuft",
+          "text": "Wildschaden müssen Sie anmelden: im Saarland binnen zwei Wochen, in Rheinland-Pfalz binnen einer Woche (ab 01.04.2027 zwei Wochen). Sonst erlischt der Anspruch auf Ersatz."
+        },
+        {
+          "icon": "wheat",
+          "title": "Vom Feldrand nicht zu sehen",
+          "text": "Schwarzwild lässt im Mais die äußeren Reihen oft stehen. Die Schadflächen liegen im Inneren des Schlags."
+        },
+        {
+          "icon": "ruler",
+          "title": "Streit über die Größe",
+          "text": "Wird die Schadfläche abgeschritten oder geschätzt, steht Zahl gegen Zahl."
+        }
+      ],
+      "conclusion": "Die Drohne zeigt beides von oben: das Kitz im Wärmebild und die Schadfläche im Luftbild."
+    },
+    {
+      "type": "richText",
+      "id": "kitzrettung",
+      "tone": "muted",
+      "title": "Rehkitzrettung vor der Mahd: kostenlos und im Ehrenamt",
+      "content": [
+        {
+          "type": "p",
+          "text": "Die Kitzrettung fliegen wir kostenlos, im Ehrenamt und nach Verfügbarkeit, in Absprache mit dem Jagdpächter. Einen Termin können wir nicht zusagen. Geflogen wird von Joel Westenburger, der selbst Jäger ist."
+        },
+        {
+          "type": "ol",
+          "items": [
+            "Mahdtermin melden: dem Jagdpächter mindestens 24 Stunden vorher, uns möglichst einige Tage vorher.",
+            "Zustimmung des Jagdpächters einholen. Ohne sie fliegen wir nicht.",
+            "Suche am Morgen der Mahd bei erstem Licht. Dann heben sich die warmen Körper am deutlichsten vom kühlen Boden ab.",
+            "Ihre Helfer sichern gefundene Kitze am Rand der Fläche. Gemäht wird direkt nach dem Flug, erst danach kommen die Kitze frei."
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "warning",
+          "title": "Die Verantwortung bleibt beim Landwirt",
+          "text": "Bei der Mahd muss der Landwirt dafür sorgen, dass kein Jungwild in der Fläche liegt. Der Flug zeigt nur den Zustand im Moment der Suche. Halten Sie deshalb einen zweiten Weg bereit, zum Beispiel die Kreisgruppe Ihrer Jägerschaft."
+        },
+        {
+          "type": "p",
+          "text": "Den ganzen Ablauf beschreibt der [Ratgeber zur Kitzrettung mit der Drohne](/ratgeber/kitzrettung-drohne-ablauf)."
+        }
+      ],
+      "cta": {
+        "label": "Kitzrettung anfragen",
+        "href": "/anfrage?leistung=wild-und-landwirtschaft&variante=kitzrettung",
+        "intent": "calculator"
+      }
+    },
+    {
+      "type": "deliverables",
+      "id": "ergebnis",
+      "title": "Das bekommen Sie mit der Wildschaden Doku",
+      "items": [
+        {
+          "icon": "ruler",
+          "title": "Vermessene Schadfläche",
+          "text": "Wir messen die geschädigte Fläche im Luftbild und nennen sie in Quadratmetern."
+        },
+        {
+          "icon": "map",
+          "title": "Luftbild mit Datum und Lage",
+          "text": "Ein entzerrtes Luftbild des ganzen Schlags zeigt, wo die Schäden liegen, auch im Inneren des Bestands."
+        },
+        {
+          "icon": "report",
+          "title": "Bildbericht als PDF",
+          "text": "Lage, Größe, Kultur und Aufnahmen des Schadens als Unterlage für den Wildschadensschätzer.",
+          "format": "PDF"
+        }
+      ],
+      "visual": "beispiel-wildschaden",
+      "note": "Beispiel zur Veranschaulichung. Kein Kundenprojekt.",
+      "cta": {
+        "label": "Preis berechnen",
+        "href": "/anfrage?leistung=wild-und-landwirtschaft&variante=wildschaden",
+        "intent": "calculator"
+      },
+      "secondaryCta": {
+        "label": "Rückruf anfordern",
+        "href": "/kontakt#rueckruf",
+        "intent": "callback"
+      }
+    },
+    {
+      "type": "process",
+      "id": "ablauf",
+      "tone": "muted",
+      "title": "So läuft die Wildschaden Doku ab: vier Schritte",
+      "steps": [
+        {
+          "title": "Preis berechnen",
+          "text": "Sie wählen Wildschaden Doku und beschreiben Fläche und Ort. Der Rechner zeigt sofort den Richtpreis.",
+          "duration": "1 Minute"
+        },
+        {
+          "title": "Festpreis und Termin",
+          "text": "Sie erhalten den Festpreis schriftlich und einen Termin für den Flug. Den Schaden melden Sie unabhängig davon sofort an.",
+          "duration": "am selben Werktag"
+        },
+        {
+          "title": "Flug vor Ort",
+          "text": "Wir fliegen den Schlag in Bahnen ab und nehmen überlappende Luftbilder auf. Den Bestand betreten wir dafür nicht."
+        },
+        {
+          "title": "Ergebnis erhalten",
+          "text": "Sie erhalten den Bildbericht als PDF mit Luftbild und vermessener Schadfläche.",
+          "duration": "3 Werktage"
+        }
+      ],
+      "note": "Die Fristen gelten für Anfragen an Werktagen bis 15 Uhr."
+    },
+    {
+      "type": "pricing",
+      "id": "preise",
+      "title": "Was kosten Wildschaden Doku und Kitzrettung?",
+      "packages": [
+        {
+          "name": "Wildschaden Doku",
+          "priceId": "wildschaden-doku",
+          "description": "Für Flächen bis 5 Hektar.",
+          "features": [
+            "Flug über den geschädigten Schlag",
+            "Schadfläche im Luftbild vermessen",
+            "Bildbericht als PDF",
+            "Anfahrt bis 50 km ab {ort}"
+          ],
+          "note": "Bericht in 3 Werktagen. Für größere Flächen nennen wir den Festpreis auf Anfrage.",
+          "highlight": true,
+          "cta": {
+            "label": "Preis berechnen",
+            "href": "/anfrage?leistung=wild-und-landwirtschaft&variante=wildschaden",
+            "intent": "calculator"
+          }
+        },
+        {
+          "name": "Kitzrettung",
+          "priceId": "kitzrettung",
+          "description": "Ehrenamt, in Absprache mit dem Jagdpächter.",
+          "features": [
+            "Suche mit der Wärmebildkamera am Morgen der Mahd",
+            "Kostenlos für Landwirte und Jagdpächter",
+            "Nach Verfügbarkeit, ohne Zusage eines Termins"
+          ],
+          "cta": {
+            "label": "Kitzrettung anfragen",
+            "href": "/anfrage?leistung=wild-und-landwirtschaft&variante=kitzrettung",
+            "intent": "calculator"
+          }
+        }
+      ],
+      "note": "Unternehmen sehen Nettopreise zzgl. USt. Privatkunden sehen über den Umschalter die Preise inklusive 19 % USt.",
+      "cta": {
+        "label": "Preis berechnen",
+        "href": "/anfrage?leistung=wild-und-landwirtschaft",
+        "intent": "calculator"
+      }
+    },
+    {
+      "type": "calculator",
+      "id": "rechner",
+      "title": "Richtpreis für Ihre Fläche in einer Minute",
+      "service": "wild-und-landwirtschaft",
+      "note": "Richtpreis nach Ihren Angaben. Der Festpreis folgt, wenn Standort und Luftraum geprüft sind."
+    },
+    {
+      "type": "compare",
+      "title": "Schadfläche messen: Drohne, Messrad oder Abschreiten",
+      "criterionLabel": "Kriterium",
+      "columns": [
+        "Drohne",
+        "Messrad oder Maßband",
+        "Abschreiten"
+      ],
+      "highlightColumn": 0,
+      "rows": [
+        {
+          "label": "Fläche",
+          "values": [
+            "Im Luftbild vermessen",
+            "Am Boden gemessen",
+            "Geschätzt"
+          ]
+        },
+        {
+          "label": "Schäden im Inneren",
+          "values": [
+            "Von oben sichtbar",
+            "Nur beim Durchgehen",
+            "Nur beim Durchgehen"
+          ]
+        },
+        {
+          "label": "Beleg",
+          "values": [
+            "Luftbild mit Datum und Lage",
+            "Skizze und Maße",
+            "Skizze und Schätzung"
+          ]
+        },
+        {
+          "label": "Aufwand",
+          "values": [
+            "Höher: Flug und Auswertung",
+            "Mittel: Messen am Boden",
+            "Gering"
+          ]
+        },
+        {
+          "label": "Grenze",
+          "values": [
+            "Wildart klärt der Blick am Boden",
+            "Im hohen Bestand mühsam",
+            "Ungenau"
+          ]
+        }
+      ],
+      "note": "Eigene Einschätzung. Der Landesjagdverband Baden-Württemberg nennt Drohnenbilder sehr genau, aber aufwendiger als Messrad und Maßband."
+    },
+    {
+      "type": "tech",
+      "tone": "muted",
+      "title": "Technik in Kürze",
+      "intro": "Geflogen wird mit der DJI Matrice 5T.",
+      "groups": [
+        {
+          "specs": [
+            {
+              "label": "Wärmebildkamera",
+              "value": "1280 × 1024 Pixel",
+              "note": "Viermal so viele Bildpunkte wie bei üblichen 640 × 512 Pixeln."
+            },
+            {
+              "label": "Thermische Empfindlichkeit",
+              "value": "≤ 50 mK",
+              "note": "Kleine Temperaturunterschiede werden sichtbar, zum Beispiel ein Kitz im kühlen Gras."
+            },
+            {
+              "label": "Kameras",
+              "value": "Drei Kameras mit 50 Megapixeln",
+              "note": "Scharfe Luftbilder als Grundlage für die Vermessung der Schadfläche."
+            }
+          ]
+        }
+      ],
+      "note": "Herstellerangaben, abgerufen am 03.12.2026. Alle Werte stehen auf der Seite [Technik](/technik)."
+    },
+    {
+      "type": "useCases",
+      "title": "Für wen sich das lohnt",
+      "items": [
+        {
+          "icon": "tractor",
+          "title": "Landwirtschaft und Jagd",
+          "text": "Für Landwirte, Jagdpächter und Jagdgenossenschaften: Wildschaden vermessen statt geschätzt. Zur Mahd suchen wir im Ehrenamt Wiesen ab, soweit Zeit ist.",
+          "href": "/branchen/landwirtschaft-jagd",
+          "linkLabel": "Zur Branche Landwirtschaft und Jagd"
+        },
+        {
+          "icon": "scale",
+          "title": "Wildschadensschätzer und Sachverständige",
+          "text": "Luftbild und vermessene Fläche als Unterlage für den Ortstermin. Die Bewertung bleibt bei Ihnen.",
+          "href": "/branchen/versicherungen",
+          "linkLabel": "Zur Branche Versicherungen"
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "tone": "muted",
+      "title": "Häufige Fragen zu Kitzrettung und Wildschaden Doku",
+      "items": [
+        {
+          "question": "Was kostet die Kitzrettung mit der Drohne?",
+          "answer": "Die Kitzrettung mit der Drohne kostet nichts. Wir fliegen im Ehrenamt und nach Verfügbarkeit, in Absprache mit dem Jagdpächter. Einen Termin können wir nicht zusagen. Melden Sie den Mahdtermin deshalb früh."
+        },
+        {
+          "question": "Was kostet die Wildschaden Doku?",
+          "answer": "Die Wildschaden Doku kostet {preis:wildschaden-doku} für Flächen bis 5 Hektar. Enthalten sind Flug, Vermessung der Schadfläche, Bildbericht und die Anfahrt bis 50 km ab {ort}. Rechnen Sie damit, dass Sie den Bericht selbst bezahlen: Im Saarland werden eigene Kosten des Geschädigten im Verfahren nicht erstattet, so der Leitfaden des Landkreises St. Wendel. Die vollständige Preisliste steht auf der Seite [Preise](/preise)."
+        },
+        {
+          "question": "Bis wann muss ich Wildschaden melden?",
+          "answer": "Im Saarland melden Sie Wildschaden binnen zwei Wochen bei der Gemeinde an. In Rheinland-Pfalz gilt eine Woche, zuständig ist die Verwaltung der Verbandsgemeinde, der verbandsfreien Gemeinde oder der Stadt. Ab dem 01.04.2027 gelten auch dort zwei Wochen. Die Frist läuft, sobald Sie den Schaden kennen oder bei gehöriger Sorgfalt kennen müssten. Melden Sie sofort an und warten Sie nicht auf unseren Bericht.\n\nDieser Text ist eine Übersicht und keine Rechtsberatung. Stand: Dezember 2026."
+        },
+        {
+          "question": "Bei welchem Wetter und zu welcher Tageszeit wird geflogen?",
+          "answer": "Für die Wildschaden Doku fliegen wir bei Tageslicht, trockenem Wetter und guter Sicht. Bei Regen, Nebel oder starkem Wind verschieben wir den Flug. Die Suche nach Kitzen gelingt nur am frühen Morgen. Sobald die Sonne die Fläche erwärmt, werden Maulwurfshügel, kahle Stellen und Zaunpfähle im Wärmebild zu Fehlerquellen."
+        },
+        {
+          "question": "Braucht der Flug eine Genehmigung?",
+          "answer": "Vor jedem Einsatz prüfen wir, ob und unter welchen Auflagen am Standort geflogen werden darf. In Naturschutzgebieten gelten besondere Bedingungen. Zu Bundesfernstraßen und Bahnanlagen gilt ein seitlicher Abstand von 100 m. Für die Kitzrettung kommt die Zustimmung des Jagdpächters hinzu, denn die Rettung von Wild gilt als Teil der Jagdausübung."
+        },
+        {
+          "question": "Was ist mit Datenschutz und Nachbarflächen?",
+          "answer": "Wir nehmen das beauftragte Objekt auf. Nachbargrundstücke überfliegen wir nur mit Zustimmung. Reicht der Schaden über mehrere Schläge verschiedener Bewirtschafter, brauchen wir die Zustimmung für jede Fläche."
+        },
+        {
+          "question": "Wo liegen die Grenzen?",
+          "answer": "Der Bildbericht ist kein Gutachten und ersetzt weder die Anmeldung bei der Gemeinde noch den Wildschadensschätzer. Das Luftbild zeigt Lage und Größe der Schadfläche. Welches Wild den Schaden verursacht hat, klärt der Blick am Boden. Die Höhe des Ersatzes bestimmen die Beteiligten, der Schätzer oder das Gericht. Bei der Kitzsuche können überhängende Äste und sehr hohe Bestände ein Kitz verdecken."
+        }
+      ]
+    },
+    {
+      "type": "links",
+      "source": "related",
+      "title": "Verwandte Leistungen, Branchen und Regionen",
+      "items": [
+        {
+          "label": "Drohnenvermessung",
+          "href": "/leistungen/drohnenvermessung",
+          "text": "Flächen und Gelände im Paket Aufmaß und 3D Modell."
+        },
+        {
+          "label": "Luftaufnahmen",
+          "href": "/leistungen/luftaufnahmen",
+          "text": "Fotos und Film von Hof und Betrieb."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Wildschaden belegen oder Mahdtermin melden",
+      "text": "Für die Wildschaden Doku sehen Sie in einer Minute den Richtpreis. Die Kitzrettung wählen Sie in derselben Anfrage, dort steht sie als kostenlos.",
+      "bullets": [
+        "Festpreis vor dem Flug",
+        "Bericht in 3 Werktagen",
+        "Kitzrettung im Ehrenamt"
+      ],
+      "primary": {
+        "label": "Preis berechnen",
+        "href": "/anfrage?leistung=wild-und-landwirtschaft",
+        "intent": "calculator"
+      },
+      "secondary": {
+        "label": "Rückruf anfordern",
+        "href": "/kontakt#rueckruf",
+        "intent": "callback"
+      }
+    }
+  ]
+}

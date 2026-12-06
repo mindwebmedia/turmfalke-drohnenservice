@@ -1,0 +1,1007 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Designsystem Turmfalke Drohnenservice</title>
+<meta name="robots" content="noindex">
+<style>
+/*@@FONTS@@*/
+/*@@TOKENS@@*/
+
+/* =====================================================================
+   Grundregeln (entsprechen site/src/styles/base.css mit den Ergänzungen des Design Agenten)
+   ===================================================================== */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { margin: 0; background: var(--ds-color-bg); color: var(--ds-color-ink); font-family: var(--ds-font-sans); font-size: var(--ds-text-base); line-height: var(--ds-leading-normal); -webkit-font-smoothing: antialiased; font-variant-numeric: lining-nums; overflow-wrap: break-word; }
+h1, h2, h3, h4 { margin: 0; font-family: var(--ds-font-display); font-weight: var(--ds-font-weight-heading); letter-spacing: var(--ds-tracking-heading); text-wrap: balance; hyphens: manual; }
+p, ul, ol, figure, dl, dd { margin: 0; }
+p, li, dd { text-wrap: pretty; }
+/* Automatische Trennung nur am Handy und nur für lange Wörter (ab 10 Zeichen, mindestens 4 davor und danach):
+   "Rheinland" bleibt ganz, "Prioritätenliste" darf brechen. Ab 48rem trennt nur das weiche Trennzeichen. */
+body { hyphens: manual; }
+ul, ol { padding: 0; list-style: none; }
+a { color: inherit; }
+svg { display: block; }
+button, input, select, textarea { font: inherit; color: inherit; }
+:focus-visible { outline: var(--ds-focus-width) solid var(--ds-color-focus); outline-offset: var(--ds-focus-offset); border-radius: var(--ds-radius-sm); }
+.tf-num { font-variant-numeric: tabular-nums lining-nums; }
+.tf-icon { width: 1.5rem; height: 1.5rem; flex: none; }
+.tf-link { color: var(--ds-color-link); font-weight: 500; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
+.tf-link:hover { text-decoration-thickness: 2px; }
+[data-tone] { background: var(--ds-color-bg); color: var(--ds-color-ink); }
+
+.tf-h1 { font-size: var(--ds-text-h1); line-height: var(--ds-leading-tight); }
+.tf-h2 { font-size: var(--ds-text-h2); line-height: var(--ds-leading-tight); }
+.tf-h3 { font-size: var(--ds-text-h3); line-height: var(--ds-leading-snug); }
+.tf-lead { font-size: var(--ds-text-lg); line-height: 1.45; color: var(--ds-color-ink-muted); }
+.tf-small { font-size: var(--ds-text-sm); line-height: 1.45; color: var(--ds-color-ink-subtle); }
+.tf-xs { font-size: var(--ds-text-xs); line-height: 1.4; color: var(--ds-color-ink-subtle); }
+
+/* =====================================================================
+   Buttons
+   ===================================================================== */
+.tf-btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; min-height: var(--ds-btn-h-md); padding: 0.375rem 1.25rem; border: 0; border-radius: var(--ds-radius-md); background: none; font-family: var(--ds-font-display); font-weight: 700; font-size: 1.1875rem; line-height: 1.1; letter-spacing: var(--ds-tracking-button); text-align: center; text-decoration: none; cursor: pointer; -webkit-tap-highlight-color: transparent; transition: background-color var(--ds-duration-fast) var(--ds-ease), box-shadow var(--ds-duration-fast) var(--ds-ease), transform var(--ds-duration-fast) var(--ds-ease); }
+.tf-btn--lg { min-height: var(--ds-btn-h-lg); padding: 0.5rem 1.75rem; font-size: 1.3125rem; }
+.tf-btn--full { width: 100%; }
+.tf-btn .tf-icon { width: 1.25rem; height: 1.25rem; }
+.tf-btn:focus-visible, .tf-btn.is-focus { outline: var(--ds-focus-width) solid var(--ds-color-focus); outline-offset: var(--ds-focus-offset); border-radius: var(--ds-radius-md); }
+
+.tf-btn--action { background: var(--ds-color-action); color: var(--ds-color-on-action); box-shadow: inset 0 -2px 0 var(--ds-color-action-edge); }
+.tf-btn--action:hover, .tf-btn--action.is-hover { background: var(--ds-color-action-hover); }
+.tf-btn--action:active, .tf-btn--action.is-active { background: var(--ds-color-action-active); box-shadow: inset 0 1px 0 var(--ds-color-action-edge); transform: translateY(1px); }
+
+.tf-btn--primary { background: var(--ds-color-brand); color: var(--ds-color-on-brand); }
+.tf-btn--primary:hover, .tf-btn--primary.is-hover { background: var(--ds-color-brand-hover); }
+.tf-btn--primary:active, .tf-btn--primary.is-active { background: var(--ds-color-brand-active); transform: translateY(1px); }
+
+.tf-btn--secondary { color: var(--ds-color-ink); box-shadow: inset 0 0 0 1.5px var(--ds-color-ink); }
+.tf-btn--secondary:hover, .tf-btn--secondary.is-hover { background: color-mix(in srgb, var(--ds-color-ink) 7%, transparent); }
+.tf-btn--secondary:active, .tf-btn--secondary.is-active { background: color-mix(in srgb, var(--ds-color-ink) 14%, transparent); transform: translateY(1px); }
+
+.tf-btn--tertiary { padding-inline: 0.25rem; color: var(--ds-color-link); font-family: var(--ds-font-sans); font-weight: 600; font-size: var(--ds-text-base); letter-spacing: 0; text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 0.22em; }
+.tf-btn--tertiary:hover, .tf-btn--tertiary.is-hover { text-decoration-thickness: 2.5px; }
+.tf-btn--tertiary:active, .tf-btn--tertiary.is-active { color: var(--ds-color-brand-active); }
+
+.tf-btn[disabled], .tf-btn.is-disabled { background: var(--ds-color-surface-strong); color: var(--ds-color-ink-subtle); box-shadow: none; cursor: not-allowed; transform: none; }
+.tf-btn--tertiary[disabled], .tf-btn--tertiary.is-disabled { background: none; text-decoration: none; }
+
+.tf-iconbtn { display: inline-flex; align-items: center; justify-content: center; width: var(--ds-tap); height: var(--ds-tap); flex: none; border: 0; border-radius: var(--ds-radius-md); background: none; color: var(--ds-color-ink); box-shadow: inset 0 0 0 1.5px var(--ds-color-line-strong); cursor: pointer; }
+.tf-iconbtn:hover { box-shadow: inset 0 0 0 1.5px var(--ds-color-ink); }
+.tf-iconbtn--plain { box-shadow: none; }
+
+/* =====================================================================
+   Formular
+   ===================================================================== */
+.tf-field { display: grid; gap: 0.375rem; }
+.tf-label { font-size: var(--ds-text-sm); font-weight: 600; line-height: 1.3; }
+.tf-label small { font-size: inherit; font-weight: 400; color: var(--ds-color-ink-subtle); }
+.tf-hint { font-size: var(--ds-text-sm); line-height: 1.4; color: var(--ds-color-ink-subtle); }
+.tf-control { position: relative; display: block; }
+.tf-input { display: block; width: 100%; height: var(--ds-input-h); padding: 0 1rem; border: 1.5px solid var(--ds-color-line-strong); border-radius: var(--ds-radius-md); background: var(--ds-color-surface); color: var(--ds-color-ink); font-size: var(--ds-text-base); transition: border-color var(--ds-duration-fast) var(--ds-ease); appearance: none; }
+textarea.tf-input { height: auto; min-height: 7.5rem; padding-block: 0.875rem; line-height: 1.5; resize: vertical; }
+.tf-input::placeholder { color: var(--ds-color-ink-subtle); opacity: 1; }
+.tf-input:hover, .tf-input.is-hover { border-color: var(--ds-color-ink); }
+.tf-input:focus, .tf-input.is-focus { border-color: var(--ds-color-brand); outline: var(--ds-focus-width) solid var(--ds-color-focus); outline-offset: 1px; }
+.tf-input[aria-invalid='true'] { border-color: var(--ds-color-danger); border-width: 2px; padding-inline: calc(1rem - 0.5px); }
+.tf-input[disabled] { border-color: var(--ds-color-line); background: var(--ds-color-surface-muted); color: var(--ds-color-ink-subtle); cursor: not-allowed; }
+.tf-control--unit .tf-input { padding-right: 3.75rem; }
+.tf-unit { position: absolute; right: 1rem; top: 50%; transform: translateY(-50%); color: var(--ds-color-ink-subtle); font-weight: 500; pointer-events: none; }
+.tf-control--select::after { content: ''; position: absolute; right: 1.125rem; top: 50%; width: 0.6rem; height: 0.6rem; margin-top: -0.45rem; border-right: 2px solid var(--ds-color-ink); border-bottom: 2px solid var(--ds-color-ink); transform: rotate(45deg); pointer-events: none; }
+.tf-error { display: flex; gap: 0.375rem; align-items: flex-start; font-size: var(--ds-text-sm); font-weight: 600; line-height: 1.35; color: var(--ds-color-danger); }
+.tf-error .tf-icon { width: 1.25rem; height: 1.25rem; margin-top: 0.05rem; }
+.tf-ok { position: absolute; right: 0.875rem; top: 50%; transform: translateY(-50%); color: var(--ds-color-success); }
+
+.tf-check { position: relative; display: flex; gap: 0.75rem; align-items: flex-start; min-height: var(--ds-tap); padding-block: 0.625rem; cursor: pointer; }
+.tf-check input { position: absolute; opacity: 0; width: 1.5rem; height: 1.5rem; margin: 0; }
+.tf-check__box { flex: none; display: grid; place-items: center; width: 1.5rem; height: 1.5rem; margin-top: 0.1rem; border: 1.5px solid var(--ds-color-line-strong); border-radius: var(--ds-radius-sm); background: var(--ds-color-surface); color: transparent; }
+.tf-check__box svg { width: 1.125rem; height: 1.125rem; stroke-width: 2.5; }
+.tf-check input:checked + .tf-check__box { border-color: var(--ds-color-brand); background: var(--ds-color-brand); color: var(--ds-color-on-brand); }
+.tf-check input:focus-visible + .tf-check__box { outline: var(--ds-focus-width) solid var(--ds-color-focus); outline-offset: var(--ds-focus-offset); }
+.tf-check--radio .tf-check__box { border-radius: var(--ds-radius-pill); }
+.tf-check--radio input:checked + .tf-check__box { background: radial-gradient(circle, var(--ds-color-brand) 0 38%, var(--ds-color-surface) 42%); }
+
+/* Umschalter netto und brutto: eckiges Segment, kein Schiebeschalter */
+.tf-segment { display: inline-grid; grid-auto-flow: column; grid-auto-columns: 1fr; padding: 3px; border-radius: var(--ds-radius-md); background: var(--ds-color-surface-strong); }
+.tf-segment button { min-height: 2.625rem; padding: 0.25rem 1rem; border: 0; border-radius: var(--ds-radius-sm); background: none; color: var(--ds-color-ink-muted); font-weight: 600; font-size: var(--ds-text-sm); line-height: 1.2; cursor: pointer; }
+.tf-segment button small { display: block; font-size: var(--ds-text-xs); font-weight: 400; }
+.tf-segment button[aria-pressed='true'] { background: var(--ds-color-surface); color: var(--ds-color-ink); box-shadow: var(--ds-shadow-sm); }
+
+/* Auswahlkacheln der Anfragestrecke */
+.tf-tiles { display: grid; gap: 0.75rem; }
+.tf-tile { position: relative; display: flex; gap: 0.875rem; align-items: flex-start; min-height: 4.5rem; padding: 1rem 3.25rem 1rem 1rem; border-radius: var(--ds-radius-md); background: var(--ds-color-surface); box-shadow: inset 0 0 0 1.5px var(--ds-color-line-strong); cursor: pointer; transition: box-shadow var(--ds-duration-fast) var(--ds-ease), background-color var(--ds-duration-fast) var(--ds-ease); }
+.tf-tile input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
+.tf-tile:hover, .tf-tile.is-hover { box-shadow: inset 0 0 0 1.5px var(--ds-color-ink); }
+.tf-tile:has(input:focus-visible), .tf-tile.is-focus { outline: var(--ds-focus-width) solid var(--ds-color-focus); outline-offset: var(--ds-focus-offset); }
+.tf-tile:has(input:checked), .tf-tile.is-selected { background: var(--ds-color-brand-soft); box-shadow: inset 0 0 0 2px var(--ds-color-brand); }
+.tf-tile > .tf-icon { width: 1.75rem; height: 1.75rem; margin-top: 0.1rem; color: var(--ds-color-brand); }
+.tf-tile__title { display: block; font-weight: 600; line-height: 1.3; }
+.tf-tile__text { display: block; margin-top: 0.125rem; font-size: var(--ds-text-sm); line-height: 1.4; color: var(--ds-color-ink-muted); }
+.tf-tile__dot { position: absolute; right: 1rem; top: 1rem; width: 1.5rem; height: 1.5rem; border-radius: var(--ds-radius-pill); background: var(--ds-color-surface); box-shadow: inset 0 0 0 1.5px var(--ds-color-line-strong); }
+.tf-tile:has(input:checked) .tf-tile__dot, .tf-tile.is-selected .tf-tile__dot { background: radial-gradient(circle, var(--ds-color-brand) 0 38%, var(--ds-color-surface) 42%); box-shadow: inset 0 0 0 1.5px var(--ds-color-brand); }
+
+/* Fortschritt: Maßlinie mit vier Schritten und dem ruhigen Punkt am Stand. --tf-progress = (Schritt - 0,5) / 4 */
+.tf-progress__text { display: flex; gap: 0.5rem; align-items: baseline; font-size: var(--ds-text-sm); color: var(--ds-color-ink-muted); }
+.tf-progress__text b { color: var(--ds-color-ink); font-weight: 600; }
+.tf-progress__bar { --tf-progress: 37.5%; position: relative; display: grid; grid-template-columns: repeat(4, 1fr); align-items: center; height: 1.25rem; margin-top: 0.625rem; }
+.tf-progress__bar::before { content: ''; position: absolute; left: 0; right: 0; top: 50%; height: 2px; margin-top: -1px; background: var(--ds-color-line-strong); opacity: 0.6; }
+.tf-progress__bar::after { content: ''; position: absolute; left: 0; top: 50%; width: var(--tf-progress); height: 4px; margin-top: -2px; background: var(--ds-color-brand); transition: width var(--ds-duration-slow) var(--ds-ease); }
+.tf-progress__bar li { height: 0.75rem; border-right: 2px solid var(--ds-color-line-strong); }
+.tf-progress__bar li:first-child { border-left: 2px solid var(--ds-color-brand); }
+.tf-progress__bar li.is-done { border-right-color: var(--ds-color-brand); }
+.tf-progress__dot { position: absolute; z-index: 1; left: var(--tf-progress); top: 50%; width: 1.25rem; height: 1.25rem; margin: -0.625rem; border-radius: var(--ds-radius-pill); background: radial-gradient(circle, var(--ds-color-brand) 0 34%, var(--ds-color-surface) 38% 58%, var(--ds-color-brand) 62% 70%, transparent 73%); transition: left var(--ds-duration-slow) var(--ds-ease); }
+.tf-progress__labels { display: none; grid-template-columns: repeat(4, 1fr); margin-top: 0.375rem; font-size: var(--ds-text-xs); color: var(--ds-color-ink-subtle); }
+.tf-progress__labels li.is-current { color: var(--ds-color-ink); font-weight: 600; }
+
+/* Ergebnis des Rechners */
+.tf-result { padding: 1.5rem; border-radius: var(--ds-radius-xl); background: var(--ds-color-surface-muted); }
+.tf-sum { display: grid; gap: 0; margin: 1rem 0 1.25rem; border-top: 1px solid var(--ds-color-line); font-size: var(--ds-text-sm); }
+.tf-sum div { display: flex; justify-content: space-between; gap: 1rem; padding: 0.5rem 0; border-bottom: 1px solid var(--ds-color-line); }
+.tf-sum dt { color: var(--ds-color-ink-muted); } .tf-sum dd { font-weight: 600; white-space: nowrap; font-variant-numeric: tabular-nums lining-nums; }
+
+/* =====================================================================
+   Karten, Preis, Tabelle, Fragen, Hinweise
+   ===================================================================== */
+.tf-card { position: relative; display: flex; flex-direction: column; gap: 0.625rem; padding: 1.25rem; border: 1px solid var(--ds-color-line); border-radius: var(--ds-radius-lg); background: var(--ds-color-surface); transition: border-color var(--ds-duration-fast) var(--ds-ease); }
+.tf-card--link:hover, .tf-card--link.is-hover { border-color: var(--ds-color-ink); }
+.tf-card--link:hover .tf-card__title a, .tf-card--link.is-hover .tf-card__title a { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.18em; }
+.tf-card__title a { text-decoration: none; }
+.tf-card__title a::after { content: ''; position: absolute; inset: 0; }
+.tf-card__icon { color: var(--ds-color-brand); }
+.tf-card__icon .tf-icon { width: 1.875rem; height: 1.875rem; stroke-width: 1.5; }
+.tf-card__text { font-size: var(--ds-text-sm); line-height: 1.5; color: var(--ds-color-ink-muted); }
+.tf-card__foot { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; margin-top: auto; padding-top: 0.875rem; border-top: 1px solid var(--ds-color-line); font-size: var(--ds-text-sm); }
+.tf-card__foot b { font-family: var(--ds-font-display); font-size: 1.375rem; font-weight: 700; }
+
+.tf-price { display: flex; flex-direction: column; padding: 1.5rem; border: 1px solid var(--ds-color-line); border-radius: var(--ds-radius-lg); background: var(--ds-color-surface); }
+.tf-price__scope { display: flex; align-items: center; gap: 0.625rem; margin-top: 0.5rem; font-size: var(--ds-text-sm); color: var(--ds-color-ink-muted); }
+.tf-price__scope::before, .tf-price__scope::after { content: ''; flex: 1; height: 0.625rem; border-bottom: 1px solid var(--ds-color-line-strong); transform: translateY(-0.3rem); }
+.tf-price__scope::before { border-left: 1px solid var(--ds-color-line-strong); }
+.tf-price__scope::after { border-right: 1px solid var(--ds-color-line-strong); }
+.tf-amount { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 0.5rem; margin-top: 1.25rem; }
+.tf-amount__from { font-size: var(--ds-text-sm); color: var(--ds-color-ink-muted); }
+.tf-amount__value { font-family: var(--ds-font-display); font-weight: 700; font-size: var(--ds-text-price); line-height: 1; white-space: nowrap; }
+.tf-amount__tax { width: 100%; margin-top: 0.25rem; font-size: var(--ds-text-sm); color: var(--ds-color-ink-subtle); }
+.tf-list { display: grid; gap: 0.5rem; margin: 1.25rem 0 1.5rem; }
+.tf-list li { display: flex; gap: 0.625rem; align-items: flex-start; line-height: 1.4; }
+.tf-list .tf-icon { width: 1.25rem; height: 1.25rem; margin-top: 0.15rem; color: var(--ds-color-brand); stroke-width: 2.25; }
+.tf-price .tf-btn { margin-top: auto; }
+.tf-price--highlight { border-color: var(--ds-color-brand); box-shadow: inset 0 0 0 1px var(--ds-color-brand); }
+.tf-price__desc { margin-top: 0.75rem; font-size: var(--ds-text-sm); line-height: 1.45; color: var(--ds-color-ink-muted); }
+.tf-price__note { margin: -0.5rem 0 1.25rem; font-size: var(--ds-text-sm); line-height: 1.45; color: var(--ds-color-ink-subtle); }
+.tf-amount__unit { font-size: var(--ds-text-sm); font-weight: 600; color: var(--ds-color-ink); }
+.tf-prices { display: grid; gap: 1rem; }
+@container page (min-width: 48rem) { .tf-prices { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; } }
+@container page (min-width: 64rem) { .tf-prices { grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); } }
+
+.tf-table { width: 100%; border-collapse: collapse; }
+.tf-table caption { text-align: left; padding-bottom: 0.75rem; font-size: var(--ds-text-sm); color: var(--ds-color-ink-subtle); }
+.tf-table th { padding: 0.625rem 0.75rem; background: var(--ds-color-surface-strong); font-size: var(--ds-text-sm); font-weight: 600; text-align: left; line-height: 1.3; }
+.tf-table td { padding: 0.875rem 0.75rem; border-bottom: 1px solid var(--ds-color-line); vertical-align: top; line-height: 1.4; }
+.tf-table td small { display: block; font-size: var(--ds-text-sm); color: var(--ds-color-ink-subtle); }
+.tf-table .r { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums lining-nums; }
+.tf-table td.r { font-weight: 600; }
+/* Tabellen ab drei Spalten: unter 30rem Breite wird jede Zeile ein Block. Erste Spalte ist der Titel, der Preis steht rechts oben,
+   jede weitere Zelle nennt ihre Spalte (data-label). Rollen bleiben über role erhalten. Kein seitliches Scrollen. */
+.tf-tablewrap { container-type: inline-size; }
+@container (max-width: 29.99rem) {
+  .tf-table--stack, .tf-table--stack tbody, .tf-table--stack caption { display: block; }
+  .tf-table--stack thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .tf-table--stack tr { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0.125rem 1rem; padding: 0.875rem 0; border-bottom: 1px solid var(--ds-color-line); }
+  .tf-table--stack tbody tr:first-child { border-top: 1.5px solid var(--ds-color-ink); }
+  .tf-table--stack td { display: block; padding: 0; border: 0; }
+  .tf-table--stack td:first-child { grid-column: 1; font-weight: 600; }
+  .tf-table--stack td.r { grid-column: 2; grid-row: 1; }
+  .tf-table--stack td:not(:first-child):not(.r) { grid-column: 1 / -1; font-size: var(--ds-text-sm); color: var(--ds-color-ink-muted); }
+  .tf-table--stack td[data-label]:not(.r)::before { content: attr(data-label) ': '; color: var(--ds-color-ink-subtle); }
+}
+
+.tf-faq { border-top: 1px solid var(--ds-color-line); }
+.tf-faq details { border-bottom: 1px solid var(--ds-color-line); }
+.tf-faq summary { display: flex; justify-content: space-between; align-items: center; gap: 1rem; min-height: 3.75rem; padding: 0.875rem 0; font-weight: 600; font-size: var(--ds-text-lg); line-height: 1.3; cursor: pointer; list-style: none; }
+.tf-faq summary::-webkit-details-marker { display: none; }
+.tf-faq summary .tf-icon { color: var(--ds-color-brand); }
+.tf-faq details[open] summary .i-plus, .tf-faq details:not([open]) summary .i-minus { display: none; }
+.tf-faq details > p { max-width: var(--ds-container-narrow); padding: 0 0 1.25rem; color: var(--ds-color-ink-muted); }
+
+.tf-callout { display: grid; grid-template-columns: auto 1fr; gap: 0.25rem 0.75rem; padding: 1rem 1.125rem; border-radius: var(--ds-radius-lg); background: var(--ds-color-info-soft); }
+.tf-callout .tf-icon { grid-row: span 2; margin-top: 0.1rem; color: var(--ds-color-info); }
+.tf-callout b { font-weight: 600; }
+.tf-callout p { grid-column: 2; font-size: var(--ds-text-sm); line-height: 1.5; color: var(--ds-color-ink-muted); }
+.tf-callout--warning { background: var(--ds-color-warning-soft); } .tf-callout--warning .tf-icon { color: var(--ds-color-warning); }
+.tf-callout--success { background: var(--ds-color-success-soft); } .tf-callout--success .tf-icon { color: var(--ds-color-success); }
+.tf-callout--example { background: var(--ds-color-surface-muted); box-shadow: inset 0 0 0 1px var(--ds-color-line); } .tf-callout--example .tf-icon { color: var(--ds-color-ink-muted); }
+
+/* Vertrauensleiste */
+.tf-trust { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); border-block: 1px solid var(--ds-color-line); }
+.tf-trust li { display: flex; gap: 0.75rem; align-items: flex-start; min-width: 0; padding: 1rem 0.75rem 1rem 0; }
+.tf-trust li > div { min-width: 0; overflow-wrap: anywhere; }
+.tf-trust li:nth-child(even) { padding-left: 0.75rem; border-left: 1px solid var(--ds-color-line); }
+.tf-trust li:nth-child(n+3) { border-top: 1px solid var(--ds-color-line); }
+.tf-trust li:last-child:nth-child(odd) { grid-column: 1 / -1; }  /* ungerade Zahl: der letzte Beleg läuft über beide Spalten */
+.tf-trust .tf-icon { margin-top: 0.1rem; color: var(--ds-color-brand); }
+.tf-trust b { display: block; font-weight: 600; font-size: var(--ds-text-sm); line-height: 1.3; }
+.tf-trust span { display: block; font-size: var(--ds-text-xs); line-height: 1.35; color: var(--ds-color-ink-subtle); }
+
+/* Bildrahmen mit Plankopf */
+.tf-frame { position: relative; overflow: hidden; border: 1px solid var(--ds-color-line); border-radius: var(--ds-radius-lg); background: var(--ds-color-surface); container-type: inline-size; }
+.tf-frame__media { display: block; aspect-ratio: 3 / 2; background: var(--ds-color-surface-muted); }
+.tf-frame__media > svg, .tf-frame__media > img { width: 100%; height: 100%; object-fit: cover; }
+.tf-plan { display: flex; border-top: 1px solid var(--ds-color-line); font-size: var(--ds-text-xs); line-height: 1.3; }
+.tf-plan > * { padding: 0.5rem 0.75rem; }
+.tf-plan > * + * { border-left: 1px solid var(--ds-color-line); }
+.tf-plan dt { display: block; color: var(--ds-color-ink-subtle); }
+.tf-plan dd { display: block; font-weight: 600; color: var(--ds-color-ink); }
+.tf-plan__kind { flex: none; background: var(--ds-color-ink); }
+.tf-plan__kind dt { color: var(--ds-color-on-contrast-muted); } .tf-plan__kind dd { color: var(--ds-color-on-contrast); }
+.tf-plan__grow { flex: 1; min-width: 0; }
+.tf-tag { position: absolute; left: 0.5rem; bottom: 0.5rem; padding: 0.2rem 0.5rem; border-radius: var(--ds-radius-sm); background: var(--ds-color-ink); color: var(--ds-color-on-contrast); font-size: var(--ds-text-xs); font-weight: 600; line-height: 1.3; }
+@container (max-width: 26rem) { .tf-l { display: none; } .tf-plan__opt { display: none; } }
+
+/* Belege im ersten Bildschirm: Messpunkt statt Haken */
+.tf-proofs { display: grid; gap: 0.5rem; }
+.tf-proofs li { display: flex; gap: 0.625rem; align-items: flex-start; line-height: 1.35; }
+.tf-proofs li::before { content: ''; flex: none; width: 1.125rem; height: 1.125rem; margin-top: 0.2rem; border-radius: var(--ds-radius-pill); background: radial-gradient(circle, var(--ds-color-brand) 0 30%, transparent 34% 62%, var(--ds-color-brand) 66% 78%, transparent 82%); }
+
+/* =====================================================================
+   Beispielseite (erster Bildschirm). Reagiert auf die Breite des Rahmens, damit die Vorschau Handy und Desktop zeigt.
+   Auf der Website gelten dieselben Werte mit Bildschirmbreite statt Rahmenbreite (60rem = lg).
+   ===================================================================== */
+.tf-page { container: page / inline-size; position: relative; background: var(--ds-color-bg); --ds-text-h1: clamp(1.9375rem, 0.9375rem + 5cqi, 3.75rem); --ds-text-h2: clamp(1.75rem, 1.35rem + 2cqi, 2.75rem); --ds-text-h3: clamp(1.375rem, 1.275rem + 0.5cqi, 1.625rem); --ds-text-price: clamp(2.5rem, 2rem + 2.4cqi, 3.5rem); --ds-space-gutter: clamp(1rem, 4cqi, 2rem); }
+.tf-wrap { max-width: var(--ds-container); margin-inline: auto; padding-inline: var(--ds-space-gutter); }
+.tf-header { position: relative; z-index: 2; background: var(--ds-color-surface); border-bottom: 1px solid var(--ds-color-line); }
+.tf-header__in { display: flex; align-items: center; gap: 0.25rem; height: 4rem; }
+.tf-logo { display: flex; align-items: center; gap: 0.5rem; margin-right: auto; text-decoration: none; }
+.tf-logo__mark { width: 2rem; height: 2rem; color: var(--ds-color-brand); }
+.tf-logo__name { display: block; font-family: var(--ds-font-display); font-weight: 800; font-size: 1.5rem; line-height: 1; letter-spacing: 0.005em; }
+.tf-logo__sub { display: block; margin-top: 0.1rem; font-size: 0.75rem; font-weight: 600; line-height: 1; letter-spacing: 0.02em; color: var(--ds-color-ink-muted); }
+.tf-nav { display: none; }
+.tf-nav a { display: inline-flex; align-items: center; gap: 0.25rem; min-height: var(--ds-tap); padding: 0 0.75rem; font-weight: 500; text-decoration: none; border-radius: var(--ds-radius-sm); }
+.tf-nav a:hover { background: var(--ds-color-surface-muted); }
+.tf-nav a[aria-current] { box-shadow: inset 0 -3px 0 var(--ds-color-brand); border-radius: 0; font-weight: 600; }
+.tf-nav .tf-icon { width: 1rem; height: 1rem; }
+/* Telefon: die Nummer steht immer als Text da (in der Vorschau der Website gibt es keinen Anruf per Link) */
+.tf-phone { display: inline-flex; align-items: center; gap: 0.375rem; min-height: var(--ds-tap); padding: 0 0.5rem; border-radius: var(--ds-radius-md); font-size: var(--ds-text-sm); font-weight: 600; text-decoration: none; white-space: nowrap; }
+.tf-phone:hover span { text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 0.2em; }
+.tf-phone .tf-icon { width: 1.25rem; height: 1.25rem; color: var(--ds-color-brand); }
+.tf-header__cta { display: none; }
+/* Unter 360 px Breite passen die Ziffern nicht neben das Logo: Symbolbutton mit Namen. Die Nummer steht dann im ersten Bildschirm. */
+@container page (max-width: 22.49rem) {
+  .tf-header .tf-phone { width: var(--ds-tap); padding: 0; justify-content: center; box-shadow: inset 0 0 0 1px var(--ds-color-line); }
+  .tf-header .tf-phone span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+}
+
+.tf-hero { padding-block: 1rem var(--ds-space-section-sm); }
+.tf-hero__grid { display: grid; gap: 2rem; }
+.tf-crumbs { display: flex; flex-wrap: wrap; gap: 0.375rem; font-size: var(--ds-text-xs); color: var(--ds-color-ink-subtle); }
+.tf-crumbs a { text-underline-offset: 0.2em; }
+.tf-hero .tf-crumbs { display: none; margin-bottom: 0.75rem; }
+.tf-crumbs--end { padding-block: 1rem; border-top: 1px solid var(--ds-color-line); }
+.tf-eyebrow { margin-bottom: 0.375rem; font-size: var(--ds-text-sm); font-weight: 600; line-height: 1.3; color: var(--ds-color-brand); }
+.tf-hero__sub { margin-top: 0.625rem; font-size: var(--ds-text-base); line-height: 1.5; color: var(--ds-color-ink-muted); max-width: 34rem; }
+.tf-hero .tf-proofs { margin-top: 1rem; gap: 0.375rem; }
+/* Preis im ersten Bildschirm: Zahl zuerst, darunter das Paket mit Umfang */
+.tf-pricetag { margin-top: 0.875rem; padding-top: 0.75rem; border-top: 1px solid var(--ds-color-line); }
+.tf-pricetag .tf-amount { margin-top: 0; align-items: baseline; }
+.tf-pricetag .tf-amount__value { font-size: var(--ds-text-h2); }
+.tf-pricetag .tf-amount__tax { width: auto; margin: 0; }
+.tf-pricetag__name { margin-top: 0.125rem; font-size: var(--ds-text-sm); line-height: 1.35; color: var(--ds-color-ink-muted); }
+.tf-cta-row { display: grid; gap: 0.75rem; margin-top: 1rem; }
+.tf-hero__note { margin-top: 0.875rem; font-size: var(--ds-text-sm); color: var(--ds-color-ink-subtle); }
+.tf-hero__note span { display: block; }
+.tf-hero__note a { color: var(--ds-color-ink); font-weight: 600; white-space: nowrap; }
+
+.tf-sticky { position: absolute; left: 0; right: 0; bottom: 0; z-index: 3; display: flex; gap: 0.625rem; padding: 0.625rem var(--ds-space-gutter) calc(0.625rem + env(safe-area-inset-bottom, 0px)); background: var(--ds-color-surface); border-top: 1px solid var(--ds-color-line); box-shadow: var(--ds-shadow-up); }
+.tf-sticky .tf-btn { flex: 1; min-height: 3.25rem; padding-inline: 0.75rem; }
+.tf-sticky .tf-phone { flex: none; min-height: 3.25rem; padding: 0 0.75rem; box-shadow: inset 0 0 0 1.5px var(--ds-color-line-strong); }
+@container page (max-width: 22.49rem) { .tf-sticky .tf-phone { width: 3.25rem; padding: 0; justify-content: center; } .tf-sticky .tf-phone span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); } }
+
+.tf-block { padding-block: var(--ds-space-section-sm); }
+.tf-block__head { max-width: 40rem; margin-bottom: var(--ds-space-head); }
+.tf-block__head p { margin-top: 0.75rem; }
+.tf-block__head .tf-segment { margin-top: 1.25rem; }
+.tf-steps { display: grid; gap: 0; counter-reset: step; }
+.tf-steps li { position: relative; display: grid; grid-template-columns: 2.25rem 1fr; gap: 0 0.875rem; padding-bottom: 1.25rem; counter-increment: step; }
+.tf-steps li::before { content: counter(step); display: grid; place-items: center; width: 2.25rem; height: 2.25rem; border-radius: var(--ds-radius-pill); background: var(--ds-color-brand); color: var(--ds-color-on-brand); font-family: var(--ds-font-display); font-weight: 700; font-size: 1.125rem; }
+.tf-steps li:not(:last-child)::after { content: ''; position: absolute; left: 1.125rem; top: 2.5rem; bottom: 0.25rem; border-left: 1.5px dashed var(--ds-color-line-strong); }
+.tf-steps__head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0 1rem; padding-top: 0.3rem; }
+.tf-steps b { font-weight: 600; line-height: 1.3; }
+.tf-steps em { font-style: normal; font-size: var(--ds-text-sm); font-weight: 600; line-height: 1.3; color: var(--ds-color-ink-subtle); white-space: nowrap; }
+.tf-steps span { grid-column: 2; margin-top: 0.125rem; font-size: var(--ds-text-sm); color: var(--ds-color-ink-muted); line-height: 1.45; }
+.tf-block__note { margin-top: 1rem; max-width: var(--ds-container-narrow); font-size: var(--ds-text-sm); line-height: 1.45; color: var(--ds-color-ink-subtle); }
+
+@container page (min-width: 30rem) {
+  .tf-cta-row { grid-template-columns: auto auto; justify-content: start; }
+  .tf-hero__note span { display: inline-block; margin-right: 0.375rem; }
+  .tf-tiles { grid-template-columns: 1fr 1fr; }
+}
+/* Am Handy (unter 48rem) stehen die Buttons vor den Belegen: Reihenfolge H1, Nutzen, Preis, Hauptbutton, zweite Aktion, Belege, Hinweis.
+   Gemessen mit den längsten echten Inhalten: so bleibt der Hauptbutton auf 360 x 600, 375 x 553 und 390 x 664 im ersten Bildschirm. */
+.tf-hero__text { display: flex; flex-direction: column; }
+@container page (max-width: 47.99rem) {
+  .tf-hero .tf-proofs { order: 5; margin-top: 1.25rem; }
+  .tf-hero__note { order: 6; }
+  p, li, dd, td, .tf-trust li > div { hyphens: auto; hyphenate-limit-chars: 10 4 4; }
+}
+@container page (min-width: 48rem) {
+  .tf-hero { padding-block: 1.25rem var(--ds-space-section-sm); }
+  .tf-hero .tf-crumbs { display: flex; }
+  .tf-crumbs--end { display: none; }
+  .tf-eyebrow { margin-bottom: 0.5rem; }
+  .tf-hero__sub { margin-top: 0.875rem; }
+  .tf-pricetag { margin-top: 1.25rem; padding-top: 0.875rem; }
+  .tf-steps__head { flex-wrap: nowrap; }
+}
+@container page (min-width: 64rem) {
+  .tf-header__in { height: 4.5rem; }
+  .tf-nav { display: flex; margin-right: auto; margin-left: 1.5rem; }
+  .tf-logo { margin-right: 0; }
+  .tf-header .tf-phone { padding: 0 0.75rem; gap: 0.5rem; font-size: var(--ds-text-base); }
+  .tf-header__cta { display: inline-flex; margin-left: 0.5rem; }
+  .tf-header__menu { display: none; }
+  .tf-h1 { font-size: clamp(2.75rem, 1rem + 3.2cqi, 3.75rem); }
+  .tf-hero { padding-block: 1.5rem var(--ds-space-section-sm); }
+  .tf-hero__sub { margin-top: 1rem; font-size: var(--ds-text-lg); line-height: 1.45; }
+  .tf-hero .tf-proofs { margin-top: 1.25rem; gap: 0.5rem; }
+  .tf-pricetag { margin-top: 1.5rem; padding-top: 1rem; }
+  .tf-cta-row { margin-top: 1.25rem; }
+  .tf-hero__grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 3rem; align-items: center; }
+  .tf-rows__scope { display: block; }
+  /* Vertrauensleiste: 2 und 4 Belege in einer Zeile, 3, 5 und 6 in drei Spalten */
+  .tf-trust { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .tf-trust:has(li:nth-child(2):last-child) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .tf-trust:has(li:nth-child(4):last-child) { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .tf-trust li, .tf-trust li:nth-child(even), .tf-trust li:last-child:nth-child(odd) { grid-column: auto; padding: 1.125rem 1rem; border-top: 0; border-left: 1px solid var(--ds-color-line); }
+  .tf-trust li:nth-child(n+4) { border-top: 1px solid var(--ds-color-line); }
+  .tf-trust li:nth-child(3n+1) { padding-left: 0; border-left: 0; }
+  .tf-trust:has(li:nth-child(4):last-child) li:nth-child(4) { padding-left: 1rem; border-top: 0; border-left: 1px solid var(--ds-color-line); }
+  .tf-progress__labels { display: grid; }
+}
+/* Blöcke mit schmalem Inhalt (Ablauf, Fragen, ein oder zwei Pakete): ab 64rem steht der Kopf links und der Inhalt rechts */
+@container page (min-width: 64rem) {
+  .tf-split { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 3rem; align-items: start; }
+  .tf-split > .tf-block__head { margin-bottom: 0; }
+}
+/* Zwischen 64rem und 72rem ist die Kopfzeile eng: weniger Innenabstand in der Navigation */
+@container page (min-width: 64rem) and (max-width: 71.99rem) {
+  .tf-nav { margin-left: 0.75rem; }
+  .tf-nav a { padding: 0 0.5rem; }
+  .tf-header .tf-phone { padding: 0 0.5rem; }
+}
+/* Ab 75rem stehen auch 5 und 6 Belege in einer Zeile */
+@container page (min-width: 75rem) {
+  .tf-trust:has(li:nth-child(5)) { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); }
+  .tf-trust:has(li:nth-child(5)) li:nth-child(n+2) { padding-left: 1rem; border-top: 0; border-left: 1px solid var(--ds-color-line); }
+}
+
+/* Kurze Bildschirme am Desktop (zum Beispiel Laptop mit 1366 x 768): der Hauptbutton bleibt im ersten Bildschirm */
+@media (min-width: 64rem) and (max-height: 47.5rem) {
+  .tf-page .tf-h1 { font-size: clamp(2.25rem, 1rem + 2.2vw, 2.75rem); }
+  .tf-hero { padding-top: 1rem; }
+  .tf-hero .tf-crumbs { margin-bottom: 0.5rem; }
+  .tf-hero__sub { margin-top: 0.75rem; font-size: var(--ds-text-base); line-height: 1.5; }
+  .tf-hero .tf-proofs { margin-top: 0.875rem; gap: 0.25rem; }
+  .tf-pricetag { margin-top: 1rem; padding-top: 0.75rem; }
+  .tf-cta-row { margin-top: 1rem; }
+}
+/* Sehr kurze Bildschirme am Desktop (sichtbare Höhe unter 640 px): Buttons vor den Belegen, wie am Handy */
+@media (min-width: 64rem) and (max-height: 40rem) {
+  .tf-hero .tf-proofs { order: 5; margin-top: 1.25rem; }
+  .tf-hero__note { order: 6; }
+}
+
+/* Leistungsverzeichnis: alle Leistungen als Liste mit Preis ab */
+.tf-rows { border-top: 1.5px solid var(--ds-color-ink); }
+.tf-rows a { display: grid; grid-template-columns: 1.75rem minmax(0, 1fr) auto; align-items: center; gap: 0 0.875rem; min-height: 4rem; padding: 0.625rem 0.5rem; border-bottom: 1px solid var(--ds-color-line); text-decoration: none; transition: background-color var(--ds-duration-fast) var(--ds-ease); }
+.tf-rows a:hover, .tf-rows a.is-hover { background: var(--ds-color-surface-muted); }
+.tf-rows a:hover .tf-rows__name b, .tf-rows a.is-hover .tf-rows__name b { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.18em; }
+.tf-rows .tf-icon { width: 1.75rem; height: 1.75rem; color: var(--ds-color-brand); stroke-width: 1.5; }
+.tf-rows__name b { display: block; font-weight: 600; line-height: 1.3; }
+.tf-rows__name small { display: block; font-size: var(--ds-text-sm); line-height: 1.35; color: var(--ds-color-ink-muted); }
+.tf-rows__scope { display: none; font-size: var(--ds-text-sm); color: var(--ds-color-ink-muted); }
+.tf-rows__price { text-align: right; font-size: var(--ds-text-sm); color: var(--ds-color-ink-muted); white-space: nowrap; }
+.tf-rows__price b { font-family: var(--ds-font-display); font-size: 1.4375rem; font-weight: 700; color: var(--ds-color-ink); }
+@container page (min-width: 44rem) { .tf-rows a { grid-template-columns: 1.75rem minmax(0, 1.3fr) minmax(0, 1fr) 7rem; padding-inline: 0.75rem; } .tf-rows__scope { display: block; } }
+
+/* Abschlussblock auf Nachtviolett: Höhenlinien als Grund, ein gelber Button */
+.tf-closing { position: relative; overflow: hidden; padding-block: var(--ds-space-section); }
+.tf-closing__bg { position: absolute; inset: 0 0 0 auto; width: min(100%, 56rem); opacity: 0.7; -webkit-mask-image: linear-gradient(90deg, transparent 12%, #000 80%); mask-image: linear-gradient(90deg, transparent 12%, #000 80%); }
+.tf-closing + .tf-footer, main:has(> .tf-closing:last-child) + .tf-footer { padding-top: var(--ds-space-section-sm); border-top: 1px solid var(--ds-color-line); }
+.tf-closing__bg svg { width: 100%; height: 100%; }
+.tf-closing__in { position: relative; max-width: 36rem; }
+.tf-closing .tf-btn--secondary { background: var(--ds-color-bg); }
+.tf-closing .tf-btn--secondary:hover { background: color-mix(in srgb, var(--ds-color-ink) 12%, var(--ds-color-bg)); }
+@container page (max-width: 47.99rem) { .tf-closing__bg { width: 100%; opacity: 0.45; -webkit-mask-image: linear-gradient(90deg, transparent 55%, #000 100%); mask-image: linear-gradient(90deg, transparent 55%, #000 100%); } }
+.tf-closing .tf-lead { margin-top: 0.875rem; }
+.tf-closing .tf-proofs { margin-top: 1.25rem; gap: 0.375rem; }
+.tf-closing .tf-cta-row { margin-top: 1.5rem; }
+.tf-closing .tf-hero__note a { color: var(--ds-color-ink); }
+
+/* Fußzeile: dunkel. Am Handy sind die Linkspalten zugeklappt, Kontakt und Rechtliches stehen offen. */
+.tf-footer { padding-block: var(--ds-space-section-sm) 0; }
+.tf-footer__grid { display: grid; gap: 1.5rem; }
+.tf-footer__brand .tf-logo { margin: 0; }
+.tf-footer__brand p { margin-top: 0.75rem; color: var(--ds-color-ink-muted); }
+.tf-footer__contact { display: grid; margin-top: 0.75rem; }
+.tf-footer__contact a { display: inline-flex; align-items: center; min-height: 2.75rem; font-weight: 600; text-underline-offset: 0.2em; }
+.tf-footer__col { border-top: 1px solid var(--ds-color-line); }
+.tf-footer__col summary { display: flex; justify-content: space-between; align-items: center; min-height: var(--ds-tap); font-weight: 600; cursor: pointer; list-style: none; }
+.tf-footer__col summary::-webkit-details-marker { display: none; }
+.tf-footer__col[open] summary .i-plus, .tf-footer__col:not([open]) summary .i-minus { display: none; }
+.tf-footer__col ul { padding-bottom: 0.75rem; }
+.tf-footer__col a { display: flex; align-items: center; min-height: 2.75rem; color: var(--ds-color-ink-muted); text-decoration: none; }
+.tf-footer__col a:hover { color: var(--ds-color-ink); text-decoration: underline; text-underline-offset: 0.2em; }
+.tf-footer__legal { display: flex; flex-wrap: wrap; gap: 0.25rem 1.5rem; align-items: center; margin-top: 1.5rem; padding-block: 1rem; border-top: 1px solid var(--ds-color-line); font-size: var(--ds-text-sm); color: var(--ds-color-ink-muted); }
+.tf-footer__legal a { display: inline-flex; align-items: center; min-height: 2.75rem; text-underline-offset: 0.2em; }
+@container page (min-width: 64rem) {
+  .tf-footer__grid { grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 2.5rem; }
+  .tf-footer__col { border-top: 0; }
+  .tf-footer__col summary { min-height: 0; margin-bottom: 0.5rem; cursor: default; pointer-events: none; }
+  .tf-footer__col summary .tf-icon { display: none; }
+  .tf-footer__col a { min-height: 2.25rem; }
+}
+
+/* Der eine Moment: Ringe zeichnen sich um den heißen Punkt. Nur ohne Wunsch nach reduzierter Bewegung. */
+@media (prefers-reduced-motion: no-preference) {
+  .tf-hero__visual .tf-ring { stroke-dasharray: 1; stroke-dashoffset: 1; animation: tf-draw var(--ds-duration-draw) var(--ds-ease-out) 200ms forwards; }
+  .tf-hero__visual .tf-ring:nth-child(2) { animation-delay: 320ms; }
+  .tf-hero__visual .tf-ring:nth-child(3) { animation-delay: 440ms; }
+}
+@keyframes tf-draw { to { stroke-dashoffset: 0; } }
+
+/* =====================================================================
+   Rahmen der Dokumentation (nur für diese Vorschau)
+   ===================================================================== */
+.doc { max-width: 78rem; margin: 0 auto; padding: 0 2rem 6rem; }
+.doc-top { display: flex; justify-content: space-between; align-items: flex-end; gap: 2rem; padding: 3rem 0 2rem; border-bottom: 1.5px solid var(--ds-color-ink); }
+.doc-top h1 { font-size: 3.75rem; line-height: 1; }
+.doc-top p { max-width: 30rem; color: var(--ds-color-ink-muted); }
+.doc-sec { padding-top: 4.5rem; }
+.doc-sec > h2 { font-size: 2.75rem; line-height: 1.05; }
+.doc-sec > .doc-intro { max-width: 46rem; margin-top: 0.75rem; color: var(--ds-color-ink-muted); }
+.doc-sub { margin: 2.5rem 0 1rem; font-family: var(--ds-font-sans); font-size: var(--ds-text-sm); font-weight: 600; color: var(--ds-color-ink-subtle); letter-spacing: 0; }
+.doc-grid { display: grid; gap: 1.5rem; }
+.doc-2 { grid-template-columns: 1fr 1fr; } .doc-3 { grid-template-columns: repeat(3, 1fr); } .doc-4 { grid-template-columns: repeat(4, 1fr); }
+.doc-note { font-size: var(--ds-text-xs); color: var(--ds-color-ink-subtle); line-height: 1.4; }
+.doc-panel { padding: 1.5rem; border: 1px solid var(--ds-color-line); border-radius: var(--ds-radius-lg); }
+.doc-panel[data-tone] { border-color: transparent; }
+
+.idea { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 3rem; align-items: center; margin-top: 2.5rem; }
+.idea blockquote { margin: 0; font-family: var(--ds-font-display); font-weight: 700; font-size: 3.25rem; line-height: 1.04; }
+.idea__rules { display: grid; gap: 1.25rem; margin-top: 2rem; }
+.idea__rules li { display: grid; grid-template-columns: 2.5rem 1fr; gap: 0 1rem; }
+.idea__rules i { grid-row: span 2; width: 2.5rem; height: 2.5rem; border-radius: var(--ds-radius-pill); }
+.idea__rules b { font-family: var(--ds-font-display); font-size: 1.4375rem; line-height: 1.2; }
+.idea__rules span { color: var(--ds-color-ink-muted); font-size: var(--ds-text-sm); }
+
+.sw { display: grid; grid-template-columns: repeat(6, 1fr); gap: 0.75rem; }
+.sw > div { border: 1px solid var(--ds-color-line); border-radius: var(--ds-radius-lg); overflow: hidden; }
+.sw i { display: flex; align-items: flex-end; height: 5.5rem; padding: 0.5rem 0.625rem; font-style: normal; font-family: var(--ds-font-display); font-weight: 700; font-size: 1.125rem; }
+.sw p { padding: 0.5rem 0.625rem 0.625rem; font-size: 0.8125rem; line-height: 1.35; color: var(--ds-color-ink-muted); }
+.sw p b { display: block; color: var(--ds-color-ink); font-size: 0.9375rem; }
+.sw--big { grid-template-columns: 1.4fr 1.4fr 1fr 1fr 1fr 1fr; } .sw--big i { height: 8.5rem; font-size: 1.5rem; }
+.ramp { height: 3.5rem; border-radius: var(--ds-radius-lg); background: var(--ds-gradient-thermal); }
+.ramp-ticks { display: grid; grid-template-columns: repeat(5, 1fr); margin-top: 0.375rem; font-size: 0.8125rem; color: var(--ds-color-ink-muted); }
+.ramp-ticks span:nth-child(2), .ramp-ticks span:nth-child(3), .ramp-ticks span:nth-child(4) { text-align: center; } .ramp-ticks span:last-child { text-align: right; }
+.ramp-ticks span:nth-child(2) { transform: translateX(-25%); } .ramp-ticks span:nth-child(4) { transform: translateX(25%); }
+
+.type-row { display: grid; grid-template-columns: 11rem 1fr; gap: 1.5rem; align-items: baseline; padding: 1.125rem 0; border-top: 1px solid var(--ds-color-line); }
+.type-row > span { font-size: 0.8125rem; line-height: 1.4; color: var(--ds-color-ink-subtle); }
+.type-row > span b { display: block; color: var(--ds-color-ink); font-size: 0.9375rem; }
+.phonebox { width: 328px; outline: 1px dashed var(--ds-color-line-strong); outline-offset: 0; }
+.states { display: grid; grid-template-columns: 9rem repeat(5, 1fr); gap: 1rem 1rem; align-items: center; }
+.states > span { font-size: 0.8125rem; color: var(--ds-color-ink-subtle); }
+.states > b { font-size: 0.9375rem; font-weight: 600; }
+.device { position: relative; overflow: hidden; border: 1px solid var(--ds-color-line-strong); background: var(--ds-color-bg); }
+.device--phone { width: 390px; height: 844px; border-radius: 28px; }
+.device--desktop { width: 100%; height: 800px; border-radius: 10px; }
+.devices { display: flex; gap: 2rem; align-items: flex-start; flex-wrap: wrap; }
+.device-cap { margin-top: 0.5rem; font-size: 0.8125rem; color: var(--ds-color-ink-subtle); }
+.vis { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
+.doc-scroll { overflow-x: auto; }
+/* Schmale Bildschirme: eine Spalte. Breite Tafeln (Zustände, Rahmen für Desktop) scrollen in sich, die Seite selbst nie. */
+@media (max-width: 63.99rem) {
+  .doc { padding: 0 1rem 4rem; }
+  .doc-top { flex-direction: column; align-items: flex-start; gap: 0.75rem; padding: 2rem 0 1.5rem; }
+  .doc-top h1 { font-size: 2.5rem; }
+  .doc-sec { padding-top: 3rem; }
+  .doc-sec > h2 { font-size: 2rem; }
+  .doc-2, .doc-3, .doc-4, .doc-price, .idea, .vis { grid-template-columns: minmax(0, 1fr) !important; }
+  .idea { gap: 1.5rem; }
+  .idea blockquote { font-size: 2.125rem; }
+  .sw, .sw--big { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .ramp-ticks { font-size: 0.6875rem; } .ramp-ticks span { transform: none !important; overflow-wrap: anywhere; }
+  .type-row { grid-template-columns: minmax(0, 1fr); gap: 0.5rem; }
+  .type-row > :last-child { min-width: 0; overflow-x: auto; }
+  .type-row h1, .type-row h2 { font-size: 2.125rem !important; }
+  .states { min-width: 58rem; }
+  .phonebox { max-width: 100%; }
+  .devices > div { max-width: 100%; }
+  .device--phone { max-width: 100%; }
+  .device--desktop { width: 74rem; }
+}
+body[data-view='page'] .doc { display: none; }
+body:not([data-view='page']) #fullpage { display: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}
+</style>
+</head>
+<body>
+<!--@@ICONS@@-->
+
+<div class="doc">
+  <header class="doc-top">
+    <div>
+      <p class="tf-small">Designsystem, Stand 03.12.2026</p>
+      <h1>Turmfalke Drohnenservice</h1>
+    </div>
+    <p>Farben, Schrift, Bausteine und der erste Bildschirm. Alle Werte stehen in tokens.css. Der Schriftzug im Kopf der Beispielseite ist ein Platzhalter, bis das Logo vorliegt.</p>
+  </header>
+
+  <!-- ============ Leitidee ============ -->
+  <section class="doc-sec" id="leitidee">
+    <h2>Leitidee: der ruhige Punkt</h2>
+    <div class="idea">
+      <div>
+        <blockquote>Ein ruhiger Punkt über dem Objekt. Darunter wird die Fläche zum Messbild.</blockquote>
+        <ul class="idea__rules">
+          <li><i style="background:radial-gradient(circle,var(--ds-color-brand) 0 26%,transparent 30% 58%,var(--ds-color-brand) 62% 70%,transparent 74%)"></i><b>Punkt und Ringe</b><span>Rund ist nur der Punkt und was ihn umgibt: Höhenlinie, Isotherme, Entfernungsring. Alle Flächen sind eckig.</span></li>
+          <li><i style="border-radius:2px;background:repeating-linear-gradient(0deg,var(--ds-color-accent) 0 1.5px,transparent 1.5px 7px),var(--ds-color-brand-soft)"></i><b>Blick von oben</b><span>Bilder und Grafiken zeigen das Objekt in der Aufsicht, ruhig und genau, mit Legende wie ein Plan.</span></li>
+          <li><i style="border-radius:2px;background:linear-gradient(90deg,var(--ds-color-brand) 0 62%,var(--ds-color-action) 62%)"></i><b>Kühl ist Ruhe, Gelb ist Handlung</b><span>Die Oberfläche bleibt kühl. Die Wärmebild Skala gehört den Daten. Signalgelb gehört allein dem Hauptbutton.</span></li>
+        </ul>
+      </div>
+      <figure class="tf-frame">
+        <div class="tf-frame__media" data-visual="hoehenlinien" data-seed="leitidee" data-tone="nacht"></div>
+        <dl class="tf-plan"><div class="tf-plan__kind"><dt>Art</dt><dd>Grafik</dd></div><div class="tf-plan__grow"><dt>Motiv</dt><dd>Höhenlinien um den ruhigen Punkt</dd></div><div><dt>Quelle</dt><dd>aus Code erzeugt</dd></div></dl>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ============ Farben ============ -->
+  <section class="doc-sec" id="farben">
+    <h2>Farben</h2>
+    <p class="doc-intro">Drei Farbwelten, die sich nicht mischen. Die Kontrastwerte unter den Feldern rechnet diese Seite selbst nach WCAG 2.2.</p>
+    <h3 class="doc-sub">Oberfläche und Handlung</h3>
+    <div class="sw sw--big" id="sw-main"></div>
+    <h3 class="doc-sub">Neutrale Stufen</h3>
+    <div class="sw" id="sw-neutral"></div>
+    <h3 class="doc-sub">Zustände</h3>
+    <div class="sw" id="sw-state"></div>
+    <h3 class="doc-sub">Wärmebild Skala (Datenfarbe, Helligkeit steigt gleichmäßig von 0,21 auf 0,95)</h3>
+    <div class="ramp"></div>
+    <div class="ramp-ticks"><span>thermal-1 #171234 kalt</span><span>thermal-2 #5A2391</span><span>thermal-3 #D0357D</span><span>thermal-4 #FF9340</span><span>thermal-5 #FFEBD3 heiß</span></div>
+  </section>
+
+  <!-- ============ Typografie ============ -->
+  <section class="doc-sec" id="typografie">
+    <h2>Typografie</h2>
+    <p class="doc-intro">Eine Schriftfamilie in zwei Weiten. Sofia Sans Condensed für Überschriften, Buttons und Preise. Sofia Sans für Text. Beide frei lizenziert (SIL OFL), selbst gehostet.</p>
+    <div style="margin-top:2rem">
+      <div class="type-row"><span><b>H1</b>Condensed 700, 31 bis 60 px, Zeilenhöhe 1,08</span><h1 style="font-size:3.75rem;line-height:var(--ds-leading-tight)">Dachinspektion per Drohne in Neunkirchen</h1></div>
+      <div class="type-row"><span><b>H2</b>Condensed 700, 28 bis 44 px, Zeilenhöhe 1,08</span><h2 style="font-size:2.75rem;line-height:var(--ds-leading-tight)">Bericht statt Bilderflut</h2></div>
+      <div class="type-row"><span><b>H3</b>Condensed 700, 22 bis 26 px</span><h3 style="font-size:1.625rem;line-height:1.18">Ein Flug, drei Sichten: Wärmebild, Zoom und 3D Aufmaß</h3></div>
+      <div class="type-row"><span><b>Einleitung</b>Sofia Sans 400, 20 px</span><p class="tf-lead" style="max-width:36rem">Sie bekommen keinen Ordner voller Fotos, sondern einen Befund mit Prioritäten: was sofort zu tun ist, was warten kann und was in Ordnung ist.</p></div>
+      <div class="type-row"><span><b>Fließtext</b>Sofia Sans 400, 18 px, Zeilenhöhe 1,55, höchstens 36rem breit</span><p style="max-width:36rem">Wir fliegen Ihr Dach in rund 30 Minuten ab. Im Bericht sehen Sie jede Stelle im Zoom und im Wärmebild, mit Lage auf dem Dach. Flächen stehen in m², Volumen in m³, Temperaturen in °C. <a class="tf-link" href="#">Beispielbericht ansehen</a></p></div>
+      <div class="type-row"><span><b>Klein</b>16 px für Hinweise, 14 px für Kennzeichnungen</span><div><p class="tf-small">Richtwert genügt. Wir messen beim Flug genau.</p><p class="tf-xs" style="margin-top:.25rem">Beispiel zur Veranschaulichung. Kein Kundenprojekt.</p></div></div>
+      <div class="type-row"><span><b>Zahlen</b>Tabellenziffern nur in Spalten. Im Text und in Preisen proportionale Ziffern</span><div style="display:flex;gap:3rem;align-items:flex-end;flex-wrap:wrap"><div class="tf-amount" style="margin:0"><span class="tf-amount__from">ab</span><span class="tf-amount__value">690 €</span></div><p style="font-weight:600">1280 × 1024 Pixel<br>0151 44915708</p><p class="tf-num" style="text-align:right">2.500,00 €<br>120,00 €<br>690,00 €</p></div></div>
+      <div class="type-row"><span><b>Lange Wörter am Handy</b>328 px Textbreite. H1 mit 33 px: 23 Zeichen passen in eine Zeile</span><div style="display:flex;gap:2rem;flex-wrap:wrap"><div class="phonebox"><h1 style="font-size:33px;line-height:var(--ds-leading-tight)">Baustellendokumentation mit der Drohne im Saarland</h1></div><div class="phonebox"><h1 style="font-size:33px;line-height:var(--ds-leading-tight)">Gebäudethermografie in Rheinland-Pfalz</h1></div></div></div>
+    </div>
+  </section>
+
+  <!-- ============ Buttons ============ -->
+  <section class="doc-sec" id="buttons">
+    <h2>Buttons</h2>
+    <p class="doc-intro">Vier Arten, zwei Höhen (48 und 56 px). Gelb gibt es nur einmal: für „Preis berechnen“.</p>
+    <div class="doc-scroll" tabindex="0" role="region" aria-label="Zustände der Buttons" style="margin-top:2rem;padding:0.5rem"><div class="states">
+      <span></span><span>Ruhe</span><span>Zeigen</span><span>Fokus</span><span>Gedrückt</span><span>Gesperrt</span>
+      <b>Hauptbutton</b>
+      <div><a class="tf-btn tf-btn--action tf-btn--lg" href="#">Preis berechnen</a></div><div><a class="tf-btn tf-btn--action tf-btn--lg is-hover" href="#">Preis berechnen</a></div><div><a class="tf-btn tf-btn--action tf-btn--lg is-focus" href="#">Preis berechnen</a></div><div><a class="tf-btn tf-btn--action tf-btn--lg is-active" href="#">Preis berechnen</a></div><div><button class="tf-btn tf-btn--action tf-btn--lg" disabled>Preis berechnen</button></div>
+      <b>Vollbutton</b>
+      <div><button class="tf-btn tf-btn--primary tf-btn--lg">Festpreis anfordern</button></div><div><button class="tf-btn tf-btn--primary tf-btn--lg is-hover">Festpreis anfordern</button></div><div><button class="tf-btn tf-btn--primary tf-btn--lg is-focus">Festpreis anfordern</button></div><div><button class="tf-btn tf-btn--primary tf-btn--lg is-active">Festpreis anfordern</button></div><div><button class="tf-btn tf-btn--primary tf-btn--lg" disabled>Festpreis anfordern</button></div>
+      <b>Rahmenbutton</b>
+      <div><a class="tf-btn tf-btn--secondary tf-btn--lg" href="#">Rückruf anfordern</a></div><div><a class="tf-btn tf-btn--secondary tf-btn--lg is-hover" href="#">Rückruf anfordern</a></div><div><a class="tf-btn tf-btn--secondary tf-btn--lg is-focus" href="#">Rückruf anfordern</a></div><div><a class="tf-btn tf-btn--secondary tf-btn--lg is-active" href="#">Rückruf anfordern</a></div><div><button class="tf-btn tf-btn--secondary tf-btn--lg" disabled>Rückruf anfordern</button></div>
+      <b>Textbutton</b>
+      <div><a class="tf-btn tf-btn--tertiary" href="#">Zurück</a></div><div><a class="tf-btn tf-btn--tertiary is-hover" href="#">Zurück</a></div><div><a class="tf-btn tf-btn--tertiary is-focus" href="#">Zurück</a></div><div><a class="tf-btn tf-btn--tertiary is-active" href="#">Zurück</a></div><div><button class="tf-btn tf-btn--tertiary" disabled>Zurück</button></div>
+    </div></div>
+    <div class="doc-grid doc-2" style="margin-top:2.5rem">
+      <div class="doc-panel">
+        <p class="doc-note" style="margin-bottom:1rem">Normale Höhe 48 px, mit Telefon und Symbolbutton</p>
+        <div style="display:flex;gap:.75rem;flex-wrap:wrap;align-items:center">
+          <a class="tf-btn tf-btn--action" href="#">Preis berechnen</a>
+          <a class="tf-btn tf-btn--secondary" href="#"><svg class="tf-icon"><use href="#i-phone"/></svg>Rückruf anfordern</a>
+          <a class="tf-phone" href="tel:+4915144915708" style="box-shadow:inset 0 0 0 1.5px var(--ds-color-line-strong)"><svg class="tf-icon"><use href="#i-phone"/></svg><span>0151 44915708</span></a>
+          <button class="tf-iconbtn tf-iconbtn--plain" aria-label="Menü öffnen"><svg class="tf-icon"><use href="#i-menu"/></svg></button>
+        </div>
+      </div>
+      <div class="doc-panel" data-tone="contrast">
+        <p class="doc-note" style="margin-bottom:1rem">Auf Nachtviolett</p>
+        <div style="display:flex;gap:.75rem;flex-wrap:wrap;align-items:center">
+          <a class="tf-btn tf-btn--action" href="#">Preis berechnen</a>
+          <a class="tf-btn tf-btn--secondary" href="#">Beispielbericht ansehen</a>
+          <button class="tf-btn tf-btn--primary">Festpreis anfordern</button>
+          <a class="tf-btn tf-btn--tertiary" href="#">Zurück</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Formular ============ -->
+  <section class="doc-sec" id="formular">
+    <h2>Formular und Anfragestrecke</h2>
+    <p class="doc-intro">Beschriftung steht immer über dem Feld. Felder sind 56 px hoch, Schrift 18 px. Fehler nennen das Feld und den nächsten Schritt.</p>
+    <div class="doc-grid doc-2" style="margin-top:2rem;align-items:start">
+      <div class="doc-grid" style="gap:1.25rem">
+        <div class="tf-field"><label class="tf-label" for="f1">Dachfläche in m²</label><span class="tf-hint">Eine Schätzung reicht.</span><span class="tf-control tf-control--unit"><input class="tf-input" id="f1" inputmode="decimal" placeholder="zum Beispiel 500"><span class="tf-unit">m²</span></span></div>
+        <div class="tf-field"><label class="tf-label" for="f2">Anlagengröße in kWp <small>(Zustand Fokus)</small></label><span class="tf-control tf-control--unit"><input class="tf-input is-focus" id="f2" value="99"><span class="tf-unit">kWp</span></span></div>
+        <div class="tf-field"><label class="tf-label" for="f3">Telefonnummer</label><span class="tf-control"><input class="tf-input" id="f3" value="0151 44915708" style="padding-right:3rem"><svg class="tf-icon tf-ok"><use href="#i-check-circle"/></svg></span></div>
+        <div class="tf-field"><label class="tf-label" for="f4">E-Mail</label><span class="tf-control"><input class="tf-input" id="f4" value="m.klein@beispiel" aria-invalid="true" aria-describedby="f4e"></span><span class="tf-error" id="f4e"><svg class="tf-icon"><use href="#i-alert"/></svg>Bitte ergänzen Sie die E-Mail Adresse um die Endung, zum Beispiel .de</span></div>
+        <div class="doc-grid doc-2" style="gap:1rem">
+          <div class="tf-field"><label class="tf-label" for="f5">Zeitraum</label><span class="tf-control tf-control--select"><select class="tf-input" id="f5"><option>In den nächsten 2 Wochen</option></select></span></div>
+          <div class="tf-field"><label class="tf-label" for="f6">Basis <small>(gesperrt)</small></label><span class="tf-control"><input class="tf-input" id="f6" value="Ottweiler" disabled></span></div>
+        </div>
+        <div>
+          <label class="tf-check"><input type="checkbox" checked><span class="tf-check__box"><svg><use href="#i-check"/></svg></span><span>Wärmebild dazu, plus 150 €</span></label>
+          <label class="tf-check tf-check--radio"><input type="radio" name="r" checked><span class="tf-check__box"></span><span>Unternehmen (Preise netto)</span></label>
+          <label class="tf-check tf-check--radio"><input type="radio" name="r"><span class="tf-check__box"></span><span>Privat (Preise inklusive 19 % USt)</span></label>
+        </div>
+        <div><div class="tf-segment" role="group" aria-label="Preisanzeige"><button aria-pressed="true">Unternehmen<small>netto, zzgl. USt.</small></button><button aria-pressed="false">Privat<small>brutto, inkl. USt.</small></button></div></div>
+      </div>
+
+      <div class="doc-grid" style="gap:1.5rem">
+      <div class="doc-panel tf-page" style="padding:1.5rem;border-radius:var(--ds-radius-xl)">
+        <div class="tf-progress" role="group" aria-label="Fortschritt der Anfrage">
+          <p class="tf-progress__text"><b>Schritt 2 von 4</b> Objekt beschreiben</p>
+          <ol class="tf-progress__bar" style="--tf-progress:37.5%"><li class="is-done"></li><li></li><li></li><li></li><span class="tf-progress__dot"></span></ol>
+          <ol class="tf-progress__labels"><li>Leistung wählen</li><li class="is-current">Objekt beschreiben</li><li>Ort und Zeitraum</li><li>Richtpreis und Kontakt</li></ol>
+        </div>
+        <h3 class="tf-h3" style="margin-top:1.5rem">Was sollen wir uns ansehen?</h3>
+        <p class="tf-small" style="margin-top:.25rem">Eine Antwort genügt. Sie können später alles ändern.</p>
+        <div class="tf-tiles" style="margin-top:1rem">
+          <label class="tf-tile is-selected"><input type="radio" name="t" checked><svg class="tf-icon"><use href="#i-solar"/></svg><span><span class="tf-tile__title">PV Anlage auf dem Dach</span><span class="tf-tile__text">Gewerbe oder Halle, bis 1 MWp</span></span><span class="tf-tile__dot"></span></label>
+          <label class="tf-tile"><input type="radio" name="t"><svg class="tf-icon"><use href="#i-factory"/></svg><span><span class="tf-tile__title">Solarpark auf der Freifläche</span><span class="tf-tile__text">ab 1 MWp, Preis je Einsatztag</span></span><span class="tf-tile__dot"></span></label>
+          <label class="tf-tile is-hover"><input type="radio" name="t"><svg class="tf-icon"><use href="#i-roof"/></svg><span><span class="tf-tile__title">Wohnhaus</span><span class="tf-tile__text">Dach, Fassade oder beides</span></span><span class="tf-tile__dot"></span></label>
+          <label class="tf-tile is-focus"><input type="radio" name="t"><svg class="tf-icon"><use href="#i-building"/></svg><span><span class="tf-tile__title">Etwas anderes</span><span class="tf-tile__text">Kurz beschreiben im nächsten Schritt</span></span><span class="tf-tile__dot"></span></label>
+        </div>
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:1rem;margin-top:1.5rem">
+          <a class="tf-btn tf-btn--tertiary" href="#">Zurück</a>
+          <button class="tf-btn tf-btn--primary tf-btn--lg">Weiter zu Ort und Zeitraum</button>
+        </div>
+      </div>
+      <div class="tf-result">
+        <p class="tf-small">Ihr Richtpreis für 180 kWp in Homburg</p>
+        <p class="tf-amount" style="margin-top:.5rem"><span class="tf-amount__value">810 €</span><span class="tf-amount__tax">zzgl. USt. Den Festpreis erhalten Sie schriftlich vor dem Flug.</span></p>
+        <dl class="tf-sum"><div><dt>PV Check Gewerbe bis 100 kWp</dt><dd>690,00 €</dd></div><div><dt>80 kWp darüber, je 1,50 €</dt><dd>120,00 €</dd></div><div><dt>Anfahrt bis 50 km</dt><dd>inklusive</dd></div></dl>
+        <button class="tf-btn tf-btn--primary tf-btn--lg tf-btn--full">Festpreis anfordern</button>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Karten und Inhalte ============ -->
+  <section class="doc-sec" id="bausteine">
+    <h2>Karten, Preise, Tabelle, Fragen</h2>
+    <p class="doc-intro">Karten haben eine Linie statt eines Schattens. Jeder Preis trägt den Steuerhinweis. Tabellenziffern stehen nur dort, wo Zahlen untereinander stehen.</p>
+    <div class="doc-grid doc-3" style="margin-top:2rem;align-items:stretch">
+      <article class="tf-card tf-card--link"><span class="tf-card__icon"><svg class="tf-icon"><use href="#i-thermal"/></svg></span><h3 class="tf-h3 tf-card__title"><a href="#">PV Thermografie</a></h3><p class="tf-card__text">Auffällige Module finden, bevor Ertrag verloren geht. Mit Lageplan und Prioritäten.</p><p class="tf-card__foot"><span>bis 100 kWp</span><span>ab <b class="tf-num">690 €</b></span></p></article>
+      <article class="tf-card tf-card--link is-hover"><span class="tf-card__icon"><svg class="tf-icon"><use href="#i-roof"/></svg></span><h3 class="tf-h3 tf-card__title"><a href="#">Dachinspektion</a></h3><p class="tf-card__text">Dach und Fassade im Zoom prüfen, ohne Gerüst. Zustand mit Fotos und Empfehlung.</p><p class="tf-card__foot"><span>bis 500 m² Dachfläche</span><span>ab <b class="tf-num">590 €</b></span></p></article>
+      <article class="tf-card tf-card--link"><span class="tf-card__icon"><svg class="tf-icon"><use href="#i-ruler"/></svg></span><h3 class="tf-h3 tf-card__title"><a href="#">Vermessung und Aufmaß</a></h3><p class="tf-card__text">Flächen, Höhen und Volumen aus dem 3D Modell. Keine amtliche Vermessung.</p><p class="tf-card__foot"><span>bis 1 Hektar</span><span>ab <b class="tf-num">790 €</b></span></p></article>
+    </div>
+
+    <h3 class="doc-sub">Leistungsverzeichnis: Liste statt Kartenraster, wenn alle zehn Leistungen stehen</h3>
+    <div class="tf-page"><ul class="tf-rows">
+      <li><a href="#"><svg class="tf-icon"><use href="#i-thermal"/></svg><span class="tf-rows__name"><b>PV Thermografie</b><small>Auffällige Module finden</small></span><span class="tf-rows__scope">bis 100 kWp</span><span class="tf-rows__price">ab <b>690 €</b></span></a></li>
+      <li><a href="#" class="is-hover"><svg class="tf-icon"><use href="#i-roof"/></svg><span class="tf-rows__name"><b>Inspektion von Dach und Fassade</b><small>Zustand im Zoom, ohne Gerüst</small></span><span class="tf-rows__scope">bis 500 m² Dachfläche</span><span class="tf-rows__price">ab <b>590 €</b></span></a></li>
+      <li><a href="#"><svg class="tf-icon"><use href="#i-ruler"/></svg><span class="tf-rows__name"><b>Vermessung und Aufmaß</b><small>Flächen, Höhen, Volumen</small></span><span class="tf-rows__scope">ein Gebäude oder bis 1 Hektar</span><span class="tf-rows__price">ab <b>790 €</b></span></a></li>
+      <li><a href="#"><svg class="tf-icon"><use href="#i-helmet"/></svg><span class="tf-rows__name"><b>Baustellendokumentation</b><small>Ein Flug im Monat</small></span><span class="tf-rows__scope">Abo, monatlich kündbar</span><span class="tf-rows__price">ab <b>490 €</b></span></a></li>
+    </ul></div>
+
+    <div class="doc-grid doc-price" style="grid-template-columns:22rem 1fr;margin-top:2.5rem;align-items:start">
+      <div>
+      <article class="tf-price tf-price--highlight">
+        <h3 class="tf-h3">PV Check Gewerbe</h3>
+        <p class="tf-price__scope">bis 100&nbsp;kWp</p>
+        <p class="tf-amount"><span class="tf-amount__value">690&nbsp;€</span><span class="tf-amount__tax">zzgl. USt.</span></p>
+        <p class="tf-price__desc">Für PV Anlagen bis 100&nbsp;kWp.</p>
+        <ul class="tf-list">
+          <li><svg class="tf-icon"><use href="#i-check"/></svg>Wärmebild und Sichtprüfung der Anlage</li>
+          <li><svg class="tf-icon"><use href="#i-check"/></svg>Flugbefund mit Prioritätenliste</li>
+          <li><svg class="tf-icon"><use href="#i-check"/></svg>Befunde im Online Viewer</li>
+          <li><svg class="tf-icon"><use href="#i-check"/></svg>Anfahrt bis 50&nbsp;km ab Ottweiler</li>
+        </ul>
+        <p class="tf-price__note">Größere Anlagen: 1,50&nbsp;€ je kWp über 100&nbsp;kWp.</p>
+        <a class="tf-btn tf-btn--action tf-btn--full" href="#">Preis berechnen</a>
+      </article>
+      <p class="doc-note" style="margin-top:.5rem">Hervorgehobenes Paket (Feld highlight): Rahmen 2 px in Ultraviolett. Kein Band, kein Wort wie „beliebt“.</p>
+      </div>
+      <div class="tf-tablewrap">
+        <table class="tf-table tf-table--stack" role="table">
+          <caption>Unternehmen sehen Nettopreise zzgl. USt. Privatkunden sehen über den Umschalter die Preise inklusive 19&nbsp;% USt.</caption>
+          <thead role="rowgroup"><tr role="row"><th role="columnheader">Leistung</th><th role="columnheader">Umfang</th><th role="columnheader" class="r">Preis</th></tr></thead>
+          <tbody role="rowgroup">
+            <tr role="row"><td role="cell">PV Check Gewerbe</td><td role="cell" data-label="Umfang">bis 100&nbsp;kWp</td><td role="cell" class="r" data-label="Preis">690,00&nbsp;€</td></tr>
+            <tr role="row"><td role="cell">Dach und Fassaden Check</td><td role="cell" data-label="Umfang">Gebäude bis 500&nbsp;m² Dachfläche</td><td role="cell" class="r" data-label="Preis">590,00&nbsp;€</td></tr>
+            <tr role="row"><td role="cell">Aufmaß und 3D Modell<small>Volumenberechnung inklusive</small></td><td role="cell" data-label="Umfang">ein Gebäude oder bis 1&nbsp;Hektar</td><td role="cell" class="r" data-label="Preis">790,00&nbsp;€</td></tr>
+            <tr role="row"><td role="cell">PV Check Groß</td><td role="cell" data-label="Umfang">Parks ab 1&nbsp;MWp, je Einsatztag</td><td role="cell" class="r" data-label="Preis">2.500,00&nbsp;€</td></tr>
+          </tbody>
+        </table>
+        <div class="tf-faq" style="margin-top:2rem">
+          <details open><summary>Was kostet eine PV Thermografie?<svg class="tf-icon i-plus"><use href="#i-plus"/></svg><svg class="tf-icon i-minus"><use href="#i-minus"/></svg></summary><p>Eine PV Thermografie kostet 690&nbsp;€ zzgl. USt. für Anlagen bis 100&nbsp;kWp. Darüber nennt der Rechner den Richtpreis nach Anlagengröße. Den Festpreis erhalten Sie schriftlich vor dem Flug.</p></details>
+          <details><summary>Ersetzt der Bericht ein Gutachten?<svg class="tf-icon i-plus"><use href="#i-plus"/></svg><svg class="tf-icon i-minus"><use href="#i-minus"/></svg></summary><p>Nein.</p></details>
+        </div>
+      </div>
+    </div>
+
+    <div class="doc-grid doc-3" style="margin-top:2rem;align-items:start">
+      <div class="tf-callout"><svg class="tf-icon"><use href="#i-info"/></svg><b>Gut zu wissen</b><p>Gebäudethermografie braucht kalte Außenluft. Wir fliegen in der Heizperiode am frühen Morgen.</p></div>
+      <div class="tf-callout tf-callout--warning"><svg class="tf-icon"><use href="#i-alert"/></svg><b>Grenze der Leistung</b><p>Der Bericht liefert Befunde und Hinweise. Er ist kein Sachverständigengutachten.</p></div>
+      <div class="tf-callout tf-callout--example"><svg class="tf-icon"><use href="#i-image"/></svg><b>Beispiel</b><p>Beispiel zur Veranschaulichung. Kein Kundenprojekt. Die Zahlen sind Beispielwerte.</p></div>
+    </div>
+
+    <h3 class="doc-sub">Vertrauensleiste mit 2 bis 6 Belegen, hier die fünf der Startseite (ohne Siegel, Sterne oder Zahlen, die es noch nicht gibt)</h3>
+    <div class="tf-page"><ul class="tf-trust">
+      <li><svg class="tf-icon"><use href="#i-price"/></svg><div><b>Festpreis vor dem Flug</b><span>Sie kennen den Preis, bevor wir starten.</span></div></li>
+      <li><svg class="tf-icon"><use href="#i-report"/></svg><div><b>Bericht statt Bilderflut</b><span>Jeder Befund mit Bild, Lage und Priorität.</span></div></li>
+      <li><svg class="tf-icon"><use href="#i-shield"/></svg><div><b>EU Fernpilotenzeugnis A2</b><span>Geflogen wird mit Zeugnis und Haftpflichtversicherung.</span></div></li>
+      <li><svg class="tf-icon"><use href="#i-euro"/></svg><div><b>Preise auf der Website</b><span>Jedes Paket steht mit Preis und Umfang auf der Seite.</span></div></li>
+      <li><svg class="tf-icon"><use href="#i-pin"/></svg><div><b>Basis Ottweiler</b><span>Einsatz im Saarland und in Rheinland-Pfalz.</span></div></li>
+    </ul></div>
+
+    <h3 class="doc-sub">Abschlussblock auf Nachtviolett: volle Breite, geht ohne Lücke in die Fußzeile über</h3>
+    <div class="tf-page"><section class="tf-closing" data-tone="contrast">
+      <div class="tf-closing__bg" data-visual="hoehenlinien" data-seed="abschluss" data-tone="nacht" data-nolabels="1"></div>
+      <div class="tf-wrap"><div class="tf-closing__in">
+        <h2 class="tf-h2">In einer Minute zum Richtpreis für Ihre PV Anlage</h2>
+        <p class="tf-lead">Nennen Sie Leistung in kWp und Standort. Den Festpreis erhalten Sie schriftlich vor dem Flug.</p>
+        <ul class="tf-proofs"><li>Unverbindlich und kostenlos</li><li>Festpreis vor dem Flug</li><li>Antwort am selben Werktag</li></ul>
+        <div class="tf-cta-row"><a class="tf-btn tf-btn--action tf-btn--lg" href="#">Preis berechnen</a><a class="tf-btn tf-btn--secondary tf-btn--lg" href="#">Rückruf anfordern</a></div>
+        <p class="tf-hero__note"><span>Lieber telefonieren? <a href="tel:+4915144915708">0151 44915708</a></span></p>
+      </div></div>
+    </section></div>
+
+    <h3 class="doc-sub">Bildrahmen mit Plankopf: jedes Bild sagt, was es ist</h3>
+    <div class="doc-grid doc-3" style="align-items:start">
+      <figure class="tf-frame"><div class="tf-frame__media" data-visual="dachaufsicht" data-seed="hero-dachinspektion" data-tone="nacht"></div><dl class="tf-plan"><div class="tf-plan__kind"><dt>Art</dt><dd>Beispiel</dd></div><div class="tf-plan__grow"><dt>Motiv</dt><dd>Wohnhaus, Dach von oben</dd></div><div><dt>Sicht</dt><dd>Wärmebild</dd></div></dl></figure>
+      <figure class="tf-frame"><div class="tf-frame__media" data-visual="punktwolke" data-seed="demo-punktwolke-halle" data-tone="hell"></div><dl class="tf-plan"><div class="tf-plan__kind"><dt>Art</dt><dd>Beispiel</dd></div><div class="tf-plan__grow"><dt>Motiv</dt><dd>Gewerbehalle</dd></div><div><dt>Sicht</dt><dd>Punktwolke</dd></div></dl></figure>
+      <figure class="tf-frame"><div class="tf-frame__media" style="background:linear-gradient(160deg,#6f7f6a,#3d4a44 55%,#2a2f3a)"></div><span class="tf-tag">Symbolbild, mit KI erzeugt</span></figure>
+    </div>
+    <p class="doc-note" style="margin-top:.5rem">Rechts: kleine Bilder in Karten tragen statt des Plankopfs eine Kennzeichnung unten links. Die graue Fläche steht hier für ein Foto.</p>
+  </section>
+
+  <!-- ============ Erster Bildschirm ============ -->
+  <section class="doc-sec" id="erster-bildschirm">
+    <h2>Erster Bildschirm</h2>
+    <p class="doc-intro">H1 mit Hauptkeyword, ein Satz Nutzen, drei Belege, Preis ab, Hauptbutton, zweite Aktion. Am Handy steht der Text vor dem Bild und die Buttons stehen vor den Belegen, damit der Hauptbutton auch mit langen Überschriften im ersten Bildschirm bleibt. Die Texte sind die echten Inhalte der Seite PV Thermografie.</p>
+    <h3 class="doc-sub">Handy, 390 px: beim Laden und nach dem Scrollen mit fester Leiste</h3>
+    <div class="devices">
+      <div><div class="device device--phone" id="frame-mobile"></div><p class="device-cap">Erster Bildschirm</p></div>
+      <div><div class="device device--phone" id="frame-mobile-2"></div><p class="device-cap">Weiter unten: feste Leiste mit Hauptbutton und Anruf</p></div>
+    </div>
+    <h3 class="doc-sub">Desktop</h3>
+    <div class="doc-scroll" tabindex="0" role="region" aria-label="Erster Bildschirm am Desktop"><div class="device device--desktop" id="frame-desktop"></div></div>
+    <p class="device-cap">Je Bildschirm ein gelber Button: Solange der Hauptbutton des ersten Bildschirms sichtbar ist, bleibt der Button in der Kopfzeile ein Rahmenbutton. Verlässt der Hauptbutton das Bild, wird der Button in der Kopfzeile gelb.</p>
+  </section>
+
+  <!-- ============ Marken Visuals ============ -->
+  <section class="doc-sec" id="visuals">
+    <h2>Marken Visuals aus Code</h2>
+    <p class="doc-intro">Stehen überall, wo noch kein Foto vorhanden ist. Neun Varianten, alle im Blick von oben, alle aus visuals/brand-visuals.js. Dazu die Paare für den Schieber: dasselbe Objekt im sichtbaren Licht und als Wärmebild, deckungsgleich.</p>
+    <div class="vis" style="margin-top:2rem" id="vis-grid"></div>
+    <h3 class="doc-sub">Paare für den Schieber (gleicher seed, gleiche Optionen, anderer mode)</h3>
+    <div class="vis" id="vis-pairs"></div>
+  </section>
+</div>
+
+<div id="fullpage"></div>
+
+<script>
+/*@@VISUALS@@*/
+</script>
+<script>
+(function () {
+  var V = window.TurmfalkeVisuals;
+  var icon = function (n) { return '<svg class="tf-icon" aria-hidden="true"><use href="#i-' + n + '"/></svg>'; };
+
+  /* ---------- Farbfelder mit gerechnetem Kontrast ---------- */
+  function lum(hex) { var c = [1, 3, 5].map(function (i) { var v = parseInt(hex.slice(i, i + 2), 16) / 255; return v <= 0.04045 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4); }); return 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2]; }
+  function cr(a, b) { var x = lum(a), y = lum(b); return ((Math.max(x, y) + 0.05) / (Math.min(x, y) + 0.05)).toFixed(2).replace('.', ','); }
+  function sw(id, list) {
+    document.getElementById(id).innerHTML = list.map(function (s) {
+      return '<div><i style="background:' + s[2] + ';color:' + s[3] + '">' + (s[5] || 'Aa 123') + '</i><p><b>' + s[0] + '</b>' + s[1] + '<br>' + s[2] + '<br>' + s[4] + '</p></div>';
+    }).join('');
+  }
+  sw('sw-main', [
+    ['Ultraviolett', 'brand: Primärfarbe', '#502FB0', '#FFFFFF', 'Weiß darauf ' + cr('#FFFFFF', '#502FB0') + ':1', 'Auswahl, Links, Icons'],
+    ['Signalgelb', 'action: nur Hauptbutton', '#FFD60F', '#171234', 'Nachtviolett darauf ' + cr('#171234', '#FFD60F') + ':1', 'Preis berechnen'],
+    ['Nachtviolett', 'ink, contrast', '#171234', '#FFFFFF', 'auf Weiß ' + cr('#171234', '#FFFFFF') + ':1', 'Text'],
+    ['Helles Ultraviolett', 'accent, focus', '#7552DB', '#FFFFFF', 'auf Weiß ' + cr('#7552DB', '#FFFFFF') + ':1', 'Grafik'],
+    ['Flieder', 'brand auf Dunkel', '#D4C9FB', '#171234', 'auf Nachtviolett ' + cr('#D4C9FB', '#171234') + ':1', 'Dunkel'],
+    ['Markenfläche', 'brand-soft', '#F0EEFE', '#502FB0', 'Ultraviolett darauf ' + cr('#502FB0', '#F0EEFE') + ':1', 'Auswahl']
+  ]);
+  sw('sw-neutral', [
+    ['Weiß', 'bg, surface', '#FFFFFF', '#171234', 'Text ' + cr('#171234', '#FFFFFF') + ':1'],
+    ['Papierviolett', 'surface-muted', '#F4F3FB', '#171234', 'Text ' + cr('#171234', '#F4F3FB') + ':1'],
+    ['Fläche betont', 'surface-strong', '#E8E6F5', '#625F7E', 'ink-subtle ' + cr('#625F7E', '#E8E6F5') + ':1'],
+    ['Linie', 'line', '#D9D6E9', '#171234', 'nur Dekor'],
+    ['Linie stark', 'line-strong', '#8582A0', '#FFFFFF', 'auf Weiß ' + cr('#8582A0', '#FFFFFF') + ':1'],
+    ['Nebentext', 'ink-muted, ink-subtle', '#474363', '#FFFFFF', cr('#474363', '#FFFFFF') + ':1 und ' + cr('#625F7E', '#FFFFFF') + ':1']
+  ]);
+  sw('sw-state', [
+    ['Erfolg', 'success', '#036D3D', '#FFFFFF', 'auf Weiß ' + cr('#036D3D', '#FFFFFF') + ':1'],
+    ['Erfolg hell', 'success-soft', '#DFF8E6', '#036D3D', 'Text ' + cr('#036D3D', '#DFF8E6') + ':1'],
+    ['Hinweis', 'warning', '#974C00', '#FFFFFF', 'auf Weiß ' + cr('#974C00', '#FFFFFF') + ':1'],
+    ['Hinweis hell', 'warning-soft', '#FFEDD9', '#974C00', 'Text ' + cr('#974C00', '#FFEDD9') + ':1'],
+    ['Fehler', 'danger', '#AA1E25', '#FFFFFF', 'auf Weiß ' + cr('#AA1E25', '#FFFFFF') + ':1'],
+    ['Fehler hell', 'danger-soft', '#FFEBEA', '#AA1E25', 'Text ' + cr('#AA1E25', '#FFEBEA') + ':1']
+  ]);
+
+  /* ---------- Marken Visuals in Bildrahmen einsetzen ---------- */
+  var PAIR = {
+    pv: { seed: 'demo-pv', ratio: 1.6, befunde: [{ x: 32, y: 41, art: 'zelle' }, { x: 68, y: 63, art: 'strang' }], marken: false, labels: false },
+    haus: { seed: 'demo-gebaeude', marken: false, labels: false }
+  };
+  function fill(rootEl) {
+    rootEl.querySelectorAll('[data-visual]').forEach(function (el) {
+      var o = { seed: el.dataset.seed || 'x', tone: el.dataset.tone || 'hell' };
+      if (el.dataset.pair) o = Object.assign({}, PAIR[el.dataset.pair], { tone: o.tone });
+      if (el.dataset.mode) o.mode = el.dataset.mode;
+      if (el.dataset.rings) o.rings = true;
+      if (el.dataset.legende) o.legende = true;
+      if (el.dataset.nolabels) o.labels = false;
+      el.innerHTML = V[el.dataset.visual](o);
+    });
+  }
+
+  /* ---------- Beispielseite mit echten Inhalten (site/content/pages) ---------- */
+  var NB = ' ', TEL = '0151 44915708', TELHREF = 'tel:+4915144915708';
+  var INHALT = {
+    /* /leistungen/pv-thermografie */
+    pv: {
+      crumbs: ['Start', 'Leistungen', 'PV Thermografie'], eyebrow: 'Leistung',
+      h1: 'PV Thermografie per Drohne im Saarland und in Rheinland-Pfalz',
+      sub: 'Sie sehen nach einem Flug, welche Module auffällig sind und welche Ihr Fachbetrieb zuerst prüfen sollte. Die PV Thermografie läuft bei laufender Anlage.',
+      proofs: ['PV Check Gewerbe bis 100' + NB + 'kWp zum Festpreis', 'Liste der auffälligen Module mit Priorität', 'Bericht in 3 Werktagen beim PV Check Gewerbe'],
+      price: ['ab', '690' + NB + '€', 'zzgl. USt.', 'PV Check Gewerbe, bis 100' + NB + 'kWp'],
+      second: 'Beispielbericht ansehen',
+      visual: ['modulraster', 'hero-pv-thermografie', 'nacht', 'Hallendach mit PV Anlage, Beispielwerte', 'Wärmebild', 'Skala', '20 bis 65' + NB + '°C'],
+      trust: [['price', 'Festpreis vor dem Flug', 'Schriftlich, für den vereinbarten Umfang.'], ['badge', 'EU Fernpilotenzeugnis A2', 'Jeder Flug ist haftpflichtversichert.'], ['thermal', 'Wärmebild mit 1280' + NB + '×' + NB + '1024 Pixeln', 'Herstellerangabe zur DJI Matrice 5T.'], ['pin', 'Basis Ottweiler', 'Einsatz im Saarland und in Rheinland-Pfalz.']]
+    },
+    /* /branchen/versicherungen: längste H1 der Website (68 Zeichen), lange Unterzeile, langer Name des Pakets */
+    lang: {
+      crumbs: ['Start', 'Branchen', 'Versicherungen'], eyebrow: 'Für Versicherer und Sachverständige',
+      h1: 'Schadensdokumentation per Drohne für Versicherer und Sachverständige',
+      sub: 'Nach Sturm oder Hagel fehlen schnelle, vollständige Bilder vom Dach. Die Schadensdokumentation per Drohne liefert sie mit Datum, Lage und Maßstab. Die Bewertung bleibt bei Ihnen.',
+      proofs: ['Bilddaten mit Datum und Lage', 'Antwort am selben Werktag', 'Im Saarland und in Rheinland-Pfalz'],
+      price: ['ab', '590' + NB + '€', 'zzgl. USt.', 'Dach und Fassaden Check, Gebäude bis 500' + NB + 'm² Dachfläche'],
+      second: 'Rückruf anfordern',
+      visual: ['dachaufsicht', 'hero-branche-versicherungen', 'hell', 'Wohnhaus, Dach von oben', 'Plan', 'Maße', 'Beispielwerte'],
+      trust: [['price', 'Festpreis vor dem Flug', 'Schriftlich, für den vereinbarten Umfang.'], ['report', 'Bericht statt Bilderflut', 'Jeder Befund mit Bild, Lage und Priorität.'], ['pin', 'Basis Ottweiler', 'Einsatz im Saarland und in Rheinland-Pfalz.']]
+    },
+    /* Startseite: ohne Preis, fünf Belege in der Vertrauensleiste */
+    start: {
+      crumbs: null, eyebrow: 'Saarland und Rheinland-Pfalz',
+      h1: 'Drohnenservice mit Wärmebild, Zoom und 3D Vermessung',
+      sub: 'Aus einem Flug wird eine Entscheidung: Ihr Bericht sagt, was zuerst zu tun ist, was warten kann und was in Ordnung ist. Den Preis kennen Sie vorher.',
+      proofs: ['Festpreis vor dem Flug', 'Bericht mit Prioritätenliste', 'Basis Ottweiler, Anfahrt bis 50' + NB + 'km inklusive'],
+      price: null, second: 'Beispielbericht ansehen',
+      visual: ['dreiSichten', 'hero-startseite', 'hell', 'Ein Hallendach in drei Sichten, Beispielwerte', 'Zoom, Wärmebild, 3D', 'Quelle', 'aus Code erzeugt'],
+      trust: [['price', 'Festpreis vor dem Flug', 'Sie kennen den Preis, bevor wir starten.'], ['report', 'Bericht statt Bilderflut', 'Jeder Befund mit Bild, Lage und Priorität.'], ['shield', 'EU Fernpilotenzeugnis A2', 'Geflogen wird mit Zeugnis und Haftpflichtversicherung.'], ['euro', 'Preise auf der Website', 'Jedes Paket steht mit Preis und Umfang auf der Seite.'], ['pin', 'Basis Ottweiler', 'Einsatz im Saarland und in Rheinland-Pfalz.']]
+    }
+  };
+  var q = new URLSearchParams(location.search);
+  var C = INHALT[q.get('inhalt')] || INHALT.pv;
+
+  function phone(extra) { return '<a class="tf-phone' + (extra || '') + '" href="' + TELHREF + '" aria-label="Anrufen: ' + TEL + '">' + icon('phone') + '<span>' + TEL + '</span></a>'; }
+  function logo() { return '<a class="tf-logo" href="#" aria-label="Turmfalke Drohnenservice, Startseite"><svg class="tf-logo__mark" viewBox="0 0 32 32" fill="none" stroke="currentColor" aria-hidden="true"><circle cx="13" cy="13" r="4" fill="currentColor" stroke="none"/><ellipse cx="14.5" cy="14.5" rx="9" ry="8.5" stroke-width="1.75"/><path d="M27.4 21.5a13.8 13.2 0 0 1-21.4 3.9" stroke-width="1.75" stroke-linecap="round"/></svg><span><span class="tf-logo__name">Turmfalke</span><span class="tf-logo__sub">Drohnenservice</span></span></a>'; }
+  function header(ctaClass) { return '<header class="tf-header"><div class="tf-wrap tf-header__in">' + logo() +
+    '<nav class="tf-nav" aria-label="Hauptnavigation"><a href="#" aria-current="page">Leistungen' + icon('chevron-down') + '</a><a href="#">Branchen' + icon('chevron-down') + '</a><a href="#">Preise</a><a href="#">Projekte</a><a href="#">Ratgeber</a><a href="#">Über uns</a></nav>' +
+    phone() +
+    '<a class="tf-btn ' + ctaClass + ' tf-header__cta" href="#">Preis berechnen</a>' +
+    '<button class="tf-iconbtn tf-iconbtn--plain tf-header__menu" aria-label="Menü öffnen">' + icon('menu') + '</button>' +
+    '</div></header>'; }
+  function crumbs(c, extra) { return c ? '<nav class="tf-crumbs' + (extra || '') + '" aria-label="Brotkrumen">' + c.map(function (x, i) { return i < c.length - 1 ? '<a href="#">' + x + '</a><span aria-hidden="true">/</span>' : '<span aria-current="page">' + x + '</span>'; }).join('') + '</nav>' : ''; }
+  function trust(c) { return '<ul class="tf-trust">' + c.trust.map(function (t) { return '<li>' + icon(t[0]) + '<div><b>' + t[1] + '</b><span>' + t[2] + '</span></div></li>'; }).join('') + '</ul>'; }
+  function hero(c) {
+    var v = c.visual;
+    return '<section class="tf-hero"><div class="tf-wrap">' + crumbs(c.crumbs) +
+      '<div class="tf-hero__grid"><div class="tf-hero__text">' +
+      '<p class="tf-eyebrow">' + c.eyebrow + '</p>' +
+      '<h1 class="tf-h1">' + c.h1 + '</h1>' +
+      '<p class="tf-hero__sub">' + c.sub + '</p>' +
+      '<ul class="tf-proofs">' + c.proofs.map(function (x) { return '<li>' + x + '</li>'; }).join('') + '</ul>' +
+      (c.price ? '<div class="tf-pricetag"><p class="tf-amount"><span class="tf-amount__from">' + c.price[0] + '</span><span class="tf-amount__value">' + c.price[1] + '</span><span class="tf-amount__tax">' + c.price[2] + '</span></p><p class="tf-pricetag__name">' + c.price[3] + '</p></div>' : '') +
+      '<div class="tf-cta-row"><a class="tf-btn tf-btn--action tf-btn--lg" data-intent="calculator" href="#">Preis berechnen</a><a class="tf-btn tf-btn--secondary tf-btn--lg" href="#">' + c.second + '</a></div>' +
+      '<p class="tf-hero__note"><span>Richtpreis in einer Minute. Kontaktdaten erst am Ende. </span><span>Lieber telefonieren? <a href="' + TELHREF + '">' + TEL + '</a></span></p>' +
+      '</div>' +
+      '<figure class="tf-frame tf-hero__visual"><div class="tf-frame__media" data-visual="' + v[0] + '" data-seed="' + v[1] + '" data-tone="' + v[2] + '" data-rings="1"></div>' +
+      '<dl class="tf-plan"><div class="tf-plan__kind"><dt>Art</dt><dd>Beispiel</dd></div><div class="tf-plan__grow"><dt>Motiv</dt><dd>' + v[3] + '</dd></div><div class="tf-plan__opt"><dt>Sicht</dt><dd>' + v[4] + '</dd></div><div class="tf-plan__opt"><dt>' + v[5] + '</dt><dd>' + v[6] + '</dd></div></dl></figure>' +
+      '</div></div></section>';
+  }
+  var ablauf = '<section class="tf-block" data-tone="muted"><div class="tf-wrap tf-split">' +
+    '<div class="tf-block__head"><h2 class="tf-h2">So läuft die PV Thermografie ab: vier Schritte</h2></div>' +
+    '<div><ol class="tf-steps" style="max-width:36rem">' +
+    '<li><div class="tf-steps__head"><b>Preis berechnen</b><em>1 Minute</em></div><span>Sie nennen Leistung in kWp und Standort. Der Rechner zeigt sofort den Richtpreis.</span></li>' +
+    '<li><div class="tf-steps__head"><b>Festpreis und Termin</b><em>am selben Werktag</em></div><span>Wir prüfen Standort und Luftraum. Sie erhalten den Festpreis schriftlich und einen Terminvorschlag für einen sonnigen Tag.</span></li>' +
+    '<li><div class="tf-steps__head"><b>Flug vor Ort</b></div><span>Geflogen wird bei Sonne und laufender Anlage. Sie schalten nichts ab, aufs Dach steigt niemand.</span></li>' +
+    '<li><div class="tf-steps__head"><b>Flugbefund erhalten</b><em>3 Werktage</em></div><span>Sie erhalten Flugbefund, Modulliste und den Link zum Online Viewer.</span></li></ol>' +
+    '<p class="tf-block__note">Die Fristen gelten für Anfragen an Werktagen bis 15 Uhr und für den PV Check Gewerbe.</p></div>' +
+    '</div></section>';
+  function paket(name, scope, betrag, einheit, desc, features, note, hl) {
+    return '<article class="tf-price' + (hl ? ' tf-price--highlight' : '') + '"><h3 class="tf-h3">' + name + '</h3><p class="tf-price__scope">' + scope + '</p>' +
+      '<p class="tf-amount"><span class="tf-amount__value">' + betrag + '</span>' + (einheit ? '<span class="tf-amount__unit">' + einheit + '</span>' : '') + '<span class="tf-amount__tax">zzgl. USt.</span></p>' +
+      '<p class="tf-price__desc">' + desc + '</p>' +
+      '<ul class="tf-list">' + features.map(function (f) { return '<li>' + icon('check') + f + '</li>'; }).join('') + '</ul>' +
+      '<p class="tf-price__note">' + note + '</p>' +
+      '<a class="tf-btn tf-btn--action tf-btn--full" data-intent="calculator" href="#">Preis berechnen</a></article>';
+  }
+  var preise = '<section class="tf-block"><div class="tf-wrap tf-split">' +
+    '<div class="tf-block__head"><h2 class="tf-h2">Was kostet eine PV Thermografie?</h2><p style="color:var(--ds-color-ink-muted)">Der Preis richtet sich nach der Leistung der Anlage in kWp. Alle Preise stehen auf der Seite <a class="tf-link" href="#">Preise</a>.</p>' +
+    '<div class="tf-segment" role="group" aria-label="Preisanzeige"><button aria-pressed="true">Unternehmen<small>netto, zzgl. USt.</small></button><button aria-pressed="false">Privat<small>brutto, inkl. USt.</small></button></div></div>' +
+    '<div><div class="tf-prices">' +
+    paket('PV Check Gewerbe', 'bis 100' + NB + 'kWp', '690' + NB + '€', '', 'Für PV Anlagen bis 100' + NB + 'kWp.', ['Wärmebild und Sichtprüfung der Anlage', 'Flugbefund mit Prioritätenliste', 'Befunde im Online Viewer', 'Anfahrt bis 50' + NB + 'km ab Ottweiler'], 'Größere Anlagen: 1,50' + NB + '€ je kWp über 100' + NB + 'kWp.', true) +
+    paket('PV Check Groß', 'Parks ab 1' + NB + 'MWp', '2.500' + NB + '€', 'je Einsatztag', 'Für Solarparks ab 1' + NB + 'MWp, je Einsatztag.', ['Wärmebild und Sichtprüfung je Einsatztag', 'Flugbefund mit Prioritätenliste', 'Befunde im Online Viewer'], 'Zahl der Einsatztage und Termin für den Bericht stehen im Festpreis.', false) +
+    '</div><p class="tf-block__note">Unternehmen sehen Nettopreise zzgl. USt. Privatkunden sehen über den Umschalter die Preise inklusive 19' + NB + '% USt.</p></div>' +
+    '</div></section>';
+  var abschluss = '<section class="tf-closing" data-tone="contrast">' +
+    '<div class="tf-closing__bg" data-visual="hoehenlinien" data-seed="abschluss" data-tone="nacht" data-nolabels="1" aria-hidden="true"></div>' +
+    '<div class="tf-wrap"><div class="tf-closing__in"><h2 class="tf-h2">In einer Minute zum Richtpreis für Ihre PV Anlage</h2>' +
+    '<p class="tf-lead">Nennen Sie Leistung in kWp und Standort. Den Festpreis erhalten Sie schriftlich vor dem Flug.</p>' +
+    '<ul class="tf-proofs"><li>Unverbindlich und kostenlos</li><li>Festpreis vor dem Flug</li><li>Antwort am selben Werktag</li></ul>' +
+    '<div class="tf-cta-row"><a class="tf-btn tf-btn--action tf-btn--lg" data-intent="calculator" href="#">Preis berechnen</a><a class="tf-btn tf-btn--secondary tf-btn--lg" href="#">Rückruf anfordern</a></div>' +
+    '<p class="tf-hero__note"><span>Lieber telefonieren? <a href="' + TELHREF + '">' + TEL + '</a></span></p></div></div></section>';
+  function spalte(titel, links, offen) { return '<details class="tf-footer__col"' + (offen ? ' open' : '') + '><summary>' + titel + icon('plus').replace('tf-icon', 'tf-icon i-plus') + icon('minus').replace('tf-icon', 'tf-icon i-minus') + '</summary><ul>' + links.map(function (l) { return '<li><a href="#">' + l + '</a></li>'; }).join('') + '</ul></details>'; }
+  function footer(desktop) { return '<footer class="tf-footer" data-tone="contrast"><div class="tf-wrap"><div class="tf-footer__grid">' +
+    '<div class="tf-footer__brand">' + logo() + '<p>Aus einem Flug wird eine Entscheidung.</p><div class="tf-footer__contact"><a href="' + TELHREF + '">' + TEL + '</a><a href="#">kontakt@turmfalke-drohnenservice.de</a></div></div>' +
+    spalte('Leistungen', ['PV Thermografie', 'Dachinspektion', 'Gebäudethermografie', 'Drohnenvermessung', '3D Modell', 'Baudokumentation', '3D Visualisierung', 'Luftaufnahmen', 'Industrieinspektion', 'Wild und Landwirtschaft'], desktop) +
+    spalte('Einsatzgebiet', ['Übersicht', 'Saarland', 'Rheinland-Pfalz', 'Saarbrücken', 'Neunkirchen', 'Homburg', 'Saarlouis', 'St. Wendel', 'Kaiserslautern', 'Trier', 'Mainz'], desktop) +
+    spalte('Unternehmen', ['Über uns', 'Technik', 'Projekte', 'Partnerprogramm', 'Ratgeber', 'Kontakt'], desktop) +
+    '</div><div class="tf-footer__legal"><span>© 2026 Turmfalke Drohnenservice. Eine Marke der MindWebMedia GbR.</span><a href="#">Impressum</a><a href="#">Datenschutz</a></div></div></footer>'; }
+  function sticky() { return '<div class="tf-sticky"><a class="tf-btn tf-btn--action" href="#">Preis berechnen</a>' + phone() + '</div>'; }
+
+  function page1(c, full) {
+    return '<div class="tf-page">' + header('tf-btn--secondary') + '<main>' + hero(c) + '<div class="tf-wrap">' + trust(c) + '</div>' +
+      (full ? ablauf + preise + '<div class="tf-wrap">' + crumbs(c.crumbs, ' tf-crumbs--end') + '</div>' + abschluss : '') + '</main>' + (full ? footer(full === 'desktop') : '') + '</div>';
+  }
+  var page2 = '<div class="tf-page" style="height:100%">' + header('tf-btn--action') + '<main>' + ablauf.replace('class="tf-block"', 'class="tf-block" style="padding-top:1.5rem"') + '</main>' + sticky() + '</div>';
+
+  if (q.get('view') === 'page') {
+    document.body.dataset.view = 'page';
+    document.getElementById('fullpage').innerHTML = page1(C, window.innerWidth >= 1024 ? 'desktop' : 'handy');
+    fill(document.getElementById('fullpage'));
+    return;
+  }
+  document.getElementById('frame-mobile').innerHTML = page1(INHALT.pv, false);
+  document.getElementById('frame-mobile-2').innerHTML = page2;
+  document.getElementById('frame-desktop').innerHTML = page1(INHALT.pv, false);
+
+  /* ---------- Übersicht der Visuals ---------- */
+  var list = [
+    ['hoehenlinien', 'Höhenlinien', 'hell', 'hero-drohnenvermessung', 'Grafik', 'Gelände'],
+    ['modulraster', 'Modulraster', 'nacht', 'hero-startseite', 'Beispiel', 'Wärmebild'],
+    ['punktwolke', 'Punktwolke', 'nacht', 'demo-punktwolke-halle', 'Beispiel', 'Punktwolke'],
+    ['dachaufsicht', 'Dachaufsicht', 'hell', 'hero-dachinspektion', 'Grafik', 'Plan'],
+    ['flugraster', 'Flugraster', 'hell', 'hero-baudokumentation', 'Grafik', 'Flugplan'],
+    ['gelaendeschnitt', 'Geländeschnitt', 'hell', 'beispiel-aufmass', 'Beispiel', 'Schnitt'],
+    ['einsatzgebiet', 'Einsatzgebiet', 'hell', 'einsatzgebiet-karte', 'Grafik', 'Luftlinie'],
+    ['dreiSichten', 'Drei Sichten', 'hell', 'drei-sichten', 'Beispiel', 'drei Sichten'],
+    ['drohne', 'Eigene Drohne', 'hell', 'hero-technik', 'Grafik', 'Ringrahmen']
+  ];
+  document.getElementById('vis-grid').innerHTML = list.map(function (v, i) {
+    return '<figure class="tf-frame"><div class="tf-frame__media" data-visual="' + v[0] + '" data-seed="' + v[3] + '" data-tone="' + v[2] + '"></div>' +
+      '<dl class="tf-plan"><div class="tf-plan__kind"><dt>Art</dt><dd>' + v[4] + '</dd></div><div class="tf-plan__grow"><dt>Variante ' + (i + 1) + '</dt><dd>' + v[1] + '</dd></div><div><dt>Sicht</dt><dd>' + v[5] + '</dd></div></dl></figure>';
+  }).join('');
+  var pairs = [
+    ['modulraster', 'pv', 'hell', 'luftbild', 'PV Anlage', 'sichtbares Licht'], ['modulraster', 'pv', 'nacht', 'thermal', 'PV Anlage', 'Wärmebild'],
+    ['dachaufsicht', 'haus', 'hell', 'luftbild', 'Wohnhaus', 'sichtbares Licht']
+  ];
+  document.getElementById('vis-pairs').innerHTML = pairs.map(function (v) {
+    return '<figure class="tf-frame"><div class="tf-frame__media" style="aspect-ratio:16/10" data-visual="' + v[0] + '" data-pair="' + v[1] + '" data-tone="' + v[2] + '" data-mode="' + v[3] + '"></div>' +
+      '<dl class="tf-plan"><div class="tf-plan__kind"><dt>Art</dt><dd>Beispiel</dd></div><div class="tf-plan__grow"><dt>Motiv</dt><dd>' + v[4] + '</dd></div><div><dt>Sicht</dt><dd>' + v[5] + '</dd></div></dl></figure>';
+  }).join('');
+  fill(document);
+})();
+</script>
+</body>
+</html>

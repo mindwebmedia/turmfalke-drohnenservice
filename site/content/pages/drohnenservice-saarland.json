@@ -1,0 +1,167 @@
+{
+  "_note": "Länderseite Saarland vom Copy Agenten Regionen. Quellen je Aussage: 03_content/research-regionen.md, Abschnitte 1, 2.1, 3 und 4 (Luftfahrtbehörde laut Flughafen Saarbrücken und DFS, Kategorie speziell beim Luftfahrt Bundesamt laut dipul, Kontrollzone Saarbrücken nach NfL 2026-1-3960, Eigentumsquote laut Statistischem Bundesamt, Saar laut Binnenschifffahrtsstraßen Ordnung, übrige Landeskunde laut Wikipedia). Strecken aus Routenrechnern, Zonen nach Straßenkilometern. Die Seite des Ministeriums zu Drohnen war am 03.12.2026 nicht abrufbar, deshalb steht keine E-Mail Adresse und keine Aussage zu Formularen auf der Seite. Die saarländische Allgemeinverfügung zur Wildtierrettung über Schutzgebieten ist ungeprüft und steht nicht auf der Seite (FAKTEN_OFFEN-regionen.md).",
+  "type": "region",
+  "teaser": "Basis {ort} im Landkreis Neunkirchen, Anfahrt meist inklusive. Mit Zuständigkeiten im Land, Flughafen, Saar und Schutzgebieten.",
+  "seo": {
+    "title": "Drohnenservice Saarland | {marke}",
+    "description": "Drohnenservice im Saarland: Dachinspektion, PV Thermografie und Vermessung mit Festpreis. Basis {ort}, Anfahrt in weiten Teilen des Landes inklusive.",
+    "primaryKeyword": "drohnenservice saarland",
+    "secondaryKeywords": ["dachinspektion saarland", "pv thermografie saarland", "drohnenvermessung saarland", "drohnen dienstleister saarland"]
+  },
+  "hero": {
+    "eyebrow": "Einsatzgebiet Saarland",
+    "h1": "Drohnenservice im Saarland",
+    "sub": "Sie erhalten Bericht, Aufmaß oder Luftbilder zu Ihrem Objekt im Saarland und kennen den Preis vor dem Flug. Der Drohnenservice startet in {ort} im Landkreis Neunkirchen.",
+    "bullets": ["Basis {ort} im Landkreis Neunkirchen", "Anfahrt bis 50 km inklusive", "Festpreis vor dem Flug"],
+    "primaryCta": { "label": "Preis berechnen", "href": "/anfrage", "intent": "calculator" },
+    "secondaryCta": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" },
+    "visual": "hero-region-saarland",
+    "note": "Richtpreis in einer Minute. Kontaktdaten erst am Ende."
+  },
+  "sections": [
+    {
+      "type": "trust",
+      "items": [
+        { "icon": "clock", "label": "Antwort am selben Werktag" },
+        { "icon": "report", "label": "Bericht in 3 Werktagen" },
+        { "icon": "shield", "label": "EU Fernpilotenzeugnis A2" }
+      ]
+    },
+    {
+      "type": "useCases",
+      "id": "leistungen",
+      "title": "Drohnenservice im Saarland: Leistungen mit Preis",
+      "intro": "Viele Eigenheime, viel Industrie, alte Bergbauflächen: Diese Leistungen passen zum Land.",
+      "items": [
+        { "icon": "roof", "title": "Dachinspektion", "text": "Für Hausbesitzer, Verwalter und Dachdecker: Zoomaufnahmen von Dach und Fassade. Ab {preis:dach-check} für Gebäude bis 500 m² Dachfläche.", "href": "/leistungen/dachinspektion", "linkLabel": "Zur Dachinspektion" },
+        { "icon": "solar", "title": "PV Thermografie", "text": "Wärmebild für PV Anlagen auf Hallen, Höfen und Freiflächen. Ab {preis:pv-check-gewerbe} für Anlagen bis 100 kWp.", "href": "/leistungen/pv-thermografie", "linkLabel": "Zur PV Thermografie" },
+        { "icon": "factory", "title": "Industrieinspektion", "text": "Hallendach, Schornstein oder Rohrbrücke aus der Luft, in Absprache mit dem Betreiber. Ab {preis:industrie-einsatz} je Einsatz.", "href": "/leistungen/industrieinspektion", "linkLabel": "Zur Industrieinspektion" },
+        { "icon": "ruler", "title": "Drohnenvermessung", "text": "Aufmaß und 3D Modell für Dächer, Baugrund und Halden. Ab {preis:aufmass-3d} für ein Gebäude oder bis 1 Hektar.", "href": "/leistungen/drohnenvermessung", "linkLabel": "Zur Drohnenvermessung" }
+      ],
+      "cta": { "label": "Preis berechnen", "href": "/anfrage", "intent": "calculator" },
+      "secondaryCta": { "label": "Alle Preise ansehen", "href": "/preise", "intent": "link" }
+    },
+    {
+      "type": "richText",
+      "id": "zustaendig",
+      "tone": "muted",
+      "title": "Wer im Saarland für Drohnenflüge zuständig ist",
+      "content": [
+        { "type": "p", "text": "In geografischen Gebieten fliegen Drohnen nur unter Auflagen, etwa um Flugplätze, Bahnanlagen und Kliniken oder über Naturschutzgebieten. Im Saarland sind dafür diese Stellen wichtig:" },
+        {
+          "type": "ul",
+          "items": [
+            "**Luftfahrtbehörde des Landes:** Ministerium für Umwelt, Klima, Mobilität, Agrar und Verbraucherschutz in Saarbrücken, Referat Luftfahrt. Es entscheidet über Genehmigungen für geografische Gebiete.",
+            "**Deutsche Flugsicherung:** Sie erteilt die Freigabe für Flüge in der Kontrollzone des Flughafens Saarbrücken.",
+            "**Luftfahrt Bundesamt:** Dort sind Betreiber registriert. Für das Saarland erteilt es auch die Genehmigungen der Kategorie speziell.",
+            "**Naturschutzbehörden:** Sie können Flügen über Naturschutzgebieten zustimmen. Im Nationalpark ist ihre Zustimmung immer nötig.",
+            "**Betreiber und Eigentümer:** Flugplätze, Kliniken, Industriebetriebe und Eigentümer von Wohngrundstücken müssen zustimmen, bevor bei ihnen geflogen wird."
+          ]
+        },
+        { "type": "p", "text": "Welche Stelle für Ihren Standort gefragt ist, ergibt die Prüfung. Vor jedem Einsatz prüfen wir, ob und unter welchen Auflagen am Standort geflogen werden darf." }
+      ]
+    },
+    {
+      "type": "richText",
+      "id": "luftraum",
+      "title": "Fliegen im Saarland: Flughafen, Saar und Schutzgebiete",
+      "content": [
+        {
+          "type": "ul",
+          "items": [
+            "**Flughafen Saarbrücken:** In der Kontrollzone gelten seit dem 06.08.2026 vier Zonen mit abgestuften Höhengrenzen. Nahe am Flughafen braucht jeder Flug eine Einzelfreigabe.",
+            "**Flugplätze:** Dazu kommen ein Verkehrslandeplatz bei Saarlouis, Sonderlandeplätze wie Bexbach und Marpingen und Segelfluggelände. Im Abstand von 1,5 km braucht ein Flug die Zustimmung des Platzes.",
+            "**Saar:** Der Fluss ist von Saarbrücken bis zur Mosel Bundeswasserstraße. Im Abstand von 100 m gelten Bedingungen, Schleusen und Schiffe überfliegen wir nicht.",
+            "**Schutzgebiete:** Der Bliesgau ist Biosphärenreservat, im Norden liegt ein Teil des Nationalparks Hunsrück-Hochwald. Im Nationalpark braucht jeder Flug die Zustimmung der Naturschutzbehörde."
+          ]
+        },
+        { "type": "p", "text": "Die Regeln im Einzelnen erklärt der [Ratgeber zu Drohnenflügen im Saarland und in Rheinland-Pfalz](/ratgeber/drohnenflug-regeln-saarland-rheinland-pfalz)." }
+      ]
+    },
+    {
+      "type": "richText",
+      "id": "objekte",
+      "tone": "muted",
+      "title": "Typische Objekte und Aufgaben im Saarland",
+      "content": [
+        {
+          "type": "ul",
+          "items": [
+            "**Eigenheime:** 59,7 % der Haushalte wohnen im Eigentum, mehr als in jedem anderen Bundesland (Statistisches Bundesamt, 2022). Für sie sind Dach und Fassaden Check und Wärme Check Gebäude gedacht.",
+            "**Industrie:** Stahl und Automobilbau prägen die Wirtschaft. Hallendächer und Anlagen lassen sich aus der Luft prüfen, ohne Gerüst und Hubsteiger.",
+            "**Bergbau:** Die letzte Grube schloss 2012. Halden und frühere Grubenflächen lassen sich für Planung und neue Nutzung vermessen.",
+            "**Wald und Feld:** Ein Drittel des Landes ist Wald. Für Landwirte und Jagdpächter belegen wir [Wildschaden](/leistungen/wild-und-landwirtschaft) mit Luftbild und Fläche."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "links",
+      "id": "staedte",
+      "title": "Fünf Städte im Saarland mit eigener Seite",
+      "items": [
+        { "label": "Drohnenservice in Saarbrücken", "href": "/drohnenservice-saarbruecken", "text": "Etwa 32 km. Flughafen, Kontrollzone, Saar, Landtag und Ministerien." },
+        { "label": "Drohnenservice in Neunkirchen", "href": "/drohnenservice-neunkirchen", "text": "Etwa 8 km. Flugplatz Bexbach, Bahnknoten und Industrie." },
+        { "label": "Drohnenservice in Homburg", "href": "/drohnenservice-homburg", "text": "Etwa 20 bis 31 km. Universitätsklinikum, Werke und viel Wald." },
+        { "label": "Drohnenservice in Saarlouis", "href": "/drohnenservice-saarlouis", "text": "Etwa 41 bis 49 km. Saar, Schleuse Lisdorf und Flugplatz Düren." },
+        { "label": "Drohnenservice in St. Wendel", "href": "/drohnenservice-st-wendel", "text": "Etwa 10 km. B 41, Bahn und Schutzgebiete im Landkreis." },
+        { "label": "Drohnenservice in Rheinland-Pfalz", "href": "/drohnenservice-rheinland-pfalz", "text": "Das zweite Land im Einsatzgebiet." }
+      ]
+    },
+    {
+      "type": "serviceArea",
+      "id": "anfahrt",
+      "tone": "muted",
+      "title": "Anfahrt im Saarland: meist in der ersten Zone",
+      "intro": "Der größte Teil des Landes liegt weniger als 50 km von {ort} entfernt. Dort ist die Anfahrt im Festpreis enthalten.",
+      "hints": [
+        "Neunkirchen und St. Wendel: etwa 8 bis 10 km",
+        "Homburg und Saarbrücken: etwa 20 bis 33 km",
+        "Wadern, Völklingen und Saarlouis: etwa 37 bis 49 km",
+        "Merzig: etwa 66 km, zweite Anfahrtszone, plus {preis:anfahrt-zone-2}"
+      ],
+      "showTravelCosts": true,
+      "cta": { "label": "Preis berechnen", "href": "/anfrage", "intent": "calculator" }
+    },
+    {
+      "type": "richText",
+      "id": "projekte",
+      "title": "Projekte aus dem Saarland: Referenzen folgen",
+      "content": [
+        { "type": "p", "text": "Aus dem Saarland können wir noch kein Projekt zeigen. Den Aufbau eines Berichts zeigt die Seite [Projekte](/projekte) mit dem Beispielbericht." }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "tone": "muted",
+      "title": "Häufige Fragen zum Drohnenservice im Saarland",
+      "items": [
+        {
+          "question": "Was kostet die Anfahrt im Saarland?",
+          "answer": "In weiten Teilen des Saarlandes kostet die Anfahrt nichts extra. Die Anfahrt bis 50 km ab {ort} ist im Preis enthalten. Von 50 bis 100 km kommen {preis:anfahrt-zone-2} dazu, das betrifft zum Beispiel Merzig mit etwa 66 km. Die Zone Ihres Objekts steht im Festpreis."
+        },
+        {
+          "question": "Wer genehmigt Drohnenflüge im Saarland?",
+          "answer": "Für Flüge in geografischen Gebieten ist im Saarland das Ministerium für Umwelt, Klima, Mobilität, Agrar und Verbraucherschutz zuständig. Die Freigabe für die Kontrollzone des Flughafens Saarbrücken erteilt die Deutsche Flugsicherung. Eine Genehmigung der Behörde ist nur nötig, wenn sich die Bedingungen für ein Gebiet nicht anders erfüllen lassen, zum Beispiel durch die Zustimmung des Eigentümers."
+        },
+        {
+          "question": "Fliegen Sie auch für private Hausbesitzer?",
+          "answer": "Ja. Für Hausbesitzer sind vor allem der Dach und Fassaden Check und der Wärme Check Gebäude gedacht. Privatkunden sehen über den Umschalter die Preise inklusive 19 % USt."
+        },
+        {
+          "question": "Fliegen Sie auch in Merzig, Wadern oder Völklingen?",
+          "answer": "Ja, wir fliegen im ganzen Saarland. Wadern und Völklingen liegen in der ersten Anfahrtszone, Merzig in der zweiten."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "In einer Minute zum Richtpreis für Ihr Objekt im Saarland",
+      "text": "Die Anfahrtszone Ihres Objekts steht im Festpreis, den Sie vor dem Flug erhalten.",
+      "bullets": ["Anfahrt bis 50 km inklusive", "Festpreis vor dem Flug", "Antwort am selben Werktag"],
+      "primary": { "label": "Preis berechnen", "href": "/anfrage", "intent": "calculator" },
+      "secondary": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" }
+    }
+  ]
+}

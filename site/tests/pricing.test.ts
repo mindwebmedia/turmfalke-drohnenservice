@@ -1,0 +1,94 @@
+/** Preislogik gegen die Zahlen aus Briefing Abschnitt 4. `npm test` */
+import assert from 'node:assert/strict';
+import { test } from 'node:test';
+import { estimate, formatEuro, toGross, unitLabel } from '@/lib/pricing';
+
+test('formatEuro: deutsche Schreibweise mit geschütztem Leerzeichen', () => {
+  assert.equal(formatEuro(690), '690 €');
+  assert.equal(formatEuro(2500), '2.500 €');
+  assert.equal(formatEuro(1.5), '1,50 €');
+  assert.equal(formatEuro(821.1), '821,10 €');
+  assert.equal(formatEuro(0.4), '0,40 €');
+  assert.equal(formatEuro(1234567.891), '1.234.567,89 €');
+});
+
+test('toGross: 19 % Umsatzsteuer, auf Cent gerundet', () => {
+  assert.equal(toGross(690), 821.1);
+  assert.equal(toGross(590), 702.1);
+  assert.equal(toGross(1.5), 1.79);
+});
+
+test('PV: Festpreis bis 100 kWp', () => {
+  for (const quantity of [10, 30, 100]) {
+    const result = estimate({ service: 'pv-thermografie', quantity });
+    assert.equal(result.net, 690);
+    assert.equal(result.kind, 'festpreis');
+    assert.equal(result.proposed, false);
+  }
+});
+
+test('PV: 1,50 € je kWp über 100 kWp', () => {
+  const result = estimate({ service: 'pv-thermografie', quantity: 250 });
+  assert.equal(result.net, 915);
+  assert.equal(result.kind, 'richtpreis');
+  assert.equal(result.proposed, true);
+  assert.equal(result.lines.length, 2);
+  assert.equal(estimate({ service: 'pv-thermografie', quantity: 500 }).net, 1290);
+});
+
+test('PV: ab 1 MWp Tagessatz', () => {
+  const result = estimate({ service: 'pv-thermografie', quantity: 1000 });
+  assert.equal(result.net, 2500);
+  assert.equal(result.kind, 'tagessatz');
+  assert.equal(result.unit, 'einsatztag');
+  assert.equal(unitLabel(result.unit), 'je Einsatztag');
+});
+
+test('Dach: Fläche über 500 m² und Wärmebild', () => {
+  assert.equal(estimate({ service: 'dachinspektion', quantity: 300 }).net, 590);
+  assert.equal(estimate({ service: 'dachinspektion', quantity: 800 }).net, 710);
+  assert.equal(estimate({ service: 'dachinspektion', quantity: 800, options: ['waermebild'] }).net, 860);
+});
+
+test('Vermessung: weitere Hektar, Volumenberechnung ist inklusive', () => {
+  assert.equal(estimate({ service: 'drohnenvermessung' }).net, 790);
+  assert.equal(estimate({ service: 'drohnenvermessung', quantity: 3 }).net, 1030);
+  // Briefing Abschnitt 4: Die Volumenberechnung steckt im Paket. Es gibt keinen Zuschlag.
+  assert.equal(estimate({ service: 'drohnenvermessung', quantity: 3, options: ['volumen'] }).net, 1030);
+  assert.equal(estimate({ service: 'drohnenvermessung' }).kind, 'festpreis');
+});
+
+test('Baudokumentation: Abo je Monat nach Takt', () => {
+  assert.equal(estimate({ service: 'baudokumentation' }).net, 490);
+  const biweekly = estimate({ service: 'baudokumentation', variant: '14-taegig' });
+  assert.equal(biweekly.net, 890);
+  assert.equal(biweekly.unit, 'monat');
+  assert.equal(estimate({ service: 'baudokumentation', variant: 'woechentlich' }).net, 1490);
+});
+
+test('Preise mit „ab“ sind Richtpreise', () => {
+  const photo = estimate({ service: 'luftaufnahmen', variant: 'foto' });
+  assert.equal(photo.net, 390);
+  assert.equal(photo.from, true);
+  assert.equal(photo.kind, 'richtpreis');
+  assert.equal(estimate({ service: '3d-visualisierung' }).net, 1900);
+});
+
+test('Kitzrettung ist kostenlos', () => {
+  const result = estimate({ service: 'wild-und-landwirtschaft', variant: 'kitzrettung' });
+  assert.equal(result.net, 0);
+  assert.equal(result.kind, 'kostenlos');
+  assert.equal(estimate({ service: 'wild-und-landwirtschaft', variant: 'wildschaden' }).net, 390);
+});
+
+test('Anfahrt: Zonen 2 und 3 kommen dazu, Zone 1 ist inklusive', () => {
+  assert.equal(estimate({ service: 'gebaeudethermografie', travelZone: 'zone-1' }).net, 590);
+  assert.equal(estimate({ service: 'gebaeudethermografie', travelZone: 'zone-2' }).net, 650);
+  assert.equal(estimate({ service: 'gebaeudethermografie', travelZone: 'zone-3' }).net, 710);
+});
+
+test('Unbekannte Eingaben werden ignoriert, Mengen begrenzt', () => {
+  assert.equal(estimate({ service: 'dachinspektion', variant: 'gibt-es-nicht', options: ['gibt-es-nicht'], travelZone: 'x' }).net, 590);
+  assert.equal(estimate({ service: 'dachinspektion', quantity: -5 }).net, 590);
+  assert.equal(estimate({ service: 'dachinspektion', quantity: Number.NaN }).net, 590);
+});

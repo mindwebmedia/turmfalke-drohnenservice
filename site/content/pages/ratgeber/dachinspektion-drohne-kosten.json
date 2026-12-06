@@ -1,0 +1,224 @@
+{
+  "_note": "Ratgeber vom Copy Agenten Ratgeber. Marktpreise mit Quelle, eigene Preise nur über Platzhalter. Die Tabelle stellt vier Verfahren nebeneinander und behauptet keine Ersparnis (research-lead.md Teil E). Kein eigener Preis in Title und Description, weil die Seite auch Hausbesitzer anspricht (FAKTEN_OFFEN.md Z15). Quellen: 03_content/research-ratgeber.md Abschnitt 2. Offene Punkte: 03_content/FAKTEN_OFFEN-ratgeber.md.",
+  "type": "article",
+  "label": "Dachinspektion Kosten",
+  "teaser": "Was eine Dachinspektion mit Drohne kostet, wie sie abläuft, wo ihre Grenzen liegen und wann Gerüst oder Hubsteiger nötig sind.",
+  "seo": {
+    "title": "Dachinspektion Drohne Kosten | {marke}",
+    "description": "Eine Dachinspektion mit Drohne kostet am Markt rund 150 bis 500 Euro für ein Einfamilienhaus. Ablauf, Grenzen und Vergleich mit Gerüst und Hubsteiger.",
+    "primaryKeyword": "dachinspektion drohne kosten",
+    "secondaryKeywords": ["dachinspektion kosten", "dachinspektion drohne", "dachinspektion", "dachcheck", "dachwartung", "sturmschaden dach"]
+  },
+  "hero": {
+    "eyebrow": "Ratgeber",
+    "h1": "Dachinspektion mit Drohne: Kosten, Ablauf und Grenzen",
+    "sub": "Was die Inspektion aus der Luft am Markt kostet, was sie zeigt und wann trotzdem jemand aufs Dach muss. Mit Vergleich zu Begehung, Gerüst und Hubsteiger.",
+    "bullets": ["Marktpreise als Spanne mit Quelle", "Vier Verfahren im Vergleich", "Quellenliste, Stand 03.12.2026"],
+    "primaryCta": { "label": "Preis berechnen", "href": "/anfrage?leistung=dachinspektion", "intent": "calculator" },
+    "secondaryCta": { "label": "Beispielbericht ansehen", "href": "/projekte#beispielbericht", "intent": "sample" },
+    "visual": "hero-ratgeber-dachinspektion-drohne-kosten",
+    "note": "Richtpreis in einer Minute. Kontaktdaten erst am Ende."
+  },
+  "meta": { "publishedAt": "2026-12-03", "readingMinutes": 6 },
+  "sections": [
+    {
+      "type": "articleBody",
+      "summary": {
+        "title": "Kurz gesagt",
+        "text": "Eine Dachinspektion mit Drohne kostet am Markt rund 150 bis 500 Euro für ein Einfamilienhaus, größere Objekte 400 bis 800 Euro. Sie zeigt die ganze Dachfläche in scharfen Bildern, ohne dass jemand hinaufsteigt. Anfassen und reparieren kann sie nicht, dafür braucht es weiter den Dachdecker."
+      },
+      "toc": true,
+      "sections": [
+        {
+          "id": "marktpreise",
+          "title": "Was kostet eine Dachinspektion mit Drohne?",
+          "content": [
+            {
+              "type": "p",
+              "text": "Für ein Einfamilienhaus kostet die Dachinspektion mit Drohne am Markt rund 150 bis 500 Euro. Ein Fachmedium nennt Einstiegspreise ab rund 150 Euro, ein Branchenportal 200 bis 500 Euro bei 100 bis 150 m² Dachfläche. Für größere Wohnhäuser und Gewerbeobjekte werden 400 bis 800 Euro genannt."
+            },
+            {
+              "type": "p",
+              "text": "Der Preis hängt von der Dachfläche, der Zahl der Gebäude, der Lage und vom Bericht ab. Ein Bericht mit Befunden und Prioritäten macht mehr Arbeit als eine Sammlung von Fotos."
+            }
+          ]
+        },
+        {
+          "id": "eigener-preis",
+          "title": "Was kostet die Dachinspektion bei {marke}?",
+          "content": [
+            {
+              "type": "p",
+              "text": "Bei {marke} kostet der Dach und Fassaden Check {preis:dach-check} für Gebäude bis 500 m² Dachfläche. Darüber kommen {preis:dach-m2-zuschlag} je m² über 500 m² Dachfläche dazu. Wärmebilder kosten {preis:dach-waermebild} zusätzlich."
+            },
+            {
+              "type": "p",
+              "text": "Enthalten sind Zoomaufnahmen von Dach und Fassade und der Flugbefund: ein Bericht mit Bild, Lage und Priorität je Befund. Die Anfahrt bis 50 km ab {ort} ist im Preis enthalten. Von 50 bis 100 km kommen {preis:anfahrt-zone-2} dazu, von 100 bis 150 km {preis:anfahrt-zone-3}."
+            },
+            {
+              "type": "callout",
+              "variant": "tip",
+              "title": "Richtpreis für Ihr Dach",
+              "text": "Der Rechner nennt in einer Minute den Richtpreis für Ihr Dach: [Preis berechnen](/anfrage?leistung=dachinspektion). Unternehmen sehen Nettopreise zzgl. USt. Privatkunden sehen über den Umschalter die Preise inklusive 19 % USt."
+            },
+            {
+              "type": "p",
+              "text": "Was die Leistung umfasst, steht auf der Seite [Dachinspektion](/leistungen/dachinspektion). Geflogen wird im [Saarland](/drohnenservice-saarland) und in [Rheinland-Pfalz](/drohnenservice-rheinland-pfalz)."
+            }
+          ]
+        },
+        {
+          "id": "ablauf",
+          "title": "Wie läuft eine Dachinspektion mit Drohne ab?",
+          "content": [
+            { "type": "p", "text": "Eine Dachinspektion mit Drohne läuft in vier Schritten ab. Für die Inspektion eines Einfamilienhauses nennt ein Branchenportal rund 1 Stunde." },
+            {
+              "type": "ol",
+              "items": [
+                "Preis berechnen: Sie nennen Dachfläche und Ort und sehen den Richtpreis.",
+                "Festpreis und Termin: Wir prüfen Standort und Luftraum. Über Wohngrundstücken braucht es die Zustimmung des Eigentümers.",
+                "Flug vor Ort: Erst entsteht die Übersicht. Dann folgen Zoomaufnahmen von First, Kehlen, Anschlüssen, Durchdringungen und Rinnen.",
+                "Flugbefund erhalten: Jeder Befund steht mit Bild und Lage im Bericht, sortiert nach drei Stufen: Zuerst prüfen, Beobachten, Unauffällig."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "vergleich",
+          "title": "Drohne, Begehung, Gerüst, Hubsteiger: Was leistet was?",
+          "content": [
+            {
+              "type": "p",
+              "text": "Die vier Verfahren leisten nicht dasselbe. Die Drohne liefert Bilder. Gerüst und Hubsteiger schaffen einen Arbeitsplatz für die Reparatur. Die Preise der Tabelle lassen sich deshalb nicht gegeneinander aufrechnen."
+            },
+            {
+              "type": "table",
+              "caption": "Vier Wege aufs Dach im Vergleich, Marktpreise mit Quelle",
+              "head": ["Verfahren", "Preis am Markt", "Stärke", "Grenze"],
+              "rows": [
+                ["Drohne", "150 bis 500 Euro für ein Einfamilienhaus (drohnen.de, clean-invoice.com)", "Ganze Dachfläche in Bildern, niemand steigt aufs Dach", "Kein Anfassen, keine Reparatur, kein Blick unter die Deckung"],
+                ["Begehung durch den Dachdecker", "150 bis 350 Euro für Sichtprüfung mit Protokoll (clean-invoice.com)", "Prüfung mit Hand und Auge, kleine Reparaturen sofort", "Absturzsicherung nötig, steile und brüchige Dächer nur mit Aufwand"],
+                ["Gerüst", "6 bis 9 Euro je m² Gerüstfläche, oft mindestens rund 1.200 Euro (sanier.de, meister-job.de)", "Sicherer Arbeitsplatz für Reparatur und Sanierung", "Für eine reine Sichtprüfung viel Aufwand"],
+                ["Hubsteiger", "Miete rund 155 bis 280 Euro netto je Tag, dazu Transport und Versicherung (Vermieter Biberger)", "Kommt nah heran, Reparatur an einzelnen Stellen möglich", "Braucht Zufahrt und Stellfläche, Reichweite begrenzt"]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "Die Berufsgenossenschaft der Bauwirtschaft hält fest: Drohnen können das Absturzrisiko bei Inspektionen von Dach und Fassade deutlich verringern. Seit dem 01.07.2026 fördert sie Drohnen der Klassen C1 und C2 in ihren Mitgliedsbetrieben."
+            }
+          ]
+        },
+        {
+          "id": "drohne-oder-dachdecker",
+          "title": "Wann reicht die Drohne und wann muss jemand aufs Dach?",
+          "content": [
+            {
+              "type": "p",
+              "text": "Die Drohne reicht, wenn Sie wissen wollen, in welchem Zustand das Dach ist. Sie reicht nicht, wenn etwas geprüft werden muss, das im Bild nicht zu sehen ist."
+            },
+            { "type": "h3", "text": "Dafür reicht die Drohne" },
+            {
+              "type": "ul",
+              "items": [
+                "Zustand von Deckung, First, Kehlen und Anschlüssen",
+                "Schäden nach Sturm oder Hagel, mit Datum belegt",
+                "Grundlage für Angebot und Aufmaß",
+                "Dächer, die schwer oder nur mit Risiko zu begehen sind"
+              ]
+            },
+            { "type": "h3", "text": "Dafür muss jemand aufs Dach" },
+            {
+              "type": "ul",
+              "items": [
+                "Reparaturen und Abdichtungen",
+                "Prüfung mit der Hand, ob Ziegel und Bleche fest sitzen",
+                "Feuchte im Dachaufbau und unter der Abdichtung",
+                "Blick in den Dachraum von innen"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "haeufigkeit",
+          "title": "Wie oft sollte ein Dach geprüft werden?",
+          "content": [
+            {
+              "type": "p",
+              "text": "Ein Dach sollte mindestens einmal im Jahr geprüft werden, dazu nach Sturm, Hagel oder schwerem Gewitter. Das empfiehlt der Zentralverband des Deutschen Dachdeckerhandwerks. Auch das Magazin des Verbands der Immobilienverwalter nennt einen jährlichen Prüfturnus."
+            },
+            {
+              "type": "p",
+              "text": "Hintergrund ist die Verkehrssicherungspflicht des Eigentümers. Fällt ein Dachziegel herab und richtet Schaden an, spricht nach einem Urteil des Oberlandesgerichts Stuttgart der erste Anschein für mangelhafte Wartung. Als Sturm gilt in der Gebäudeversicherung meist Wind ab Stärke 8, also ab etwa 62 km/h. Dieser Text ist eine Übersicht und keine Rechtsberatung. Stand: Dezember 2026."
+            },
+            {
+              "type": "callout",
+              "variant": "warning",
+              "title": "Grenzen der Dachinspektion mit Drohne",
+              "text": "Die Drohne sieht nur, was von außen sichtbar ist. Sie prüft nicht, ob Ziegel fest sitzen, und sie misst keine Feuchte im Dachaufbau. Bei Regen, Nebel oder starkem Wind entstehen keine verlässlichen Bilder. Bäume und Überstände können Flächen verdecken. Der Bericht liefert Befunde und Hinweise. Er ist kein Sachverständigengutachten und ersetzt nicht den Dachdecker."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        { "label": "Drohne für Dach und PV Inspektion 2026: Lohnt sich der Einstieg? (Preisangaben)", "url": "https://www.drohnen.de/86794/drohne-fuer-dach-pv-inspektion-2026-lohnt-sich-der-einstieg/", "publisher": "drohnen.de, 14.07.2026", "accessed": "2026-12-03" },
+        { "label": "Dachwartung: Protokoll, Kosten und Checkliste 2026", "url": "https://www.clean-invoice.com/wissen/dachdecker/dachwartung-protokoll-vorteile", "publisher": "Clean Invoice, 05.03.2026", "accessed": "2026-12-03" },
+        { "label": "Gerüstbau: Preise und Kosten", "url": "https://www.sanier.de/geruestbau/preise-und-kosten", "publisher": "sanier.de, 27.10.2025", "accessed": "2026-12-03" },
+        { "label": "Dachdecker Kosten: Stundensatz und Gerüst", "url": "https://meister-job.de/was-kosten-dachdecker/", "publisher": "Meister-Job, 02.09.2026", "accessed": "2026-12-03" },
+        { "label": "Mietkosten für Arbeitsbühnen (Anhängerbühne 13 m, LKW Bühne 20 m)", "url": "https://biberger.de/en/pages/mietkosten", "publisher": "Biberger, Concept-B GmbH", "accessed": "2026-12-03" },
+        { "label": "Arbeitsschutzprämie Drohnen: Anforderungen (Informationsblatt)", "url": "https://www.bgbau.de/fileadmin/Produkte/Arbeitsschutzpraemie/Drohnen_Anforderungen.pdf", "publisher": "BG BAU, 09.11.2026", "accessed": "2026-12-03" },
+        { "label": "Dach über dem Kopf: regelmäßige Überprüfung (mit dem Zentralverband des Deutschen Dachdeckerhandwerks)", "url": "https://web.de/magazine/ratgeber/haus-garten/dach-kopf-regelmaessige-ueberpruefung-34541550", "publisher": "dpa/tmn bei WEB.DE, 11.05.2020", "accessed": "2026-12-03" },
+        { "label": "Wer bei Sturmschäden haftet und zahlt", "url": "https://www.haufe.de/immobilien/verwaltung/sturmschaeden-das-muessen-immobilienverwalter-beachten_258_510194.html", "publisher": "Haufe, 26.10.2026", "accessed": "2026-12-03" },
+        { "label": "Dachwartung mit System", "url": "https://vdiv.de/publikationen/magazine/detail/dachwartung-mit-system", "publisher": "VDIV Deutschland", "accessed": "2026-12-03" },
+        { "label": "Dachinspektion per Drohne: Luftbilder unterstützen Wartung und Schadensfrüherkennung", "url": "https://www.baulinks.de/webplugin/2026/1083.php4", "publisher": "Baulinks, 28.07.2026", "accessed": "2026-12-03" },
+        { "label": "§ 21h Luftverkehrs Ordnung: Betrieb in geografischen Gebieten", "url": "https://www.gesetze-im-internet.de/luftvo_2015/__21h.html", "publisher": "Bundesministerium der Justiz", "accessed": "2026-12-03" }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "title": "Häufige Fragen zur Dachinspektion mit Drohne",
+      "items": [
+        {
+          "question": "Was kostet eine Dachinspektion mit Drohne für ein Einfamilienhaus?",
+          "answer": "Für ein Einfamilienhaus kostet die Dachinspektion mit Drohne am Markt rund 150 bis 500 Euro. Bei {marke} kostet der Dach und Fassaden Check {preis:dach-check} für Gebäude bis 500 m² Dachfläche. Privatkunden sehen über den Umschalter die Preise inklusive 19 % USt. Alle Zuschläge stehen auf der Seite [Preise](/preise)."
+        },
+        {
+          "question": "Ersetzt die Drohne den Dachdecker?",
+          "answer": "Nein, die Drohne ersetzt den Dachdecker nicht. Sie zeigt ihm vorab, wo er hinsehen muss, und erspart oft den ersten Aufstieg. Reparieren, abdichten und prüfen, ob etwas fest sitzt, kann nur der Fachbetrieb. Die Bilder eignen sich als Grundlage für sein Angebot."
+        },
+        {
+          "question": "Brauche ich für den Flug die Zustimmung der Nachbarn?",
+          "answer": "Für Ihr eigenes Wohngrundstück geben Sie die Zustimmung als Eigentümer oder Nutzungsberechtigter selbst. Über fremden Wohngrundstücken darf eine Kameradrohne nur mit ausdrücklicher Zustimmung der Betroffenen fliegen. Wir nehmen das beauftragte Objekt auf. Nachbargrundstücke überfliegen wir nur mit Zustimmung. Mehr dazu im [Ratgeber zu den Regeln für Drohnenflüge](/ratgeber/drohnenflug-regeln-saarland-rheinland-pfalz)."
+        },
+        {
+          "question": "Reichen die Bilder der Drohne nach einem Sturm für die Versicherung?",
+          "answer": "Ob die Bilder der Drohne reichen, entscheidet Ihre Versicherung. Die Aufnahmen zeigen den Zustand des Dachs mit Datum und Lage. Fachleute raten, Schäden mit Fotos zu sichern und schnell zu melden. Der Flugbefund ist kein Sachverständigengutachten, und er sagt nichts zur Höhe des Schadens."
+        },
+        {
+          "question": "Kann die Drohne auch Wärmebilder vom Dach machen?",
+          "answer": "Ja, Wärmebilder vom Dach kosten {preis:dach-waermebild} zusätzlich. Sinnvoll sind sie nur in der Heizperiode und früh am Morgen, wenn es außen deutlich kälter ist als innen. Viele Dachflächen lassen sich von außen aber nicht sicher beurteilen. Was Wärmebilder zeigen, erklärt der [Ratgeber zur Wärmebildkamera](/ratgeber/waermebildkamera-leihen-oder-beauftragen)."
+        }
+      ],
+      "cta": { "label": "Preis berechnen", "href": "/anfrage?leistung=dachinspektion", "intent": "calculator" },
+      "secondaryCta": { "label": "Beispielbericht ansehen", "href": "/projekte#beispielbericht", "intent": "sample" }
+    },
+    {
+      "type": "links",
+      "title": "Weiterlesen: Leistung, Branchen und Preise",
+      "items": [
+        { "label": "Dachinspektion mit der Drohne", "href": "/leistungen/dachinspektion", "text": "Ablauf, Ergebnis und Paket der Leistung." },
+        { "label": "Drohnenservice für Dachdecker und Zimmerer", "href": "/branchen/dachdecker", "text": "Aufmaß und Zustand vor dem Angebot." },
+        { "label": "Drohnenservice für Hausverwaltungen", "href": "/branchen/hausverwaltung", "text": "Grundlage für den Beschluss der Eigentümer." },
+        { "label": "Alle Preise und Rechner", "href": "/preise", "text": "Pakete, Zuschläge und Kosten der Anfahrt." }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "In einer Minute zum Richtpreis für Ihr Dach",
+      "text": "Nennen Sie Dachfläche und Ort. Den Festpreis erhalten Sie schriftlich, bevor wir fliegen.",
+      "bullets": ["Festpreis vor dem Flug", "Bericht mit Prioritätenliste", "Antwort am selben Werktag"],
+      "primary": { "label": "Preis berechnen", "href": "/anfrage?leistung=dachinspektion", "intent": "calculator" },
+      "secondary": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" }
+    }
+  ]
+}

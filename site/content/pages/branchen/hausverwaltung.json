@@ -1,0 +1,125 @@
+{
+  "_note": "Branchenseite Hausverwaltung und Immobilienwirtschaft (Copy Agent Branchen). Recherche und Quellen: 03_content/research-branchen.md, Abschnitt 5. Belege außerhalb der Faktenliste: Haftung für abgelöste Gebäudeteile und für den, der die Unterhaltung übernimmt (§§ 836, 838 BGB: https://www.gesetze-im-internet.de/bgb/__838.html). Hinreichende Tatsachengrundlage statt fester Zahl von Vergleichsangeboten (BGH, 27.03.2026, V ZR 7/25: https://www.lto.de/recht/nachrichten/n/bgh-vzr725-weg-beschluesse-erhaltungsmassnahmen-vergleichsangebote). Einberufungsfrist mindestens drei Wochen (§ 24 Abs. 4 WEG). GdW Arbeitshilfe 94 (Mieter früh informieren, Grundsatzbeschluss in Eigentümergemeinschaften, Drohne ersetzt keine Fachkraft, Wärmebrücken an Fensterrahmen und Balkonen, PV zwischen den Prüfterminen): https://www.gdw.de/media/2023/04/gdw-ah-94_drohnenfluege.pdf. AG München, 05.01.2026, 222 C 2/26 (angekündigter Flug für ein Dachaufmaß zulässig, Eilverfahren). Musterbedingungen des GDV, VGB 2022 A 20.1.1 (Dächer in ordnungsgemäßem Zustand halten). Jährliche Dachwartung (VDIV Magazin 3/2025). Keine Preiszahl in Title und Description, weil eine Eigentümergemeinschaft wie ein Verbraucher zu behandeln sein kann (ungeprüft, siehe 03_content/FAKTEN_OFFEN-branchen.md). Dachfläche im Rechenbeispiel ist ein Beispielwert, der Button übergibt 800 m² an den Rechner. Weitere Annahme: Festpreis für Anlagen mit mehreren Gebäuden.",
+  "type": "industry",
+  "teaser": "Für Hausverwaltungen: Zustand von Dach und Fassade als Bericht mit Prioritäten, als Grundlage für Beschluss und Vergabe.",
+  "seo": {
+    "title": "Dachinspektion für Hausverwaltung | {marke}",
+    "description": "Dachinspektion für die Hausverwaltung im Saarland und in Rheinland-Pfalz: Zustand von Dach und Fassade als Bericht mit Prioritäten für den Beschluss.",
+    "primaryKeyword": "dachinspektion hausverwaltung",
+    "secondaryKeywords": ["dachinspektion drohne", "dachwartung", "dachcheck", "fassadeninspektion", "sturmschaden dach"]
+  },
+  "hero": {
+    "eyebrow": "Für Verwaltung und Eigentümer",
+    "h1": "Dachinspektion per Drohne für Hausverwaltung und Eigentümer",
+    "sub": "Der Zustand von Dach und Fassade ist unklar, die Eigentümer wollen eine Grundlage. Die Dachinspektion gibt der Hausverwaltung einen Bericht mit Bildern und Prioritäten in die Hand.",
+    "bullets": ["Bericht mit Prioritätenliste", "Bericht in 3 Werktagen", "Im Saarland und in Rheinland-Pfalz"],
+    "primaryCta": { "label": "Preis berechnen", "href": "/anfrage?leistung=dachinspektion", "intent": "calculator" },
+    "secondaryCta": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" },
+    "visual": "hero-branche-hausverwaltung",
+    "priceFrom": "dach-check",
+    "note": "Richtpreis in einer Minute. Kontaktdaten erst am Ende."
+  },
+  "sections": [
+    {
+      "type": "problem",
+      "title": "Was Verwaltungen bei Dach und Fassade unter Druck setzt",
+      "items": [
+        { "icon": "shield", "title": "Verkehrssicherung", "text": "Löst sich ein Ziegel und kommt jemand zu Schaden, geht es um die Unterhaltung des Dachs. Das Gesetz nimmt auch den in die Pflicht, der die Unterhaltung des Gebäudes übernommen hat." },
+        { "icon": "users", "title": "Beschluss braucht Tatsachen", "text": "Für Erhaltungsmaßnahmen verlangt der Bundesgerichtshof eine hinreichende Tatsachengrundlage (Urteil vom 27.03.2026). Eine feste Zahl von Angeboten verlangt er nicht." },
+        { "icon": "eye", "title": "Dach nicht einsehbar", "text": "Bei der Objektbegehung bleiben Dachflächen, Kehlen und Kamine vom Boden aus verborgen." }
+      ],
+      "conclusion": "Der Flug ersetzt nicht die Wartung durch den Dachdecker. Er zeigt, was oben los ist, mit Bild, Lage und Priorität."
+    },
+    {
+      "type": "useCases",
+      "id": "einsaetze",
+      "title": "Typische Einsätze: Dachinspektion, Wärmebild und PV Anlage",
+      "items": [
+        { "icon": "roof", "title": "Zustand von Dach und Fassade", "text": "Zoomaufnahmen von Deckung, Anschlüssen, Kaminen und Fassade. Jeder Befund bekommt eine Priorität.", "href": "/leistungen/dachinspektion", "linkLabel": "Zur Dachinspektion" },
+        { "icon": "thermal", "title": "Wärmebild der Gebäudehülle", "text": "In der Heizperiode zeigen Wärmebilder auffällige Stellen, zum Beispiel an Fensterrahmen und Balkonen.", "href": "/leistungen/gebaeudethermografie", "linkLabel": "Zur Gebäudethermografie" },
+        { "icon": "solar", "title": "PV Anlage auf dem Dach", "text": "Wärmebild und Sichtprüfung der Module zwischen den Prüfterminen der Elektrofachkraft.", "href": "/leistungen/pv-thermografie", "linkLabel": "Zur PV Thermografie" },
+        { "icon": "camera", "title": "Bilder für Exposé und Akte", "text": "Luftaufnahmen der Wohnanlage für Vermietung, Verkauf und die Unterlagen der Eigentümer.", "href": "/leistungen/luftaufnahmen", "linkLabel": "Zu den Luftaufnahmen" }
+      ],
+      "cta": { "label": "Preis berechnen", "href": "/anfrage?leistung=dachinspektion", "intent": "calculator" }
+    },
+    {
+      "type": "process",
+      "id": "ablauf",
+      "tone": "muted",
+      "title": "So passt der Bericht in Begehung, Beschluss und Vergabe",
+      "steps": [
+        { "title": "Objektbegehung", "text": "Der Flugbefund ergänzt Ihr Begehungsprotokoll um das Dach: ein Bericht mit Bild, Lage und Priorität je Befund." },
+        { "title": "Einladung", "text": "Der Bericht geht als PDF mit der Einladung an die Eigentümer. Die Frist der Einberufung soll mindestens 3 Wochen betragen." },
+        { "title": "Beschluss und Vergabe", "text": "In der Versammlung zeigen Sie die Bilder im Online Viewer. Danach kalkulieren alle angefragten Dachdecker auf denselben Bildern." },
+        { "title": "Wartung", "text": "Ein Flug im Jahr zeigt Veränderungen zum Vorjahr und gehört in die Objektakte." }
+      ],
+      "note": "Unser Ablauf: Preis berechnen, Festpreis und Termin, Flug vor Ort, Flugbefund erhalten."
+    },
+    {
+      "type": "richText",
+      "id": "rechenbeispiel",
+      "title": "Rechenbeispiel: Wohnanlage mit 800 m² Dachfläche",
+      "content": [
+        {
+          "type": "table",
+          "head": ["Posten", "Beispiel"],
+          "rows": [
+            ["Objekt", "Wohnanlage mit 800 m² Dachfläche (Beispielwert)"],
+            ["Paket", "Dach und Fassaden Check für {preis:dach-check} bis 500 m² Dachfläche"],
+            ["Zuschlag", "300 m² zu je {preis:dach-m2-zuschlag}"],
+            ["Auf Wunsch", "Wärmebild dazu für {preis:dach-waermebild}"],
+            ["Ihr Aufwand", "Bewohner vorab informieren, zum Beispiel per Aushang"],
+            ["Festpreis", "Antwort am selben Werktag bei Anfragen bis 15 Uhr"],
+            ["Flugbefund", "innerhalb von 3 Werktagen nach dem Flug"]
+          ]
+        },
+        { "type": "p", "text": "Über den Umschalter sehen Sie alle Preise auch inklusive 19 % USt." }
+      ],
+      "cta": { "label": "Preis berechnen", "href": "/anfrage?leistung=dachinspektion&m2=800", "intent": "calculator" }
+    },
+    {
+      "type": "cta",
+      "id": "partner",
+      "tone": "muted",
+      "title": "Viele Objekte im Bestand: das Partner Abo für Verwaltungen",
+      "text": "Im Partner Abo sind 2 oder 4 Einsätze im Monat fest eingeplant. So kommt jedes Objekt Ihres Bestands planbar an die Reihe, zum festen Monatspreis.",
+      "primary": { "label": "Zum Partner Abo", "href": "/partner", "intent": "link" },
+      "showPhone": false
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "title": "Häufige Fragen aus der Hausverwaltung zur Dachinspektion",
+      "items": [
+        {
+          "question": "Das macht doch unser Dachdecker. Wozu die Drohne?",
+          "answer": "Der Dachdecker bleibt für Wartung und Reparatur zuständig. Der Flug liefert vorher einen Bericht, der nicht von dem Betrieb stammt, der später das Angebot schreibt. Mit denselben Bildern können Sie mehrere Betriebe anfragen und die Angebote vergleichen."
+        },
+        {
+          "question": "Erfüllen wir mit dem Bericht unsere Verkehrssicherungspflicht?",
+          "answer": "Das können wir nicht zusagen, und der Flugbefund ist kein Sachverständigengutachten. Er hält den sichtbaren Zustand von Dach und Fassade an einem Tag fest, mit Bild und Lage. Der Verband GdW schreibt in seiner Arbeitshilfe 94, dass Drohnen die Begehung durch eine Fachkraft nicht ersetzen."
+        },
+        {
+          "question": "Müssen die Bewohner dem Flug zustimmen?",
+          "answer": "Ob jeder Bewohner dem Drohnenflug einzeln zustimmen muss, ist nicht abschließend geklärt. Über Wohngrundstücken braucht eine Kameradrohne die Zustimmung des Eigentümers oder Nutzungsberechtigten. Das Amtsgericht München hat im Januar 2026 einen angekündigten Flug für ein Dachaufmaß an einem Mietshaus gebilligt. Informieren Sie die Bewohner deshalb vorab über Zweck und Tag des Flugs, zum Beispiel per Aushang."
+        },
+        {
+          "question": "Was kostet die Dachinspektion bei mehreren Häusern?",
+          "answer": "Der Dach und Fassaden Check kostet {preis:dach-check} für ein Gebäude bis 500 m² Dachfläche. Für jeden weiteren m² kommen {preis:dach-m2-zuschlag} dazu. Für Anlagen mit mehreren Gebäuden nennen wir einen Festpreis für die ganze Anlage."
+        },
+        {
+          "question": "Was hat die Gebäudeversicherung davon?",
+          "answer": "Ein Bericht mit Datum zeigt, wie das Dach vor einem Schaden aussah. Die Musterbedingungen der Versicherer verlangen, versicherte Sachen und besonders Dächer stets in ordnungsgemäßem Zustand zu erhalten. Ob Ihr Versicherer den Bericht anerkennt, entscheidet er selbst."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "In einer Minute zum Richtpreis für Ihre Wohnanlage",
+      "text": "Nennen Sie Dachfläche und Ort, eine Schätzung reicht. Wir fliegen für Verwaltungen im Saarland und in Rheinland-Pfalz.",
+      "bullets": ["Unverbindlich und kostenlos", "Festpreis vor dem Flug", "Antwort am selben Werktag"],
+      "primary": { "label": "Preis berechnen", "href": "/anfrage?leistung=dachinspektion", "intent": "calculator" },
+      "secondary": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" }
+    }
+  ]
+}

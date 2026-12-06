@@ -1,0 +1,253 @@
+{
+  "_note": "Ratgeber vom Copy Agenten Ratgeber. Keine Rechtsberatung, fester Satz steht im Kasten am Ende. Behörden beider Länder sind über die Liste des Luftfahrt Bundesamts belegt (research-ratgeber.md R5.4, R5.8, R5.9). Nicht belegt und deshalb nicht genannt: Mindestdeckung der Haftpflicht, Namen der Datenschutzaufsicht, einzelne Kontrollzonen der Region. Für dieses Thema gibt es in keywords.md keine Zeile, die Keywords stammen aus dem Platzhalter des Architekten. Die Aussage zu Drohne und Zeugnis hängt an FAKTEN_OFFEN.md Z10 und Z13. Offene Punkte: 03_content/FAKTEN_OFFEN-ratgeber.md.",
+  "type": "article",
+  "label": "Regeln für Drohnenflüge",
+  "teaser": "Was Auftraggeber über gewerbliche Drohnenflüge wissen müssen: Kategorien, Abstände, Zustimmungen, Behörden, Versicherung und Datenschutz.",
+  "seo": {
+    "title": "Drohnenflug Regeln im Überblick | {marke}",
+    "description": "Drohnenflug Regeln für Auftraggeber: bis 120 m Höhe, in Sichtweite, registriert und versichert. Kategorien und Behörden in {gebiet}.",
+    "primaryKeyword": "drohnenflug regeln",
+    "secondaryKeywords": ["drohne fliegen saarland", "drohne fliegen rheinland-pfalz", "drohnenpilot"]
+  },
+  "hero": {
+    "eyebrow": "Ratgeber",
+    "h1": "Drohnenflug Regeln im Saarland und in Rheinland-Pfalz",
+    "sub": "Was gewerbliche Auftraggeber wissen müssen: EU Regeln, Kategorien, geografische Gebiete, zuständige Behörden in beiden Ländern, Versicherung und Datenschutz.",
+    "bullets": ["Behörden beider Länder mit Quelle", "Gebiete und Abstände in einer Tabelle", "Keine Rechtsberatung, Stand 03.12.2026"],
+    "primaryCta": { "label": "Preis berechnen", "href": "/anfrage", "intent": "calculator" },
+    "secondaryCta": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" },
+    "visual": "hero-ratgeber-drohnenflug-regeln-saarland-rheinland-pfalz",
+    "note": "Richtpreis in einer Minute. Kontaktdaten erst am Ende."
+  },
+  "meta": { "publishedAt": "2026-12-03", "readingMinutes": 7 },
+  "sections": [
+    {
+      "type": "articleBody",
+      "summary": {
+        "title": "Kurz gesagt",
+        "text": "Gewerbliche Drohnenflüge sind in der Kategorie offen ohne Genehmigung erlaubt: bis 120 m Höhe, in Sichtweite und mit Abstand zu Unbeteiligten. Der Betreiber muss registriert und versichert sein, der Pilot braucht einen Nachweis. Über Wohngrundstücken, an Industrieanlagen, Bundesfernstraßen, Bahnanlagen und Flugplätzen gelten Zustimmungen oder Abstände ab 100 m."
+      },
+      "toc": true,
+      "sections": [
+        {
+          "id": "grundregeln",
+          "title": "Welche Regeln gelten für gewerbliche Drohnenflüge?",
+          "content": [
+            {
+              "type": "p",
+              "text": "Für gewerbliche Drohnenflüge gelten dieselben Regeln wie für private. Das Luftrecht unterscheidet nicht nach dem Zweck, sondern nach dem Risiko. Grundlage ist die Durchführungsverordnung (EU) 2019/947 mit drei Kategorien: offen, speziell und zulassungspflichtig."
+            },
+            {
+              "type": "p",
+              "text": "Viele Inspektionen, Vermessungen und Luftaufnahmen lassen sich in der Kategorie offen fliegen. Dort gilt: Startmasse unter 25 kg, Flug in Sichtweite, höchstens 120 m über Grund, kein Überflug von Menschenansammlungen. Eine Genehmigung vorab braucht es dann nicht."
+            }
+          ]
+        },
+        {
+          "id": "kategorien",
+          "title": "Was bedeuten die Unterkategorien A1, A2 und A3?",
+          "content": [
+            {
+              "type": "p",
+              "text": "Die Unterkategorie legt fest, wie nah die Drohne an unbeteiligte Personen heran darf. Sie hängt von der Klasse der Drohne ab."
+            },
+            {
+              "type": "table",
+              "caption": "Unterkategorien der Kategorie offen und die Kategorie speziell",
+              "head": ["Kategorie", "Drohne", "Abstand", "Nachweis"],
+              "rows": [
+                ["A1", "Klasse C0 (unter 250 g) und C1 (unter 900 g)", "Kein Überflug von Menschenansammlungen", "Kompetenznachweis A1/A3 ab Klasse C1"],
+                ["A2", "Klasse C2 (unter 4 kg)", "30 m zu Unbeteiligten, im Langsamflug 5 m", "EU Fernpilotenzeugnis A2"],
+                ["A3", "bis 25 kg, auch ältere Drohnen ohne Klasse", "150 m zu Wohngebieten, Gewerbegebieten, Industriegebieten und Erholungsgebieten", "Kompetenznachweis A1/A3"],
+                ["Speziell", "alles außerhalb dieser Grenzen", "nach Risikobewertung", "Betriebsgenehmigung"]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "Inspektionen an Gebäuden brauchen Nähe zu bebauten Flächen. Dafür eignet sich die Unterkategorie A2 mit einer Drohne der Klasse C2. Bei {marke} gilt: Geflogen wird mit der DJI Matrice 5T (Klasse C2) und mit EU Fernpilotenzeugnis A2."
+            }
+          ]
+        },
+        {
+          "id": "nachweise",
+          "title": "Was muss ein Drohnenbetreiber nachweisen können?",
+          "content": [
+            { "type": "p", "text": "Drei Nachweise sollte Ihnen jeder Betreiber zeigen können: Registrierung, Kompetenz des Piloten und Versicherung." },
+            {
+              "type": "ul",
+              "items": [
+                "Registrierung: Betreiber registrieren sich beim Luftfahrt Bundesamt, sobald die Drohne 250 g wiegt oder eine Kamera trägt. Die Nummer steht auf jeder Drohne.",
+                "Kompetenz: Den Kompetenznachweis A1/A3 gibt es nach einer Online Prüfung mit 40 Fragen. Für das Zeugnis A2 kommen Selbststudium und eine Theorieprüfung dazu. Beide gelten 5 Jahre.",
+                "Versicherung: § 43 Luftverkehrsgesetz schreibt eine Haftpflichtversicherung vor. Der Nachweis ist bei jedem Flug mitzuführen."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "gebiete",
+          "title": "Wo gelten Abstände, Zustimmungen oder Freigaben?",
+          "content": [
+            {
+              "type": "p",
+              "text": "In geografischen Gebieten darf nur mit Abstand, Zustimmung oder Freigabe geflogen werden. § 21h der Luftverkehrs Ordnung zählt sie auf. Welche Gebiete an einem Standort gelten, zeigt die Karte der Digitalen Plattform Unbemannte Luftfahrt (dipul)."
+            },
+            {
+              "type": "table",
+              "caption": "Geografische Gebiete nach § 21h Luftverkehrs Ordnung (Auswahl)",
+              "head": ["Gebiet", "Regel"],
+              "rows": [
+                ["Wohngrundstücke", "Nur mit ausdrücklicher Zustimmung von Eigentümer oder Nutzungsberechtigtem, enge Ausnahmen"],
+                ["Industrieanlagen, Krankenhäuser, Polizei, oberste und obere Behörden von Bund und Ländern", "100 m Abstand, sonst nur mit ausdrücklicher Zustimmung des Betreibers oder der Stelle"],
+                ["Bundesfernstraßen, Bundeswasserstraßen, Bahnanlagen", "100 m Abstand. Ausnahme: Zustimmung, oder Flughöhe stets kleiner als der seitliche Abstand über 10 m"],
+                ["Flugplätze und Flughäfen", "1,5 km um Flugplätze, sonst mit Zustimmung der Flugleitung. 1 km um Flughäfen und Anflugsektoren"],
+                ["Kontrollzonen", "Nur mit Freigabe der Flugverkehrskontrolle"],
+                ["Naturschutzgebiete und Nationalparks", "Nur mit Zustimmung der Naturschutzbehörde oder unter engen Bedingungen"],
+                ["Unfallorte und Einsatzorte", "100 m Abstand, sonst Zustimmung der Einsatzleitung"]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "Für Auftraggeber heißt das: Ihre Zustimmung als Eigentümer oder Betreiber der Anlage ist oft die Voraussetzung für den Flug. Vor jedem Einsatz prüfen wir, ob und unter welchen Auflagen am Standort geflogen werden darf."
+            }
+          ]
+        },
+        {
+          "id": "behoerden",
+          "title": "Welche Behörden sind in beiden Ländern zuständig?",
+          "content": [
+            {
+              "type": "p",
+              "text": "Zuständig ist je nach Frage das Luftfahrt Bundesamt oder die Luftfahrtbehörde des Landes. Anträge auf eine Betriebsgenehmigung aus dem Saarland und aus Rheinland-Pfalz bearbeitet das Luftfahrt Bundesamt direkt."
+            },
+            {
+              "type": "table",
+              "caption": "Zuständigkeiten im Saarland und in Rheinland-Pfalz",
+              "head": ["Aufgabe", "Saarland", "Rheinland-Pfalz"],
+              "rows": [
+                ["Registrierung und Nachweise der Piloten", "Luftfahrt Bundesamt", "Luftfahrt Bundesamt"],
+                ["Betriebsgenehmigung in der Kategorie speziell", "Luftfahrt Bundesamt", "Luftfahrt Bundesamt"],
+                ["Ausnahmen in geografischen Gebieten und Aufsicht", "Ministerium für Umwelt, Klima, Mobilität, Agrar und Verbraucherschutz, Referat F/2 Luftfahrt", "Landesbetrieb Mobilität Rheinland-Pfalz, Fachgruppe Luftverkehr, Hahn Flughafen"],
+                ["Naturschutzgebiete", "Naturschutzbehörde", "Naturschutzbehörde"],
+                ["Datenschutz", "Datenschutzaufsicht des Landes", "Datenschutzaufsicht des Landes"]
+              ]
+            },
+            {
+              "type": "p",
+              "text": "Wer eine Betriebsgenehmigung braucht, muss Zeit einplanen. Das Luftfahrt Bundesamt schätzt die Wartezeit bis zum Beginn der Bearbeitung bei Erstanträgen auf deutlich mehr als sechs Monate."
+            }
+          ]
+        },
+        {
+          "id": "datenschutz",
+          "title": "Was gilt für Datenschutz und Bildrechte?",
+          "content": [
+            {
+              "type": "p",
+              "text": "Der gewerbliche Einsatz von Kameradrohnen fällt unter die Datenschutz Grundverordnung, sobald Personen erkennbar erfasst werden. Die Datenschutzaufsichtsbehörden empfehlen: niemanden ohne Einwilligung filmen, die Privatsphäre achten und nur dort fliegen, wo Rechte Dritter nicht verletzt werden."
+            },
+            {
+              "type": "p",
+              "text": "Auch das Urheberrecht zählt. Luftaufnahmen geschützter Werke, zum Beispiel von Kunstwerken im Freien, fallen laut Bundesgerichtshof nicht unter die Panoramafreiheit. Unsere Arbeitsweise: Wir nehmen das beauftragte Objekt auf. Nachbargrundstücke überfliegen wir nur mit Zustimmung."
+            }
+          ]
+        },
+        {
+          "id": "auftraggeber",
+          "title": "Was sollten Auftraggeber vor dem Flug klären?",
+          "content": [
+            { "type": "p", "text": "Auftraggeber sollten vor dem Flug fünf Punkte klären: Zustimmung, Information, Nachweise, Standort und Vorlauf." },
+            {
+              "type": "ol",
+              "items": [
+                "Zustimmung: Geben Sie als Eigentümer oder Betreiber der Anlage Ihre Zustimmung schriftlich.",
+                "Information: Sagen Sie Mietern, Mitarbeitern und Nachbarn, wann geflogen wird.",
+                "Nachweise: Lassen Sie sich Registrierung, Zeugnis des Piloten und Versicherung zeigen.",
+                "Standort: Nennen Sie Bahnlinie, Bundesstraße, Klinik oder Flugplatz in der Nähe.",
+                "Vorlauf: Planen Sie Zeit ein, wenn Zustimmungen Dritter oder eine Ausnahme nötig sind."
+              ]
+            },
+            {
+              "type": "callout",
+              "variant": "tip",
+              "title": "Standort prüfen lassen",
+              "text": "Sie nennen Objekt und Ort, wir prüfen Standort und Luftraum und nennen den Festpreis: [Preis berechnen](/anfrage). Geflogen wird im [Saarland](/drohnenservice-saarland) und in [Rheinland-Pfalz](/drohnenservice-rheinland-pfalz). Was wir fliegen, zeigt die Seite [Leistungen](/leistungen)."
+            },
+            {
+              "type": "callout",
+              "variant": "warning",
+              "title": "Grenzen dieser Übersicht",
+              "text": "Dieser Text ist eine Übersicht und keine Rechtsberatung. Stand: Dezember 2026. Er sagt nicht, ob ein Flug an einem bestimmten Ort erlaubt ist. Das hängt vom Standort, von der Drohne und vom Zweck ab. Maßgeblich sind die Verordnungen, die Karte von dipul und die Auskunft der zuständigen Behörde."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        { "label": "Durchführungsverordnung (EU) 2019/947, konsolidierte Fassung", "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:02019R0947-20220404", "publisher": "EUR-Lex", "accessed": "2026-12-03" },
+        { "label": "Open Category: Klassen, Unterkategorien, Abstände", "url": "https://www.easa.europa.eu/en/node/119320", "publisher": "EASA", "accessed": "2026-12-03" },
+        { "label": "Kategorie offen", "url": "https://dipul.bund.de/homepage/en/information/categorizing-drone-operations/open-category", "publisher": "Digitale Plattform Unbemannte Luftfahrt", "accessed": "2026-12-03" },
+        { "label": "Mindestalter und Versicherungspflicht", "url": "https://www.dipul.bund.de/homepage/en/information/general/minimum-age-and-mandatory-insurance", "publisher": "Digitale Plattform Unbemannte Luftfahrt", "accessed": "2026-12-03" },
+        { "label": "Karte der geografischen Gebiete (Map Tool)", "url": "https://www.dipul.bund.de", "publisher": "Digitale Plattform Unbemannte Luftfahrt", "accessed": "2026-12-03" },
+        { "label": "§ 21h Luftverkehrs Ordnung: Betrieb in geografischen Gebieten", "url": "https://www.gesetze-im-internet.de/luftvo_2015/__21h.html", "publisher": "Bundesministerium der Justiz", "accessed": "2026-12-03" },
+        { "label": "§ 21i Luftverkehrs Ordnung: Erteilung einer Genehmigung", "url": "https://www.gesetze-im-internet.de/luftvo_2015/__21i.html", "publisher": "Bundesministerium der Justiz", "accessed": "2026-12-03" },
+        { "label": "§ 21a Luftverkehrs Ordnung: Verfahren und Behörden in der Kategorie offen", "url": "https://www.gesetze-im-internet.de/luftvo_2015/__21a.html", "publisher": "Bundesministerium der Justiz", "accessed": "2026-12-03" },
+        { "label": "§ 21b Luftverkehrs Ordnung: Behörden in der Kategorie speziell", "url": "https://www.gesetze-im-internet.de/luftvo_2015/__21b.html", "publisher": "Bundesministerium der Justiz", "accessed": "2026-12-03" },
+        { "label": "Betriebsgenehmigungen: Zuständigkeit und Bearbeitungszeit", "url": "https://www.lba.de/DE/Drohnen/Betriebsgenehmigungen/Betriebsgenehmigungen_node.html", "publisher": "Luftfahrt Bundesamt", "accessed": "2026-12-03" },
+        { "label": "Betreiberregistrierung", "url": "https://www.lba.de/DE/Drohnen/UAS_Betreiberregistrierung/UAS_Betreiberregistrierung_node.html", "publisher": "Luftfahrt Bundesamt", "accessed": "2026-12-03" },
+        { "label": "Anforderungen an Fernpiloten und Gebühren", "url": "https://www.lba.de/DE/Drohnen/Fernpiloten/Anforderungen_Fernpiloten_node.html", "publisher": "Luftfahrt Bundesamt", "accessed": "2026-12-03" },
+        { "label": "Fragen und Antworten zu Drohnen (Nachtflug, gewerbliche Nutzung, Ausnahmen)", "url": "https://www.lba.de/DE/Drohnen/FAQ/Uebersicht_FAQ_node.html", "publisher": "Luftfahrt Bundesamt", "accessed": "2026-12-03" },
+        { "label": "Landesluftfahrtbehörde Saarland", "url": "https://www.lba.de/DE/Presse/Landesluftfahrtbehoerden/Einzelne_Behoerden/Saarland.html", "publisher": "Luftfahrt Bundesamt", "accessed": "2026-12-03" },
+        { "label": "Landesluftfahrtbehörden Rheinland-Pfalz", "url": "https://www.lba.de/DE/Presse/Landesluftfahrtbehoerden/Einzelne_Behoerden/Rheinland_Pfalz.html", "publisher": "Luftfahrt Bundesamt", "accessed": "2026-12-03" },
+        { "label": "Positionspapier zur Nutzung von Kameradrohnen durch nicht öffentliche Stellen (16.01.2019)", "url": "https://www.lda.brandenburg.de/sixcms/media.php/9/Apr19_Kameradrohnen.pdf", "publisher": "Datenschutzkonferenz", "accessed": "2026-12-03" },
+        { "label": "Bundesgerichtshof zu Drohnenaufnahmen und Panoramafreiheit, Urteil vom 23.10.2024, I ZR 67/23", "url": "https://www.lto.de/recht/nachrichten/n/izr6723-bgh-drohnen-urheberrecht-bilder-vg-bild-kunst", "publisher": "Legal Tribune Online", "accessed": "2026-12-03" }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "title": "Häufige Fragen zu den Regeln für Drohnenflüge",
+      "items": [
+        {
+          "question": "Braucht ein gewerblicher Drohnenflug eine Genehmigung?",
+          "answer": "Nein, in der Kategorie offen braucht ein gewerblicher Drohnenflug keine Genehmigung vorab. Voraussetzung sind höchstens 120 m Flughöhe, Sichtkontakt, die passende Klasse der Drohne und die Abstände zu Unbeteiligten. In geografischen Gebieten kommen Zustimmungen oder Freigaben dazu. Alles darüber hinaus gehört in die Kategorie speziell und braucht eine Betriebsgenehmigung."
+        },
+        {
+          "question": "Darf eine Drohne über mein Firmengelände fliegen?",
+          "answer": "Ja, über Ihr Firmengelände darf eine Drohne mit Ihrer Zustimmung fliegen, solange kein weiteres Gebiet betroffen ist. An Industrieanlagen ist im Abstand von 100 m die ausdrückliche Zustimmung des Betreibers nötig. Als Betreiber der Anlage geben Sie diese Zustimmung selbst. Liegen Bahnlinie, Bundesstraße oder ein Nachbarbetrieb daneben, gelten deren Abstände zusätzlich."
+        },
+        {
+          "question": "Darf eine Drohne nachts fliegen?",
+          "answer": "Ja, Nachtflüge mit der Drohne sind laut Luftfahrt Bundesamt ohne besondere Genehmigung möglich. Die Drohne braucht ein grünes Blinklicht, und der Pilot muss sie sehen können. Für Wärmebilder von Gebäuden ist das wichtig, denn sie entstehen früh am Morgen vor Sonnenaufgang."
+        },
+        {
+          "question": "Welche Versicherung braucht ein Drohnenbetreiber?",
+          "answer": "Ein Drohnenbetreiber braucht eine Haftpflichtversicherung für Schäden an Dritten. Das schreibt § 43 Luftverkehrsgesetz vor. Der Nachweis muss beim Flug dabei sein, sonst liegt eine Ordnungswidrigkeit vor. Bei der Registrierung fragt das Luftfahrt Bundesamt Versicherer und Nummer der Police ab."
+        },
+        {
+          "question": "Wer lässt Ausnahmen im Saarland und in Rheinland-Pfalz zu?",
+          "answer": "Ausnahmen für geografische Gebiete lässt die Luftfahrtbehörde des Landes zu. Im Saarland ist das das Referat Luftfahrt im Ministerium für Umwelt, Klima, Mobilität, Agrar und Verbraucherschutz. In Rheinland-Pfalz ist es die Fachgruppe Luftverkehr des Landesbetriebs Mobilität am Flughafen Hahn. Die Behörde kann die Zustimmung des Grundstückseigentümers als Nachweis verlangen."
+        }
+      ],
+      "cta": { "label": "Preis berechnen", "href": "/anfrage", "intent": "calculator" },
+      "secondaryCta": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" }
+    },
+    {
+      "type": "links",
+      "title": "Weiterlesen: Technik, Leistungen und Einsatzgebiet",
+      "items": [
+        { "label": "Technik: Drohne, Sensoren, Sicherheit", "href": "/technik", "text": "Womit wir fliegen und messen." },
+        { "label": "Alle Leistungen im Überblick", "href": "/leistungen", "text": "Zehn Leistungen mit Preis und Ergebnis." },
+        { "label": "Dachinspektion mit der Drohne", "href": "/leistungen/dachinspektion", "text": "Zoomaufnahmen von Dach und Fassade mit Flugbefund." },
+        { "label": "Drohnenservice im Saarland", "href": "/drohnenservice-saarland", "text": "Einsatz und Anfahrt im Saarland." },
+        { "label": "Drohnenservice in Rheinland-Pfalz", "href": "/drohnenservice-rheinland-pfalz", "text": "Einsatz und Anfahrt in Rheinland-Pfalz." }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Wir prüfen Standort und Luftraum vor jedem Einsatz",
+      "text": "Nennen Sie Objekt und Ort. Den Festpreis erhalten Sie schriftlich, bevor wir fliegen.",
+      "bullets": ["Festpreis vor dem Flug", "EU Fernpilotenzeugnis A2", "Antwort am selben Werktag"],
+      "primary": { "label": "Preis berechnen", "href": "/anfrage", "intent": "calculator" },
+      "secondary": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" }
+    }
+  ]
+}

@@ -1,0 +1,410 @@
+{
+  "_note": "Leistungsseite Industrieinspektion, Copy Agent Leistungen B. Reihenfolge nach Auftrag: erster Bildschirm, Belege, Problem, Ergebnis, Ablauf, Preise mit Rechner, Vergleich, Technik, Für wen, Fragen, verwandte Leistungen, Abschluss. Kein Block viewer, weil es keine Demo einer Industrieinspektion gibt. Der Suchbegriff Brückeninspektion ist bewusst nicht bedient: Bauwerksprüfungen an Brücken bieten wir nicht an. Quellen außerhalb der Faktenliste: Zustimmung des Betreibers im Abstand von 100 m zu Industrieanlagen: https://www.gesetze-im-internet.de/luftvo_2015/__21h.html. Eingewiesene Personen gelten als beteiligt: https://www.easa.europa.eu/en/faq/116453. Keine Flüge in explosionsgefährdeten Bereichen mit nicht geschützten Geräten, Startplatz absperren: DGUV Information 208-058, Ausgabe August 2026, https://publikationen.dguv.de/widgets/pdf/download/article/3820. Blankes Metall und Wärmebild: Testo, Pocket Guide Thermografie, https://media.testo.com/media/7c/7f/3e525eb0ed5e/Pocket-Guide-Thermography-short-DE.pdf. Mitbestimmung des Betriebsrats: https://www.gesetze-im-internet.de/betrvg/__87.html. Wind bei Start und Landung 12 m/s: https://enterprise.dji.com/matrice-5t/specs. Alles Weitere in 03_content/research-leistungen-b.md. Offene Annahmen (Umfang je Einsatz und Einsatztag, Geheimhaltung, Einweisung im Werk, kein Explosionsschutz) in 03_content/FAKTEN_OFFEN-leistungen-b.md.",
+  "type": "service",
+  "teaser": "Hallendach, Fassade, Schornstein und Rohrbrücke aus der Luft geprüft. Der Flugbefund nennt jeden Befund mit Bild, Lage und Priorität.",
+  "seo": {
+    "title": "Drohneninspektion ab {preis:industrie-einsatz} netto | {marke}",
+    "description": "Drohneninspektion im Saarland und in Rheinland-Pfalz: Hallendach, Fassade, Schornstein und Rohrbrücke mit Zoom und Wärmebild. Je Einsatz ab {preis:industrie-einsatz} netto.",
+    "primaryKeyword": "drohneninspektion",
+    "secondaryKeywords": [
+      "inspektion drohne"
+    ]
+  },
+  "hero": {
+    "eyebrow": "Industrieinspektion",
+    "h1": "Drohneninspektion für Industrie im Saarland und in Rheinland-Pfalz",
+    "sub": "Hallendach, Fassade, Schornstein und Rohrbrücke prüfen wir aus der Luft, ohne Gerüst und Hubsteiger. Nach der Drohneninspektion wissen Sie, was zuerst zu tun ist.",
+    "bullets": [
+      "Bericht mit Prioritätenliste",
+      "Wärmebild und Zoom in einem Einsatz",
+      "Festpreis vor dem Flug"
+    ],
+    "primaryCta": {
+      "label": "Preis berechnen",
+      "href": "/anfrage?leistung=industrieinspektion",
+      "intent": "calculator"
+    },
+    "secondaryCta": {
+      "label": "Beispielbericht ansehen",
+      "href": "/projekte#beispielbericht",
+      "intent": "sample"
+    },
+    "visual": "hero-industrieinspektion",
+    "priceFrom": "industrie-einsatz",
+    "note": "Richtpreis in einer Minute. Kontaktdaten erst am Ende."
+  },
+  "sections": [
+    {
+      "type": "trust",
+      "items": [
+        {
+          "icon": "price",
+          "label": "Festpreis vor dem Flug"
+        },
+        {
+          "icon": "report",
+          "label": "Bericht statt Bilderflut"
+        },
+        {
+          "icon": "thermal",
+          "label": "Wärmebild mit 1280 × 1024 Pixeln"
+        },
+        {
+          "icon": "shield",
+          "label": "EU Fernpilotenzeugnis A2"
+        }
+      ]
+    },
+    {
+      "type": "problem",
+      "title": "Was die Inspektion von Hallen und Anlagen schwer macht",
+      "items": [
+        {
+          "icon": "factory",
+          "title": "Hoch und schwer zugänglich",
+          "text": "Hallendach, Schornstein, Rohrbrücke und Fassade erreicht man nur mit Hubsteiger, Gerüst oder Seil."
+        },
+        {
+          "icon": "alert",
+          "title": "Aufstieg für eine reine Sichtprüfung",
+          "text": "Auch wenn nur nachgesehen werden soll, steigt jemand in die Höhe. Das braucht Sicherung und Zeit."
+        },
+        {
+          "icon": "clock",
+          "title": "Geprüft wird, wenn es tropft",
+          "text": "Ist der Zugang aufwendig, wird seltener nachgesehen. Lose Bleche, verstopfte Rinnen oder Risse fallen dann erst auf, wenn Wasser in der Halle steht."
+        },
+        {
+          "icon": "image",
+          "title": "Fotos ohne Ort",
+          "text": "Nach der Begehung liegen viele Bilder im Ordner. Welche Stelle am Dach gemeint ist, weiß nur, wer oben war."
+        }
+      ],
+      "conclusion": "Die Inspektion aus der Luft braucht weder Gerüst noch Hubsteiger. Sie erhalten Befunde mit Bild und Lage."
+    },
+    {
+      "type": "deliverables",
+      "id": "ergebnis",
+      "tone": "muted",
+      "title": "Das bekommen Sie nach der Drohneninspektion",
+      "items": [
+        {
+          "icon": "report",
+          "title": "Flugbefund als PDF",
+          "text": "Der Flugbefund ist Ihr Bericht: jeder Befund mit Bild, Lage und Priorität, verständlich beschrieben.",
+          "format": "PDF"
+        },
+        {
+          "icon": "checklist",
+          "title": "Prioritätenliste auf Seite 1",
+          "text": "Drei Stufen: Zuerst prüfen, Beobachten, Unauffällig. Ihre Instandhaltung weiß, womit sie anfängt."
+        },
+        {
+          "icon": "zoom",
+          "title": "Zoomaufnahmen der Bauteile",
+          "text": "Details wie lose Bleche, Risse, Rost oder beschädigte Dämmung, aufgenommen aus sicherem Abstand."
+        },
+        {
+          "icon": "thermal",
+          "title": "Wärmebilder",
+          "text": "Das Wärmebild zeigt Stellen, die wärmer oder kälter sind als ihre Umgebung. Die Ursache klärt Ihr Fachbetrieb."
+        },
+        {
+          "icon": "monitor",
+          "title": "Online Viewer",
+          "text": "Alle Befunde im Browser. Den Link geben Sie an Instandhaltung, Fachbetrieb oder Versicherung weiter.",
+          "format": "Link"
+        }
+      ],
+      "visual": "bericht-beispiel",
+      "note": "Abbildung zeigt einen Beispielbericht. Kein Kundenprojekt.",
+      "cta": {
+        "label": "Preis berechnen",
+        "href": "/anfrage?leistung=industrieinspektion",
+        "intent": "calculator"
+      },
+      "secondaryCta": {
+        "label": "Beispielbericht ansehen",
+        "href": "/projekte#beispielbericht",
+        "intent": "sample"
+      }
+    },
+    {
+      "type": "process",
+      "id": "ablauf",
+      "title": "So läuft die Drohneninspektion ab: vier Schritte",
+      "steps": [
+        {
+          "title": "Preis berechnen",
+          "text": "Sie wählen einzelnen Einsatz oder Einsatztag und beschreiben das Objekt. Der Rechner zeigt sofort den Richtpreis.",
+          "duration": "1 Minute"
+        },
+        {
+          "title": "Festpreis und Termin",
+          "text": "Sie erhalten den Festpreis oder eine Rückfrage zum Prüfumfang. Vor dem Termin klären wir die Zustimmung des Betreibers und die Sicherheitsregeln des Werks und prüfen Standort und Luftraum.",
+          "duration": "am selben Werktag"
+        },
+        {
+          "title": "Flug vor Ort",
+          "text": "Nach der Einweisung im Werk fliegen wir die vereinbarten Bauteile ab: erst die Übersicht, dann die Details mit Zoom und Wärmebild. Start und Landeplatz sperren wir ab."
+        },
+        {
+          "title": "Flugbefund erhalten",
+          "text": "Sie erhalten den Flugbefund als PDF und den Link zum Online Viewer.",
+          "duration": "3 Werktage"
+        }
+      ],
+      "note": "Die Fristen gelten für Anfragen an Werktagen bis 15 Uhr. Beim Einsatztag nennen wir den Termin für den Flugbefund im Festpreis."
+    },
+    {
+      "type": "pricing",
+      "id": "preise",
+      "tone": "muted",
+      "title": "Was kostet eine Drohneninspektion?",
+      "packages": [
+        {
+          "name": "Industrieinspektion je Einsatz",
+          "priceId": "industrie-einsatz",
+          "description": "Für ein einzelnes Objekt, zum Beispiel ein Hallendach oder einen Schornstein von außen.",
+          "features": [
+            "Zoomaufnahmen der vereinbarten Bauteile",
+            "Wärmebild, wo es etwas aussagt",
+            "Flugbefund mit Prioritätenliste",
+            "Befunde im Online Viewer",
+            "Anfahrt bis 50 km ab {ort}"
+          ],
+          "note": "Flugbefund in 3 Werktagen.",
+          "highlight": true,
+          "cta": {
+            "label": "Preis berechnen",
+            "href": "/anfrage?leistung=industrieinspektion&variante=einsatz",
+            "intent": "calculator"
+          }
+        },
+        {
+          "name": "Industrieinspektion Einsatztag",
+          "priceId": "industrie-einsatztag",
+          "description": "Für mehrere Objekte auf einem Gelände an einem Tag.",
+          "features": [
+            "Ein ganzer Tag vor Ort",
+            "Flugbefund mit Prioritätenliste je Objekt",
+            "Befunde im Online Viewer",
+            "Anfahrt bis 50 km ab {ort}"
+          ],
+          "note": "Den Termin für den Flugbefund nennen wir im Festpreis.",
+          "cta": {
+            "label": "Preis berechnen",
+            "href": "/anfrage?leistung=industrieinspektion&variante=einsatztag",
+            "intent": "calculator"
+          }
+        }
+      ],
+      "note": "Unternehmen sehen Nettopreise zzgl. USt. Privatkunden sehen über den Umschalter die Preise inklusive 19 % USt.",
+      "cta": {
+        "label": "Preis berechnen",
+        "href": "/anfrage?leistung=industrieinspektion",
+        "intent": "calculator"
+      }
+    },
+    {
+      "type": "calculator",
+      "id": "rechner",
+      "title": "Richtpreis für Ihre Inspektion in einer Minute",
+      "service": "industrieinspektion",
+      "note": "Richtpreis nach Ihren Angaben. Der Festpreis folgt, wenn Prüfumfang, Standort und Luftraum geklärt sind."
+    },
+    {
+      "type": "compare",
+      "title": "Drohne, Hubsteiger oder Gerüst: was wofür taugt",
+      "intro": "Die Drohne ersetzt den Blick, nicht die Hand. Für Reparatur und Messung am Bauteil braucht es weiter den Zugang.",
+      "criterionLabel": "Kriterium",
+      "columns": [
+        "Drohne",
+        "Hubsteiger",
+        "Gerüst oder Seil"
+      ],
+      "highlightColumn": 0,
+      "rows": [
+        {
+          "label": "Zugang",
+          "values": [
+            "Aus der Luft, niemand steigt auf",
+            "Stellfläche und Bediener",
+            "Aufbau oder Anschlagpunkte"
+          ]
+        },
+        {
+          "label": "Personen in der Höhe",
+          "values": [
+            "Keine",
+            "Ja, im Korb",
+            "Ja"
+          ]
+        },
+        {
+          "label": "Prüfung",
+          "values": [
+            "Sehen und Wärmebild, ohne Berührung",
+            "Sehen, Tasten, Messen",
+            "Sehen, Tasten, Messen, Reparieren"
+          ]
+        },
+        {
+          "label": "Ergebnis",
+          "values": [
+            "Flugbefund mit Bild, Lage und Priorität",
+            "Fotos und Notizen des Prüfers",
+            "Fotos und Notizen des Prüfers"
+          ]
+        },
+        {
+          "label": "Grenze",
+          "values": [
+            "Keine Wanddicke, kein Ex Bereich",
+            "Reichweite und tragfähiger Untergrund",
+            "Aufwand und Standzeit"
+          ]
+        }
+      ],
+      "note": "Eigene Einschätzung für typische Hallen und Anlagen."
+    },
+    {
+      "type": "tech",
+      "tone": "muted",
+      "title": "Technik für die Drohneninspektion in Kürze",
+      "intro": "Geflogen wird mit der DJI Matrice 5T.",
+      "groups": [
+        {
+          "specs": [
+            {
+              "label": "Zoom",
+              "value": "Tele 252 mm, bis 176 fach Hybridzoom",
+              "note": "Details aus sicherem Abstand zu Bauteil und Anlage."
+            },
+            {
+              "label": "Wärmebildkamera",
+              "value": "1280 × 1024 Pixel",
+              "note": "Viermal so viele Bildpunkte wie bei üblichen 640 × 512 Pixeln."
+            },
+            {
+              "label": "Thermische Empfindlichkeit",
+              "value": "bis 50 mK",
+              "note": "Kleine Temperaturunterschiede werden sichtbar."
+            },
+            {
+              "label": "Messgenauigkeit",
+              "value": "±2 °C oder ±2 %",
+              "note": "Der größere Wert gilt. Absolute Temperaturen sind Richtwerte, für den Befund zählt der Unterschied."
+            }
+          ]
+        }
+      ],
+      "note": "Herstellerangaben, abgerufen am 03.12.2026. Alle Werte stehen auf der Seite [Technik](/technik)."
+    },
+    {
+      "type": "useCases",
+      "title": "Für wen sich die Drohneninspektion lohnt",
+      "items": [
+        {
+          "icon": "factory",
+          "title": "Industrie und Gewerbe",
+          "text": "Instandhaltung und Arbeitssicherheit: Zustand von Hallendach, Fassade und Anlagen ohne Aufstieg.",
+          "href": "/branchen/industrie",
+          "linkLabel": "Zur Branche Industrie"
+        },
+        {
+          "icon": "shield",
+          "title": "Versicherungen und Sachverständige",
+          "text": "Bilddaten mit Datum und Lage nach Sturm oder Hagel. Die Bewertung bleibt bei Ihnen.",
+          "href": "/branchen/versicherungen",
+          "linkLabel": "Zur Branche Versicherungen"
+        },
+        {
+          "icon": "building",
+          "title": "Hausverwaltung und Immobilien",
+          "text": "Gewerbeobjekte im Bestand: Dach und Fassade als Grundlage für Erhaltungsmaßnahmen.",
+          "href": "/branchen/hausverwaltung",
+          "linkLabel": "Zur Branche Hausverwaltung"
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "tone": "muted",
+      "title": "Häufige Fragen zur Drohneninspektion",
+      "items": [
+        {
+          "question": "Was kostet eine Drohneninspektion?",
+          "answer": "Eine Drohneninspektion kostet je Einsatz ab {preis:industrie-einsatz}. Ein ganzer Einsatztag für mehrere Objekte auf einem Gelände kostet {preis:industrie-einsatztag}. Enthalten sind Flug, Auswertung, Flugbefund und die Anfahrt bis 50 km ab {ort}. Den Festpreis nennen wir schriftlich, sobald der Prüfumfang feststeht. Alle Preise stehen auf der Seite [Preise](/preise)."
+        },
+        {
+          "question": "Muss der Betrieb für die Inspektion stillstehen?",
+          "answer": "In der Regel nicht, denn für die Drohneninspektion muss niemand an die Anlage heran. Frei bleiben müssen der Start und Landeplatz und der Bereich unter der Flugbahn. Zu unbeteiligten Personen gilt ein Abstand von mindestens 30 m. Beschäftigte, die eingewiesen sind, gelten als beteiligt. Die Ausnahme: Was im Flugbereich ruhen muss, zum Beispiel ein Kran, legen wir vor dem Termin mit Ihnen fest."
+        },
+        {
+          "question": "Bei welchem Wetter wird geflogen?",
+          "answer": "Geflogen wird bei trockenem Wetter und guter Sicht. Bei Regen, Nebel oder starkem Wind verschieben wir die Inspektion und stimmen einen neuen Termin mit Ihnen ab. Der Hersteller nennt für Start und Landung der Drohne höchstens 12 m/s Wind. Ob geflogen wird, entscheiden wir am Flugtag vor Ort."
+        },
+        {
+          "question": "Braucht der Flug über unserem Werk eine Genehmigung?",
+          "answer": "Für den Flug über Ihrem Werk braucht es Ihre ausdrückliche Zustimmung als Betreiber. Im Abstand von 100 m zu Industrieanlagen darf nur mit dieser Zustimmung geflogen werden. Wir holen sie vor dem Flug schriftlich ein. Liegen fremde Anlagen, Bundesfernstraßen oder Bahnanlagen in der Nähe, gelten weitere Abstände. Vor jedem Einsatz prüfen wir, ob und unter welchen Auflagen am Standort geflogen werden darf. Alle Abstände im Überblick zeigt der [Ratgeber zu den Regeln für Drohnenflüge](/ratgeber/drohnenflug-regeln-saarland-rheinland-pfalz)."
+        },
+        {
+          "question": "Was passiert mit Aufnahmen von Anlagen und Beschäftigten?",
+          "answer": "Aufnahmen von Anlagen und Beschäftigten dienen nur dem Auftrag. Wir nehmen das beauftragte Objekt auf. Nachbargrundstücke überfliegen wir nur mit Zustimmung. Beschäftigte sind nicht Ziel der Aufnahmen, ihr Verhalten wird nicht ausgewertet.\n\nUnser Rat: Binden Sie Datenschutzbeauftragten und Betriebsrat vor dem Flug ein. Eine Vereinbarung zur Geheimhaltung unterschreiben wir auf Wunsch vor dem Flug."
+        },
+        {
+          "question": "Was kann die Drohneninspektion nicht?",
+          "answer": "Die Drohneninspektion ist eine Sichtprüfung mit Kamera und Wärmebild, ohne Berührung. Sie misst keine Wanddicken und sieht nicht unter Dämmung, Beschichtung oder Ablagerungen. Blankes Metall spiegelt Wärmestrahlung, dort sagt das Wärmebild wenig aus. In explosionsgefährdeten Bereichen und im Inneren von Behältern fliegen wir nicht, denn die Drohne hat keinen Explosionsschutz."
+        },
+        {
+          "question": "Ersetzt der Flugbefund eine vorgeschriebene Prüfung oder ein Gutachten?",
+          "answer": "Nein, der Flugbefund ist kein Sachverständigengutachten und ersetzt keine vorgeschriebene Prüfung. Er liefert Befunde und Hinweise mit Bild und Lage. Ihr Prüfer, Fachbetrieb oder Sachverständiger kann die Daten als Grundlage für die eigene Bewertung nutzen."
+        }
+      ]
+    },
+    {
+      "type": "links",
+      "source": "related",
+      "title": "Verwandte Leistungen, Branchen und Regionen",
+      "items": [
+        {
+          "label": "PV Thermografie",
+          "href": "/leistungen/pv-thermografie",
+          "text": "Die PV Anlage auf dem Hallendach mit der Wärmebildkamera prüfen."
+        },
+        {
+          "label": "Dachinspektion",
+          "href": "/leistungen/dachinspektion",
+          "text": "Dach und Fassade einzelner Gebäude zum Festpreis."
+        },
+        {
+          "label": "Drohnenvermessung",
+          "href": "/leistungen/drohnenvermessung",
+          "text": "Aufmaß und 3D Modell von Halle und Gelände aus demselben Einsatz."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "In einer Minute zum Richtpreis für Ihre Inspektion",
+      "text": "Beschreiben Sie Objekt und Standort. Den Festpreis erhalten Sie schriftlich, bevor wir fliegen.",
+      "bullets": [
+        "Festpreis vor dem Flug",
+        "Bericht mit Prioritätenliste",
+        "Antwort am selben Werktag"
+      ],
+      "primary": {
+        "label": "Preis berechnen",
+        "href": "/anfrage?leistung=industrieinspektion",
+        "intent": "calculator"
+      },
+      "secondary": {
+        "label": "Rückruf anfordern",
+        "href": "/kontakt#rueckruf",
+        "intent": "callback"
+      }
+    }
+  ]
+}

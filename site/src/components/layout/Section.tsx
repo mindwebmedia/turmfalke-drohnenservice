@@ -1,0 +1,71 @@
+import type { ReactNode } from 'react';
+import type { Tone } from '@/content/types';
+import { cn } from '@/lib/cn';
+import { Inline } from '@/components/ui/Inline';
+
+interface SectionProps {
+  id?: string;
+  /** Hintergrund des Blocks. Setzt data-tone, die Farben wechseln über tokens.css. */
+  tone?: Tone;
+  /** page = volle Inhaltsbreite, narrow = Lesebreite. */
+  width?: 'page' | 'narrow';
+  /** Weniger Abstand oben und unten. */
+  compact?: boolean;
+  /** Name des Blocks, zum Beispiel "faq". Für Tests und Gestaltung (data-block). */
+  block?: string;
+  label?: string;
+  className?: string;
+  children: ReactNode;
+}
+
+/** Rahmen jedes Blocks: Abstand, Breite, Ton. Viel Weißraum, keine Linien zwischen den Blöcken (Apple Fassung). */
+export function Section({ id, tone = 'default', width = 'page', compact = false, block, label, className, children }: SectionProps) {
+  return (
+    <section
+      id={id}
+      data-tone={tone}
+      data-block={block}
+      aria-label={label}
+      className={cn('bg-bg text-ink', compact ? 'py-section-sm' : 'py-section', className)}
+    >
+      <div className={cn('mx-auto w-full px-gutter', width === 'narrow' ? 'max-w-narrow' : 'max-w-page')}>{children}</div>
+    </section>
+  );
+}
+
+interface BlockHeaderProps {
+  eyebrow?: string;
+  title?: string;
+  intro?: string;
+  /** Zentriert (Apple Fassung): für Blöcke, die etwas zeigen (Technik, Kacheln, Preise, Ablauf, Abschluss). */
+  center?: boolean;
+  className?: string;
+}
+
+/**
+ * Kopf eines Blocks (design-system.md 8.22, Apple Fassung): kleine Zeile in Ultraviolett, große kurze H2, ein Satz darunter.
+ * Links für Blöcke mit Lesetext (Fragen, Text, Formulare), zentriert für Blöcke, die etwas zeigen.
+ * Blendet sich beim Scrollen dezent ein (data-reveal, nur ohne reduzierte Bewegung).
+ */
+export function BlockHeader({ eyebrow, title, intro, center = false, className }: BlockHeaderProps) {
+  if (!eyebrow && !title && !intro) return null;
+  return (
+    <header data-reveal className={cn('mb-head', center ? 'mx-auto max-w-[46rem] text-center' : 'max-w-[42rem]', className)}>
+      {eyebrow ? (
+        <p className="mb-3 text-base font-semibold text-brand">
+          <Inline text={eyebrow} />
+        </p>
+      ) : null}
+      {title ? (
+        <h2 className="text-h2 text-ink">
+          <Inline text={title} hyphens />
+        </h2>
+      ) : null}
+      {intro ? (
+        <p className={cn('mt-4 text-lead text-ink-muted lg:mt-5', center && 'mx-auto max-w-[40rem]')}>
+          <Inline text={intro} />
+        </p>
+      ) : null}
+    </header>
+  );
+}

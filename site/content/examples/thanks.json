@@ -1,0 +1,37 @@
+{
+  "_placeholder": true,
+  "_note": "Beispielseite für den Seitentyp thanks. Immer noindex. In der Vorschau zeigt die Seite zusätzlich den Hinweis, dass nichts versendet wird.",
+  "type": "thanks",
+  "label": "Danke",
+  "seo": {
+    "title": "Danke für Ihre Anfrage | {marke}",
+    "description": "Ihre Anfrage ist bei uns angekommen. Wir prüfen Standort und Luftraum und melden uns am selben Werktag mit Festpreis und Terminvorschlag.",
+    "primaryKeyword": "anfrage gesendet",
+    "secondaryKeywords": []
+  },
+  "hero": {
+    "h1": "Danke, Ihre Anfrage ist angekommen",
+    "sub": "Wir melden uns am selben Werktag mit Festpreis und Terminvorschlag.",
+    "secondaryCta": { "label": "Zur Startseite", "href": "/", "intent": "link" }
+  },
+  "sections": [
+    {
+      "type": "process",
+      "title": "So geht es weiter",
+      "steps": [
+        { "title": "Wir prüfen Ihre Angaben", "text": "Standort, Luftraum und Umfang des Einsatzes.", "duration": "heute" },
+        { "title": "Sie erhalten den Festpreis", "text": "Per E-Mail, mit Terminvorschlag.", "duration": "am selben Werktag" },
+        { "title": "Sie entscheiden", "text": "Erst mit Ihrer Zusage wird der Auftrag verbindlich." }
+      ]
+    },
+    {
+      "type": "links",
+      "title": "In der Zwischenzeit",
+      "items": [
+        { "label": "Beispielbericht ansehen", "href": "/projekte#beispielbericht", "text": "So sieht ein Befundbericht aus." },
+        { "label": "Technik und Verfahren", "href": "/technik", "text": "Womit wir fliegen und messen." },
+        { "label": "Ratgeber", "href": "/ratgeber", "text": "Antworten auf häufige Fragen." }
+      ]
+    }
+  ]
+}

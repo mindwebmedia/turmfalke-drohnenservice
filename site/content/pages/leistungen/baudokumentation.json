@@ -1,0 +1,421 @@
+{
+  "_note": "Leistungsseite Baudokumentation, Copy Agent Leistungen B. Reihenfolge nach Auftrag: erster Bildschirm, Belege, Problem, Ergebnis, Ablauf, Preise mit Rechner, Vergleich, Technik, Für wen, Fragen, verwandte Leistungen, Abschluss. Kein Block viewer: Für den Vergleich zweier Bauzustände fehlen Modus und deckungsgleiche Bilder (03_content/SCHEMA_WUENSCHE-leistungen-b.md). Quellen außerhalb der Faktenliste: Übersichtsaufnahmen zum Baufortschritt, Personen nur schemenhaft, keine Kontrolle von Verhalten oder Leistung, Betriebsrat: Orientierungshilfe Videoüberwachung der Datenschutzkonferenz, Stand 17.07.2020, Abschnitte 5.1 und 5.4, https://datenschutzkonferenz-online.de/media/oh/20200903_oh_vü_dsk.pdf. Eingewiesene Personen gelten als beteiligt: https://www.easa.europa.eu/en/faq/116453. Dokumentation des Bauablaufs in Leistungsphase 8: https://www.gesetze-im-internet.de/hoai_2013/anlage_10.html. Wind bei Start und Landung 12 m/s: https://enterprise.dji.com/matrice-5t/specs. Wiederholte Flugrouten: https://www.baulinks.de/webplugin/2026/1643.php4. Startplatz absperren: DGUV Information 208-058. Alles Weitere in 03_content/research-leistungen-b.md. Offene Annahmen in 03_content/FAKTEN_OFFEN-leistungen-b.md.",
+  "type": "service",
+  "teaser": "Ein Flug im Monat hält den Bautenstand fest: Orthofoto, Vergleich zum Vormonat und kurzer Film, mit Datum und zum festen Preis.",
+  "seo": {
+    "title": "Baudokumentation mit Drohne | {marke}",
+    "description": "Baudokumentation mit Drohne im Saarland und in Rheinland-Pfalz: Orthofoto, Vergleich zum Vormonat, Film. Baustellen Abo für {preis:baustellen-abo-monatlich} netto im Monat.",
+    "primaryKeyword": "baudokumentation drohne",
+    "secondaryKeywords": [
+      "baustellendokumentation",
+      "baudokumentation",
+      "baustellendokumentation drohne",
+      "baustellen zeitraffer",
+      "baustellenkamera",
+      "beweissicherung bau"
+    ]
+  },
+  "hero": {
+    "eyebrow": "Baudokumentation im Abo",
+    "h1": "Baudokumentation mit Drohne im Saarland und in Rheinland-Pfalz",
+    "sub": "Jeden Monat derselbe Blick von oben: Die Baudokumentation mit Drohne belegt Ihren Bautenstand mit Datum, maßhaltigem Luftbild und Vergleich zum Vormonat.",
+    "bullets": [
+      "Orthofoto, Vergleich zum Vormonat, Film",
+      "Bericht in 3 Werktagen nach jedem Flug",
+      "Anfahrt bis 50 km inklusive"
+    ],
+    "primaryCta": {
+      "label": "Preis berechnen",
+      "href": "/anfrage?leistung=baudokumentation",
+      "intent": "calculator"
+    },
+    "secondaryCta": {
+      "label": "Beispielbericht ansehen",
+      "href": "/projekte#beispielbericht",
+      "intent": "sample"
+    },
+    "visual": "hero-baudokumentation",
+    "priceFrom": "baustellen-abo-monatlich",
+    "note": "Richtpreis in einer Minute. Kontaktdaten erst am Ende."
+  },
+  "sections": [
+    {
+      "type": "trust",
+      "items": [
+        {
+          "icon": "price",
+          "label": "Festpreis vor dem Flug"
+        },
+        {
+          "icon": "repeat",
+          "label": "Dieselbe Route bei jedem Flug"
+        },
+        {
+          "icon": "shield",
+          "label": "EU Fernpilotenzeugnis A2"
+        },
+        {
+          "icon": "pin",
+          "label": "Basis Ottweiler"
+        }
+      ]
+    },
+    {
+      "type": "problem",
+      "title": "Woran Baudokumentation auf der Baustelle scheitert",
+      "intro": "Der Bautenstand wird ständig gebraucht: im Bautagebuch, bei der Abschlagsrechnung, im Gespräch über einen Nachtrag. Belegt ist er selten.",
+      "items": [
+        {
+          "icon": "camera",
+          "title": "Fotos ohne festen Standpunkt",
+          "text": "Handyfotos von der Begehung zeigen Ausschnitte. Vier Wochen später fehlt derselbe Blickwinkel, und der Vergleich bleibt Gefühl."
+        },
+        {
+          "icon": "calendar",
+          "title": "Bautenstand ohne Datum und Maß",
+          "text": "Bei Abschlagsrechnung, Verzug oder Nachtrag fragt jeder, wie weit die Baustelle an diesem Tag war. Ohne datiertes Bild bleibt die Antwort eine Behauptung."
+        },
+        {
+          "icon": "ruler",
+          "title": "Flächen und Mengen nach Augenmaß",
+          "text": "Lagerflächen, Mieten und Aushub werden geschätzt. Für Abrechnung und Planung fehlt ein Bild, in dem sich messen lässt."
+        }
+      ],
+      "conclusion": "Ein fester Flugtermin liefert allen Beteiligten denselben Stand: von oben, maßhaltig und mit Datum."
+    },
+    {
+      "type": "deliverables",
+      "id": "ergebnis",
+      "tone": "muted",
+      "title": "Das bekommen Sie nach jedem Flug",
+      "intro": "Jeder Flug endet mit denselben vier Unterlagen.",
+      "items": [
+        {
+          "icon": "report",
+          "title": "Flugbefund als PDF",
+          "text": "Der Flugbefund ist Ihr Bericht zum Flug: Luftbild mit Datum, Vergleich zum Vormonat und die sichtbaren Veränderungen in Stichpunkten.",
+          "format": "PDF"
+        },
+        {
+          "icon": "map",
+          "title": "Orthofoto der Baustelle",
+          "text": "Ein Orthofoto ist ein maßhaltiges Luftbild. Es zeigt die ganze Baustelle senkrecht von oben. Strecken und Flächen lassen sich darin messen.",
+          "format": "Online Viewer"
+        },
+        {
+          "icon": "history",
+          "title": "Vergleich mit dem Vormonat",
+          "text": "Zwei Stände nebeneinander, geflogen auf derselben Route. Sie sehen, was seit dem letzten Flug gebaut, bewegt oder gelagert wurde."
+        },
+        {
+          "icon": "film",
+          "title": "Kurzer Film je Flug",
+          "text": "Ein kurzer Film in 4K für Bauherrn, Investoren und Ihre eigenen Kanäle.",
+          "format": "Video"
+        }
+      ],
+      "visual": "detail-baustelle-vergleich",
+      "note": "Beispiel zur Veranschaulichung. Kein Kundenprojekt.",
+      "cta": {
+        "label": "Preis berechnen",
+        "href": "/anfrage?leistung=baudokumentation",
+        "intent": "calculator"
+      },
+      "secondaryCta": {
+        "label": "Beispielbericht ansehen",
+        "href": "/projekte#beispielbericht",
+        "intent": "sample"
+      }
+    },
+    {
+      "type": "process",
+      "id": "ablauf",
+      "title": "So läuft die Baudokumentation mit Drohne ab: vier Schritte",
+      "steps": [
+        {
+          "title": "Preis berechnen",
+          "text": "Sie wählen den Takt der Flüge. Der Rechner nennt sofort den Richtpreis.",
+          "duration": "1 Minute"
+        },
+        {
+          "title": "Festpreis und Termin",
+          "text": "Wir prüfen Standort und Luftraum und stimmen die Flugtage mit Ihrer Bauleitung ab. Sie erhalten den Festpreis schriftlich.",
+          "duration": "am selben Werktag"
+        },
+        {
+          "title": "Flug vor Ort",
+          "text": "Wir fliegen bei jedem Termin dieselbe gespeicherte Route. Ihre Bauleitung weist die Beschäftigten vorher ein, der Flugweg ist mit dem Kranführer abgestimmt."
+        },
+        {
+          "title": "Flugbefund erhalten",
+          "text": "Nach jedem Flug erhalten Sie Flugbefund, Orthofoto, Vergleich und Film über einen Link.",
+          "duration": "3 Werktage"
+        }
+      ],
+      "note": "Die Antwort am selben Werktag gilt für Anfragen an Werktagen bis 15 Uhr."
+    },
+    {
+      "type": "pricing",
+      "id": "preise",
+      "tone": "muted",
+      "title": "Was kostet die Baudokumentation mit Drohne?",
+      "intro": "Der Preis richtet sich nach dem Takt der Flüge. Jeder Preis gilt je Baustelle.",
+      "packages": [
+        {
+          "name": "Baustellen Abo",
+          "priceId": "baustellen-abo-monatlich",
+          "description": "Ein Flug im Monat je Baustelle.",
+          "features": [
+            "Orthofoto der Baustelle mit Datum",
+            "Vergleich mit dem Vormonat",
+            "Kurzer Film je Flug",
+            "Flugbefund in 3 Werktagen",
+            "Anfahrt bis 50 km ab {ort}"
+          ],
+          "highlight": true,
+          "cta": {
+            "label": "Preis berechnen",
+            "href": "/anfrage?leistung=baudokumentation&variante=monatlich",
+            "intent": "calculator"
+          }
+        },
+        {
+          "name": "Baustellen Abo 14 tägig",
+          "priceId": "baustellen-abo-14-taegig",
+          "description": "Ein Flug alle 14 Tage je Baustelle.",
+          "features": [
+            "Alle Ergebnisse des Baustellen Abos",
+            "Vergleich mit dem letzten Flug",
+            "Für Erdarbeiten und Rohbau"
+          ],
+          "cta": {
+            "label": "Preis berechnen",
+            "href": "/anfrage?leistung=baudokumentation&variante=14-taegig",
+            "intent": "calculator"
+          }
+        },
+        {
+          "name": "Baustellen Abo wöchentlich",
+          "priceId": "baustellen-abo-woechentlich",
+          "description": "Ein Flug je Woche je Baustelle.",
+          "features": [
+            "Alle Ergebnisse des Baustellen Abos",
+            "Vergleich mit der Vorwoche",
+            "Für Bauphasen mit engem Terminplan"
+          ],
+          "cta": {
+            "label": "Preis berechnen",
+            "href": "/anfrage?leistung=baudokumentation&variante=woechentlich",
+            "intent": "calculator"
+          }
+        }
+      ],
+      "note": "Unternehmen sehen Nettopreise zzgl. USt. Privatkunden sehen über den Umschalter die Preise inklusive 19 % USt. Laufzeit und Flugtage stehen im Festpreis.",
+      "cta": {
+        "label": "Preis berechnen",
+        "href": "/anfrage?leistung=baudokumentation",
+        "intent": "calculator"
+      }
+    },
+    {
+      "type": "calculator",
+      "id": "rechner",
+      "title": "Richtpreis für Ihre Baustelle in einer Minute",
+      "service": "baudokumentation",
+      "note": "Richtpreis nach Ihren Angaben. Der Festpreis folgt, wenn Standort und Luftraum geprüft sind."
+    },
+    {
+      "type": "compare",
+      "title": "Drohne, feste Baustellenkamera oder Fotos von der Begehung",
+      "intro": "Drei Wege, den Baufortschritt festzuhalten. Sie ergänzen sich.",
+      "criterionLabel": "Kriterium",
+      "columns": [
+        "Drohne im Abo",
+        "Feste Baustellenkamera",
+        "Fotos bei der Begehung"
+      ],
+      "highlightColumn": 0,
+      "rows": [
+        {
+          "label": "Blickwinkel",
+          "values": [
+            "Senkrecht von oben, immer dieselbe Route",
+            "Ein fester Standort, schräg",
+            "Vom Boden, wechselnd"
+          ]
+        },
+        {
+          "label": "Maßstab",
+          "values": [
+            "Orthofoto zum Messen",
+            "Kein Maßstab",
+            "Kein Maßstab"
+          ]
+        },
+        {
+          "label": "Takt",
+          "values": [
+            "Monatlich, 14 tägig oder wöchentlich",
+            "Laufend, viele Bilder am Tag",
+            "Nach Bedarf"
+          ]
+        },
+        {
+          "label": "Stärke",
+          "values": [
+            "Ganze Baustelle in einem Bild",
+            "Zeitraffer über die Bauzeit",
+            "Details im Innenausbau"
+          ]
+        },
+        {
+          "label": "Grenze",
+          "values": [
+            "Kein Bild zwischen den Flügen",
+            "Tote Winkel hinter Bauteilen",
+            "Kein Gesamtbild"
+          ]
+        }
+      ],
+      "note": "Eigene Einschätzung für typische Baustellen."
+    },
+    {
+      "type": "tech",
+      "tone": "muted",
+      "title": "Technik für die Baudokumentation in Kürze",
+      "intro": "Geflogen wird mit der DJI Matrice 5T.",
+      "groups": [
+        {
+          "specs": [
+            {
+              "label": "RTK Positionierung",
+              "value": "1 cm + 1 ppm in der Lage",
+              "note": "Die Drohne trifft bei jedem Termin dieselbe Route. Das macht die Stände vergleichbar."
+            },
+            {
+              "label": "Weitwinkelkamera",
+              "value": "50 Megapixel, 23,5 mm",
+              "note": "Scharfe Übersicht als Grundlage für das Orthofoto."
+            },
+            {
+              "label": "Video",
+              "value": "4K mit 30 Bildern je Sekunde",
+              "note": "Material für den kurzen Film je Flug."
+            },
+            {
+              "label": "Hinderniserkennung",
+              "value": "rotierendes LiDAR und Millimeterwellenradar",
+              "note": "Sicherheit im Flug neben Kran und Gerüst. Es ist kein Vermessungs LiDAR."
+            }
+          ]
+        }
+      ],
+      "note": "Herstellerangaben, abgerufen am 03.12.2026. Alle Werte stehen auf der Seite [Technik](/technik)."
+    },
+    {
+      "type": "useCases",
+      "title": "Für wen sich die Baudokumentation mit Drohne lohnt",
+      "items": [
+        {
+          "icon": "construction",
+          "title": "Bauunternehmen und Bauträger",
+          "text": "Bautenstand mit Datum für Bautagebuch, Abschlagsrechnung und das Gespräch über Nachträge.",
+          "href": "/branchen/bauunternehmen",
+          "linkLabel": "Zur Branche Bauunternehmen"
+        },
+        {
+          "icon": "compass",
+          "title": "Architekten und Planer",
+          "text": "Zur Objektüberwachung gehört die Dokumentation des Bauablaufs. Das Luftbild ergänzt Ihr Bautagebuch.",
+          "href": "/branchen/architekten",
+          "linkLabel": "Zur Branche Architekten"
+        },
+        {
+          "icon": "landmark",
+          "title": "Kommunen",
+          "text": "Der Stand kommunaler Baustellen als Unterlage für Ausschuss und Rat.",
+          "href": "/branchen/kommunen",
+          "linkLabel": "Zur Branche Kommunen"
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "tone": "muted",
+      "title": "Häufige Fragen zur Baudokumentation mit Drohne",
+      "items": [
+        {
+          "question": "Was kostet eine Baudokumentation mit Drohne?",
+          "answer": "Die Baudokumentation mit Drohne kostet im Baustellen Abo {preis:baustellen-abo-monatlich} im Monat, bei einem Flug im Monat je Baustelle. Mit einem Flug alle 14 Tage sind es {preis:baustellen-abo-14-taegig} im Monat, mit einem Flug je Woche {preis:baustellen-abo-woechentlich} im Monat. Enthalten sind Orthofoto, Vergleich mit dem Vormonat, kurzer Film und die Anfahrt bis 50 km ab {ort}. Alle Zuschläge stehen auf der Seite [Preise](/preise)."
+        },
+        {
+          "question": "Wie oft sollte eine Baustelle beflogen werden?",
+          "answer": "Im Baustellen Abo wird die Baustelle einmal im Monat beflogen. Das passt zu Monatsbericht und Abschlagsrechnung. Für Erdarbeiten und Rohbau gibt es den Flug alle 14 Tage oder jede Woche. Sinnvoll ist ein erster Flug vor Baubeginn: Er hält den Ausgangszustand von Grundstück und Zufahrt fest."
+        },
+        {
+          "question": "Was passiert, wenn am Flugtag das Wetter nicht passt?",
+          "answer": "Bei Regen, Nebel oder starkem Wind fliegen wir die Baustelle nicht, weil die Bilder dann nicht vergleichbar sind. Wir verschieben den Flug auf den nächsten geeigneten Tag und stimmen ihn mit Ihrer Bauleitung ab. Für Start und Landung nennt der Hersteller eine Grenze von 12 m/s Wind."
+        },
+        {
+          "question": "Dürfen Sie über jeder Baustelle fliegen?",
+          "answer": "Nein, nicht über jeder Baustelle. Vor jedem Einsatz prüfen wir, ob und unter welchen Auflagen am Standort geflogen werden darf. Zu Bundesfernstraßen und Bahnanlagen gilt mit engen Ausnahmen ein seitlicher Abstand von 100 m, zu unbeteiligten Personen von 30 m. Mehr dazu steht im [Ratgeber zu den Regeln für Drohnenflüge](/ratgeber/drohnenflug-regeln-saarland-rheinland-pfalz)."
+        },
+        {
+          "question": "Was gilt für Beschäftigte und Nachbarn im Bild?",
+          "answer": "Beschäftigte und Nachbarn sind nicht das Ziel der Aufnahmen. Wir nehmen das beauftragte Objekt auf. Nachbargrundstücke überfliegen wir nur mit Zustimmung.\n\nSobald Personen erkennbar erfasst werden, gilt die Datenschutz Grundverordnung. Die Datenschutzaufsicht hält Übersichtsaufnahmen zum Baufortschritt für möglich, wenn Personen nur schemenhaft zu erkennen sind. Verhalten oder Leistung dürfen damit nicht kontrolliert werden. Einen Betriebsrat sollten Sie vorab einbinden."
+        },
+        {
+          "question": "Ersetzt die Baudokumentation ein Aufmaß oder ein Gutachten?",
+          "answer": "Nein, die Baudokumentation ist kein Aufmaß und kein Sachverständigengutachten. Sie zeigt den sichtbaren Stand von oben mit Datum. Was im Gebäude, unter Folien oder in verfüllten Gräben liegt, sieht die Drohne nicht. Ob eine Leistung frei von Mängeln ist, beurteilt Ihre Bauleitung. Erdmassen berechnen wir im Paket Aufmaß und 3D Modell auf der Seite [Drohnenvermessung](/leistungen/drohnenvermessung)."
+        },
+        {
+          "question": "Muss beim Flug jemand von uns dabei sein?",
+          "answer": "Ja, Ihre Bauleitung oder der Polier sollte beim Flug erreichbar sein. Sie weist die Beschäftigten ein, denn wer eingewiesen ist, gilt beim Drohnenflug als beteiligte Person. Start und Landeplatz legen wir beim ersten Termin gemeinsam fest und sperren ihn während des Flugs ab."
+        }
+      ]
+    },
+    {
+      "type": "links",
+      "source": "related",
+      "title": "Verwandte Leistungen, Branchen und Regionen",
+      "items": [
+        {
+          "label": "Drohnenvermessung",
+          "href": "/leistungen/drohnenvermessung",
+          "text": "Erdmassen und Aufmaß im Paket Aufmaß und 3D Modell."
+        },
+        {
+          "label": "3D Visualisierung",
+          "href": "/leistungen/3d-visualisierung",
+          "text": "Das geplante Gebäude im 3D Scan der echten Umgebung."
+        },
+        {
+          "label": "Luftaufnahmen",
+          "href": "/leistungen/luftaufnahmen",
+          "text": "Fotos und Film vom fertigen Objekt für Ihre Referenzen."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "In einer Minute zum Richtpreis für Ihre Baustelle",
+      "text": "Wählen Sie den Takt und nennen Sie den Ort. Den Festpreis erhalten Sie vor dem ersten Flug.",
+      "bullets": [
+        "Festpreis vor dem Flug",
+        "Bericht in 3 Werktagen",
+        "Antwort am selben Werktag"
+      ],
+      "primary": {
+        "label": "Preis berechnen",
+        "href": "/anfrage?leistung=baudokumentation",
+        "intent": "calculator"
+      },
+      "secondary": {
+        "label": "Rückruf anfordern",
+        "href": "/kontakt#rueckruf",
+        "intent": "callback"
+      }
+    }
+  ]
+}

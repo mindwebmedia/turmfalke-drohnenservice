@@ -1,0 +1,119 @@
+{
+  "_note": "Seite Partner vom Lead Copywriter. Das Briefing nennt nur die Preise der Partner Abos. Umfang (2 oder 4 Einsätze im Monat, je Einsatz ein kurzer Film) stammt aus dem Geschäftsplan und ist dort ein Vorschlag (FAKTEN_OFFEN.md Z25). Noch offen: was als Einsatz zählt, Laufzeit, Anfahrt, Verfall nicht genutzter Einsätze. Hauptaktion dieser Seite ist der Rückruf.",
+  "type": "partner",
+  "label": "Partnerprogramm",
+  "teaser": "Für Dachdecker, Solarteure und Verwalter: 2 oder 4 Einsätze im Monat zum festen Monatspreis, mit Bericht für Ihre Kunden.",
+  "seo": {
+    "title": "Drohnenservice Partner Abo | {marke}",
+    "description": "Drohnenservice im Abo für Dachdecker, Solarteure und Hausverwaltungen: 2 oder 4 Einsätze im Monat mit Bericht. Ab {preis:partner-abo-basis} netto im Monat.",
+    "primaryKeyword": "drohnenservice partner",
+    "secondaryKeywords": ["dachinspektion drohne", "pv inspektion", "dachaufmaß", "aufmaß drohne"]
+  },
+  "hero": {
+    "eyebrow": "Partnerprogramm",
+    "h1": "Drohnenservice als Partner für Dachdecker, Solarteure und Verwalter",
+    "sub": "Sie brauchen regelmäßig Aufmaß, Zoomaufnahmen oder Wärmebilder? Im Partner Abo fliegen wir jeden Monat für Ihren Betrieb, zum festen Monatspreis.",
+    "bullets": ["2 oder 4 Einsätze im Monat", "Bericht und kurzer Film je Einsatz", "Fester Monatspreis"],
+    "primaryCta": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" },
+    "secondaryCta": { "label": "Beispielbericht ansehen", "href": "/projekte#beispielbericht", "intent": "sample" },
+    "visual": "hero-partner",
+    "priceFrom": "partner-abo-basis"
+  },
+  "sections": [
+    {
+      "type": "problem",
+      "title": "Was eine eigene Wärmebilddrohne im Betrieb bedeutet",
+      "items": [
+        { "icon": "badge", "title": "Nachweise und Versicherung", "text": "Für eine Drohne dieser Klasse braucht der Pilot das EU Fernpilotenzeugnis A2. Dazu kommen die Registrierung als Betreiber und eine Haftpflichtversicherung." },
+        { "icon": "coins", "title": "Anschaffung und Software", "text": "Drohne mit Wärmebildkamera, Akkus und Software für die Auswertung binden Geld, bevor der erste Auftrag damit verdient ist." },
+        { "icon": "clock", "title": "Auswertung nach Feierabend", "text": "Die Bilder sind schnell gemacht. Bericht und Aufmaß kosten die Stunden, die auf der Baustelle fehlen." }
+      ],
+      "conclusion": "Im Partner Abo nutzen Sie Technik und Auswertung, ohne beides selbst aufzubauen."
+    },
+    {
+      "type": "benefits",
+      "tone": "muted",
+      "title": "Was Ihr Betrieb vom Partner Abo hat",
+      "items": [
+        { "icon": "ruler", "title": "Aufmaß vor dem Angebot", "text": "Dachflächen und Maße liegen vor, bevor jemand eine Leiter anstellt. Sie schreiben das Angebot am Schreibtisch." },
+        { "icon": "report", "title": "Bericht für Ihre Kunden", "text": "Ihr Kunde sieht im Flugbefund, was zu tun ist. Sie machen das Angebot für die Reparatur." },
+        { "icon": "film", "title": "Kurzer Film je Einsatz", "text": "Aus jedem Einsatz entsteht ein kurzer Film für Ihre eigenen Kanäle." },
+        { "icon": "calendar", "title": "Planbare Einsätze", "text": "Die Einsätze des Monats stimmen wir mit Ihnen ab. Der Monatspreis bleibt gleich." }
+      ],
+      "cta": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" }
+    },
+    {
+      "type": "pricing",
+      "id": "abos",
+      "title": "Zwei Abos für regelmäßige Einsätze",
+      "intro": "Beide Abos sind für Handwerksbetriebe und Verwaltungen gedacht, die jeden Monat Einsätze haben.",
+      "packages": [
+        {
+          "name": "Partner Abo Basis",
+          "priceId": "partner-abo-basis",
+          "description": "Für Betriebe mit zwei Einsätzen im Monat.",
+          "features": ["2 Einsätze im Monat", "Flugbefund je Einsatz", "Kurzer Film je Einsatz für Ihre Kanäle", "Online Viewer für Sie und Ihre Kunden"],
+          "cta": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" }
+        },
+        {
+          "name": "Partner Abo Plus",
+          "priceId": "partner-abo-plus",
+          "description": "Für Betriebe mit einem Einsatz in der Woche.",
+          "features": ["4 Einsätze im Monat", "Flugbefund je Einsatz", "Kurzer Film je Einsatz für Ihre Kanäle", "Online Viewer für Sie und Ihre Kunden"],
+          "highlight": true,
+          "cta": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" }
+        }
+      ],
+      "note": "Unternehmen sehen Nettopreise zzgl. USt. Privatkunden sehen über den Umschalter die Preise inklusive 19 % USt. Welche Leistungen ein Einsatz umfasst, die Laufzeit und die Anfahrt stehen in Ihrem Angebot."
+    },
+    {
+      "type": "process",
+      "tone": "muted",
+      "title": "So starten wir: drei Schritte zum Partner Abo",
+      "steps": [
+        { "title": "Gespräch", "text": "Wir klären am Telefon, welche Einsätze bei Ihnen anfallen und welches Abo passt." },
+        { "title": "Erster Einsatz", "text": "Sie lernen Ablauf und Flugbefund an einem echten Objekt kennen, zum regulären Preis des Pakets." },
+        { "title": "Abo", "text": "Wenn es passt, fliegen wir jeden Monat für Ihren Betrieb." }
+      ],
+      "cta": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" }
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "title": "Häufige Fragen zum Partner Abo",
+      "items": [
+        {
+          "question": "Was kostet das Partner Abo?",
+          "answer": "Das Partner Abo Basis kostet {preis:partner-abo-basis} im Monat und enthält 2 Einsätze. Das Partner Abo Plus kostet {preis:partner-abo-plus} im Monat und enthält 4 Einsätze. Anfahrt und Laufzeit stehen in Ihrem Angebot."
+        },
+        {
+          "question": "Für wen ist das Partner Abo gedacht?",
+          "answer": "Das Partner Abo ist für Dachdecker, Zimmerer, Solarteure und Hausverwaltungen gedacht, die jeden Monat Inspektionen, Aufmaße oder Wärmebilder brauchen. Wer nur gelegentlich einen Einsatz hat, bucht besser ein einzelnes Paket von der Seite [Preise](/preise)."
+        },
+        {
+          "question": "Was zählt als ein Einsatz?",
+          "answer": "Ein Einsatz ist ein Flug an einem Objekt mit Auswertung und Flugbefund. Für Dachdecker kommt vor allem der Dach und Fassaden Check oder ein Aufmaß in Frage, für Solarteure der PV Check. Welche Leistungen Ihr Abo umfasst, steht in Ihrem Angebot, bevor Sie sich entscheiden."
+        },
+        {
+          "question": "Gibt es eine Mindestlaufzeit?",
+          "answer": "Die Laufzeit vereinbaren wir im Angebot. Sie kennen sie, bevor Sie sich entscheiden. Dasselbe gilt für die Frage, was mit nicht genutzten Einsätzen eines Monats geschieht."
+        },
+        {
+          "question": "Kann ich das Abo zuerst ausprobieren?",
+          "answer": "Ja, mit einem ersten Einsatz zum regulären Preis des Pakets. So lernen Sie Ablauf und Flugbefund kennen, bevor Sie ein Abo abschließen."
+        },
+        {
+          "question": "Ersetzt der Flugbefund ein Gutachten für meinen Kunden?",
+          "answer": "Nein, der Flugbefund ist kein Sachverständigengutachten. Er liefert Befunde und Hinweise mit Bild und Lage. Die fachliche Beurteilung und das Angebot für die Reparatur kommen von Ihnen als Fachbetrieb."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Passt das Partner Abo zu Ihrem Betrieb?",
+      "text": "Das klären wir in einem kurzen Gespräch. Nennen Sie uns eine Zeit, wir rufen zurück.",
+      "primary": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" },
+      "secondary": { "label": "Preis berechnen", "href": "/anfrage", "intent": "calculator" }
+    }
+  ]
+}

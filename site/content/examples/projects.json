@@ -1,0 +1,100 @@
+{
+  "_placeholder": true,
+  "_note": "Beispielseite für den Seitentyp projects. Solange es keine Kundenprojekte gibt, zeigt die Seite nur Beispielergebnisse, jedes klar als Beispiel gekennzeichnet. Keine erfundenen Referenzen.",
+  "type": "projects",
+  "label": "Projekte",
+  "teaser": "Beispielergebnisse aus Wärmebild, Inspektion und Vermessung. So sehen Bericht und Online Viewer aus.",
+  "seo": {
+    "title": "Beispiele: Bericht, Wärmebild, 3D | {marke}",
+    "description": "So sehen die Ergebnisse aus: Beispielbericht, Wärmebild Karte und 3D Modell zum Ansehen. Alle Abbildungen sind als Beispiel gekennzeichnet.",
+    "primaryKeyword": "drohnenservice beispiele",
+    "secondaryKeywords": ["thermografie bericht beispiel", "3d modell gebäude", "punktwolke"]
+  },
+  "hero": {
+    "eyebrow": "Projekte",
+    "h1": "Drohnenservice Beispiele: So sehen die Ergebnisse aus",
+    "sub": "Wir sind neu am Start. Statt erfundener Referenzen zeigen wir Ihnen ehrlich, was Sie nach einem Flug in der Hand halten.",
+    "primaryCta": { "label": "Preis berechnen", "href": "/anfrage", "intent": "calculator" },
+    "visual": "hero-projekte"
+  },
+  "sections": [
+    {
+      "type": "deliverables",
+      "id": "beispielbericht",
+      "title": "Der Beispielbericht",
+      "intro": "So ist jeder Befundbericht aufgebaut.",
+      "items": [
+        { "icon": "checklist", "title": "Prioritätenliste auf Seite 1", "text": "Was sofort zu tun ist, was beobachtet werden sollte und was in Ordnung ist." },
+        { "icon": "image", "title": "Jeder Befund mit Bild und Lage", "text": "Wärmebild, Foto und Position im Plan stehen nebeneinander." },
+        { "icon": "info", "title": "Verständliche Einschätzung", "text": "Kurze Erklärung in klarer Sprache, ohne Fachbegriffe, die niemand kennt." }
+      ],
+      "visual": "bericht-beispiel",
+      "note": "Abbildung zeigt einen Beispielbericht. Kein Kundenprojekt."
+    },
+    {
+      "type": "examples",
+      "id": "beispiele",
+      "tone": "muted",
+      "title": "Beispielergebnisse nach Leistung",
+      "items": [
+        {
+          "title": "PV Anlage auf einem Hallendach",
+          "text": "Wärmebild Karte einer Dachanlage mit markierten Auffälligkeiten und Modulliste.",
+          "visual": "beispiel-pv-befund",
+          "service": "pv-thermografie",
+          "facts": [
+            { "label": "Ergebnis", "value": "Bericht, Wärmebild Karte, Modulliste" }
+          ],
+          "href": "/leistungen/pv-thermografie",
+          "linkLabel": "Zur PV Thermografie"
+        },
+        {
+          "title": "Steildach eines Wohnhauses",
+          "text": "Zoomaufnahmen von First, Kamin und Anschlüssen mit Einschätzung je Befund.",
+          "visual": "beispiel-dach-befund",
+          "service": "dachinspektion",
+          "facts": [
+            { "label": "Ergebnis", "value": "Bericht mit Prioritätenliste" }
+          ],
+          "href": "/leistungen/dachinspektion",
+          "linkLabel": "Zur Dachinspektion"
+        },
+        {
+          "title": "Aufmaß eines Grundstücks",
+          "text": "Orthofoto und 3D Modell mit Maßen als Grundlage für die Planung.",
+          "visual": "beispiel-aufmass",
+          "service": "drohnenvermessung",
+          "facts": [
+            { "label": "Ergebnis", "value": "Orthofoto, Punktwolke, 3D Modell" }
+          ],
+          "href": "/leistungen/drohnenvermessung",
+          "linkLabel": "Zur Drohnenvermessung"
+        }
+      ],
+      "note": "Alle Abbildungen sind Beispiele zur Veranschaulichung. Echte Projekte zeigen wir hier, sobald Kunden zugestimmt haben."
+    },
+    {
+      "type": "viewer",
+      "id": "punktwolke",
+      "title": "3D Modell zum Drehen",
+      "intro": "So sieht eine Punktwolke im Online Viewer aus. Ziehen Sie mit Maus oder Finger.",
+      "mode": "pointcloud",
+      "caption": "Beispielszene zur Veranschaulichung. Kein Kundenprojekt.",
+      "pointcloud": {
+        "scene": "halle",
+        "poster": "demo-punktwolke-halle",
+        "facts": [
+          { "label": "Darstellung", "value": "Punktwolke" },
+          { "label": "Export", "value": "Punktwolke, Orthofoto, Mesh" }
+        ]
+      }
+    },
+    {
+      "type": "cta",
+      "title": "Ihr Objekt als nächstes Projekt",
+      "text": "Berechnen Sie den Richtpreis. Den Festpreis bekommen Sie vor dem Flug.",
+      "primary": { "label": "Preis berechnen", "href": "/anfrage", "intent": "calculator" },
+      "secondary": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" }
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "name": "drohnenservice-site",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "dependencies": {
+    "@fontsource-variable/sofia-sans": "^5.3.0",
+    "@fontsource-variable/sofia-sans-condensed": "^5.3.0",
+    "next": "^15.5.29",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.187.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^22.20.7",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@types/three": "^0.187.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "axe-core": "^4.14.1",
+    "geodata-kit-postal": "0.5.0",
+    "image-size": "^2.3.0",
+    "lucide": "^1.87.0",
+    "postcss": "^8.5.34",
+    "tailwindcss": "^4.3.5",
+    "tsx": "^4.23.15",
+    "typescript": "~5.9.3",
+    "vite": "^8.4.1"
+  },
+  "scripts": {
+    "dev": "npm run gen && node scripts/next.mjs dev",
+    "build": "npm run gen && node scripts/next.mjs build",
+    "start": "node scripts/next.mjs start",
+    "dev:preview": "npm run gen && vite --config vite.config.ts",
+    "build:preview": "npm run gen && vite build --config vite.config.ts && tsx scripts/check-preview.ts",
+    "validate": "tsx scripts/validate.ts",
+    "typecheck": "npm run gen && tsc --noEmit -p tsconfig.json && tsc --noEmit -p tsconfig.preview.json",
+    "gen": "tsx scripts/gen-visuals.ts && npm run --silent gen:travel",
+    "gen:travel": "node src/features/shared/build-plz-table.mjs",
+    "gen:icons": "tsx scripts/gen-icons.ts",
+    "seed": "tsx scripts/seed-placeholders.ts",
+    "check:boundaries": "tsx scripts/check-boundaries.ts",
+    "check:next": "tsx scripts/check-next.ts",
+    "check:preview": "tsx scripts/check-preview.ts",
+    "qa:preview": "python3 scripts/qa-preview.py",
+    "qa:next": "python3 scripts/qa-next.py",
+    "docs": "tsx scripts/gen-docs.ts",
+    "docs:check": "tsx scripts/gen-docs.ts --check",
+    "check": "npm run validate && npm run docs:check && npm run check:boundaries && npm run typecheck && npm test && npm run test:validator && npm run build && npm run check:next && npm run build:preview",
+    "qa": "npm run qa:preview && npm run qa:next",
+    "test": "tsx --test --test-reporter=spec tests/*.test.ts",
+    "test:validator": "python3 scripts/test-validator.py",
+    "qa:interaktiv": "python3 scripts/qa-interaktiv.py"
+  }
+}

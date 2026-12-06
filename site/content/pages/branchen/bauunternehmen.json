@@ -1,0 +1,117 @@
+{
+  "_note": "Branchenseite Bauunternehmen und Bauträger (Copy Agent Branchen). Recherche und Quellen: 03_content/research-branchen.md, Abschnitt 3. Belege außerhalb der Faktenliste: Raten nach Bauablauf, zum Beispiel nach Beginn der Erdarbeiten und nach Rohbaufertigstellung (§ 3 Abs. 2 MaBV: https://www.gesetze-im-internet.de/gewo_34cdv/__3.html). Prüfbare Abrechnung mit Mengenberechnungen, Zeichnungen und Belegen, gemeinsame Feststellungen für später schwer feststellbare Leistungen (§ 14 Abs. 1 und 2 VOB/B: https://lxgesetze.de/vob-b-2016/14). Dokumentation des Bauablaufs als Grundleistung der Leistungsphase 8 (HOAI Anlage 10). Wiederholte Flugrouten für vergleichbare Bilder (https://www.baulinks.de/webplugin/2026/1643.php4). Boden unter Bewuchs wird schlecht abgebildet (https://enterprise-insights.dji.com/de/blog/drohnen-photogrammetrie-fur-die-terrestrische-vermessung). Abstände F37 und F39, Datenschutz F45. Bauzeit und Objekt im Rechenbeispiel sind Beispielwerte. Annahmen (Laufzeit des Abos nach Bauzeit, Termin mit der Bauleitung so, dass wenige Personen im Bild sind, Frist von 3 Werktagen je Flug im Abo) stehen in 03_content/FAKTEN_OFFEN-branchen.md.",
+  "type": "industry",
+  "teaser": "Für Bauunternehmen und Bauträger: Bautenstand jeden Monat mit Datum, Erdmassen als Volumen, Bilder für den Verkauf.",
+  "seo": {
+    "title": "Drohne auf der Baustelle im Abo | {marke}",
+    "description": "Drohne auf der Baustelle im Saarland und in Rheinland-Pfalz: Bautenstand mit Datum, Erdmassen als Volumen. Abo für {preis:baustellen-abo-monatlich} netto im Monat.",
+    "primaryKeyword": "drohne baustelle",
+    "secondaryKeywords": ["baustellendokumentation drohne", "baustellendokumentation", "baudokumentation", "beweissicherung bau", "drohnenvermessung"]
+  },
+  "hero": {
+    "eyebrow": "Für Bauunternehmen und Bauträger",
+    "h1": "Drohne auf der Baustelle: Bautenstand und Mengen mit Datum",
+    "sub": "Der Baufortschritt ist nur lückenhaft belegt, Mengen werden geschätzt. Die Drohne auf der Baustelle hält Bautenstand und Erdmassen jeden Monat mit Datum fest.",
+    "bullets": ["Ein Flug im Monat, dieselbe Route", "Orthofoto und Vergleich zum Vormonat", "Im Saarland und in Rheinland-Pfalz"],
+    "primaryCta": { "label": "Preis berechnen", "href": "/anfrage?leistung=baudokumentation", "intent": "calculator" },
+    "secondaryCta": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" },
+    "visual": "hero-branche-bauunternehmen",
+    "priceFrom": "baustellen-abo-monatlich",
+    "note": "Richtpreis in einer Minute. Kontaktdaten erst am Ende."
+  },
+  "sections": [
+    {
+      "type": "problem",
+      "title": "Wo Bauleitung und Bauträgern die Belege fehlen",
+      "items": [
+        { "icon": "calendar", "title": "Bautenstand am Stichtag", "text": "Bauträger dürfen Raten erst nach erreichtem Bautenstand annehmen, etwa nach Beginn der Erdarbeiten oder nach dem Rohbau. Handyfotos zeigen dazu Ausschnitte, nicht den ganzen Stand." },
+        { "icon": "ruler", "title": "Mengen unter der nächsten Schicht", "text": "Aushub und Auffüllung sind bald überbaut und lassen sich dann kaum noch feststellen. Für solche Leistungen verlangt die VOB/B rechtzeitig gemeinsame Feststellungen." },
+        { "icon": "scale", "title": "Nachtrag ohne Bild", "text": "Bei Nachtrag oder Behinderung zählt, wie die Baustelle an diesem Tag aussah. Ohne Bild mit Datum steht Aussage gegen Aussage." }
+      ],
+      "conclusion": "Jeden Monat derselbe Blick von oben: Bautenstand und Mengen sind mit Datum belegt."
+    },
+    {
+      "type": "useCases",
+      "id": "einsaetze",
+      "title": "Typische Einsätze: Baustellendokumentation, Aufmaß und Vertrieb",
+      "items": [
+        { "icon": "construction", "title": "Bautenstand im Abo", "text": "Ein Flug im Monat je Baustelle: Orthofoto, Vergleich mit dem Vormonat und ein kurzer Film.", "href": "/leistungen/baudokumentation", "linkLabel": "Zur Baudokumentation" },
+        { "icon": "ruler", "title": "Erdmassen und Haufwerke", "text": "Aushub, Auftrag und Lager als Volumen aus dem 3D Modell, als Beleg für Ihre Mengenermittlung.", "href": "/leistungen/drohnenvermessung", "linkLabel": "Zur Drohnenvermessung" },
+        { "icon": "cube", "title": "Bestand vor Baubeginn", "text": "Grundstück, Zufahrt und Gelände als 3D Modell, bevor der erste Bagger rollt.", "href": "/leistungen/3d-modell", "linkLabel": "Zum 3D Modell" },
+        { "icon": "layers", "title": "Visualisierung für den Verkauf", "text": "Der geplante Neubau im 3D Modell der echten Umgebung, in fünf Ansichten.", "href": "/leistungen/3d-visualisierung", "linkLabel": "Zur 3D Visualisierung" },
+        { "icon": "film", "title": "Bilder für Käufer", "text": "Fotos und Film vom Baufortschritt für Exposé, Website und Ihre Käufer.", "href": "/leistungen/luftaufnahmen", "linkLabel": "Zu den Luftaufnahmen" }
+      ],
+      "cta": { "label": "Preis berechnen", "href": "/anfrage?leistung=baudokumentation", "intent": "calculator" }
+    },
+    {
+      "type": "process",
+      "id": "ablauf",
+      "tone": "muted",
+      "title": "So passt der Flug in Bautagebuch, Abrechnung und Verkauf",
+      "steps": [
+        { "title": "Vor Baubeginn", "text": "Ein Flug hält Grundstück, Gelände und Zufahrt fest, bevor die Arbeiten beginnen." },
+        { "title": "Jeden Monat", "text": "Wir fliegen dieselbe Route. Orthofoto und Vergleich mit dem Vormonat gehen an die Bauleitung und in Ihr Bautagebuch." },
+        { "title": "Zur Abrechnung", "text": "Volumen und Flächen aus dem 3D Modell legen Sie Ihrer Mengenberechnung bei. Das gemeinsame Aufmaß mit dem Auftraggeber ersetzen sie nicht." },
+        { "title": "Zum Verkauf", "text": "Bilder und Film zeigen Käufern und Bank, wie weit der Bau ist." }
+      ],
+      "note": "Unser Ablauf: Preis berechnen, Festpreis und Termin, Flug vor Ort, Ergebnis erhalten."
+    },
+    {
+      "type": "richText",
+      "id": "rechenbeispiel",
+      "title": "Rechenbeispiel: Wohnanlage mit 10 Monaten Bauzeit",
+      "content": [
+        {
+          "type": "table",
+          "head": ["Posten", "Beispiel"],
+          "rows": [
+            ["Baustelle", "Wohnanlage mit 10 Monaten Bauzeit (Beispielwerte)"],
+            ["Paket", "Baustellen Abo für {preis:baustellen-abo-monatlich} im Monat, ein Flug im Monat"],
+            ["Flüge", "10, jedes Mal mit derselben Route"],
+            ["Je Flug", "Orthofoto, Vergleich mit dem Vormonat, kurzer Film"],
+            ["Dichterer Takt", "alle 14 Tage für {preis:baustellen-abo-14-taegig} im Monat, jede Woche für {preis:baustellen-abo-woechentlich} im Monat"],
+            ["Erdmassen", "Aufmaß und 3D Modell für {preis:aufmass-3d} bis 1 Hektar, Volumenberechnung enthalten"],
+            ["Ergebnisse", "innerhalb von 3 Werktagen nach jedem Flug"],
+            ["Laufzeit", "nach Ihrer Bauzeit, sie steht im Angebot"]
+          ]
+        }
+      ],
+      "cta": { "label": "Preis berechnen", "href": "/anfrage?leistung=baudokumentation&variante=monatlich", "intent": "calculator" }
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "title": "Häufige Fragen zur Drohne auf der Baustelle",
+      "items": [
+        {
+          "question": "Wir haben schon eine Baustellenkamera. Was bringt der Flug dazu?",
+          "answer": "Die Baustellenkamera zeigt einen festen Blickwinkel. Der Flug liefert ein Orthofoto, also ein maßhaltiges Luftbild der ganzen Baustelle, in dem Sie messen können. Dazu kommen der Vergleich mit dem Vormonat und auf Wunsch Volumen aus dem 3D Modell."
+        },
+        {
+          "question": "Erkennt der Auftraggeber Mengen aus der Drohnenvermessung an?",
+          "answer": "Das entscheidet Ihr Auftraggeber, zusagen können wir es nicht. Die VOB/B verlangt eine prüfbare Abrechnung mit Mengenberechnungen, Zeichnungen und anderen Belegen. Orthofoto und Volumen mit Datum können solche Belege sein. Klären Sie vor dem ersten Flug, ob Ihr Auftraggeber sie annimmt."
+        },
+        {
+          "question": "Wie genau ist die Volumenberechnung von Erdmassen?",
+          "answer": "Die Genauigkeit hängt von Flughöhe und Passpunkten ab und liegt im Bereich weniger Zentimeter. Bewuchs verfälscht das Ergebnis, weil die Kamera die Oberfläche sieht und nicht den Boden darunter. Absteckung und Grenzen bleiben beim Vermessungsbüro, denn Vermessung per Drohne ist keine amtliche Vermessung."
+        },
+        {
+          "question": "Was ist mit den Beschäftigten auf den Bildern?",
+          "answer": "Wir nehmen die Baustelle auf, nicht einzelne Personen. Der gewerbliche Einsatz von Kameradrohnen fällt unter die Datenschutz Grundverordnung, sobald Personen erkennbar erfasst werden. Den Termin legen wir deshalb mit der Bauleitung so, dass möglichst wenige Personen im Bild sind. Nachbargrundstücke überfliegen wir nur mit Zustimmung."
+        },
+        {
+          "question": "Darf an unserer Baustelle überhaupt geflogen werden?",
+          "answer": "Das prüfen wir für jeden Standort, bevor wir den Festpreis nennen. Zu Bundesfernstraßen, Bahnanlagen und Bundeswasserstraßen gilt ein seitlicher Abstand von 100 m, mit Ausnahmen. Um Flugplätze und in Kontrollzonen gelten eigene Regeln. Die Einzelheiten stehen im [Ratgeber zu den Regeln für Drohnenflüge](/ratgeber/drohnenflug-regeln-saarland-rheinland-pfalz)."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "In einer Minute zum Richtpreis für Ihre Baustelle",
+      "text": "Wählen Sie den Takt der Flüge und nennen Sie den Standort. Wir fliegen im Saarland und in Rheinland-Pfalz.",
+      "bullets": ["Unverbindlich und kostenlos", "Festpreis vor dem Flug", "Antwort am selben Werktag"],
+      "primary": { "label": "Preis berechnen", "href": "/anfrage?leistung=baudokumentation", "intent": "calculator" },
+      "secondary": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" }
+    }
+  ]
+}

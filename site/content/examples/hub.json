@@ -1,0 +1,57 @@
+{
+  "_placeholder": true,
+  "_note": "Beispielseite für den Seitentyp hub (Übersichtsseite). Die Liste der Leistungen kommt automatisch aus den Leistungsseiten (label aus site.config.ts, teaser aus der jeweiligen Datei).",
+  "type": "hub",
+  "label": "Leistungen",
+  "teaser": "Zehn Leistungen mit Drohne, vom Wärmebild bis zum 3D Modell. Alle mit Festpreis oder klarem Richtwert.",
+  "seo": {
+    "title": "Drohnen Dienstleistungen | {marke}",
+    "description": "Drohnen Dienstleistungen in {gebiet}: Thermografie, Inspektion, Vermessung, 3D Modell und Luftaufnahmen. Mit Festpreis und Bericht.",
+    "primaryKeyword": "drohnen dienstleistungen",
+    "secondaryKeywords": ["drohnen dienstleister", "drohnenservice", "drohneninspektion"]
+  },
+  "hero": {
+    "eyebrow": "Leistungen",
+    "h1": "Drohnen Dienstleistungen mit Festpreis und Befundbericht",
+    "sub": "Zehn Leistungen aus einer Hand. Sie wählen, was Sie wissen wollen. Wir fliegen, werten aus und liefern den Befund.",
+    "bullets": ["Wärmebild, Zoom und 3D Vermessung", "Preise stehen auf jeder Seite", "Saarland und Rheinland-Pfalz"],
+    "primaryCta": { "label": "Preis berechnen", "href": "/anfrage", "intent": "calculator" },
+    "secondaryCta": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" },
+    "visual": "hero-leistungen"
+  },
+  "sections": [
+    {
+      "type": "pageList",
+      "id": "alle-leistungen",
+      "title": "Alle Leistungen im Überblick",
+      "intro": "Jede Leistung hat eine eigene Seite mit Ablauf, Ergebnis und Preis.",
+      "source": "services",
+      "showPrice": true
+    },
+    {
+      "type": "benefits",
+      "tone": "muted",
+      "title": "Was alle Leistungen gemeinsam haben",
+      "items": [
+        { "icon": "price", "title": "Festpreis vor dem Flug", "text": "Sie kennen den Preis, bevor wir starten." },
+        { "icon": "report", "title": "Befund statt Bilderflut", "text": "Jeder Einsatz endet mit einem Bericht, der sagt, was zuerst zu tun ist." },
+        { "icon": "monitor", "title": "Online Viewer", "text": "Sie sehen die Ergebnisse im Browser und teilen sie mit einem Link." }
+      ],
+      "cta": { "label": "Preis berechnen", "href": "/anfrage", "intent": "calculator" }
+    },
+    {
+      "type": "pageList",
+      "title": "Leistungen nach Branche",
+      "intro": "Sie suchen den Einstieg über Ihre Branche? Hier steht, welche Leistungen zu Ihrem Betrieb passen.",
+      "source": "industries",
+      "layout": "list"
+    },
+    {
+      "type": "cta",
+      "title": "Nicht sicher, welche Leistung passt?",
+      "text": "Beschreiben Sie kurz Ihr Objekt. Wir sagen Ihnen, was sinnvoll ist und was es kostet.",
+      "primary": { "label": "Preis berechnen", "href": "/anfrage", "intent": "calculator" },
+      "secondary": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" }
+    }
+  ]
+}

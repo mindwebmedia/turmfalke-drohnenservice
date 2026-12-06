@@ -1,0 +1,84 @@
+{
+  "_note": "Übersicht der Leistungen vom Lead Copywriter. Kurznamen und Preise der Karten kommen aus site.config.ts, die Kurztexte aus den Leistungsseiten.",
+  "type": "hub",
+  "label": "Leistungen",
+  "teaser": "Zehn Leistungen mit Drohne, vom Wärmebild bis zum 3D Modell. Jede mit Preis, Ablauf und Ergebnis.",
+  "seo": {
+    "title": "Alle Drohnen Dienstleistungen | {marke}",
+    "description": "Zehn Drohnen Dienstleistungen im Saarland und in Rheinland-Pfalz: Thermografie, Inspektion, Vermessung, 3D Modell und Luftaufnahmen. Jede mit Preis.",
+    "primaryKeyword": "drohnen dienstleistungen",
+    "secondaryKeywords": ["drohnen dienstleister", "drohneninspektion", "inspektion drohne", "drohnenservice"]
+  },
+  "hero": {
+    "eyebrow": "Leistungen",
+    "h1": "Drohnen Dienstleistungen mit Festpreis und Bericht",
+    "sub": "Zehn Leistungen, ein Ablauf: Sie sagen, was Sie wissen wollen. Wir fliegen, werten aus und liefern den Befund mit Prioritäten.",
+    "bullets": ["Wärmebild, Zoom und 3D in einem Einsatz", "Preis auf jeder Leistungsseite", "Saarland und Rheinland-Pfalz"],
+    "primaryCta": { "label": "Preis berechnen", "href": "/anfrage", "intent": "calculator" },
+    "secondaryCta": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" },
+    "visual": "hero-leistungen"
+  },
+  "sections": [
+    {
+      "type": "pageList",
+      "id": "alle-leistungen",
+      "title": "Alle zehn Leistungen im Überblick",
+      "intro": "Jede Leistung hat eine eigene Seite mit Ablauf, Ergebnis, Grenzen und Preis.",
+      "source": "services",
+      "showPrice": true
+    },
+    {
+      "type": "richText",
+      "id": "wegweiser",
+      "tone": "muted",
+      "title": "Welche Leistung beantwortet welche Frage?",
+      "content": [
+        { "type": "p", "text": "Die meisten Anfragen beginnen mit einer Frage und nicht mit dem Namen einer Leistung. Die Tabelle führt von Ihrer Frage zur passenden Seite." },
+        {
+          "type": "table",
+          "head": ["Ihre Frage", "Passende Leistung"],
+          "rows": [
+            ["Welche Module meiner PV Anlage sind auffällig?", "[PV Thermografie](/leistungen/pv-thermografie)"],
+            ["In welchem Zustand sind Dach und Fassade?", "[Dachinspektion](/leistungen/dachinspektion)"],
+            ["Wo ist die Gebäudehülle auffällig?", "[Gebäudethermografie](/leistungen/gebaeudethermografie), nur in der Heizperiode"],
+            ["Wie groß sind Dach, Grundstück oder Haufwerk?", "[Drohnenvermessung](/leistungen/drohnenvermessung)"],
+            ["Wie sieht der Bestand in 3D aus?", "[3D Modell](/leistungen/3d-modell)"],
+            ["Wie weit ist die Baustelle in diesem Monat?", "[Baudokumentation](/leistungen/baudokumentation)"],
+            ["Wie wirkt der geplante Bau in seiner Umgebung?", "[3D Visualisierung](/leistungen/3d-visualisierung)"],
+            ["Wie zeige ich mein Unternehmen von oben?", "[Luftaufnahmen](/leistungen/luftaufnahmen)"],
+            ["Wie prüfe ich Anlagen, an die niemand herankommt?", "[Industrieinspektion](/leistungen/industrieinspektion)"],
+            ["Wie groß ist der Wildschaden auf meiner Fläche?", "[Wild und Landwirtschaft](/leistungen/wild-und-landwirtschaft)"]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "benefits",
+      "title": "Was alle Leistungen gemeinsam haben",
+      "items": [
+        { "icon": "price", "title": "Festpreis vor dem Flug", "text": "Sie erhalten den Festpreis schriftlich, bevor wir fliegen. Er gilt für den vereinbarten Umfang." },
+        { "icon": "report", "title": "Bericht statt Bilderflut", "text": "Jede Inspektion endet mit dem Flugbefund: einem Bericht, der sagt, was zuerst zu tun ist." },
+        { "icon": "monitor", "title": "Online Viewer", "text": "Sie sehen die Ergebnisse im Browser und geben den Link an Fachbetrieb oder Eigentümer weiter." },
+        { "icon": "layers", "title": "Ein Einsatz, mehrere Ergebnisse", "text": "Wärmebild, Zoom und 3D Vermessung lassen sich in einem Einsatz verbinden. Das spart einen zweiten Termin." }
+      ],
+      "cta": { "label": "Preis berechnen", "href": "/anfrage", "intent": "calculator" }
+    },
+    {
+      "type": "pageList",
+      "id": "nach-branche",
+      "tone": "muted",
+      "title": "Drohnenservice nach Branche: Ihr Einstieg",
+      "intro": "Sie suchen den Einstieg über Ihre Arbeit und nicht über die Technik? Hier steht, welche Leistungen zu Ihrem Betrieb passen.",
+      "source": "industries",
+      "layout": "list"
+    },
+    {
+      "type": "cta",
+      "title": "Nicht sicher, welche Leistung passt?",
+      "text": "Beschreiben Sie Ihr Objekt in der Anfrage. Wir sagen Ihnen, welche Leistung sinnvoll ist und was sie kostet.",
+      "bullets": ["Unverbindlich und kostenlos", "Festpreis vor dem Flug"],
+      "primary": { "label": "Preis berechnen", "href": "/anfrage", "intent": "calculator" },
+      "secondary": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" }
+    }
+  ]
+}

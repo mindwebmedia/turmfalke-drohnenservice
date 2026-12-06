@@ -1,0 +1,191 @@
+[
+ {
+  "slot": "zwischen-pv-thermografie",
+  "seite": "/leistungen/pv-thermografie",
+  "position": "nach problem",
+  "seitenverhaeltnis": "3:2",
+  "alt": "Solarmodule in Nahaufnahme mit Staub, Vogelkot und einem Sprung im Glas über einer Zelle",
+  "label": "Symbolbild, mit KI erzeugt",
+  "jobId": "cf4b87dd-8b69-429e-933e-3f7f3b189696"
+ },
+ {
+  "slot": "zwischen-dachinspektion",
+  "seite": "/leistungen/dachinspektion",
+  "position": "nach problem",
+  "seitenverhaeltnis": "3:2",
+  "alt": "Dachrinne an einem Ziegeldach mit Laub und Moos in Nahaufnahme von oben",
+  "label": "Symbolbild, mit KI erzeugt",
+  "jobId": "8cbdcc18-b679-4e29-b864-7b0558c52e48"
+ },
+ {
+  "slot": "zwischen-gebaeudethermografie",
+  "seite": "/leistungen/gebaeudethermografie",
+  "position": "nach problem",
+  "seitenverhaeltnis": "3:2",
+  "alt": "Reihenhäuser an einem frostigen Morgen aus der Luft, auf zwei Dächern ist der Raureif stellenweise getaut",
+  "label": "Symbolbild, mit KI erzeugt",
+  "jobId": "b9b836de-53d6-4453-8bbb-d48302df2ebd"
+ },
+ {
+  "slot": "zwischen-drohnenvermessung",
+  "seite": "/leistungen/drohnenvermessung",
+  "position": "nach process",
+  "seitenverhaeltnis": "3:2",
+  "alt": "Neubaugebiet mit frischen Straßen und leeren Grundstücken senkrecht von oben, zwei Messmarken am Boden",
+  "label": "Symbolbild, mit KI erzeugt",
+  "jobId": "25534bab-ba4f-4782-a5ff-31f4181a4fb6"
+ },
+ {
+  "slot": "zwischen-3d-modell",
+  "seite": "/leistungen/3d-modell",
+  "position": "nach process",
+  "seitenverhaeltnis": "3:2",
+  "alt": "Altes Bauernhaus mit angebauter Scheune unter einem langen Ziegeldach aus der Luft, Mauern aus Bruchstein",
+  "label": "Symbolbild, mit KI erzeugt",
+  "jobId": "e4a682dd-3e0e-41b2-a0e3-5758fb74f00d"
+ },
+ {
+  "slot": "zwischen-baudokumentation",
+  "seite": "/leistungen/baudokumentation",
+  "position": "nach process",
+  "seitenverhaeltnis": "3:2",
+  "alt": "Bewehrung und Schalung einer Betondecke in Nahaufnahme von oben",
+  "label": "Symbolbild, mit KI erzeugt",
+  "jobId": "c178d1dd-4a23-46f2-9d62-d6533bfcc34e"
+ },
+ {
+  "slot": "zwischen-3d-visualisierung",
+  "seite": "/leistungen/3d-visualisierung",
+  "position": "nach process",
+  "seitenverhaeltnis": "3:2",
+  "alt": "Baulücke in einer Dorfstraße aus der Luft, freies Grundstück mit Wiese und Obstbäumen zwischen zwei Häusern",
+  "label": "Symbolbild, mit KI erzeugt",
+  "jobId": "ad440925-4f6b-4b56-b358-bcdbddb75364"
+ },
+ {
+  "slot": "zwischen-luftaufnahmen",
+  "seite": "/leistungen/luftaufnahmen",
+  "position": "nach process",
+  "seitenverhaeltnis": "3:2",
+  "alt": "Weingut mit Innenhof, Wohnhaus aus Sandstein und Weinbergen im Abendlicht aus der Luft",
+  "label": "Symbolbild, mit KI erzeugt",
+  "jobId": "781c590e-f08d-4b03-aa30-5c1ccf12949a"
+ },
+ {
+  "slot": "zwischen-industrieinspektion",
+  "seite": "/leistungen/industrieinspektion",
+  "position": "nach problem",
+  "seitenverhaeltnis": "3:2",
+  "alt": "Flachdach mit Blasen in der Dachbahn, Pfütze und offener Naht an einer Lichtkuppel in Nahaufnahme",
+  "label": "Symbolbild, mit KI erzeugt",
+  "jobId": "cf1f87e1-96fa-4a7f-9933-9521b23186ad"
+ },
+ {
+  "slot": "zwischen-wild-und-landwirtschaft",
+  "seite": "/leistungen/wild-und-landwirtschaft",
+  "position": "nach problem",
+  "seitenverhaeltnis": "3:2",
+  "alt": "Maisfeld senkrecht von oben mit einer Fläche niedergedrückter Pflanzen nach Wildschaden",
+  "label": "Symbolbild, mit KI erzeugt",
+  "jobId": "5f44dadc-10c5-425d-8d57-b033078d4fd3"
+ },
+ {
+  "slot": "ablauf-vorbereitung",
+  "seite": "/ und Leistungsseiten (Block process)",
+  "position": "Block process, Schritt Vorbereitung",
+  "seitenverhaeltnis": "3:2",
+  "alt": "Vorbereitung am Feldweg von oben: offener Transportkoffer mit Akkus und Fernsteuerung, daneben Startmatte und Pilot",
+  "label": "Symbolbild, mit KI erzeugt",
+  "jobId": "ae516e8a-914e-4d15-ab3c-ae69e028bad4"
+ },
+ {
+  "slot": "ablauf-auswertung",
+  "seite": "/ und Leistungsseiten (Block process)",
+  "position": "Block process, Schritt Auswertung",
+  "seitenverhaeltnis": "3:2",
+  "alt": "Person von hinten am Schreibtisch bei der Auswertung am Laptop, der Bildschirm ist abgewandt",
+  "label": "Symbolbild, mit KI erzeugt",
+  "jobId": "b2d64122-437b-4b34-9029-074419a9b2c6"
+ },
+ {
+  "slot": "ueber-uns-ausruestung",
+  "seite": "/ueber-uns",
+  "position": "nach team",
+  "seitenverhaeltnis": "3:2",
+  "alt": "Ausrüstung von oben auf einer Werkbank: offener Koffer, Akkus, Fernsteuerung, Messmarken und Startmatte",
+  "label": "Symbolbild, mit KI erzeugt",
+  "jobId": "baa3e285-884a-468c-8ff5-32b48536ee62"
+ },
+ {
+  "slot": "einsatzgebiet-anfahrt",
+  "seite": "/einsatzgebiet",
+  "position": "nach serviceArea",
+  "seitenverhaeltnis": "3:2",
+  "alt": "Landstraße durch Hügelland mit Feldern, Hecken und Wald, darauf klein ein Transporter, aus der Luft",
+  "label": "Symbolbild, mit KI erzeugt",
+  "jobId": "6abb264b-2a5f-4aa1-9d6e-9117b0bf947e"
+ },
+ {
+  "slot": "zwischen-region-saarland",
+  "seite": "/drohnenservice-saarland",
+  "position": "nach useCases",
+  "seitenverhaeltnis": "3:2",
+  "alt": "Gewerbegebiet auf einem ehemaligen Industriegelände mit alten Backsteinhallen und neuen Hallen aus der Luft, kein bestimmter Ort",
+  "label": "Symbolbild, mit KI erzeugt",
+  "jobId": "6b0b4464-5ad0-40fc-9644-642e6a22ebe0"
+ },
+ {
+  "slot": "zwischen-region-rheinland-pfalz",
+  "seite": "/drohnenservice-rheinland-pfalz",
+  "position": "nach useCases",
+  "seitenverhaeltnis": "3:2",
+  "alt": "Dorf mit Schieferdächern auf einer Hochfläche mit Feldern, Hecken und Windrädern aus der Luft, kein bestimmter Ort",
+  "label": "Symbolbild, mit KI erzeugt",
+  "jobId": "735bb204-5c25-4f40-9e53-917aac39eb48"
+ },
+ {
+  "slot": "zwischen-ratgeber-pv-thermografie-kosten",
+  "seite": "/ratgeber/pv-thermografie-kosten",
+  "position": "im articleBody, etwa in der Mitte",
+  "seitenverhaeltnis": "3:2",
+  "alt": "Solarpark mit langen Modulreihen und gemähtem Gras senkrecht von oben",
+  "label": "Symbolbild, mit KI erzeugt",
+  "jobId": "67b17f94-304c-48a7-9ba8-cca00ffed3c8"
+ },
+ {
+  "slot": "zwischen-ratgeber-dachinspektion-drohne-kosten",
+  "seite": "/ratgeber/dachinspektion-drohne-kosten",
+  "position": "im articleBody, etwa in der Mitte",
+  "seitenverhaeltnis": "3:2",
+  "alt": "Wohnhaus mit Gerüst an der Traufe und Dachleiter auf dem Ziegeldach aus der Luft",
+  "label": "Symbolbild, mit KI erzeugt",
+  "jobId": "9bd57099-98b5-4361-b7be-9792a02a9e4d"
+ },
+ {
+  "slot": "zwischen-ratgeber-drohnenvermessung-genauigkeit-kosten",
+  "seite": "/ratgeber/drohnenvermessung-genauigkeit-kosten",
+  "position": "im articleBody, etwa in der Mitte",
+  "seitenverhaeltnis": "3:2",
+  "alt": "Holzpflock mit rot weißer Markierung auf einem Baugrundstück, dahinter unscharf ein Bagger",
+  "label": "Symbolbild, mit KI erzeugt",
+  "jobId": "cca7b1c0-bd33-4f1f-b250-43ab3c808f31"
+ },
+ {
+  "slot": "zwischen-ratgeber-waermebildkamera-leihen-oder-beauftragen",
+  "seite": "/ratgeber/waermebildkamera-leihen-oder-beauftragen",
+  "position": "im articleBody, etwa in der Mitte",
+  "seitenverhaeltnis": "3:2",
+  "alt": "Verputzte Hausfassade mit Fenstern und Rollladenkästen an einem frostigen Morgen in der Dämmerung",
+  "label": "Symbolbild, mit KI erzeugt",
+  "jobId": "9476f35e-d3e0-4932-b3b5-4f9978c7fd2e"
+ },
+ {
+  "slot": "zwischen-ratgeber-kitzrettung-drohne-ablauf",
+  "seite": "/ratgeber/kitzrettung-drohne-ablauf",
+  "position": "im articleBody, etwa in der Mitte",
+  "seitenverhaeltnis": "3:2",
+  "alt": "Rehkitz liegt eingerollt im hohen Gras, von oben",
+  "label": "Symbolbild, mit KI erzeugt",
+  "jobId": "80507ea1-07cb-442a-ac3f-0712516b3173"
+ }
+]

@@ -1,0 +1,149 @@
+/*
+ * Grundregeln: Typografie, sichtbarer Fokus, reduzierte Bewegung, Text aus Inhalten.
+ * Alle Werte kommen aus tokens.css. Regeln aus 02_design/design-system.md (4.4, 4.5, 8.10, 8.11, 9).
+ */
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+    scroll-behavior: smooth;
+    scroll-padding-top: calc(var(--ds-header-h) + 1rem);
+  }
+
+  body {
+    background-color: var(--ds-color-bg);
+    color: var(--ds-color-ink);
+    font-family: var(--ds-font-sans);
+    font-size: var(--ds-text-base);
+    line-height: var(--ds-leading-normal);
+    font-variant-numeric: lining-nums;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-wrap: break-word;
+    /* Trennung nur am weichen Trennzeichen. Am Handy trennen lange Wörter im Fließtext (unten). */
+    hyphens: manual;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--ds-font-display);
+    font-weight: var(--ds-font-weight-heading);
+    letter-spacing: var(--ds-tracking-heading);
+    text-wrap: balance;
+    hyphens: manual;
+  }
+
+  /* Große Überschriften: engere Laufweite (Apple Fassung). Ab H3 abwärts bleibt die Laufweite normal. */
+  h1 {
+    letter-spacing: var(--ds-tracking-display);
+  }
+
+  h3,
+  h4 {
+    letter-spacing: 0;
+  }
+
+  p,
+  li,
+  dd {
+    text-wrap: pretty;
+  }
+
+  /* Am Handy dürfen lange Wörter im Fließtext trennen (ab 10 Zeichen, mindestens 4 davor und danach). */
+  @media (max-width: 47.99rem) {
+    p,
+    li,
+    dd,
+    td {
+      hyphens: auto;
+      hyphenate-limit-chars: 10 4 4;
+    }
+  }
+
+  /* Sichtbarer Fokus für die Tastatur. Nicht entfernen. Der Ring folgt der Rundung des Elements. */
+  :focus-visible {
+    outline: var(--ds-focus-width) solid var(--ds-color-focus);
+    outline-offset: var(--ds-focus-offset);
+  }
+
+  ::selection {
+    background-color: var(--ds-color-brand);
+    color: var(--ds-color-on-brand);
+  }
+
+  /* Sprungmarken landen unter der festen Kopfzeile. */
+  [id] {
+    scroll-margin-top: calc(var(--ds-header-h) + 1rem);
+  }
+
+  /* Wer reduzierte Bewegung wünscht, bekommt keine Übergänge und kein weiches Scrollen. */
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-delay: 0ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+@layer components {
+  /* Link im Fließtext: immer unterstrichen, nicht nur farbig (design-system.md 8.2). */
+  .link {
+    color: var(--ds-color-link);
+    text-decoration-line: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.2em;
+    font-weight: var(--ds-font-weight-medium);
+  }
+
+  .link:hover {
+    text-decoration-thickness: 2px;
+  }
+
+  /* Nur für Screenreader sichtbar, bei Fokus sichtbar (Sprunglink). */
+  .skip-link {
+    position: absolute;
+    left: 0.75rem;
+    top: 0.75rem;
+    z-index: 100;
+    transform: translateY(-200%);
+    opacity: 0;
+    background-color: var(--ds-color-brand);
+    color: var(--ds-color-on-brand);
+    padding: 0.75rem 1rem;
+    border-radius: var(--ds-radius-md);
+    font-weight: var(--ds-font-weight-semibold);
+  }
+
+  .skip-link:focus {
+    transform: translateY(0);
+    opacity: 1;
+  }
+
+  /* Seitlicher Slider als nativer Scroller. */
+  .scroller {
+    display: flex;
+    gap: 1rem;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: thin;
+    padding-bottom: 0.5rem;
+  }
+
+  .scroller > * {
+    scroll-snap-align: start;
+    flex: 0 0 auto;
+  }
+}

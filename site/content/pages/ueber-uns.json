@@ -1,0 +1,103 @@
+{
+  "_note": "Seite Über uns vom Lead Copywriter. Ehrlich: Gründungsphase, noch keine Drohnenprojekte. Offene Annahmen in FAKTEN_OFFEN.md: Aufgaben der Ansprechpartner (Z18), Joel ist Jäger (Z19), Serviceversprechen (Z07 bis Z09), Rechtsträger (Z02). Die Markengeschichte nennt den Namen Turmfalke wörtlich (einzige Ausnahme von der Regel, immer {marke} zu schreiben) und muss neu geschrieben werden, falls ein anderer Name gewählt wird. Fakten zum Vogel: NABU. Fotos der Personen nur als echte Aufnahmen.",
+  "type": "about",
+  "label": "Über uns",
+  "teaser": "Wer hinter {marke} steht: zwei Ansprechpartner aus Ottweiler, eine Agentur im Rücken und eine neue Sparte.",
+  "seo": {
+    "title": "Über uns: Drohnenpilot Saarland | {marke}",
+    "description": "Wer hinter dem Drohnenservice aus Ottweiler steht: zwei Ansprechpartner, eine Agentur im Rücken und eine neue Sparte, die Befunde statt Bilderflut liefert.",
+    "primaryKeyword": "drohnenpilot saarland",
+    "secondaryKeywords": ["drohnenpilot", "drohnen dienstleister"]
+  },
+  "hero": {
+    "eyebrow": "Über uns",
+    "h1": "Drohnenpilot im Saarland: Wer hinter {marke} steht",
+    "sub": "Zwei Ansprechpartner aus Ottweiler, eine Agentur im Rücken und ein klarer Anspruch: Aus einem Flug wird eine Entscheidung.",
+    "primaryCta": { "label": "Preis berechnen", "href": "/anfrage", "intent": "calculator" },
+    "secondaryCta": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" },
+    "visual": "hero-ueber-uns"
+  },
+  "sections": [
+    {
+      "type": "richText",
+      "id": "neu",
+      "title": "Neu am Start: was Sie von uns erwarten können",
+      "content": [
+        { "type": "p", "text": "{kurzmarke} ist eine Marke der {firma}, einer Agentur für Marketing und Web aus {ort} im Landkreis Neunkirchen. Film, Foto und 3D Visualisierung entstehen bei uns im eigenen Haus." },
+        { "type": "p", "text": "Die Sparte ist neu. Deshalb zeigen wir Beispielergebnisse statt Referenzen. Was Sie stattdessen bekommen: Preise, die auf der Website stehen, einen [Beispielbericht](/projekte#beispielbericht) zum Ansehen und einen Ablauf mit festen Fristen." },
+        { "type": "p", "text": "Unser Anspruch steht im Claim: Aus einem Flug wird eine Entscheidung. Nach dem Flug sollen Sie wissen, was zuerst zu tun ist, was warten kann und was in Ordnung ist." }
+      ]
+    },
+    {
+      "type": "team",
+      "id": "ansprechpartner",
+      "tone": "muted",
+      "title": "Ihre Ansprechpartner: Joel Westenburger und Luca Weigerding",
+      "intro": "Sie sprechen mit den Menschen, die fliegen, auswerten und den Festpreis nennen.",
+      "members": [
+        { "name": "Joel Westenburger", "role": "Pilot und Auswertung", "text": "Fliegt, wertet aus und schreibt den Flugbefund. In der Agentur dreht und fotografiert er selbst. Privat ist er Jäger, daher die Nähe zu Landwirten, Jagdpächtern und zur Kitzrettung.", "visual": "team-joel-westenburger" },
+        { "name": "Luca Weigerding", "role": "Beratung und Festpreis", "text": "Klärt mit Ihnen Umfang, Termin und Festpreis und ist Ihr Ansprechpartner für das Partner Abo.", "visual": "team-luca-weigerding" }
+      ]
+    },
+    {
+      "type": "richText",
+      "id": "name",
+      "title": "Warum Turmfalke? Die Geschichte hinter dem Namen",
+      "content": [
+        { "type": "p", "text": "Der Turmfalke steht im Rüttelflug an einer Stelle in der Luft und sucht von dort den Boden ab. So arbeitet auch eine Drohne bei der Inspektion: über dem Objekt stehen und genau hinsehen." },
+        { "type": "p", "text": "Der Vogel nimmt ultraviolettes Licht wahr und findet so die Spuren von Mäusen. Er sieht also mehr als das menschliche Auge. Unsere Wärmebildkamera macht etwas Vergleichbares mit Temperaturen." },
+        { "type": "p", "text": "Turmfalken brüten an Felsen, heute oft an Kirchtürmen und anderen Gebäuden. An Gebäuden und Anlagen arbeiten auch wir. Der Turmfalke ist der häufigste Falke in Deutschland, gilt als nicht gefährdet und war Vogel des Jahres 2007." },
+        { "type": "p", "text": "Die Angaben zum Vogel stammen aus dem [Vogelporträt des NABU](https://www.nabu.de/tiere-und-pflanzen/voegel/portraets/turmfalke/)." }
+      ]
+    },
+    {
+      "type": "benefits",
+      "id": "grundsaetze",
+      "tone": "muted",
+      "title": "Fünf Grundsätze, nach denen wir arbeiten",
+      "items": [
+        { "icon": "thermal", "title": "Ein Flug, drei Sichten", "text": "Wärmebild, Zoom und 3D Vermessung lassen sich in einem Einsatz verbinden. Das spart einen zweiten Termin." },
+        { "icon": "report", "title": "Bericht statt Bilderflut", "text": "Sie erhalten einen verständlichen Bericht mit Prioritätenliste, als PDF und im Online Viewer." },
+        { "icon": "price", "title": "Festpreise auf der Website", "text": "Alle Pakete stehen mit Preis auf der Seite. Der Rechner nennt in einer Minute einen Richtpreis." },
+        { "icon": "layers", "title": "Daten, die weiterarbeiten", "text": "Aus den Daten des Fluges entstehen auf Wunsch 3D Modell, Visualisierung, Animation und Material für Vertrieb und Marketing." },
+        { "icon": "pin", "title": "Regional und schnell", "text": "Basis ist {ort} im Landkreis Neunkirchen. Wir fliegen im Saarland und in Rheinland-Pfalz." }
+      ],
+      "cta": { "label": "Preis berechnen", "href": "/anfrage", "intent": "calculator" }
+    },
+    {
+      "type": "promise",
+      "id": "zusagen",
+      "title": "Drei Zusagen für jeden Einsatz",
+      "items": [
+        { "icon": "clock", "title": "Antwort am selben Werktag", "text": "Auf Anfragen, die an einem Werktag bis 15 Uhr eingehen, antworten wir am selben Tag mit Festpreis oder einer Rückfrage.", "condition": "Spätere Anfragen beantworten wir am nächsten Werktag." },
+        { "icon": "calendar", "title": "Bericht in 3 Werktagen", "text": "Der Flugbefund liegt innerhalb von 3 Werktagen nach dem Flug bei Ihnen.", "condition": "Gilt für Pakete mit Festpreis. Bei größeren Projekten nennen wir den Termin im Festpreis." },
+        { "icon": "price", "title": "Festpreis vor dem Flug", "text": "Sie erhalten den Festpreis schriftlich, bevor wir fliegen. Er gilt für den vereinbarten Umfang.", "condition": "Ändert sich der Umfang, nennen wir vorher einen neuen Festpreis." }
+      ]
+    },
+    {
+      "type": "richText",
+      "id": "grenzen",
+      "tone": "muted",
+      "title": "Was wir nicht anbieten, damit keine falsche Erwartung entsteht",
+      "content": [
+        {
+          "type": "ul",
+          "items": [
+            "Kein Sachverständigengutachten: Der Flugbefund liefert Befunde und Hinweise.",
+            "Keine amtliche Vermessung: Katastervermessung bleibt den Vermessungsämtern und den Öffentlich bestellten Vermessungsingenieuren vorbehalten.",
+            "Keine Reparatur: Was nach dem Befund zu tun ist, erledigt Ihr Fachbetrieb.",
+            "Keine Flüge bei Regen, Nebel oder starkem Wind: Dann stimmen wir einen neuen Termin ab."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Lernen Sie uns bei einem ersten Einsatz kennen",
+      "text": "Berechnen Sie den Richtpreis für Ihr Objekt oder lassen Sie sich zurückrufen.",
+      "bullets": ["Festpreis vor dem Flug", "Antwort am selben Werktag"],
+      "primary": { "label": "Preis berechnen", "href": "/anfrage", "intent": "calculator" },
+      "secondary": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" }
+    }
+  ]
+}

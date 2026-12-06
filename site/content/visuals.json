@@ -1,0 +1,677 @@
+{
+  "_doc": "Bildplätze der Website. Schlüssel = Name des Bildplatzes = Dateiname ohne Endung unter public/images/<name>.webp. Inhalte verweisen mit visual: \"<name>\" darauf. Fehlt die Datei, zeigt die Seite das Marken Visual. Aus dieser Datei entsteht mit `npm run docs` die Liste 04_images/SLOTS.md. alt ist der Alternativtext der Seite: anpassen, wenn das gelieferte Motiv abweicht. label ist eine optionale Kennzeichnung, die auf dem Bild steht, zum Beispiel „Symbolbild, mit KI erzeugt“.",
+  "ratios": {
+    "3:2": {
+      "pixels": "1800 x 1200",
+      "use": "Hero, Karten"
+    },
+    "4:3": {
+      "pixels": "1600 x 1200",
+      "use": "Details, Bericht"
+    },
+    "16:10": {
+      "pixels": "1920 x 1200",
+      "use": "Viewer und Demo"
+    },
+    "4:5": {
+      "pixels": "1200 x 1500",
+      "use": "Porträt"
+    },
+    "1200x630": {
+      "pixels": "1200 x 630",
+      "use": "Vorschau beim Teilen (Open Graph)"
+    }
+  },
+  "visuals": {
+    "hero-startseite": {
+      "ratio": "3:2",
+      "group": "Allgemein",
+      "idea": "Gewerbedach mit PV Anlage von schräg oben im Morgenlicht. Die rechte Bildhälfte geht fließend in ein Wärmebild derselben Fläche über.",
+      "alt": "Gewerbehalle mit Solaranlage auf dem Flachdach in einer Hügellandschaft im Morgenlicht, daneben eine zweite Halle und ein Bürogebäude",
+      "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo.",
+      "label": "Symbolbild, 3D Rendering"
+    },
+    "og-standard": {
+      "ratio": "1200x630",
+      "group": "Allgemein",
+      "idea": "Vorschaubild beim Teilen (Logo Agent, 05_logo/final/og-image.png): Nachtviolett, Logo in Weiß, Claim, Höhenlinien aus brand-visuals.js.",
+      "alt": "Logo von Turmfalke Drohnenservice mit dem Satz „Aus einem Flug wird eine Entscheidung.“ auf dunklem Grund mit Höhenlinien",
+      "note": "Logo und Schrift setzt der UI Agent. Das Bild selbst bleibt ohne Text.",
+      "use": "Standardbild für Open Graph, wenn eine Seite kein eigenes Bild hat"
+    },
+    "bericht-beispiel": {
+      "ratio": "4:3",
+      "group": "Allgemein",
+      "idea": "Aufgefächerte Seiten eines Befundberichts auf hellem Grund: Deckblatt, Prioritätenliste mit Ampelfarben, Seite mit Wärmebild, Foto und Lageplan.",
+      "alt": "Drei Seiten eines Beispielberichts: Deckblatt, Prioritätenliste und Befund mit Wärmebild und Lageplan",
+      "note": "Wird auf der Seite als Beispiel gekennzeichnet. Keine echten Firmennamen, Adressen oder Kennzeichen im Bild. Am besten als Grafik aus dem echten Berichtslayout gebaut."
+    },
+    "viewer-beispiel": {
+      "ratio": "16:10",
+      "group": "Allgemein",
+      "idea": "Bildschirm mit dem Online Viewer: links 3D Modell eines Gebäudes, rechts Liste der Befunde.",
+      "alt": "Punktwolke einer Gewerbehalle, schräg von oben",
+      "note": "Wird auf der Seite als Beispiel gekennzeichnet. Keine echten Firmennamen, Adressen oder Kennzeichen im Bild.",
+      "use": "Blöcke deliverables, Leistungsseiten 3D Modell und Vermessung"
+    },
+    "einsatzgebiet-karte": {
+      "ratio": "3:2",
+      "group": "Allgemein",
+      "idea": "Schlichte Karte ohne Kartendienst: Ottweiler als Basis, die Kernorte, Gradnetz und Maßstab. Keine Entfernungsringe, weil Anfahrt und Rechner nach Fahrstrecke rechnen.",
+      "alt": "Karte mit Ottweiler als Basis und den Kernorten im Saarland und in Rheinland-Pfalz, mit Gradnetz und Maßstab",
+      "note": "Als Vektorgrafik bauen (SVG oder daraus WebP). Keine fremden Kartendienste einbinden."
+    },
+    "ablauf-flug": {
+      "ratio": "3:2",
+      "group": "Allgemein",
+      "idea": "Pilot von hinten mit Fernsteuerung vor einer Gewerbehalle, Blick nach oben zum Dach. Warnweste, ruhige Szene.",
+      "alt": "Pilot mit Fernsteuerung vor einer Gewerbehalle",
+      "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo. Echtes Foto von Joel. Kein KI Bild.",
+      "use": "Block process, Seite Über uns"
+    },
+    "auswertung-arbeitsplatz": {
+      "ratio": "3:2",
+      "group": "Allgemein",
+      "idea": "Arbeitsplatz mit zwei Bildschirmen: Wärmebild Karte und 3D Modell in der Auswertung.",
+      "alt": "Ein Hallendach in drei Darstellungen der Auswertung: Zoomaufnahme, Wärmebild und 3D Aufmaß",
+      "use": "Seite Technik, Seite Über uns"
+    },
+    "drei-sichten": {
+      "ratio": "3:2",
+      "group": "Allgemein",
+      "idea": "Dasselbe Gebäude dreimal nebeneinander: als Wärmebild, als Zoomaufnahme eines Details und als 3D Modell.",
+      "alt": "Ein Hallendach in drei Darstellungen: Zoomaufnahme, Wärmebild und 3D Aufmaß",
+      "use": "Nutzenblock „Ein Flug, drei Sichten“"
+    },
+    "demo-pv-foto": {
+      "ratio": "16:10",
+      "group": "Demo",
+      "idea": "Modulfeld einer PV Dachanlage senkrecht von oben, sichtbares Licht.",
+      "alt": "Modulfeld einer PV Anlage von oben im sichtbaren Licht, gezeichnet",
+      "note": "Muss deckungsgleich zu demo-pv-waermebild sein (gleicher Ausschnitt, gleiche Größe). Wird auf der Seite als Beispiel gekennzeichnet. Keine echten Firmennamen, Adressen oder Kennzeichen im Bild."
+    },
+    "demo-pv-waermebild": {
+      "ratio": "16:10",
+      "group": "Demo",
+      "idea": "Dasselbe Modulfeld als Wärmebild mit zwei bis drei deutlich wärmeren Zellen und einem auffälligen Strang.",
+      "alt": "Dasselbe Modulfeld als Wärmebild: eine Zelle und eine Modulreihe sind wärmer",
+      "note": "Muss deckungsgleich zu demo-pv-foto sein. Die Markierungen im Viewer liegen bei 32/41 und 68/63 Prozent (x/y). Wird auf der Seite als Beispiel gekennzeichnet. Keine echten Firmennamen, Adressen oder Kennzeichen im Bild."
+    },
+    "demo-gebaeude-foto": {
+      "ratio": "16:10",
+      "group": "Demo",
+      "idea": "Wohnhaus mit Steildach in der Morgendämmerung, schräg von oben, sichtbares Licht.",
+      "alt": "Schieferdach eines Wohnhauses von oben im sichtbaren Licht, gezeichnet",
+      "note": "Muss deckungsgleich zu demo-gebaeude-waermebild sein. Wird auf der Seite als Beispiel gekennzeichnet. Keine echten Firmennamen, Adressen oder Kennzeichen im Bild.",
+      "use": "Viewer auf den Seiten Gebäudethermografie und Dachinspektion"
+    },
+    "demo-gebaeude-waermebild": {
+      "ratio": "16:10",
+      "group": "Demo",
+      "idea": "Dasselbe Wohnhaus als Wärmebild: warme Stellen an First, Dachfenster und Rollladenkästen.",
+      "alt": "Dasselbe Dach als Wärmebild mit warmen Stellen an First, Dachfenstern und Traufe",
+      "note": "Muss deckungsgleich zu demo-gebaeude-foto sein. Wird auf der Seite als Beispiel gekennzeichnet. Keine echten Firmennamen, Adressen oder Kennzeichen im Bild.",
+      "use": "Viewer auf den Seiten Gebäudethermografie und Dachinspektion"
+    },
+    "demo-punktwolke-halle": {
+      "ratio": "16:10",
+      "group": "Demo",
+      "idea": "Punktwolke einer Gewerbehalle mit Umfeld auf dunklem Grund, schräg von oben.",
+      "alt": "Punktwolke einer Gewerbehalle",
+      "note": "Standbild für den Viewer, bis die Punktwolke geladen ist. Wird auf der Seite als Beispiel gekennzeichnet. Keine echten Firmennamen, Adressen oder Kennzeichen im Bild."
+    },
+    "hero-pv-thermografie": {
+      "ratio": "3:2",
+      "group": "Leistung",
+      "idea": "PV Anlage auf einem Hallendach aus der Luft. Ein Teil des Modulfelds ist als Wärmebild überblendet, zwei Zellen leuchten heller.",
+      "alt": "Wärmebild einer PV Anlage auf einem Hallendach von oben, drei Auffälligkeiten sind markiert",
+      "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo."
+    },
+    "hero-dachinspektion": {
+      "ratio": "3:2",
+      "group": "Leistung",
+      "idea": "Ziegeldach mit First, Kamin und Dachfenster aus nächster Nähe von schräg oben. Ein verschobener Ziegel ist klar zu erkennen.",
+      "alt": "Ziegeldach eines Wohnhauses mit Kamin, Dachrinnen und Solarmodulen aus der Luft",
+      "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo.",
+      "label": "Symbolbild, 3D Rendering"
+    },
+    "hero-gebaeudethermografie": {
+      "ratio": "3:2",
+      "group": "Leistung",
+      "idea": "Wohnhaus in der kalten Morgendämmerung. Die Fassade ist als Wärmebild überblendet, Fenster und Sockel erscheinen wärmer.",
+      "alt": "Wohnstraße an einem frostigen Morgen aus der Luft: Raureif liegt auf den meisten Dächern, auf einigen ist er getaut",
+      "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo.",
+      "label": "Symbolbild, 3D Rendering"
+    },
+    "hero-drohnenvermessung": {
+      "ratio": "3:2",
+      "group": "Leistung",
+      "idea": "Grundstück mit Gebäude senkrecht von oben. Darüber liegen feine Maßlinien, Höhenlinien und Flächenangaben.",
+      "alt": "Baugrube mit Bagger, Erdhaufen und Fahrspuren auf einer Baustelle aus der Luft",
+      "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo.",
+      "label": "Symbolbild, 3D Rendering"
+    },
+    "hero-3d-modell": {
+      "ratio": "3:2",
+      "group": "Leistung",
+      "idea": "Gebäude als 3D Modell: eine Hälfte texturiert, die andere als Punktwolke.",
+      "alt": "Altes Fabrikgebäude aus Backstein mit Sheddach und Schornstein, daneben eine neue Halle, aus der Luft",
+      "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo.",
+      "label": "Symbolbild, 3D Rendering"
+    },
+    "hero-baudokumentation": {
+      "ratio": "3:2",
+      "group": "Leistung",
+      "idea": "Baustelle senkrecht von oben. Das Bild ist in der Mitte geteilt und zeigt zwei Bauzustände aus demselben Blickwinkel.",
+      "alt": "Baustelle senkrecht von oben mit Rohbau, Turmdrehkran, Baugrube, Lagerflächen und Containern",
+      "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo.",
+      "label": "Symbolbild, 3D Rendering"
+    },
+    "hero-3d-visualisierung": {
+      "ratio": "3:2",
+      "group": "Leistung",
+      "idea": "Geplantes Gebäude als Rendering, eingesetzt in ein echtes Luftbild der Umgebung.",
+      "alt": "Wohnstraße aus der Luft, auf einem freien Grundstück steht ein geplantes Haus als weißes Massenmodell",
+      "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo.",
+      "label": "Symbolbild, 3D Rendering"
+    },
+    "hero-luftaufnahmen": {
+      "ratio": "3:2",
+      "group": "Leistung",
+      "idea": "Firmengelände im warmen Abendlicht, schräg von oben, mit Hof und Zufahrt.",
+      "alt": "Firmengelände eines Handwerksbetriebs im Abendlicht aus der Luft, mit Halle, Bürotrakt, Hof und Parkplätzen",
+      "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo."
+    },
+    "hero-industrieinspektion": {
+      "ratio": "3:2",
+      "group": "Leistung",
+      "idea": "Industriehalle mit Dachaufbauten und Rohrleitungen aus der Luft. Ein eingeblendeter Ausschnitt zeigt ein Detail in starker Vergrößerung.",
+      "alt": "Dach einer Industriehalle aus der Luft mit Lüftungsgeräten, Rohrleitungen, Kabeltrassen, Lichtkuppeln und Wartungssteg",
+      "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo."
+    },
+    "hero-wild-und-landwirtschaft": {
+      "ratio": "3:2",
+      "group": "Leistung",
+      "idea": "Wiese im Morgennebel von oben. Ein Ausschnitt als Wärmebild zeigt einen kleinen hellen Punkt im hohen Gras.",
+      "alt": "Hohe Wiese mit Fahrspuren und Morgennebel senkrecht von oben, an einer Seite ein Waldrand",
+      "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo."
+    },
+    "detail-pv-zelle": {
+      "ratio": "4:3",
+      "group": "Leistung",
+      "idea": "Nahaufnahme eines PV Moduls im Wärmebild: eine Zelle deutlich heller als die anderen.",
+      "alt": "Wärmebild eines PV Moduls mit einer deutlich wärmeren Zelle",
+      "note": "Wird auf der Seite als Beispiel gekennzeichnet. Keine echten Firmennamen, Adressen oder Kennzeichen im Bild.",
+      "use": "Leistungsseite PV Thermografie, Ratgeber PV Kosten"
+    },
+    "detail-dach-schaden": {
+      "ratio": "4:3",
+      "group": "Leistung",
+      "idea": "Zoomaufnahme eines Dachdetails: gerissene Abdichtung am Kaminanschluss.",
+      "alt": "Kamin und Ziegelreihen eines Satteldachs in der Draufsicht",
+      "note": "Wird auf der Seite als Beispiel gekennzeichnet. Keine echten Firmennamen, Adressen oder Kennzeichen im Bild.",
+      "use": "Leistungsseite Dachinspektion",
+      "label": "Symbolbild, 3D Rendering"
+    },
+    "detail-aufmass-plan": {
+      "ratio": "4:3",
+      "group": "Leistung",
+      "idea": "Aufmaßplan eines Dachs mit Maßketten, Flächen und Neigungen.",
+      "alt": "Aufmaßplan eines Dachs mit Maßen, Flächen und Neigungen",
+      "note": "Wird auf der Seite als Beispiel gekennzeichnet. Keine echten Firmennamen, Adressen oder Kennzeichen im Bild.",
+      "use": "Leistungsseiten Drohnenvermessung und 3D Modell"
+    },
+    "detail-baustelle-vergleich": {
+      "ratio": "4:3",
+      "group": "Leistung",
+      "idea": "Zwei Orthofotos derselben Baustelle im Abstand von vier Wochen, nebeneinander.",
+      "alt": "Rohbau mit Erdgeschosswänden und halb geschalter Decke senkrecht von oben",
+      "note": "Wird auf der Seite als Beispiel gekennzeichnet. Keine echten Firmennamen, Adressen oder Kennzeichen im Bild.",
+      "use": "Leistungsseite Baudokumentation",
+      "label": "Symbolbild, 3D Rendering"
+    },
+    "hero-branche-solar": {
+      "ratio": "3:2",
+      "group": "Branche",
+      "idea": "Solarteur auf einem Hallendach neben Modulreihen, im Hintergrund weitere Dächer mit PV.",
+      "alt": "Flachdach einer Halle mit Reihen von Solarmodulen aus der Luft, zwei Monteure mit Helm stehen klein zwischen den Reihen",
+      "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo. Menschen nur von hinten oder aus der Ferne."
+    },
+    "hero-branche-dachdecker": {
+      "ratio": "3:2",
+      "group": "Branche",
+      "idea": "Dachdecker bei der Arbeit auf einem Steildach, von schräg oben gesehen.",
+      "alt": "Wohnhaus mit rotem Ziegeldach, Kamin und Solarmodulen schräg von oben",
+      "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo. Menschen nur von hinten oder aus der Ferne.",
+      "label": "Symbolbild, 3D Rendering"
+    },
+    "hero-branche-bauunternehmen": {
+      "ratio": "3:2",
+      "group": "Branche",
+      "idea": "Rohbau mit Kran und Baugrube senkrecht von oben.",
+      "alt": "Baustelle eines Mehrfamilienhauses senkrecht von oben mit Kran, Baugrube und Baucontainern",
+      "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo. Menschen nur von hinten oder aus der Ferne.",
+      "label": "Symbolbild, 3D Rendering"
+    },
+    "hero-branche-architekten": {
+      "ratio": "3:2",
+      "group": "Branche",
+      "idea": "Schreibtisch mit Plan und Bildschirm, darauf das 3D Modell eines Bestandsgebäudes.",
+      "alt": "Geplantes Wohnhaus als weißes Massenmodell zwischen bestehenden Häusern aus der Luft",
+      "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo. Menschen nur von hinten oder aus der Ferne.",
+      "label": "Symbolbild, 3D Rendering"
+    },
+    "hero-branche-hausverwaltung": {
+      "ratio": "3:2",
+      "group": "Branche",
+      "idea": "Wohnanlage mit mehreren Dächern aus der Luft.",
+      "alt": "Wohnhäuser mit Satteldächern, Gärten und Straßen aus der Luft",
+      "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo. Menschen nur von hinten oder aus der Ferne.",
+      "label": "Symbolbild, 3D Rendering"
+    },
+    "hero-branche-industrie": {
+      "ratio": "3:2",
+      "group": "Branche",
+      "idea": "Gewerbegebiet mit großen Hallendächern aus der Luft.",
+      "alt": "Gewerbegebiet aus der Luft mit mehreren großen Hallendächern, eines mit Solarmodulen",
+      "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo. Menschen nur von hinten oder aus der Ferne.",
+      "label": "Symbolbild, 3D Rendering"
+    },
+    "hero-branche-landwirtschaft-jagd": {
+      "ratio": "3:2",
+      "group": "Branche",
+      "idea": "Feldrand mit Hochsitz und Wiese im ersten Licht, von schräg oben.",
+      "alt": "Feldrand im ersten Morgenlicht mit Wiese, Hochsitz am Waldrand und Maisfeld",
+      "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo. Menschen nur von hinten oder aus der Ferne."
+    },
+    "hero-branche-kommunen": {
+      "ratio": "3:2",
+      "group": "Branche",
+      "idea": "Ortskern mit Rathaus, Schule und Sporthalle aus der Luft.",
+      "alt": "Ortskern einer Kleinstadt aus der Luft mit Kirche, Marktplatz, Schule und Wohnstraßen, kein bestimmter Ort",
+      "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo. Menschen nur von hinten oder aus der Ferne.",
+      "label": "Symbolbild, 3D Rendering"
+    },
+    "hero-branche-versicherungen": {
+      "ratio": "3:2",
+      "group": "Branche",
+      "idea": "Dach mit Sturmschaden aus der Luft: fehlende Ziegel, Plane.",
+      "alt": "Ziegeldach nach einem Sturm aus der Luft, fehlende und gebrochene Ziegel, ein Teil mit grauer Plane abgedeckt",
+      "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo. Menschen nur von hinten oder aus der Ferne."
+    },
+    "hero-branche-energieberater": {
+      "ratio": "3:2",
+      "group": "Branche",
+      "idea": "Mehrfamilienhaus im Wärmebild mit sichtbaren Wärmebrücken an Balkonen und Fensterstürzen.",
+      "alt": "Wohnhäuser an einem frostigen Morgen aus der Luft, auf einigen Dächern ist der Raureif getaut",
+      "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo. Menschen nur von hinten oder aus der Ferne.",
+      "label": "Symbolbild, 3D Rendering"
+    },
+    "hero-region-saarland": {
+      "ratio": "3:2",
+      "group": "Region",
+      "idea": "Landschaft im Saarland aus der Luft, zum Beispiel Saarschleife oder Hügelland mit Ortschaft.",
+      "alt": "Landschaft im Saarland aus der Luft",
+      "note": "Echtes Luftbild oder Foto aus der Region (Joel fotografiert selbst). Kein KI Bild eines erfundenen Stadtbilds. Bis dahin zeigt die Seite das Marken Visual."
+    },
+    "hero-region-rheinland-pfalz": {
+      "ratio": "3:2",
+      "group": "Region",
+      "idea": "Landschaft in Rheinland-Pfalz aus der Luft, zum Beispiel Weinberge oder Flusstal.",
+      "alt": "Weinberge an einem steilen Hang über einem Fluss mit Winzerdorf aus der Luft, kein bestimmter Ort",
+      "note": "Echtes Luftbild oder Foto aus der Region (Joel fotografiert selbst). Kein KI Bild eines erfundenen Stadtbilds. Bis dahin zeigt die Seite das Marken Visual.",
+      "label": "Symbolbild, 3D Rendering"
+    },
+    "hero-region-saarbruecken": {
+      "ratio": "3:2",
+      "group": "Region",
+      "idea": "Saarbrücken aus der Luft mit Saar und Innenstadt.",
+      "alt": "Wohnviertel einer Stadt mit dicht stehenden Häusern und Gärten aus der Luft, kein bestimmter Ort",
+      "note": "Echtes Luftbild oder Foto aus der Region (Joel fotografiert selbst). Kein KI Bild eines erfundenen Stadtbilds. Bis dahin zeigt die Seite das Marken Visual.",
+      "label": "Symbolbild, 3D Rendering"
+    },
+    "hero-region-neunkirchen": {
+      "ratio": "3:2",
+      "group": "Region",
+      "idea": "Neunkirchen aus der Luft mit Innenstadt und Hüttenareal.",
+      "alt": "Backsteinhalle mit Sheddach und Schornstein zwischen neuen Hallen aus der Luft, kein bestimmter Ort",
+      "note": "Echtes Luftbild oder Foto aus der Region (Joel fotografiert selbst). Kein KI Bild eines erfundenen Stadtbilds. Bis dahin zeigt die Seite das Marken Visual.",
+      "label": "Symbolbild, 3D Rendering"
+    },
+    "hero-region-homburg": {
+      "ratio": "3:2",
+      "group": "Region",
+      "idea": "Homburg aus der Luft mit Stadtkern.",
+      "alt": "Gewerbegebiet mit großen Hallen am Waldrand aus der Luft, kein bestimmter Ort",
+      "note": "Echtes Luftbild oder Foto aus der Region (Joel fotografiert selbst). Kein KI Bild eines erfundenen Stadtbilds. Bis dahin zeigt die Seite das Marken Visual.",
+      "label": "Symbolbild, 3D Rendering"
+    },
+    "hero-region-saarlouis": {
+      "ratio": "3:2",
+      "group": "Region",
+      "idea": "Saarlouis aus der Luft mit dem Grundriss der Altstadt.",
+      "alt": "Dachlandschaft einer Kleinstadt am Rand von Feldern und Wald aus der Luft, kein bestimmter Ort",
+      "note": "Echtes Luftbild oder Foto aus der Region (Joel fotografiert selbst). Kein KI Bild eines erfundenen Stadtbilds. Bis dahin zeigt die Seite das Marken Visual.",
+      "label": "Symbolbild, 3D Rendering"
+    },
+    "hero-region-st-wendel": {
+      "ratio": "3:2",
+      "group": "Region",
+      "idea": "St. Wendel aus der Luft mit Altstadt und Dom.",
+      "alt": "St. Wendel aus der Luft",
+      "note": "Echtes Luftbild oder Foto aus der Region (Joel fotografiert selbst). Kein KI Bild eines erfundenen Stadtbilds. Bis dahin zeigt die Seite das Marken Visual."
+    },
+    "hero-region-kaiserslautern": {
+      "ratio": "3:2",
+      "group": "Region",
+      "idea": "Kaiserslautern aus der Luft mit Innenstadt.",
+      "alt": "Kaiserslautern aus der Luft",
+      "note": "Echtes Luftbild oder Foto aus der Region (Joel fotografiert selbst). Kein KI Bild eines erfundenen Stadtbilds. Bis dahin zeigt die Seite das Marken Visual."
+    },
+    "hero-region-trier": {
+      "ratio": "3:2",
+      "group": "Region",
+      "idea": "Trier aus der Luft mit Mosel und Altstadt.",
+      "alt": "Winzerdorf mit Schieferdächern am Fluss unter steilen Weinbergen aus der Luft, kein bestimmter Ort",
+      "note": "Echtes Luftbild oder Foto aus der Region (Joel fotografiert selbst). Kein KI Bild eines erfundenen Stadtbilds. Bis dahin zeigt die Seite das Marken Visual.",
+      "label": "Symbolbild, 3D Rendering"
+    },
+    "hero-region-mainz": {
+      "ratio": "3:2",
+      "group": "Region",
+      "idea": "Mainz aus der Luft mit Rhein und Altstadt.",
+      "alt": "Weinberge in langen Reihen an einem Hang mit Wald auf der Höhe aus der Luft, kein bestimmter Ort",
+      "note": "Echtes Luftbild oder Foto aus der Region (Joel fotografiert selbst). Kein KI Bild eines erfundenen Stadtbilds. Bis dahin zeigt die Seite das Marken Visual.",
+      "label": "Symbolbild, 3D Rendering"
+    },
+    "hero-leistungen": {
+      "ratio": "3:2",
+      "group": "Seite",
+      "idea": "Collage aus vier Ergebnissen: Wärmebild, Zoomdetail, Orthofoto, 3D Modell.",
+      "alt": "Gewerbehalle mit Solarmodulen auf dem Dach, Hof mit Aufliegern und Parkplatz aus der Luft",
+      "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo.",
+      "label": "Symbolbild, 3D Rendering"
+    },
+    "hero-branchen": {
+      "ratio": "3:2",
+      "group": "Seite",
+      "idea": "Mischgebiet aus der Luft: Wohnhäuser, Gewerbehallen, Baustelle und Felder in einem Bild.",
+      "alt": "Ortsrand aus der Luft mit Wohnhäusern, Kirche, Feldern und Wald",
+      "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo.",
+      "label": "Symbolbild, 3D Rendering"
+    },
+    "hero-einsatzgebiet": {
+      "ratio": "3:2",
+      "group": "Seite",
+      "idea": "Weite Landschaft zwischen Saarland und Pfalz aus großer Höhe.",
+      "alt": "Hügellandschaft mit Wald, Feldern, einem kleinen Dorf und einer Landstraße im Morgenlicht aus großer Höhe",
+      "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo."
+    },
+    "hero-preise": {
+      "ratio": "3:2",
+      "group": "Seite",
+      "idea": "Ruhiges Detail: Tablet mit Preisübersicht neben einem ausgedruckten Befundbericht.",
+      "alt": "Einfamilienhaus mit Ziegeldach und Solaranlage in einer Wohnstraße aus der Luft, daneben Garage und Garten",
+      "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo.",
+      "label": "Symbolbild, 3D Rendering"
+    },
+    "hero-projekte": {
+      "ratio": "3:2",
+      "group": "Seite",
+      "idea": "Mehrere Ergebnisse als Kacheln: Wärmebild Karte, Orthofoto, 3D Modell, Berichtsseite.",
+      "alt": "Baustelle eines Mehrfamilienhauses aus der Luft mit Rohbau, Turmdrehkran, Baugrube mit Bagger und Erdhaufen",
+      "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo.",
+      "label": "Symbolbild, 3D Rendering"
+    },
+    "hero-technik": {
+      "ratio": "3:2",
+      "group": "Seite",
+      "idea": "Sensorkopf einer Drohne als abstrahierte, neutrale Nahaufnahme oder Grafik: drei Linsen und Wärmebildsensor.",
+      "alt": "Eigene, vereinfachte Drohne mit Ringrahmen schwebt leicht geneigt vor hellem Grund, unter dem Körper die Kameragondel mit drei Linsen",
+      "note": "Kein Nachbau des Produktdesigns der DJI Matrice 5T, keine Herstellerlogos. Lieber abstrakte Grafik.",
+      "label": "Symbolbild, 3D Rendering"
+    },
+    "hero-ratgeber": {
+      "ratio": "3:2",
+      "group": "Seite",
+      "idea": "Aufgeschlagener Befundbericht mit Notizen und Kaffeetasse, ruhige Draufsicht.",
+      "alt": "Höhenlinien um einen Punkt",
+      "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo."
+    },
+    "hero-ueber-uns": {
+      "ratio": "3:2",
+      "group": "Seite",
+      "idea": "Team bei der Vorbereitung eines Flugs am Fahrzeug, Koffer mit Ausrüstung.",
+      "alt": "Team bei der Vorbereitung eines Drohnenflugs",
+      "note": "Echtes Foto von Joel. Kein KI Bild. Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo."
+    },
+    "hero-partner": {
+      "ratio": "3:2",
+      "group": "Seite",
+      "idea": "Handschlag oder gemeinsamer Blick auf ein Tablet auf einer Baustelle, Handwerker und Pilot.",
+      "alt": "Handwerker und Pilot schauen auf einer Baustelle gemeinsam auf ein Tablet",
+      "note": "Echtes Foto von Joel. Kein KI Bild. Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo."
+    },
+    "hero-kontakt": {
+      "ratio": "3:2",
+      "group": "Seite",
+      "idea": "Ottweiler aus der Luft mit Altstadt.",
+      "alt": "Dächer einer Kleinstadt aus Ziegel und Schiefer aus der Luft, kein bestimmter Ort",
+      "note": "Echtes Foto von Joel. Kein KI Bild. Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo.",
+      "label": "Symbolbild, 3D Rendering"
+    },
+    "hero-ratgeber-pv-thermografie-kosten": {
+      "ratio": "3:2",
+      "group": "Ratgeber",
+      "idea": "PV Dachanlage aus der Luft, daneben eine schlichte Preisstaffel als Grafik.",
+      "alt": "PV Anlage auf einem Hallendach von oben, gezeichnet, mit drei Prüfpunkten",
+      "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo."
+    },
+    "hero-ratgeber-dachinspektion-drohne-kosten": {
+      "ratio": "3:2",
+      "group": "Ratgeber",
+      "idea": "Steildach aus der Luft mit markierten Prüfpunkten an First, Kamin und Rinne.",
+      "alt": "Satteldach eines Wohnhauses senkrecht von oben mit Ziegeln, Kamin, Dachrinnen und Solarmodulen",
+      "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo.",
+      "label": "Symbolbild, 3D Rendering"
+    },
+    "hero-ratgeber-drohnenvermessung-genauigkeit-kosten": {
+      "ratio": "3:2",
+      "group": "Ratgeber",
+      "idea": "Passpunkt (Messmarke) am Boden in Nahaufnahme, dahinter unscharf ein Baugrundstück.",
+      "alt": "Messmarke mit schwarz weißem Schachmuster auf Schotter, dahinter unscharf ein Baugrundstück mit Holzpflöcken",
+      "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo."
+    },
+    "hero-ratgeber-waermebildkamera-leihen-oder-beauftragen": {
+      "ratio": "3:2",
+      "group": "Ratgeber",
+      "idea": "Hand mit Wärmebildkamera vor einer Hausfassade.",
+      "alt": "Hand hält eine Wärmebildkamera vor die Fassade eines Wohnhauses an einem frostigen Morgen",
+      "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo."
+    },
+    "hero-ratgeber-drohnenflug-regeln-saarland-rheinland-pfalz": {
+      "ratio": "3:2",
+      "group": "Ratgeber",
+      "idea": "Karte mit Luftraum Zonen als abstrahierte Grafik über einer Landschaft.",
+      "alt": "Flugbahn in Bahnen innerhalb einer Grundstücksgrenze, mit Startpunkt",
+      "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo."
+    },
+    "hero-ratgeber-kitzrettung-drohne-ablauf": {
+      "ratio": "3:2",
+      "group": "Ratgeber",
+      "idea": "Hohe Wiese im ersten Morgenlicht, im Hintergrund ein Mähwerk am Feldrand.",
+      "alt": "Hohe Wiese im Morgenlicht aus der Luft, am Feldrand steht ein Traktor mit Mähwerk",
+      "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo."
+    },
+    "beispiel-pv-befund": {
+      "ratio": "3:2",
+      "group": "Beispiel",
+      "idea": "Wärmebild Karte einer Dachanlage mit nummerierten Markierungen.",
+      "alt": "Wärmebild einer PV Dachanlage von oben mit drei nummerierten Auffälligkeiten",
+      "note": "Wird auf der Seite als Beispiel gekennzeichnet. Keine echten Firmennamen, Adressen oder Kennzeichen im Bild.",
+      "use": "Seite Projekte, Block examples"
+    },
+    "beispiel-dach-befund": {
+      "ratio": "3:2",
+      "group": "Beispiel",
+      "idea": "Berichtsseite: Zoomfoto eines Dachdetails mit Markierung und kurzer Einschätzung.",
+      "alt": "Dachaufsicht eines Wohnhauses mit Maßen und drei nummerierten Prüfpunkten",
+      "note": "Wird auf der Seite als Beispiel gekennzeichnet. Keine echten Firmennamen, Adressen oder Kennzeichen im Bild.",
+      "use": "Seite Projekte, Block examples"
+    },
+    "beispiel-aufmass": {
+      "ratio": "3:2",
+      "group": "Beispiel",
+      "idea": "Orthofoto eines Grundstücks mit Maßen und Flächen.",
+      "alt": "Höhenlinien einer Halde mit Schnitt von A nach B und berechnetem Volumen",
+      "note": "Wird auf der Seite als Beispiel gekennzeichnet. Keine echten Firmennamen, Adressen oder Kennzeichen im Bild.",
+      "use": "Seite Projekte, Block examples"
+    },
+    "beispiel-baustelle": {
+      "ratio": "3:2",
+      "group": "Beispiel",
+      "idea": "Zeitreihe von vier Luftbildern einer Baustelle.",
+      "alt": "Flugbahn in Bahnen über einem Baugrundstück mit Aufnahmepunkten",
+      "note": "Wird auf der Seite als Beispiel gekennzeichnet. Keine echten Firmennamen, Adressen oder Kennzeichen im Bild.",
+      "use": "Seite Projekte, Block examples"
+    },
+    "beispiel-3d-modell": {
+      "ratio": "3:2",
+      "group": "Beispiel",
+      "idea": "Texturiertes 3D Modell eines Gebäudes im Viewer.",
+      "alt": "Punktwolke einer Gewerbehalle, schräg von oben",
+      "note": "Wird auf der Seite als Beispiel gekennzeichnet. Keine echten Firmennamen, Adressen oder Kennzeichen im Bild.",
+      "use": "Seite Projekte, Block examples"
+    },
+    "beispiel-wildschaden": {
+      "ratio": "3:2",
+      "group": "Beispiel",
+      "idea": "Luftbild eines Maisfelds mit eingezeichneter Schadensfläche und Flächenangabe.",
+      "alt": "Feld von oben mit markierter Schadfläche und Flächenangabe",
+      "note": "Wird auf der Seite als Beispiel gekennzeichnet. Keine echten Firmennamen, Adressen oder Kennzeichen im Bild.",
+      "use": "Seite Projekte, Block examples"
+    },
+    "team-joel-westenburger": {
+      "ratio": "4:5",
+      "group": "Team",
+      "idea": "Porträt von Joel Westenburger, draußen, natürliches Licht.",
+      "alt": "Porträt von Joel Westenburger",
+      "note": "Echtes Foto von Joel. Kein KI Bild."
+    },
+    "team-luca-weigerding": {
+      "ratio": "4:5",
+      "group": "Team",
+      "idea": "Porträt von Luca Weigerding, draußen, natürliches Licht.",
+      "alt": "Porträt von Luca Weigerding",
+      "note": "Echtes Foto. Kein KI Bild."
+    },
+    "drohne-hero-hell": {
+      "ratio": "3:2",
+      "group": "Drohne",
+      "idea": "Eigene neutrale Drohne „Ringrahmen“ frontal leicht von unten auf hellem Grund, Produktbild.",
+      "alt": "Eigene, vereinfachte Drohne mit Ringrahmen schwebt leicht geneigt vor hellem Grund, unter dem Körper die Kameragondel mit drei Linsen",
+      "note": "Eigene Form nach art-direction.md Abschnitt 2, kein Nachbau eines echten Modells, keine Logos.",
+      "use": "Seite Technik, erster Bildschirm",
+      "label": "Symbolbild, 3D Rendering"
+    },
+    "drohne-hero-dunkel": {
+      "ratio": "3:2",
+      "group": "Drohne",
+      "idea": "Eigene neutrale Drohne schräg von oben auf dunklem Grund, Produktbild.",
+      "alt": "Eigene, vereinfachte Drohne mit Ringrahmen und vier Rotoren schräg von oben auf dunklem, violettem Grund",
+      "note": "Eigene Form nach art-direction.md Abschnitt 2, kein Nachbau eines echten Modells, keine Logos.",
+      "use": "Startseite, Abschnitt Technik",
+      "label": "Symbolbild, 3D Rendering"
+    },
+    "drohne-gondel": {
+      "ratio": "4:3",
+      "group": "Drohne",
+      "idea": "Detail der Kameragondel der eigenen Drohne mit drei Linsen.",
+      "alt": "Nahaufnahme der Kameragondel einer vereinfachten Drohne: Kugel mit drei Linsen im Dreieck unter einem violetten Ring",
+      "note": "Eigene Form nach art-direction.md Abschnitt 2, kein Nachbau eines echten Modells, keine Logos.",
+      "use": "Seite Technik",
+      "label": "Symbolbild, 3D Rendering"
+    },
+    "drohne-draufsicht": {
+      "ratio": "3:2",
+      "group": "Drohne",
+      "idea": "Eigene neutrale Drohne senkrecht von oben als ruhiges Sachbild.",
+      "alt": "Vereinfachte Drohne mit Ringrahmen, vier Rotoren und runder Mitte senkrecht von oben auf hellem Grund",
+      "note": "Eigene Form nach art-direction.md Abschnitt 2, kein Nachbau eines echten Modells, keine Logos.",
+      "use": "Seite Technik, Band",
+      "label": "Symbolbild, 3D Rendering"
+    },
+    "zwischen-ratgeber-dachinspektion-drohne-kosten": {
+      "ratio": "3:2",
+      "group": "Zwischenbild",
+      "idea": "Wohnhaus mit Gerüst an der Traufe und Dachleiter auf dem Ziegeldach aus der Luft",
+      "alt": "Wohnstraße mit Einfamilienhäusern und Ziegeldächern aus der Luft",
+      "note": "Symbolbild als 3D Rendering. Keine echten Firmennamen, Adressen oder Kennzeichen im Bild.",
+      "use": "/ratgeber/dachinspektion-drohne-kosten, im articleBody, etwa in der Mitte",
+      "label": "Symbolbild, 3D Rendering"
+    },
+    "zwischen-drohnenvermessung": {
+      "ratio": "3:2",
+      "group": "Zwischenbild",
+      "idea": "Neubaugebiet mit frischen Straßen und leeren Grundstücken senkrecht von oben, zwei Messmarken am Boden",
+      "alt": "Baugrube mit Bagger und Erdhaufen senkrecht von oben",
+      "note": "Symbolbild als 3D Rendering. Keine echten Firmennamen, Adressen oder Kennzeichen im Bild.",
+      "use": "/leistungen/drohnenvermessung, nach process",
+      "label": "Symbolbild, 3D Rendering"
+    },
+    "zwischen-gebaeudethermografie": {
+      "ratio": "3:2",
+      "group": "Zwischenbild",
+      "idea": "Reihenhäuser an einem frostigen Morgen aus der Luft, auf zwei Dächern ist der Raureif stellenweise getaut",
+      "alt": "Wohnhäuser an einem frostigen Morgen aus der Luft, auf zwei Dächern ist der Raureif getaut",
+      "note": "Symbolbild als 3D Rendering. Keine echten Firmennamen, Adressen oder Kennzeichen im Bild.",
+      "use": "/leistungen/gebaeudethermografie, nach problem",
+      "label": "Symbolbild, 3D Rendering"
+    },
+    "zwischen-ratgeber-waermebildkamera-leihen-oder-beauftragen": {
+      "ratio": "3:2",
+      "group": "Zwischenbild",
+      "idea": "Verputzte Hausfassade mit Fenstern und Rollladenkästen an einem frostigen Morgen in der Dämmerung",
+      "alt": "Wohnhaus mit bereiftem Dach in der kalten Morgendämmerung aus der Luft",
+      "note": "Symbolbild als 3D Rendering. Keine echten Firmennamen, Adressen oder Kennzeichen im Bild.",
+      "use": "/ratgeber/waermebildkamera-leihen-oder-beauftragen, im articleBody, etwa in der Mitte",
+      "label": "Symbolbild, 3D Rendering"
+    },
+    "zwischen-3d-visualisierung": {
+      "ratio": "3:2",
+      "group": "Zwischenbild",
+      "idea": "Baulücke in einer Dorfstraße aus der Luft, freies Grundstück mit Wiese und Obstbäumen zwischen zwei Häusern",
+      "alt": "Freies Grundstück mit Wiese und Obstbäumen zwischen Wohnhäusern in einer Dorfstraße aus der Luft",
+      "note": "Symbolbild als 3D Rendering. Keine echten Firmennamen, Adressen oder Kennzeichen im Bild.",
+      "use": "/leistungen/3d-visualisierung, nach process",
+      "label": "Symbolbild, 3D Rendering"
+    },
+    "zwischen-dachinspektion": {
+      "ratio": "3:2",
+      "group": "Zwischenbild",
+      "idea": "Dachrinne an einem Ziegeldach mit Laub und Moos in Nahaufnahme von oben",
+      "alt": "Traufe eines Ziegeldachs mit Dachrinne und Solarmodulen aus der Nähe",
+      "note": "Symbolbild als 3D Rendering. Keine echten Firmennamen, Adressen oder Kennzeichen im Bild.",
+      "use": "/leistungen/dachinspektion, nach problem",
+      "label": "Symbolbild, 3D Rendering"
+    },
+    "zwischen-region-rheinland-pfalz": {
+      "ratio": "3:2",
+      "group": "Zwischenbild",
+      "idea": "Dorf mit Schieferdächern auf einer Hochfläche mit Feldern, Hecken und Windrädern aus der Luft, kein bestimmter Ort",
+      "alt": "Dorf mit Schieferdächern am Fuß eines Weinbergs aus der Luft, kein bestimmter Ort",
+      "note": "Symbolbild als 3D Rendering. Keine echten Firmennamen, Adressen oder Kennzeichen im Bild.",
+      "use": "/drohnenservice-rheinland-pfalz, nach useCases",
+      "label": "Symbolbild, 3D Rendering"
+    },
+    "zwischen-region-saarland": {
+      "ratio": "3:2",
+      "group": "Zwischenbild",
+      "idea": "Gewerbegebiet auf einem ehemaligen Industriegelände mit alten Backsteinhallen und neuen Hallen aus der Luft, kein bestimmter Ort",
+      "alt": "Gewerbegebiet mit altem Backsteinbau, Schornstein und neuen Hallen aus der Luft, kein bestimmter Ort",
+      "note": "Symbolbild als 3D Rendering. Keine echten Firmennamen, Adressen oder Kennzeichen im Bild.",
+      "use": "/drohnenservice-saarland, nach useCases",
+      "label": "Symbolbild, 3D Rendering"
+    }
+  }
+}

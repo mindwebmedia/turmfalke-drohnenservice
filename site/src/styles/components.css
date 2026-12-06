@@ -1,0 +1,810 @@
+/*
+ * Bausteine, die mit Tailwind Klassen allein unleserlich würden (design-system.md Abschnitt 8).
+ * Nur Tokens. Klassen mit tf- (Turmfalke). Komponenten setzen die Klassen, die Werte stehen hier.
+ */
+
+@layer components {
+  /* ---------- Bild, Bildzeile, Kennzeichnung (8.16, ruhige Fassung): kein Rahmen, das Bild trägt die Fläche ---------- */
+  .tf-frame {
+    position: relative;
+    container-type: inline-size;
+  }
+
+  .tf-frame__media {
+    position: relative;
+    display: block;
+    overflow: hidden;
+    border-radius: var(--ds-radius-lg);
+    background: var(--ds-color-surface-muted);
+  }
+
+  .tf-frame--bare .tf-frame__media {
+    border-radius: 0;
+  }
+
+  /* Ohne Kennzeichnung (bare), aber mit Rundung: Bild mit eigener Bildzeile darunter, Porträt */
+  .tf-frame.tf-rounded > .tf-frame__media {
+    border-radius: var(--ds-radius-lg);
+  }
+
+  /* Großes Bild am Handy randlos bis zum Bildschirmrand (erster Bildschirm, Bildband). Die Bildzeile bleibt im Rand. */
+  @media (max-width: 63.99rem) {
+    .tf-frame.tf-bleed {
+      margin-inline: calc(var(--ds-space-gutter) * -1);
+    }
+
+    .tf-frame.tf-bleed > .tf-frame__media {
+      border-radius: 0;
+    }
+
+    .tf-frame.tf-bleed > .tf-caption {
+      padding-inline: var(--ds-space-gutter);
+    }
+  }
+
+  /* Bildband: am Handy 4 zu 3, am Desktop 21 zu 9 (überschreibt das Verhältnis des Bildplatzes im style Attribut) */
+  .tf-frame.tf-band > .tf-frame__media {
+    aspect-ratio: 4 / 3 !important;
+  }
+
+  @media (min-width: 64rem) {
+    .tf-frame.tf-band > .tf-frame__media {
+      aspect-ratio: 21 / 9 !important;
+    }
+  }
+
+  .tf-photo {
+    filter: saturate(0.92);
+  }
+
+  .tf-viz {
+    display: block;
+    font-family: var(--ds-font-display);
+  }
+
+  /* Eine dezente Zeile unter dem Bild: was es ist. Keine Felder, keine Linien. */
+  .tf-caption {
+    margin: 0.625rem 0 0;
+    font-size: var(--ds-text-xs);
+    line-height: 1.4;
+    color: var(--ds-color-ink-subtle);
+  }
+
+  .tf-tag {
+    position: absolute;
+    left: 0.625rem;
+    bottom: 0.625rem;
+    z-index: 1;
+    max-width: calc(100% - 1.25rem);
+    padding: 0.125rem 0.4375rem;
+    border-radius: var(--ds-radius-sm);
+    background: var(--ds-viz-white);
+    color: var(--ds-viz-ink);
+    font-size: var(--ds-text-xs);
+    font-weight: var(--ds-font-weight-medium);
+    line-height: 1.35;
+  }
+
+  /* Unter 26rem Bildbreite würde Schrift im Bild kleiner als 9 px: Beschriftung und Sicht fallen weg. */
+  @container (max-width: 26rem) {
+    .tf-l {
+      display: none;
+    }
+  }
+
+  /* Porträt fehlt: Kachel mit Initialen (art-direction.md 5) */
+  .tf-initials {
+    display: grid;
+    place-items: center;
+    background: var(--ds-color-brand-soft);
+    color: var(--ds-color-brand);
+    font-family: var(--ds-font-display);
+    font-weight: var(--ds-font-weight-bold);
+    font-size: 30cqi;
+    line-height: 1;
+    letter-spacing: 0.02em;
+  }
+
+  /* ---------- Der eine Moment: die Ringe zeichnen sich im ersten Bildschirm (7, art-direction 4.12) ---------- */
+  @media (prefers-reduced-motion: no-preference) {
+    [data-hero] .tf-ring {
+      stroke-dasharray: 1;
+      stroke-dashoffset: 1;
+      animation: tf-draw var(--ds-duration-draw) var(--ds-ease-out) 200ms forwards;
+    }
+
+    [data-hero] .tf-ring:nth-child(2) {
+      animation-delay: 320ms;
+    }
+
+    [data-hero] .tf-ring:nth-child(3) {
+      animation-delay: 440ms;
+    }
+  }
+
+  @keyframes tf-draw {
+    to {
+      stroke-dashoffset: 0;
+    }
+  }
+
+  /* ---------- Der ruhige Punkt als Aufzählung (8.17) ---------- */
+  .tf-dot {
+    display: inline-block;
+    flex: none;
+    width: 1.125rem;
+    height: 1.125rem;
+    border-radius: var(--ds-radius-pill);
+    background: radial-gradient(circle, var(--ds-color-brand) 0 30%, transparent 34% 62%, var(--ds-color-brand) 66% 78%, transparent 82%);
+  }
+
+  /* ---------- Maßlinie (5.4, 8.5): Wert über einer Linie mit Endstrichen, wie eine Bemaßung im Plan ---------- */
+  .tf-dim {
+    display: block;
+    font-size: var(--ds-text-sm);
+    line-height: 1.35;
+    text-align: center;
+    color: var(--ds-color-ink-muted);
+  }
+
+  .tf-dim::after {
+    content: '';
+    display: block;
+    height: 0.4375rem;
+    margin-top: 0.3125rem;
+    border: 1px solid var(--ds-color-line-strong);
+    border-top: 0;
+  }
+
+  /* ---------- Umschalter netto und brutto: eckiges Segment (8.5) ---------- */
+  .tf-segment {
+    display: inline-grid;
+    grid-auto-flow: column;
+    grid-auto-columns: 1fr;
+    padding: 3px;
+    border-radius: var(--ds-radius-pill);
+    background: var(--ds-color-surface-strong);
+  }
+
+  .tf-segment button {
+    min-height: 2.625rem;
+    padding: 0.25rem 1.125rem;
+    border-radius: var(--ds-radius-pill);
+    color: var(--ds-color-ink-muted);
+    font-weight: var(--ds-font-weight-semibold);
+    font-size: var(--ds-text-sm);
+    line-height: 1.2;
+    cursor: pointer;
+    transition: background-color var(--ds-duration) var(--ds-ease), color var(--ds-duration) var(--ds-ease);
+  }
+
+  .tf-segment button small {
+    display: block;
+    font-size: var(--ds-text-xs);
+    font-weight: var(--ds-font-weight-normal);
+  }
+
+  .tf-segment button[aria-pressed='true'] {
+    background: var(--ds-color-surface);
+    color: var(--ds-color-ink);
+    box-shadow: var(--ds-shadow-sm);
+  }
+
+  .tf-segment button:hover:not([aria-pressed='true']) {
+    color: var(--ds-color-ink);
+  }
+
+  /* ---------- Fortschritt der Anfragestrecke: Maßlinie mit vier Abschnitten und dem Punkt am Stand (8.8) ---------- */
+  .tf-progress__bar {
+    position: relative;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    align-items: center;
+    height: 1.25rem;
+  }
+
+  .tf-progress__bar::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 50%;
+    height: 2px;
+    margin-top: -1px;
+    background: var(--ds-color-line-strong);
+    opacity: 0.6;
+  }
+
+  .tf-progress__bar::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 50%;
+    width: var(--tf-progress, 12.5%);
+    height: 4px;
+    margin-top: -2px;
+    background: var(--ds-color-brand);
+    transition: width var(--ds-duration-slow) var(--ds-ease);
+  }
+
+  .tf-progress__bar > span {
+    height: 0.75rem;
+    border-right: 2px solid var(--ds-color-line-strong);
+  }
+
+  .tf-progress__bar > span:first-child {
+    border-left: 2px solid var(--ds-color-brand);
+  }
+
+  .tf-progress__bar > span[data-done='true'] {
+    border-right-color: var(--ds-color-brand);
+  }
+
+  .tf-progress__dot {
+    position: absolute;
+    z-index: 1;
+    left: var(--tf-progress, 12.5%);
+    top: 50%;
+    width: 1.25rem;
+    height: 1.25rem;
+    margin: -0.625rem;
+    border-radius: var(--ds-radius-pill);
+    background: radial-gradient(circle, var(--ds-color-brand) 0 34%, var(--ds-color-surface) 38% 58%, var(--ds-color-brand) 62% 70%, transparent 73%);
+    transition: left var(--ds-duration-slow) var(--ds-ease);
+  }
+
+  /* ---------- Ablauf in Schritten: Punkte mit feiner Verbindung (8.19) ---------- */
+  .tf-steps > li {
+    position: relative;
+  }
+
+  .tf-steps > li:not(:last-child)::before {
+    content: '';
+    position: absolute;
+    left: calc(1rem - 0.5px);
+    top: 2.5rem;
+    bottom: -1.5rem;
+    border-left: 1px solid var(--ds-color-line-strong);
+    opacity: 0.6;
+  }
+
+  @media (min-width: 64rem) {
+    .tf-steps--row > li:not(:last-child)::before {
+      left: 2.75rem;
+      right: -1.25rem;
+      top: 1rem;
+      bottom: auto;
+      border-left: 0;
+      border-top: 1px solid var(--ds-color-line-strong);
+    }
+  }
+
+  /* ---------- Fragen und Antworten: plus und minus (8.13) ---------- */
+  .tf-faq summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .tf-faq details[open] .tf-faq__plus,
+  .tf-faq details:not([open]) .tf-faq__minus {
+    display: none;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .tf-faq details::details-content {
+      transition: height var(--ds-duration) var(--ds-ease), content-visibility var(--ds-duration) allow-discrete;
+      height: 0;
+      overflow: clip;
+    }
+
+    .tf-faq details[open]::details-content {
+      height: auto;
+    }
+
+    .tf-faq {
+      interpolate-size: allow-keywords;
+    }
+  }
+
+  /* ---------- Tabellen ab drei Spalten am Handy als Blöcke (8.12) ---------- */
+  .tf-tablewrap {
+    container-type: inline-size;
+  }
+
+  @container (max-width: 33.99rem) {
+    .tf-table--stack,
+    .tf-table--stack tbody,
+    .tf-table--stack caption {
+      display: block;
+    }
+
+    .tf-table--stack thead {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+    }
+
+    .tf-table--stack tr {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 0.25rem;
+      padding: 0.875rem 0;
+      border-top: 1px solid var(--ds-color-line);
+    }
+
+    .tf-table--stack tbody tr:first-child {
+      border-top: 0;
+    }
+
+    .tf-table--stack th,
+    .tf-table--stack td {
+      display: block;
+      padding: 0 !important;
+      background: none !important;
+    }
+
+    .tf-table--stack td[data-label]::before {
+      content: attr(data-label) ': ';
+      color: var(--ds-color-ink-subtle);
+      font-weight: var(--ds-font-weight-normal);
+    }
+
+    .tf-table--stack td[data-highlight='true'] {
+      margin-top: 0.125rem;
+      padding: 0.375rem 0.5rem !important;
+      border-left: 2px solid var(--ds-color-brand);
+      background: var(--ds-color-brand-soft) !important;
+    }
+  }
+
+  /* ---------- Karte, die ganz ein Link ist: der Link sitzt im Titel und spannt sich über die Karte (8.3) ---------- */
+  .tf-cardlink::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    border-radius: inherit;
+  }
+
+  .tf-card:has(.tf-cardlink:focus-visible) {
+    outline: var(--ds-focus-width) solid var(--ds-color-focus);
+    outline-offset: var(--ds-focus-offset);
+  }
+
+  .tf-card .tf-cardlink:focus-visible {
+    outline: none;
+  }
+
+  /* ---------- Bereich mit Zahlen in Spalten ---------- */
+  .tf-num {
+    font-variant-numeric: tabular-nums lining-nums;
+  }
+}
+
+@layer components {
+  /* Erster Bildschirm auf kurzen Desktops (Laptop mit Browserleisten): H1 eine Stufe kleiner (8.17). */
+  @media (min-width: 64rem) and (max-height: 47.5rem) {
+    .tf-h1 {
+      font-size: clamp(2.25rem, 1rem + 2.2vw, 2.75rem);
+    }
+  }
+}
+
+@layer components {
+  /* ---------- Vertrauensleiste (8.14): am Handy zwei Spalten mit Trennlinien, ab 64rem eine Zeile ---------- */
+  /* Rhythmus (8.22): Folgen zwei Blöcke im selben Ton aufeinander, trägt nur der obere seinen Abstand nach unten.
+     Sonst stünden 208 px Leerraum zwischen zwei weißen Blöcken. */
+  [data-tone='default'] + [data-tone='default'],
+  [data-tone='muted'] + [data-tone='muted'] {
+    padding-top: 0 !important;
+  }
+
+  [data-hero] + [data-block='trust'] {
+    padding-top: 0 !important;
+  }
+
+  /* Bildband über einem Block: Abstand zum Kopf des Blocks wie zwischen Kopf und Inhalt. */
+  [data-band] + [data-tone] {
+    padding-top: 0 !important;
+  }
+
+  /* Drei Belege in einer Zeile, ohne Rahmen: Punkt, Wort, Weißraum. Am Handy untereinander, eng. */
+  .tf-trust {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--ds-color-ink);
+    font-weight: var(--ds-font-weight-medium);
+    line-height: 1.35;
+  }
+
+  .tf-trust > li {
+    display: flex;
+    gap: 0.625rem;
+    align-items: center;
+    min-width: 0;
+  }
+
+  @media (min-width: 48rem) {
+    .tf-trust {
+      flex-direction: row;
+      justify-content: center;
+      flex-wrap: wrap;
+      column-gap: 2.5rem;
+      row-gap: 0.75rem;
+    }
+  }
+
+  @media (min-width: 64rem) {
+    .tf-trust {
+      column-gap: 3.5rem;
+    }
+  }
+
+  /* ---------- Text neben Kopf: am Desktop Blockkopf (und Buttons) links, Inhalt rechts in Lesebreite ---------- */
+  .tf-split {
+    display: grid;
+  }
+
+  @media (min-width: 64rem) {
+    .tf-split {
+      grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+      grid-template-rows: auto 1fr;
+      column-gap: 4rem;
+      align-items: start;
+    }
+
+    .tf-split__head {
+      grid-column: 1;
+      grid-row: 1;
+    }
+
+    .tf-split__head > header {
+      margin-bottom: 0 !important;
+    }
+
+    .tf-split__body {
+      grid-column: 2;
+      grid-row: 1 / span 2;
+    }
+
+    .tf-split__foot {
+      grid-column: 1;
+      grid-row: 2;
+    }
+
+    .tf-split__foot > :first-child {
+      margin-top: 2rem !important;
+    }
+  }
+
+  /* ---------- Leistungsverzeichnis (8.4): Linie oben, Zeilen mit Trennlinien ---------- */
+  .tf-ledger {
+    border-top: 1px solid var(--ds-color-line);
+  }
+
+  .tf-ledger > li {
+    border-bottom: 1px solid var(--ds-color-line);
+  }
+}
+
+@layer components {
+  /* Kennzeichnung auf dunklen Bildern (Punktwolke): helle deckende Fläche */
+  .tf-tag--light {
+    background: var(--ds-viz-white);
+    color: var(--ds-viz-ink);
+  }
+}
+
+@layer components {
+  /* Ruhige Fläche für Karten: auf Weiß Papierviolett, auf Papierviolett Weiß. Kein Rand, kein Schatten. */
+  .tf-soft {
+    background: var(--ds-color-surface-muted);
+  }
+
+  [data-tone='muted'] .tf-soft {
+    background: var(--ds-color-surface);
+  }
+
+  /* Aufklappbare Zeile (Rechner nach dem Preisblock) */
+  .tf-disclosure summary::-webkit-details-marker {
+    display: none;
+  }
+}
+
+@layer components {
+  /* Karten nebeneinander zum Wischen am Handy (Preiskarten): native Scroller, randlos bis zum Bildschirmrand. */
+  @media (max-width: 47.99rem) {
+    /* !important: die Klasse grid der Karte (Tailwind utilities) steht sonst über dieser Regel. */
+    .tf-cards-scroll {
+      display: flex !important;
+      gap: 0.75rem;
+      margin-inline: calc(var(--ds-space-gutter) * -1);
+      padding-inline: var(--ds-space-gutter);
+      padding-bottom: 0.25rem;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      scroll-padding-inline: var(--ds-space-gutter);
+      scrollbar-width: none;
+    }
+
+    .tf-cards-scroll > li {
+      flex: 0 0 84%;
+      scroll-snap-align: start;
+    }
+  }
+}
+
+/* =====================================================================================================================
+ * Apple Fassung (04.12.2026): Kopfzeile, Vollbildmenü, Bühnenbilder, Bento Raster, dezente Einblendung beim Scrollen.
+ * Regel: Nichts mit position fixed oder sticky trägt einen Call to Action. Die Kopfzeile ist ruhig und ohne Button.
+ * ===================================================================================================================== */
+@layer components {
+  /* Kopfzeile: Weiß, leicht durchscheinend mit Unschärfe. Ohne backdrop-filter deckend weiß.
+     Die Unschärfe liegt auf einer eigenen Ebene (::before): Ein Filter am Element selbst würde das Vollbildmenü
+     (position: fixed) in die 56 px der Kopfzeile einsperren. */
+  .tf-header::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: var(--ds-color-surface);
+  }
+
+  @supports ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) {
+    .tf-header::before {
+      background: var(--ds-color-header);
+      -webkit-backdrop-filter: saturate(1.8) blur(20px);
+      backdrop-filter: saturate(1.8) blur(20px);
+    }
+  }
+
+  /* Vollbildmenü am Handy und Menü Leistungen: blendet ruhig ein (Antwort auf eine Handlung). */
+  @media (prefers-reduced-motion: no-preference) {
+    .tf-sheet:not([hidden]) {
+      animation: tf-sheet-in var(--ds-duration-slow) var(--ds-ease-out);
+    }
+  }
+
+  @keyframes tf-sheet-in {
+    from {
+      opacity: 0;
+      translate: 0 -0.5rem;
+    }
+  }
+
+  /* Menü Leistungen am Desktop: zentriert unter dem Punkt, verschiebt sich nicht mit translate der Animation. */
+  #menu-leistungen:not([hidden]) {
+    animation-name: tf-sheet-in;
+  }
+
+  /* Bühnenbild: großes Bild mit weichen Ecken, Zeile darunter mittig. Erster Bildschirm (Handy randlos) und Technik. */
+  .tf-stage > .tf-frame__media {
+    border-radius: var(--ds-radius-xl);
+  }
+
+  .tf-stage > .tf-caption {
+    text-align: center;
+    margin-top: 0.875rem;
+  }
+
+  /* Technik Bühne am Handy etwas höher, damit die Drohne groß bleibt. */
+  @media (max-width: 47.99rem) {
+    [data-block='tech'] .tf-stage > .tf-frame__media {
+      aspect-ratio: 4 / 3 !important;
+    }
+  }
+
+  /* ---------- Bento Raster: Kacheln mit großen Zahlen ---------- */
+  .tf-bento {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-auto-flow: row dense;
+    gap: 0.75rem;
+  }
+
+  @media (min-width: 64rem) {
+    .tf-bento {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 1rem;
+    }
+  }
+
+  .tf-tile {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    min-width: 0;
+    min-height: 10rem;
+    padding: 1.375rem 1.25rem;
+    border-radius: var(--ds-radius-xl);
+    background: var(--ds-color-surface-muted);
+  }
+
+  [data-tone='muted'] .tf-tile {
+    background: var(--ds-color-surface);
+  }
+
+  /* Am Handy: jede Kachel über beide Spalten, nur kurze Zahlen paarweise halb (mobileHalves in Bento.tsx). */
+  .tf-tile {
+    grid-column: span 2;
+  }
+
+  .tf-tile[data-mobile='half'] {
+    grid-column: span 1;
+  }
+
+  @media (min-width: 64rem) {
+    .tf-tile {
+      min-height: 13rem;
+      padding: 1.75rem 1.75rem 1.625rem;
+    }
+
+    .tf-tile[data-span='1'] {
+      grid-column: span 1;
+    }
+
+    .tf-tile[data-span='2'] {
+      grid-column: span 2;
+    }
+
+    .tf-tile[data-span='4'] {
+      grid-column: span 4;
+    }
+  }
+
+  .tf-tile__label,
+  .tf-tile__note {
+    hyphens: auto;
+  }
+
+  .tf-tile__label {
+    font-size: var(--ds-text-sm);
+    font-weight: var(--ds-font-weight-semibold);
+    line-height: 1.35;
+    color: var(--ds-color-brand);
+  }
+
+  .tf-tile__value {
+    margin-top: auto;
+    font-family: var(--ds-font-display);
+    font-weight: var(--ds-font-weight-bold);
+    letter-spacing: var(--ds-tracking-display);
+    line-height: 1.02;
+    color: var(--ds-color-ink);
+    font-size: var(--ds-text-stat);
+    overflow-wrap: break-word;
+    hyphens: auto;
+  }
+
+  .tf-tile[data-size='lg'] .tf-tile__value {
+    font-size: clamp(1.625rem, 1.3rem + 1.4vw, 2.5rem);
+  }
+
+  /* Am Handy steht eine ganze Kachel über die volle Breite: mittlere Werte bekommen dort die große Zahl. */
+  @media (max-width: 63.99rem) {
+    .tf-tile[data-mobile='full'][data-size='lg'] .tf-tile__value {
+      font-size: var(--ds-text-stat);
+    }
+  }
+
+  .tf-tile[data-size='md'] .tf-tile__value {
+    font-size: clamp(1.375rem, 1.25rem + 0.6vw, 1.75rem);
+    letter-spacing: 0;
+    line-height: 1.15;
+  }
+
+  .tf-tile__note {
+    font-size: var(--ds-text-sm);
+    line-height: 1.45;
+    color: var(--ds-color-ink-muted);
+  }
+
+  .tf-tile__foot {
+    font-size: var(--ds-text-xs);
+    color: var(--ds-color-ink-subtle);
+  }
+
+  /* Kennzahlen: Beschriftung unter der Zahl. */
+  .tf-tile[data-label-below] .tf-tile__label {
+    order: 2;
+    color: var(--ds-color-ink);
+    font-weight: var(--ds-font-weight-medium);
+    font-size: var(--ds-text-base);
+  }
+
+  .tf-tile[data-label-below] .tf-tile__value {
+    order: 1;
+    margin-top: 0;
+    margin-bottom: auto;
+    padding-bottom: 1.25rem;
+    color: var(--ds-color-brand);
+  }
+
+  .tf-tile[data-label-below] .tf-tile__foot {
+    order: 3;
+  }
+
+  /* Karten mit Bild (Leistungen): Bild mit großen Ecken, darunter Titel und Preis, ohne Fläche. */
+  .tf-card .tf-frame__media {
+    border-radius: var(--ds-radius-lg);
+  }
+
+  /* Karten nebeneinander zum Wischen bis 64rem (Leistungen auf der Startseite). */
+  @media (max-width: 63.99rem) {
+    .tf-rail {
+      display: flex !important;
+      gap: 1rem;
+      margin-inline: calc(var(--ds-space-gutter) * -1);
+      padding-inline: var(--ds-space-gutter);
+      padding-bottom: 0.5rem;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      scroll-padding-inline: var(--ds-space-gutter);
+      scrollbar-width: none;
+    }
+
+    .tf-rail > li {
+      flex: 0 0 min(72%, 18rem);
+      scroll-snap-align: start;
+    }
+  }
+
+  /* ---------- Dezente Einblendung beim Scrollen ----------
+   * Nur Bewegung, keine Deckkraft: Text bleibt jederzeit voll lesbar (Kontrast, Screenshots, Vorleseprogramme).
+   * Läuft an der Scrollposition (animation-timeline), ohne Skript. Wer reduzierte Bewegung wünscht, sieht nichts davon.
+   * Vor dem Eintritt ins Bild gilt kein Wert der Animation (fill forwards): ganze Seiten bleiben vollständig.
+   */
+  @media (prefers-reduced-motion: no-preference) {
+    @supports (animation-timeline: view()) {
+      [data-reveal] {
+        animation: tf-rise linear forwards;
+        animation-timeline: view();
+        animation-range: entry 0% entry 70%;
+      }
+
+      .tf-stage > .tf-frame__media {
+        animation: tf-settle linear forwards;
+        animation-timeline: view();
+        animation-range: entry 0% cover 35%;
+      }
+
+      [data-hero] .tf-stage > .tf-frame__media {
+        animation: none;
+      }
+    }
+  }
+
+  @keyframes tf-rise {
+    from {
+      translate: 0 2rem;
+    }
+    to {
+      translate: 0 0;
+    }
+  }
+
+  @keyframes tf-settle {
+    from {
+      scale: 0.94;
+    }
+    to {
+      scale: 1;
+    }
+  }
+
+  /* Erster Bildschirm: der eine Moment beim Laden. Text und Bild steigen einmal ruhig auf. */
+  @media (prefers-reduced-motion: no-preference) {
+    [data-hero] .tf-stage {
+      animation: tf-hero-in 900ms var(--ds-ease-out) 120ms backwards;
+    }
+  }
+
+  @keyframes tf-hero-in {
+    from {
+      translate: 0 1.5rem;
+    }
+  }
+}

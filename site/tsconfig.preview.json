@@ -1,0 +1,16 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "jsx": "react-jsx",
+    "incremental": false,
+    "plugins": [],
+    "types": ["vite/client"],
+    "paths": {
+      "@/*": ["./src/*"],
+      "@shell/*": ["./src/shell/preview/*"],
+      "@config": ["./site.config.ts"]
+    }
+  },
+  "include": ["site.config.ts", "vite.config.ts", "preview/**/*.ts", "preview/**/*.tsx", "src/**/*.ts", "src/**/*.tsx"],
+  "exclude": ["node_modules", "src/app", "src/shell/next", "preview-dist", ".cache", ".next"]
+}

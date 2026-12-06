@@ -1,0 +1,98 @@
+{
+  "_placeholder": true,
+  "_note": "Beispielseite für den Seitentyp pricing. Preistabelle und Rechner lesen ihre Zahlen aus site.config.ts. Preise mit Stern im Briefing sind Vorschläge (site/FAKTEN_OFFEN.md).",
+  "type": "pricing",
+  "label": "Preise",
+  "teaser": "Alle Pakete mit Festpreis, der Rechner für den Richtpreis und die Kosten der Anfahrt.",
+  "seo": {
+    "title": "Preise und Kostenrechner | {marke}",
+    "description": "Was kostet ein Drohneneinsatz? Alle Festpreise auf einen Blick: Thermografie ab {preis:waerme-check}, Vermessung ab {preis:aufmass-3d}. Mit Rechner.",
+    "primaryKeyword": "drohnenservice preise",
+    "secondaryKeywords": ["drohnenaufnahmen kosten", "pv thermografie kosten", "dachinspektion drohne kosten", "drohnenvermessung kosten", "thermografie kosten"]
+  },
+  "hero": {
+    "eyebrow": "Preise",
+    "h1": "Drohnenservice Preise: Festpreise für jede Leistung",
+    "sub": "Hier steht, was ein Einsatz kostet. Der Rechner nennt in einer Minute den Richtpreis für Ihr Objekt.",
+    "bullets": ["Festpreis vor dem Flug", "Anfahrt bis 50 km inklusive", "Unternehmen netto, Privatkunden brutto"],
+    "primaryCta": { "label": "Preis berechnen", "href": "/preise#rechner", "intent": "calculator" },
+    "secondaryCta": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" }
+  },
+  "sections": [
+    {
+      "type": "calculator",
+      "id": "rechner",
+      "tone": "muted",
+      "title": "Richtpreis berechnen",
+      "intro": "Wählen Sie die Leistung und geben Sie die Größe an.",
+      "note": "Richtpreis. Den Festpreis nennen wir nach kurzer Prüfung von Standort und Luftraum."
+    },
+    {
+      "type": "priceTable",
+      "id": "preisliste",
+      "title": "Alle Preise im Überblick",
+      "intro": "Preise für Unternehmen netto. Über den Umschalter sehen Privatkunden die Preise mit 19 % Umsatzsteuer.",
+      "showTravel": true,
+      "showPartner": true,
+      "note": "Kitzrettung ist ein Ehrenamt und nur nach Verfügbarkeit möglich."
+    },
+    {
+      "type": "richText",
+      "id": "inklusive",
+      "tone": "muted",
+      "title": "Das ist in jedem Festpreis enthalten",
+      "content": [
+        {
+          "type": "ul",
+          "items": [
+            "Prüfung von Standort und Luftraum vor dem Flug",
+            "Flug mit Wärmebild, Zoom oder Vermessung je nach Paket",
+            "Auswertung und Befundbericht als PDF",
+            "Zugang zum Online Viewer",
+            "Anfahrt bis 50 km ab {ort}"
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Wann kommt etwas dazu?",
+          "text": "Wenn das Objekt größer ist als im Paket genannt, wenn die Anfahrt über 50 km liegt oder wenn Sie Zusatzleistungen wie ein Wärmebild zur Dachinspektion wünschen. Jeder Aufpreis steht vor dem Flug im Festpreis."
+        }
+      ]
+    },
+    {
+      "type": "promise",
+      "title": "Unser Preisversprechen",
+      "items": [
+        { "icon": "price", "title": "Festpreis vor dem Flug", "text": "Sie bekommen den Preis schriftlich, bevor wir starten." },
+        { "icon": "calculator", "title": "Richtpreis ohne Kontaktdaten", "text": "Der Rechner zeigt den Richtpreis, ohne dass Sie Ihre Daten angeben müssen." }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "title": "Häufige Fragen zu den Preisen",
+      "items": [
+        {
+          "question": "Sind die Preise netto oder brutto?",
+          "answer": "Die Preise für Unternehmen sind Nettopreise zuzüglich Umsatzsteuer. Privatkunden schalten oben auf brutto um und sehen den Preis inklusive 19 % Umsatzsteuer."
+        },
+        {
+          "question": "Was kostet die Anfahrt?",
+          "answer": "Bis 50 km ab {ort} ist die Anfahrt enthalten. Von 50 bis 100 km kommen {preis:anfahrt-zone-2} dazu, von 100 bis 150 km {preis:anfahrt-zone-3}."
+        },
+        {
+          "question": "Was ist der Unterschied zwischen Richtpreis und Festpreis?",
+          "answer": "Der Richtpreis kommt aus dem Rechner und beruht auf Ihren Angaben. Den Festpreis nennen wir, nachdem wir Standort und Luftraum geprüft haben. Er gilt dann verbindlich."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Ihr Objekt, Ihr Preis",
+      "text": "Vier kurze Schritte, dann sehen Sie den Richtpreis und können den Festpreis anfordern.",
+      "primary": { "label": "Preis berechnen", "href": "/anfrage", "intent": "calculator" },
+      "secondary": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" }
+    }
+  ]
+}

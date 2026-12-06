@@ -1,0 +1,37 @@
+{
+  "_note": "Seite Kontakt vom Lead Copywriter. Telefon und E-Mail kommen aus site.config.ts. Erreichbarkeit (Montag bis Freitag 8 bis 18 Uhr) ist eine Annahme und steht in FAKTEN_OFFEN.md. Der Block mit der id rueckruf muss bleiben (Ziel der Aktion „Rückruf anfordern“).",
+  "type": "contact",
+  "label": "Kontakt",
+  "seo": {
+    "title": "Kontakt und Rückruf | {marke}",
+    "description": "So erreichen Sie den Drohnenservice in Ottweiler: Telefon, E-Mail oder Rückruf zur Wunschzeit. Antwort am selben Werktag bei Anfragen bis 15 Uhr.",
+    "primaryKeyword": "drohnenservice kontakt",
+    "secondaryKeywords": []
+  },
+  "hero": {
+    "h1": "Kontakt zum Drohnenservice in Ottweiler",
+    "sub": "Rufen Sie an, schreiben Sie uns oder lassen Sie sich zur Wunschzeit zurückrufen.",
+    "primaryCta": { "label": "Anrufen: {telefon}", "href": "tel:{telefon}", "intent": "phone" }
+  },
+  "sections": [
+    {
+      "type": "contact",
+      "id": "rueckruf",
+      "title": "Rückruf anfordern: wir melden uns zur Wunschzeit",
+      "intro": "Nennen Sie uns Ihre Nummer und eine Zeit, die Ihnen passt. Ein Stichwort zum Objekt hilft uns bei der Vorbereitung.",
+      "form": "callback",
+      "formTitle": "Wir rufen Sie zurück",
+      "submitLabel": "Rückruf anfordern",
+      "availability": "Montag bis Freitag von 8 bis 18 Uhr",
+      "privacyNote": "Wir nutzen Ihre Angaben nur für den Rückruf. Mehr dazu in der [Datenschutzerklärung](/datenschutz).",
+      "showAddress": true
+    },
+    {
+      "type": "cta",
+      "title": "Sie wollen zuerst den Preis wissen?",
+      "text": "Der Rechner nennt in einer Minute einen Richtpreis. Kontaktdaten brauchen Sie dafür nicht.",
+      "primary": { "label": "Preis berechnen", "href": "/preise#rechner", "intent": "calculator" },
+      "showPhone": false
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "_placeholder": true,
+  "_note": "Beispielseite für den Seitentyp industry. Die Querverweise zu Leistungen und Regionen erscheinen automatisch vor dem Abschlussblock (Zuordnung in site.config.ts).",
+  "type": "industry",
+  "teaser": "Für Betreiber von PV Anlagen und Solarteure: Thermografie, Dachaufmaß und Dokumentation aus einem Flug.",
+  "seo": {
+    "title": "Drohne für Solarteure | {marke}",
+    "description": "Drohne für Solarteure und Betreiber von PV Anlagen in {gebiet}: Thermografie ab {preis:pv-check-gewerbe}, Dachaufmaß und Dokumentation.",
+    "primaryKeyword": "pv anlage prüfen",
+    "secondaryKeywords": ["pv anlage wartung", "photovoltaik wartung", "pv inspektion", "dachaufmaß"]
+  },
+  "hero": {
+    "eyebrow": "Branche Solar und PV",
+    "h1": "PV Anlage prüfen und planen mit der Drohne",
+    "sub": "Für Betreiber und Solarteure: Wir finden auffällige Module im Wärmebild und liefern das Dachaufmaß für die nächste Anlage.",
+    "bullets": ["PV Check Gewerbe mit Festpreis", "Dachaufmaß ohne Begehung", "Bericht für Ihre Kunden"],
+    "primaryCta": { "label": "Preis berechnen", "href": "/anfrage?leistung=pv-thermografie", "intent": "calculator" },
+    "secondaryCta": { "label": "Beispielbericht ansehen", "href": "/projekte#beispielbericht", "intent": "sample" },
+    "visual": "hero-branche-solar"
+  },
+  "sections": [
+    {
+      "type": "problem",
+      "title": "Was Betreiber und Solarteure Zeit kostet",
+      "items": [
+        {
+          "icon": "trending-down",
+          "title": "Minderertrag ohne klare Ursache",
+          "text": "Das Monitoring zeigt, dass etwas nicht stimmt. Wo das Problem liegt, zeigt es nicht."
+        },
+        { "icon": "ruler", "title": "Aufmaß auf dem Dach", "text": "Für jedes Angebot muss jemand aufs Dach. Das kostet Zeit und braucht Sicherung." },
+        { "icon": "clipboard", "title": "Abnahme ohne Nachweis", "text": "Nach der Montage fehlt oft ein Bild, das den Zustand der Anlage am Tag der Übergabe zeigt." }
+      ],
+      "conclusion": "Ein Flug liefert Wärmebild, Maße und Dokumentation."
+    },
+    {
+      "type": "useCases",
+      "id": "leistungen",
+      "title": "Drei Einsätze, die sich für Solarbetriebe lohnen",
+      "items": [
+        {
+          "icon": "thermal",
+          "title": "Thermografie im Bestand",
+          "text": "Auffällige Module finden, bevor der Kunde reklamiert.",
+          "href": "/leistungen/pv-thermografie",
+          "linkLabel": "Zur PV Thermografie"
+        },
+        {
+          "icon": "ruler",
+          "title": "Dachaufmaß für die Planung",
+          "text": "Maßhaltiges 3D Modell des Dachs als Grundlage für Belegung und Angebot.",
+          "href": "/leistungen/drohnenvermessung",
+          "linkLabel": "Zur Drohnenvermessung"
+        },
+        {
+          "icon": "camera",
+          "title": "Dokumentation der Abnahme",
+          "text": "Luftbilder und Wärmebild am Tag der Übergabe als Nachweis für beide Seiten.",
+          "href": "/leistungen/luftaufnahmen",
+          "linkLabel": "Zu den Luftaufnahmen"
+        }
+      ]
+    },
+    {
+      "type": "benefits",
+      "tone": "muted",
+      "title": "Was Sie davon haben",
+      "items": [
+        { "icon": "clock", "title": "Weniger Zeit auf dem Dach", "text": "Aufmaß und Prüfung entstehen aus der Luft. Ihre Monteure bleiben bei der Montage." },
+        { "icon": "report", "title": "Bericht für Ihre Kunden", "text": "Sie geben den Befundbericht weiter und zeigen, was zu tun ist." },
+        { "icon": "handshake", "title": "Fester Partner", "text": "Für regelmäßige Einsätze gibt es das [Partnerprogramm](/partner) mit festem Monatspreis." }
+      ],
+      "cta": { "label": "Preis berechnen", "href": "/anfrage?leistung=pv-thermografie", "intent": "calculator" }
+    },
+    {
+      "type": "process",
+      "title": "So arbeiten wir mit Solarbetrieben",
+      "steps": [
+        { "title": "Anfrage", "text": "Sie nennen Standort und Größe der Anlage.", "duration": "1 Minute" },
+        { "title": "Festpreis", "text": "Wir melden uns mit Festpreis und Terminvorschlag.", "duration": "am selben Werktag" },
+        { "title": "Flug", "text": "Wir fliegen, ohne dass jemand von Ihnen vor Ort sein muss.", "duration": "1 bis 3 Stunden" },
+        { "title": "Bericht", "text": "Sie erhalten Bericht und Daten für Ihren Kunden.", "duration": "3 Werktage" }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "title": "Häufige Fragen aus der Solarbranche",
+      "items": [
+        {
+          "question": "Können Sie den Bericht mit unserem Logo liefern?",
+          "answer": "Ja, im Partnerprogramm liefern wir Berichte in neutraler Form, die Sie an Ihre Kunden weitergeben können."
+        },
+        {
+          "question": "Reicht das Dachaufmaß für die Modulplanung?",
+          "answer": "Das 3D Modell liefert Flächen, Neigungen und Abstände zu Dachaufbauten. Es ist keine amtliche Vermessung, für die Planung der Belegung aber gut geeignet."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Wie viele Anlagen betreuen Sie?",
+      "text": "Nennen Sie uns die erste Anlage. Den Festpreis bekommen Sie am selben Werktag.",
+      "primary": { "label": "Preis berechnen", "href": "/anfrage?leistung=pv-thermografie", "intent": "calculator" },
+      "secondary": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" }
+    }
+  ]
+}

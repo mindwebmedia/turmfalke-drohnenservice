@@ -1,0 +1,124 @@
+{
+  "_note": "Branchenseite Dachdecker und Zimmerer (Copy Agent Branchen). Recherche und Quellen: 03_content/research-branchen.md, Abschnitt 2. Belege außerhalb der Faktenliste: Maßnahmen gegen Absturz ab 2,0 m (DGUV Fachbereich Bauwesen: https://dguv.de/fb-bauwesen/sachgebiete/hochbau/hochgel-arbplaetze/faq_hohe_arbeit_verkehr/index.jsp). Leiter als Zugang nur bis 5 m, Ausnahme sehr seltene Nutzung (TRBS 2121 Teil 2: https://www.bgbau.de/fileadmin/user_upload/Die_neue_TRBS_2121-2.pdf). Schadenbild vor Veränderungen dokumentieren, zum Beispiel durch Fotos (Musterbedingungen des GDV, Gemeinsamer Allgemeiner Teil B3.3.2.2, Stand Juni 2026). Klassisches Aufmaß mit Maßband und Zollstock (https://www.streit-software.de/wissen/aufmass-dachdecker). Genauigkeit F20 und F21, Zustimmung F36, Grenze beim Wärmebild F14, Inhalt des Partner Abos wie im Leitfaden 8. Im Rechenbeispiel stehen zwei Pakete nebeneinander, ohne Summe und ohne Preisvorteil (Z22). Annahmen (zweiter Einsatz zur Abnahme, jährlicher Flug für Wartungsverträge) stehen in 03_content/FAKTEN_OFFEN-branchen.md.",
+  "type": "industry",
+  "teaser": "Für Dachdecker und Zimmerer: Aufmaß und Zustand des Dachs liegen vor, bevor jemand eine Leiter anstellt. Mit Rechenbeispiel.",
+  "seo": {
+    "title": "Drohne für Dachdecker: Dachaufmaß | {marke}",
+    "description": "Drohne für Dachdecker und Zimmerer im Saarland und in Rheinland-Pfalz: Dachaufmaß und Zustand vor dem Angebot. Festpreise ab {preis:dach-check} netto.",
+    "primaryKeyword": "drohne für dachdecker",
+    "secondaryKeywords": ["dachaufmaß", "aufmaß drohne", "dachinspektion drohne", "sturmschaden dach", "digitales aufmaß"]
+  },
+  "hero": {
+    "eyebrow": "Für Dachdecker und Zimmerer",
+    "h1": "Drohne für Dachdecker und Zimmerer: Aufmaß vor dem Angebot",
+    "sub": "Für Angebot und Aufmaß muss jemand aufs Dach, oft mit Leiter oder Gerüst. Mit der Drohne für Dachdecker liegen Maße und Zustand vor, bevor jemand eine Leiter anstellt.",
+    "bullets": ["Aufmaß und 3D Modell mit Messfunktion", "Zoomaufnahmen von First bis Traufe", "Im Saarland und in Rheinland-Pfalz"],
+    "primaryCta": { "label": "Preis berechnen", "href": "/anfrage", "intent": "calculator" },
+    "secondaryCta": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" },
+    "visual": "hero-branche-dachdecker",
+    "priceFrom": "dach-check",
+    "note": "Richtpreis in einer Minute. Kontaktdaten erst am Ende."
+  },
+  "sections": [
+    {
+      "type": "problem",
+      "title": "Was Dachdecker vor dem ersten Angebot Zeit kostet",
+      "items": [
+        { "icon": "ruler", "title": "Aufmaß auf dem Dach", "text": "Beim klassischen Aufmaß steigt jemand aufs Dach und misst mit Maßband und Zollstock. Die Skizze wird danach im Büro übertragen." },
+        { "icon": "helmet", "title": "Leiter und Sicherung", "text": "Ab 2 m Höhe verlangt der Arbeitsschutz Maßnahmen gegen Absturz. Eine Leiter gilt als Zugang in der Regel nur bis 5 m Höhenunterschied." },
+        { "icon": "wind", "title": "Sturmschaden unter Zeitdruck", "text": "Vor der Notabdichtung sollte das Schadenbild festgehalten sein. Die Musterbedingungen der Versicherer nennen dafür Fotos." }
+      ],
+      "conclusion": "Die Drohne ersetzt nicht Ihren Blick als Fachbetrieb. Sie bringt Maße und Bilder an Ihren Schreibtisch."
+    },
+    {
+      "type": "useCases",
+      "id": "einsaetze",
+      "title": "Typische Einsätze: Dachaufmaß, Inspektion und Wärmebild",
+      "items": [
+        { "icon": "ruler", "title": "Aufmaß für das Angebot", "text": "Dachflächen, First, Grat, Kehle und Dachaufbauten messen Sie im 3D Modell nach.", "href": "/leistungen/drohnenvermessung", "linkLabel": "Zur Drohnenvermessung" },
+        { "icon": "zoom", "title": "Zustand vor der Sanierung", "text": "Zoomaufnahmen zeigen Deckung, Anschlüsse, Kehlen und Kamin. Der Bericht ordnet die Befunde nach Priorität.", "href": "/leistungen/dachinspektion", "linkLabel": "Zur Dachinspektion" },
+        { "icon": "thermal", "title": "Wärmebild in der Heizperiode", "text": "Das Wärmebild zeigt, wo das Dach von außen auffällig ist. Sicher beurteilen lassen sich die meisten Dachflächen erst zusammen mit Aufnahmen von innen.", "href": "/leistungen/gebaeudethermografie", "linkLabel": "Zur Gebäudethermografie" },
+        { "icon": "cube", "title": "3D Modell für den Kunden", "text": "Ihr Kunde sieht sein Dach im Online Viewer. Den Link schicken Sie mit dem Angebot.", "href": "/leistungen/3d-modell", "linkLabel": "Zum 3D Modell" }
+      ],
+      "cta": { "label": "Preis berechnen", "href": "/anfrage", "intent": "calculator" }
+    },
+    {
+      "type": "process",
+      "id": "ablauf",
+      "tone": "muted",
+      "title": "So passt der Flug in Angebot, Abnahme und Wartung",
+      "steps": [
+        { "title": "Angebot", "text": "Nach dem Flug schreiben Sie das Angebot am Schreibtisch, mit Maßen aus dem 3D Modell. Ihr Kunde sieht im Flugbefund, was zu tun ist: ein Bericht mit Bild, Lage und Priorität je Befund." },
+        { "title": "Abnahme", "text": "Ein zweiter Einsatz zeigt das fertige Dach. Die Bilder gehören in Ihre Dokumentation." },
+        { "title": "Wartung", "text": "Für Wartungsverträge fliegen wir das Dach einmal im Jahr ab. Sie vergleichen die Bilder mit dem Vorjahr." }
+      ],
+      "note": "Unser Ablauf: Preis berechnen, Festpreis und Termin, Flug vor Ort, Flugbefund erhalten."
+    },
+    {
+      "type": "richText",
+      "id": "rechenbeispiel",
+      "title": "Rechenbeispiel: Dachaufmaß für ein Einfamilienhaus",
+      "content": [
+        {
+          "type": "table",
+          "head": ["Posten", "Beispiel"],
+          "rows": [
+            ["Objekt", "Einfamilienhaus mit Satteldach und zwei Gauben (Beispiel)"],
+            ["Aufmaß", "Aufmaß und 3D Modell für {preis:aufmass-3d} je Gebäude"],
+            ["Zustand", "auf Wunsch Dach und Fassaden Check für {preis:dach-check} bis 500 m² Dachfläche"],
+            ["Anfahrt", "bis 50 km ab {ort} im Preis enthalten"],
+            ["Ihr Aufwand", "Adresse nennen, Zustimmung des Eigentümers einholen"],
+            ["Festpreis", "Antwort am selben Werktag bei Anfragen bis 15 Uhr"],
+            ["Ergebnis", "innerhalb von 3 Werktagen nach dem Flug"]
+          ]
+        },
+        { "type": "p", "text": "Die Maße dienen Ihrem Angebot und Ihrer Planung. Vermessung per Drohne ist keine amtliche Vermessung." }
+      ],
+      "cta": { "label": "Preis berechnen", "href": "/anfrage?leistung=drohnenvermessung", "intent": "calculator" }
+    },
+    {
+      "type": "cta",
+      "id": "partner",
+      "tone": "muted",
+      "title": "Regelmäßig Aufmaße und Inspektionen: das Partner Abo",
+      "text": "Mit dem Partner Abo Basis fliegen wir 2 Einsätze im Monat für Ihren Betrieb, mit dem Partner Abo Plus 4. Dazu entsteht je Einsatz ein kurzer Film für Ihre Kanäle.",
+      "primary": { "label": "Zum Partner Abo", "href": "/partner", "intent": "link" },
+      "showPhone": false
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "title": "Häufige Fragen zur Drohne für Dachdecker und Zimmerer",
+      "items": [
+        {
+          "question": "Ist ein Aufmaß mit der Drohne genau genug für mein Angebot?",
+          "answer": "Das Aufmaß mit der Drohne liegt im Bereich weniger Zentimeter, abhängig von Flughöhe und Passpunkten. Als Faustregel nennt der Softwarehersteller Pix4D für die Lage 1 bis 2 mal die Bodenauflösung, also den Abstand zweier Bildpunkte auf dem Dach. Maße, auf die es beim Zuschnitt ankommt, prüfen Sie am Bau nach."
+        },
+        {
+          "question": "Muss ich das Dach trotzdem noch begehen?",
+          "answer": "Ja, für die Ausführung und für alles, was Sie anfassen müssen. Die Drohne zeigt Deckung, Anschlüsse und Maße von außen. Lattung, Unterdach und Befestigung sieht sie nicht. Für das erste Angebot liegen Bilder und Maße aber vor, bevor Sie Gerüst oder Sicherung planen."
+        },
+        {
+          "question": "Dürfen Sie über dem Haus meines Kunden fliegen?",
+          "answer": "Ja, mit seiner Zustimmung. Über Wohngrundstücken darf eine Kameradrohne nur mit ausdrücklicher Zustimmung des Eigentümers oder Nutzungsberechtigten fliegen. Nachbargrundstücke überfliegen wir nur mit Zustimmung. Vor jedem Einsatz prüfen wir, ob und unter welchen Auflagen am Standort geflogen werden darf."
+        },
+        {
+          "question": "Lohnt sich nicht eine eigene Drohne für den Betrieb?",
+          "answer": "Das hängt von der Zahl Ihrer Aufmaße ab. Zu jeder Kameradrohne gehören die Registrierung als Betreiber und eine Haftpflichtversicherung. Dazu kommt die Auswertung: aus den Bildern ein maßhaltiges Modell rechnen. Wer einzelne Dächer aufmisst, bucht den Flug je Objekt."
+        },
+        {
+          "question": "Wie schnell sind Bilder nach einem Sturmschaden am Dach da?",
+          "answer": "Nach einem Sturmschaden am Dach hängt der Flugtermin von Wetter und Luftraum ab, zusagen können wir ihn vorab nicht. Auf Anfragen, die an einem Werktag bis 15 Uhr eingehen, antworten wir am selben Tag mit Festpreis oder einer Rückfrage. Bei starkem Wind fliegen wir nicht."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "In einer Minute zum Richtpreis für Ihr nächstes Dach",
+      "text": "Nennen Sie Adresse und Dachfläche, eine Schätzung reicht. Wir fliegen für Betriebe im Saarland und in Rheinland-Pfalz.",
+      "bullets": ["Festpreis vor dem Flug", "Antwort am selben Werktag", "Anfahrt bis 50 km inklusive"],
+      "primary": { "label": "Preis berechnen", "href": "/anfrage", "intent": "calculator" },
+      "secondary": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" }
+    }
+  ]
+}

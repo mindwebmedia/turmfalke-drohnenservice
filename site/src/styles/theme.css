@@ -1,0 +1,131 @@
+/*
+ * Tailwind 4 Theme. Bildet die Tokens aus tokens.css auf Tailwind Klassen ab.
+ *
+ * @theme inline: die Klassen verweisen direkt auf die --ds-* Variablen. Dadurch wirken
+ * Überschreibungen wie [data-tone='contrast'] ohne weitere Klassen.
+ *
+ * Die Standardpaletten von Tailwind sind abgeschaltet (--color-*: initial usw.).
+ * Klassen wie bg-red-500 oder font-serif gibt es deshalb nicht. Das ist Absicht:
+ * Farben und Schriften kommen nur aus den Tokens.
+ */
+
+@theme {
+  --color-*: initial;
+  --font-*: initial;
+  --font-weight-*: initial;
+  --text-*: initial;
+  --radius-*: initial;
+  --shadow-*: initial;
+}
+
+@theme inline {
+  /* Farben: bg-*, text-*, border-*, ring-*, fill-*, stroke-* */
+  --color-bg: var(--ds-color-bg);
+  --color-surface: var(--ds-color-surface);
+  --color-muted: var(--ds-color-surface-muted);
+  --color-strong: var(--ds-color-surface-strong);
+  --color-contrast: var(--ds-color-contrast);
+  --color-ink: var(--ds-color-ink);
+  --color-ink-muted: var(--ds-color-ink-muted);
+  --color-ink-subtle: var(--ds-color-ink-subtle);
+  --color-on-contrast: var(--ds-color-on-contrast);
+  --color-on-contrast-muted: var(--ds-color-on-contrast-muted);
+  --color-line: var(--ds-color-line);
+  --color-line-strong: var(--ds-color-line-strong);
+  --color-brand: var(--ds-color-brand);
+  --color-brand-hover: var(--ds-color-brand-hover);
+  --color-brand-active: var(--ds-color-brand-active);
+  --color-on-brand: var(--ds-color-on-brand);
+  --color-brand-soft: var(--ds-color-brand-soft);
+  --color-link: var(--ds-color-link);
+  /* Aktionsfarbe Signalgelb: nur für den Hauptbutton „Preis berechnen“ (button.ts, Variante action) */
+  --color-action: var(--ds-color-action);
+  --color-action-hover: var(--ds-color-action-hover);
+  --color-action-active: var(--ds-color-action-active);
+  --color-on-action: var(--ds-color-on-action);
+  --color-accent: var(--ds-color-accent);
+  --color-on-accent: var(--ds-color-on-accent);
+  --color-accent-soft: var(--ds-color-accent-soft);
+  --color-focus: var(--ds-color-focus);
+  --color-success: var(--ds-color-success);
+  --color-success-soft: var(--ds-color-success-soft);
+  --color-warning: var(--ds-color-warning);
+  --color-warning-soft: var(--ds-color-warning-soft);
+  --color-danger: var(--ds-color-danger);
+  --color-danger-soft: var(--ds-color-danger-soft);
+  --color-info: var(--ds-color-info);
+  --color-info-soft: var(--ds-color-info-soft);
+  --color-thermal-1: var(--ds-color-thermal-1);
+  --color-thermal-2: var(--ds-color-thermal-2);
+  --color-thermal-3: var(--ds-color-thermal-3);
+  --color-thermal-4: var(--ds-color-thermal-4);
+  --color-thermal-5: var(--ds-color-thermal-5);
+
+  /* Schriftfamilien: font-sans, font-display, font-mono */
+  --font-sans: var(--ds-font-sans);
+  --font-display: var(--ds-font-display);
+  --font-mono: var(--ds-font-mono);
+
+  /* Schriftstärken: font-normal, font-medium, font-semibold, font-bold, font-heading */
+  --font-weight-normal: var(--ds-font-weight-normal);
+  --font-weight-medium: var(--ds-font-weight-medium);
+  --font-weight-semibold: var(--ds-font-weight-semibold);
+  --font-weight-bold: var(--ds-font-weight-bold);
+  --font-weight-heading: var(--ds-font-weight-heading);
+
+  /* Schriftgrößen: text-xs ... text-xl, text-h3, text-h2, text-h1 */
+  --text-xs: var(--ds-text-xs);
+  --text-xs--line-height: 1.4;
+  --text-sm: var(--ds-text-sm);
+  --text-sm--line-height: 1.45;
+  --text-base: var(--ds-text-base);
+  --text-base--line-height: var(--ds-leading-normal);
+  --text-lg: var(--ds-text-lg);
+  --text-lg--line-height: 1.45;
+  --text-xl: var(--ds-text-xl);
+  --text-xl--line-height: 1.3;
+  --text-lead: var(--ds-text-lead);
+  --text-lead--line-height: 1.4;
+  --text-stat: var(--ds-text-stat);
+  --text-stat--line-height: 1;
+  --text-h3: var(--ds-text-h3);
+  --text-h3--line-height: var(--ds-leading-snug);
+  --text-h2: var(--ds-text-h2);
+  --text-h2--line-height: var(--ds-leading-tight);
+  --text-h1: var(--ds-text-h1);
+  --text-h1--line-height: var(--ds-leading-tight);
+  --text-price: var(--ds-text-price);
+  --text-price--line-height: 1;
+
+  /* Radius: rounded-sm (8), rounded-md (12), rounded-lg (20), rounded-xl (28), rounded-pill */
+  --radius-sm: var(--ds-radius-sm);
+  --radius-md: var(--ds-radius-md);
+  --radius-lg: var(--ds-radius-lg);
+  --radius-xl: var(--ds-radius-xl);
+  --radius-pill: var(--ds-radius-pill);
+
+  /* Schatten: shadow-sm, shadow-md, shadow-lg, shadow-up (Preiszeile im Rechner) */
+  --shadow-sm: var(--ds-shadow-sm);
+  --shadow-md: var(--ds-shadow-md);
+  --shadow-lg: var(--ds-shadow-lg);
+  --shadow-up: var(--ds-shadow-up);
+
+  /* Abstände: p-gutter, py-section, mt-head, h-header, min-h-tap ... */
+  --spacing-gutter: var(--ds-space-gutter);
+  --spacing-section: var(--ds-space-section);
+  --spacing-section-sm: var(--ds-space-section-sm);
+  --spacing-head: var(--ds-space-head);
+  --spacing-header: var(--ds-header-h);
+  --spacing-tap: var(--ds-tap);
+  --spacing-btn-md: var(--ds-btn-h-md);
+  --spacing-btn-lg: var(--ds-btn-h-lg);
+  --spacing-input: var(--ds-input-h);
+
+  /* Breiten: max-w-page, max-w-narrow */
+  --container-page: var(--ds-container);
+  --container-narrow: var(--ds-container-narrow);
+
+  /* Bewegung: ease-ds */
+  --ease-ds: var(--ds-ease);
+  --ease-ds-out: var(--ds-ease-out);
+}

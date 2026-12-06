@@ -1,0 +1,131 @@
+{
+  "_note": "Stadtseite Neunkirchen vom Copy Agenten Regionen. Quellen je Aussage: 03_content/research-regionen.md, Abschnitte 1, 3 und 6.2. Strecke 8,0 km, 11 Minuten (ein Routenrechner). Die Lage des Flugplatzes Neunkirchen-Bexbach „östlich der Stadt“ folgt aus dessen Koordinaten (eigene Rechnung, rund 5 km bis zur Innenstadt). Nicht geprüft: welche Objekte im Osten der Stadt im Umkreis von 1,5 km liegen, welche Naturschutzgebiete im Stadtgebiet liegen. Title mit Zusatz (Saar), weil es mehrere Orte dieses Namens gibt (genau 33 Zeichen vor dem Trennstrich). Vor Livegang von Joel auf der Karte der dipul gegenlesen (FAKTEN_OFFEN-regionen.md).",
+  "type": "region",
+  "teaser": "Etwa 8 km ab {ort}, Anfahrt inklusive. Mit Hinweisen zu Flugplatz Bexbach, Bahnknoten, Industrie und Autobahnen.",
+  "seo": {
+    "title": "Drohnenservice Neunkirchen (Saar) | {marke}",
+    "description": "Drohnenservice in Neunkirchen (Saar): Dachinspektion, PV Thermografie und Aufmaß. Basis {ort}, etwa 8 km, Anfahrt inklusive. Richtpreis in 1 Minute.",
+    "primaryKeyword": "drohnenservice neunkirchen",
+    "secondaryKeywords": ["dachinspektion neunkirchen", "pv thermografie neunkirchen", "industrieinspektion neunkirchen", "drohnenpilot neunkirchen"]
+  },
+  "hero": {
+    "eyebrow": "Einsatzgebiet Saarland",
+    "h1": "Drohnenservice in Neunkirchen",
+    "sub": "Für Halle, Dach oder PV Anlage in Neunkirchen im Saarland erhalten Sie einen Bericht mit Prioritäten. Der Drohnenservice hat seine Basis in {ort}, im selben Landkreis.",
+    "bullets": ["Etwa 8 km, rund 10 Minuten ab {ort}", "Erste Anfahrtszone: Anfahrt inklusive", "Festpreis vor dem Flug"],
+    "primaryCta": { "label": "Preis berechnen", "href": "/anfrage?ort=Neunkirchen", "intent": "calculator" },
+    "secondaryCta": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" },
+    "visual": "hero-region-neunkirchen",
+    "note": "Richtpreis in einer Minute. Kontaktdaten erst am Ende."
+  },
+  "sections": [
+    {
+      "type": "trust",
+      "items": [
+        { "icon": "clock", "label": "Antwort am selben Werktag" },
+        { "icon": "report", "label": "Bericht in 3 Werktagen" },
+        { "icon": "shield", "label": "EU Fernpilotenzeugnis A2" }
+      ]
+    },
+    {
+      "type": "useCases",
+      "id": "leistungen",
+      "title": "Drohnenservice in Neunkirchen: von der Halle bis zum Dach",
+      "intro": "Neunkirchen ist die nächste größere Stadt an unserer Basis. Die Anfahrt ist enthalten.",
+      "items": [
+        { "icon": "factory", "title": "Industrieinspektion", "text": "Hallendächer, Schornsteine und Anlagen aus der Luft, immer in Absprache mit dem Betreiber. Ab {preis:industrie-einsatz} je Einsatz.", "href": "/leistungen/industrieinspektion", "linkLabel": "Zur Industrieinspektion" },
+        { "icon": "roof", "title": "Dachinspektion", "text": "Der Zustand von Dach und Fassade in scharfen Bildern, ohne dass jemand hinaufsteigt. Ab {preis:dach-check} für Gebäude bis 500 m² Dachfläche.", "href": "/leistungen/dachinspektion", "linkLabel": "Zur Dachinspektion" },
+        { "icon": "solar", "title": "PV Thermografie", "text": "Das Wärmebild zeigt auffällige Module auf Gewerbedächern. Ab {preis:pv-check-gewerbe} für Anlagen bis 100 kWp.", "href": "/leistungen/pv-thermografie", "linkLabel": "Zur PV Thermografie" }
+      ],
+      "cta": { "label": "Preis berechnen", "href": "/anfrage?ort=Neunkirchen", "intent": "calculator" },
+      "secondaryCta": { "label": "Alle Preise ansehen", "href": "/preise", "intent": "link" }
+    },
+    {
+      "type": "richText",
+      "id": "luftraum",
+      "tone": "muted",
+      "title": "Fliegen in Neunkirchen: Flugplatz, Bahnknoten und Industrie",
+      "content": [
+        { "type": "p", "text": "Neunkirchen ist Bahnknoten und Industriestandort und liegt an zwei Autobahnen. Daraus folgen die Punkte, die wir prüfen:" },
+        {
+          "type": "ul",
+          "items": [
+            "**Flugplatz Neunkirchen-Bexbach:** Der Platz liegt östlich der Stadt auf Bexbacher Gebiet. Im Abstand von 1,5 km zum Flugplatz braucht ein Flug die Zustimmung der Flugleitung.",
+            "**Bahn:** Am Hauptbahnhof treffen sich drei Strecken. Im Abstand von 100 m zu Bahnanlagen ist ein Flug nur unter Bedingungen zulässig.",
+            "**Autobahnen:** Für A 6, A 8 und die B 41 gilt derselbe Abstand von 100 m.",
+            "**Industrie:** Das Eisenwerk schloss 1982, die Walzstraße wurde weiter betrieben. Über Industrieanlagen und in ihrer Nähe fliegen wir nur mit Zustimmung des Betreibers.",
+            "**Kliniken:** Die Stadt hat drei Krankenhäuser. Im Abstand von 100 m braucht es die Zustimmung des jeweiligen Hauses."
+          ]
+        },
+        { "type": "p", "text": "Welche dieser Zonen Ihr Grundstück berührt, zeigt die Karte der Digitalen Plattform Unbemannte Luftfahrt (dipul). Vor jedem Einsatz prüfen wir, ob und unter welchen Auflagen am Standort geflogen werden darf. Hintergründe stehen im [Ratgeber zu den Regeln für Drohnenflüge](/ratgeber/drohnenflug-regeln-saarland-rheinland-pfalz)." }
+      ]
+    },
+    {
+      "type": "richText",
+      "id": "objekte",
+      "title": "Typische Objekte und Aufgaben in Neunkirchen",
+      "content": [
+        { "type": "p", "text": "Neunkirchen ist mit rund 47.500 Einwohnern die zweitgrößte Stadt des Saarlandes. Aus der Hüttenstadt wurde ein Standort für Handel, Gewerbe und Industrie:" },
+        {
+          "type": "ul",
+          "items": [
+            "Hallen und Gewerbebauten, zum Beispiel in Wellesweiler und Wiebelskirchen",
+            "Industriedenkmäler wie das Alte Hüttenareal",
+            "Halden und Flächen des früheren Bergbaus, für Aufmaß und Planung",
+            "Wohnhäuser in den Stadtteilen von Furpach bis Hangard"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "serviceArea",
+      "id": "anfahrt",
+      "tone": "muted",
+      "title": "Anfahrt nach Neunkirchen: etwa 8 km ab {ort}",
+      "intro": "Basis und Einsatzort liegen im selben Landkreis. Die Anfahrt ist im Festpreis enthalten.",
+      "hints": ["Strecke: etwa 8 km", "Fahrzeit: rund 10 Minuten"],
+      "showTravelCosts": true,
+      "cta": { "label": "Preis berechnen", "href": "/anfrage?ort=Neunkirchen", "intent": "calculator" }
+    },
+    {
+      "type": "richText",
+      "id": "projekte",
+      "title": "Projekte aus Neunkirchen: Referenzen folgen",
+      "content": [
+        { "type": "p", "text": "Auch aus Neunkirchen, nur etwa 8 km von unserer Basis entfernt, gibt es noch kein Projekt zum Zeigen. Das erste steht hier, sobald geflogen wurde und der Kunde zustimmt. Einen Eindruck gibt der [Beispielbericht](/projekte#beispielbericht)." }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "tone": "muted",
+      "title": "Häufige Fragen zum Drohnenservice in Neunkirchen",
+      "items": [
+        {
+          "question": "Wie schnell sind Sie in Neunkirchen vor Ort?",
+          "answer": "Die Fahrt von {ort} nach Neunkirchen dauert rund 10 Minuten. Der Termin selbst hängt vom Wetter und von der Leistung ab: PV Anlagen brauchen kräftige Sonne, das Wärmebild vom Gebäude einen kalten Morgen in der Heizperiode."
+        },
+        {
+          "question": "Können Sie Anlagen auf einem Werksgelände prüfen?",
+          "answer": "Ja, wenn der Betreiber zustimmt. Über Industrieanlagen und im Abstand von 100 m darf nur mit seiner ausdrücklichen Zustimmung geflogen werden. Beauftragt der Betrieb den Flug selbst, liegt sie vor. Für Bahn, Straßen und Nachbarbetriebe am Rand des Geländes prüfen wir die Abstände zusätzlich."
+        },
+        {
+          "question": "Stört der Flugplatz in Bexbach einen Einsatz in Neunkirchen?",
+          "answer": "Das hängt vom Standort ab. Der Flugplatz Neunkirchen-Bexbach liegt östlich der Stadt. Liegt Ihr Objekt weniger als 1,5 km von seiner Grenze entfernt, braucht der Flug die Zustimmung der Flugleitung. Wir prüfen das für jede Anschrift, bevor wir Festpreis und Termin nennen."
+        },
+        {
+          "question": "Kostet die Anfahrt nach Neunkirchen extra?",
+          "answer": "Nein. Neunkirchen liegt etwa 8 km von {ort} entfernt und damit in der ersten Anfahrtszone. Die Anfahrt bis 50 km ab {ort} ist im Preis enthalten. Das gilt auch für Stadtteile wie Wiebelskirchen, Furpach oder Kohlhof."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Richtpreis für Halle, Dach oder PV Anlage in Neunkirchen",
+      "text": "Den Festpreis nennen wir nach der Prüfung von Standort und Luftraum.",
+      "bullets": ["Anfahrt bis 50 km inklusive", "Festpreis vor dem Flug", "Antwort am selben Werktag"],
+      "primary": { "label": "Preis berechnen", "href": "/anfrage?ort=Neunkirchen", "intent": "calculator" },
+      "secondary": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" }
+    }
+  ]
+}

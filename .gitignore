@@ -1,0 +1,9 @@
+# Arbeitsdateien
+STATE.md
+out/
+04_images/renders/raw/
+04_images/renders/blend/
+04_images/renders/*.vorher
+**/__pycache__/
+.DS_Store
+.env*

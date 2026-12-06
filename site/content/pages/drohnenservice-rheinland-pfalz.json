@@ -1,0 +1,164 @@
+{
+  "_note": "Länderseite Rheinland-Pfalz vom Copy Agenten Regionen. Quellen je Aussage: 03_content/research-regionen.md, Abschnitte 1, 2.2, 3 und 5 (Landesbetrieb Mobilität laut eigener Seite, Kategorie speziell seit 01.04.2026 beim Luftfahrt Bundesamt, Militärflugplätze laut Innenministerium des Landes, Waldanteil laut Statistischem Landesamt, Eigentumsquote laut Statistischem Bundesamt, übrige Landeskunde laut Wikipedia). Strecken aus Routenrechnern, Zonen nach Straßenkilometern. Offen und in FAKTEN_OFFEN-regionen.md geführt: Anfahrt über 150 km (Koblenz, Ahr), Zonen nach Straße oder Luftlinie, Aussage zum Pflanzenschutz. Gebühren der Behörde stehen absichtlich nicht auf der Seite.",
+  "type": "region",
+  "teaser": "Von Kusel bis Mainz in drei Anfahrtszonen ab {ort}. Mit Zuständigkeiten im Land, Militärflugplätzen, Flüssen und Schutzgebieten.",
+  "seo": {
+    "title": "Drohnenservice Rheinland-Pfalz | {marke}",
+    "description": "Drohnenservice in Rheinland-Pfalz: Dachinspektion, PV Thermografie und Vermessung mit Festpreis. Basis {ort} im Saarland, Anfahrt in drei Zonen.",
+    "primaryKeyword": "drohnenservice rheinland-pfalz",
+    "secondaryKeywords": ["dachinspektion rheinland-pfalz", "pv thermografie rheinland-pfalz", "drohnenvermessung rheinland-pfalz", "drohnen dienstleister rheinland-pfalz"]
+  },
+  "hero": {
+    "eyebrow": "Einsatzgebiet Rheinland-Pfalz",
+    "h1": "Drohnenservice in Rheinland-Pfalz",
+    "sub": "Sie erhalten Bericht, Aufmaß oder Luftbilder zu Ihrem Objekt in Rheinland-Pfalz, mit Festpreis vor dem Flug. Der Drohnenservice startet in {ort} im Saarland, etwa 30 km von Kusel entfernt.",
+    "bullets": ["Basis {ort} im Saarland", "Drei Anfahrtszonen bis 150 km", "Festpreis vor dem Flug"],
+    "primaryCta": { "label": "Preis berechnen", "href": "/anfrage", "intent": "calculator" },
+    "secondaryCta": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" },
+    "visual": "hero-region-rheinland-pfalz",
+    "note": "Richtpreis in einer Minute. Kontaktdaten erst am Ende."
+  },
+  "sections": [
+    {
+      "type": "trust",
+      "items": [
+        { "icon": "clock", "label": "Antwort am selben Werktag" },
+        { "icon": "report", "label": "Bericht in 3 Werktagen" },
+        { "icon": "shield", "label": "EU Fernpilotenzeugnis A2" }
+      ]
+    },
+    {
+      "type": "useCases",
+      "id": "leistungen",
+      "title": "Drohnenservice in Rheinland-Pfalz: Leistungen mit Preis",
+      "intro": "Zu jedem Preis kommt die Anfahrt nach Zone dazu. In der ersten Zone ist sie enthalten.",
+      "items": [
+        { "icon": "solar", "title": "PV Thermografie", "text": "Sie sehen, welche Module auffällig sind. Ab {preis:pv-check-gewerbe} für Anlagen bis 100 kWp.", "href": "/leistungen/pv-thermografie", "linkLabel": "Zur PV Thermografie" },
+        { "icon": "roof", "title": "Dachinspektion", "text": "Dach und Fassade im Zoom, mit Flugbefund für Eigentümer und Verwalter. Ab {preis:dach-check} für Gebäude bis 500 m² Dachfläche.", "href": "/leistungen/dachinspektion", "linkLabel": "Zur Dachinspektion" },
+        { "icon": "ruler", "title": "Drohnenvermessung", "text": "Aufmaß und 3D Modell für Gebäude, Gelände und Hanglagen. Ab {preis:aufmass-3d} für ein Gebäude oder bis 1 Hektar.", "href": "/leistungen/drohnenvermessung", "linkLabel": "Zur Drohnenvermessung" }
+      ],
+      "cta": { "label": "Preis berechnen", "href": "/anfrage", "intent": "calculator" },
+      "secondaryCta": { "label": "Alle Preise ansehen", "href": "/preise", "intent": "link" }
+    },
+    {
+      "type": "richText",
+      "id": "zustaendig",
+      "tone": "muted",
+      "title": "Wer in Rheinland-Pfalz für Drohnenflüge zuständig ist",
+      "content": [
+        { "type": "p", "text": "Für Genehmigungen zählt das Land, in dem geflogen wird, nicht der Sitz des Betreibers. In Rheinland-Pfalz sind diese Stellen wichtig:" },
+        {
+          "type": "ul",
+          "items": [
+            "**Landesbetrieb Mobilität:** Seine Fachgruppe Luftverkehr sitzt am Flughafen Hahn. Sie erteilt Genehmigungen für geografische Gebiete, einzeln oder als Allgemeinerlaubnis, und verfolgt Verstöße.",
+            "**Luftfahrt Bundesamt:** Seit dem 01.04.2026 erteilt es auch für Rheinland-Pfalz die Genehmigungen der Kategorie speziell. Betreiber sind dort registriert.",
+            "**Flugsicherung:** Die Freigabe für eine Kontrollzone erteilt die Flugsicherung des jeweiligen Flugplatzes.",
+            "**Naturschutzbehörden:** Im Nationalpark geht es nur mit ihrer Zustimmung, über Naturschutzgebieten gelten besondere Bedingungen.",
+            "**Betreiber und Eigentümer:** Militär, Bahn, Kliniken, Industriebetriebe und Eigentümer von Wohngrundstücken müssen zustimmen, bevor bei ihnen geflogen wird."
+          ]
+        },
+        { "type": "p", "text": "Vor jedem Einsatz prüfen wir, ob und unter welchen Auflagen am Standort geflogen werden darf. Das Ergebnis nennen wir Ihnen mit dem Festpreis." }
+      ]
+    },
+    {
+      "type": "richText",
+      "id": "luftraum",
+      "title": "Fliegen in Rheinland-Pfalz: Militär, Flüsse und Wald",
+      "content": [
+        {
+          "type": "ul",
+          "items": [
+            "**Militär:** Die US Luftwaffe nutzt Ramstein und Spangdahlem, die Luftwaffe Büchel. Dazu kommt der Truppenübungsplatz Baumholder mit rund 11.600 Hektar. Um militärische Anlagen gilt ein Abstand von 100 m.",
+            "**Flugplätze:** Dazu zählen der Flughafen Hahn im Hunsrück und Verkehrslandeplätze wie Trier-Föhren und Mainz-Finthen. Bei Mainz ist auch die Kontrollzone Frankfurt zu prüfen.",
+            "**Flüsse:** Rhein, Mosel, Saar und Lahn sind Bundeswasserstraßen. Bis 100 m Abstand zum Ufer ist ein Flug an Bedingungen geknüpft.",
+            "**Schutzgebiete:** Nationalpark Hunsrück-Hochwald, Biosphärenreservat Pfälzerwald und viele Naturschutzgebiete bringen eigene Bedingungen mit."
+          ]
+        },
+        { "type": "p", "text": "Die Regeln im Einzelnen stehen im [Ratgeber zu Drohnenflügen im Saarland und in Rheinland-Pfalz](/ratgeber/drohnenflug-regeln-saarland-rheinland-pfalz)." }
+      ]
+    },
+    {
+      "type": "richText",
+      "id": "objekte",
+      "tone": "muted",
+      "title": "Typische Objekte und Aufgaben in Rheinland-Pfalz",
+      "content": [
+        {
+          "type": "ul",
+          "items": [
+            "**Eigenheime:** 50,9 % der Haushalte wohnen im Eigentum, der zweithöchste Wert aller Länder (Statistisches Bundesamt, 2022). Dazu passen Dach und Fassaden Check und Wärme Check Gebäude.",
+            "**Wald:** Rund 41 % der Landesfläche sind Wald, deutlich mehr als im deutschen Durchschnitt. Schäden durch Wild am Feldrand vermessen wir mit der [Wildschaden Doku](/leistungen/wild-und-landwirtschaft).",
+            "**Weinbau:** Das Land hat sechs Anbaugebiete von der Ahr bis zur Pfalz. Weingüter und Hanglagen lassen sich für [Luftaufnahmen](/leistungen/luftaufnahmen) und Aufmaß befliegen."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "links",
+      "id": "staedte",
+      "title": "Drei Städte in Rheinland-Pfalz mit eigener Seite",
+      "items": [
+        { "label": "Drohnenservice in Kaiserslautern", "href": "/drohnenservice-kaiserslautern", "text": "Etwa 55 bis 64 km. Air Base Ramstein und Pfälzerwald." },
+        { "label": "Drohnenservice in Trier", "href": "/drohnenservice-trier", "text": "Etwa 75 bis 84 km. Welterbe, Mosel und Weinberge." },
+        { "label": "Drohnenservice in Mainz", "href": "/drohnenservice-mainz", "text": "Etwa 131 bis 142 km. Drei Flugplätze, Rhein und Landtag." },
+        { "label": "Drohnenservice im Saarland", "href": "/drohnenservice-saarland", "text": "Das Land, in dem unsere Basis liegt." }
+      ]
+    },
+    {
+      "type": "serviceArea",
+      "id": "anfahrt",
+      "tone": "muted",
+      "title": "Anfahrt in Rheinland-Pfalz: drei Zonen ab {ort}",
+      "intro": "Je nach Ziel gilt die erste, zweite oder dritte Anfahrtszone. Sinnvoll sind Einsätze bis etwa 2 Stunden Fahrt ab {ort}.",
+      "hints": [
+        "Erste Zone: Kusel und Zweibrücken, etwa 30 bis 35 km",
+        "Zweite Zone: Kaiserslautern, Pirmasens und Trier, etwa 55 bis 84 km",
+        "Dritte Zone: Ludwigshafen, Worms und Mainz, etwa 122 bis 142 km",
+        "Über 150 km: Koblenz mit etwa 184 km und rund 2 Stunden Fahrt"
+      ],
+      "showTravelCosts": true,
+      "note": "Für Standorte über 150 km nennen wir die Anfahrt im Festpreis.",
+      "cta": { "label": "Preis berechnen", "href": "/anfrage", "intent": "calculator" }
+    },
+    {
+      "type": "richText",
+      "id": "projekte",
+      "title": "Projekte aus Rheinland-Pfalz: Referenzen folgen",
+      "content": [
+        { "type": "p", "text": "Aus Rheinland-Pfalz liegt noch kein Projekt vor. Was Sie nach einem Flug erhalten, zeigt die Seite [Projekte](/projekte) mit dem Beispielbericht." }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "tone": "muted",
+      "title": "Häufige Fragen zum Drohnenservice in Rheinland-Pfalz",
+      "items": [
+        {
+          "question": "Was kostet die Anfahrt nach Rheinland-Pfalz?",
+          "answer": "Das hängt von der Strecke ab {ort} ab. Die Anfahrt bis 50 km ab {ort} ist im Preis enthalten. Von 50 bis 100 km kommen {preis:anfahrt-zone-2} dazu, von 100 bis 150 km {preis:anfahrt-zone-3}. Kusel und Zweibrücken liegen in der ersten Zone, Kaiserslautern und Trier in der zweiten, Mainz in der dritten."
+        },
+        {
+          "question": "Wer genehmigt Drohnenflüge in Rheinland-Pfalz?",
+          "answer": "Für Flüge in geografischen Gebieten ist der Landesbetrieb Mobilität Rheinland-Pfalz zuständig, Fachgruppe Luftverkehr. Er erteilt Einzelerlaubnisse und Allgemeinerlaubnisse. Nötig ist das nur, wenn sich die Bedingungen der Luftverkehrs Ordnung nicht anders erfüllen lassen, etwa durch die Zustimmung von Eigentümern oder Betreibern."
+        },
+        {
+          "question": "Fliegen Sie auch in Koblenz, im Westerwald oder an der Ahr?",
+          "answer": "Auf Anfrage. Koblenz liegt etwa 184 km und rund 2 Stunden Fahrt von {ort} entfernt, Bad Neuenahr-Ahrweiler etwa 197 km. Das ist mehr als die dritte Anfahrtszone. Für solche Standorte nennen wir die Anfahrt im Festpreis."
+        },
+        {
+          "question": "Bieten Sie Pflanzenschutz mit der Drohne im Weinberg an?",
+          "answer": "Nein, Pflanzenschutz aus der Luft gehört nicht zu unseren Leistungen. Im Weinberg fliegen wir für Luftaufnahmen und Aufmaß. Das Paket Aufmaß und 3D Modell kostet {preis:aufmass-3d} für ein Gebäude oder bis 1 Hektar."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "In einer Minute zum Richtpreis für Rheinland-Pfalz",
+      "text": "Nennen Sie Ort oder Postleitzahl des Objekts. Der Festpreis nennt Zone und Anfahrt.",
+      "bullets": ["Festpreis vor dem Flug", "Antwort am selben Werktag", "Bericht in 3 Werktagen"],
+      "primary": { "label": "Preis berechnen", "href": "/anfrage", "intent": "calculator" },
+      "secondary": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" }
+    }
+  ]
+}

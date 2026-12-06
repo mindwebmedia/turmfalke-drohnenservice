@@ -1,0 +1,77 @@
+{
+  "_placeholder": true,
+  "_note": "Beispielseite für den Seitentyp about. Ehrlich bleiben: Gründungsphase, noch keine Drohnenprojekte. Die Aufgaben der beiden Ansprechpartner sind ein Vorschlag. Dass Joel Jäger ist, darf als persönliche Note stehen, muss aber bestätigt werden (site/FAKTEN_OFFEN.md). Fotos nur echte Aufnahmen.",
+  "type": "about",
+  "label": "Über uns",
+  "teaser": "Wer hinter {marke} steht: ein Team aus Ottweiler, das Drohnendaten in klare Befunde übersetzt.",
+  "seo": {
+    "title": "Über uns: Team aus Ottweiler | {marke}",
+    "description": "{kurzmarke} ist eine Marke der {firma} aus {ort}. Wer wir sind, wie wir arbeiten und warum am Ende ein Befund steht und keine Bilderflut.",
+    "primaryKeyword": "drohnenpilot saarland",
+    "secondaryKeywords": ["drohnenpilot", "drohnen dienstleister saarland"]
+  },
+  "hero": {
+    "eyebrow": "Über uns",
+    "h1": "Drohnenpilot im Saarland: Wer hinter {marke} steht",
+    "sub": "Wir kommen aus der Film und Webproduktion. Jetzt nutzen wir die Drohne, um Ihnen Entscheidungen leichter zu machen.",
+    "primaryCta": { "label": "Preis berechnen", "href": "/anfrage", "intent": "calculator" },
+    "secondaryCta": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" },
+    "visual": "hero-ueber-uns"
+  },
+  "sections": [
+    {
+      "type": "richText",
+      "title": "Aus einem Flug wird eine Entscheidung",
+      "content": [
+        {
+          "type": "p",
+          "text": "{marke} ist eine Marke der {firma} aus {ort} im Landkreis Neunkirchen. Als Agentur arbeiten wir mit Kamera, Schnitt und Web für Unternehmen aus der Region."
+        },
+        {
+          "type": "p",
+          "text": "Die Sparte für Drohnendienstleistungen ist neu. Deshalb finden Sie hier keine lange Liste von Referenzen. Sie finden klare Preise, einen Beispielbericht und ein Versprechen: Am Ende steht ein Befund, mit dem Sie etwas anfangen können."
+        }
+      ]
+    },
+    {
+      "type": "team",
+      "tone": "muted",
+      "title": "Ihre Ansprechpartner",
+      "members": [
+        {
+          "name": "Joel Westenburger",
+          "role": "Pilot, Auswertung und Technik",
+          "text": "Fliegt, wertet aus und schreibt die Berichte. In der Agentur dreht und fotografiert er selbst.",
+          "visual": "team-joel-westenburger"
+        },
+        { "name": "Luca Weigerding", "role": "Beratung und Projektleitung", "text": "Klärt mit Ihnen Umfang, Termin und Festpreis.", "visual": "team-luca-weigerding" }
+      ]
+    },
+    {
+      "type": "benefits",
+      "title": "Was uns von einem Einzelpiloten unterscheidet",
+      "items": [
+        { "icon": "report", "title": "Wir liefern Befunde", "text": "Bilder sind der Rohstoff. Sie bekommen die Auswertung mit Prioritäten." },
+        { "icon": "layers", "title": "Agentur im Rücken", "text": "Aus den Daten entstehen auf Wunsch 3D Visualisierung, Animation und Material für Ihren Vertrieb." },
+        { "icon": "price", "title": "Preise, die jeder sehen kann", "text": "Alle Pakete stehen mit Preis auf der Website." }
+      ]
+    },
+    {
+      "type": "promise",
+      "tone": "muted",
+      "title": "Unser Versprechen",
+      "items": [
+        { "icon": "clock", "title": "Rückmeldung am selben Werktag", "text": "Sie warten nicht tagelang auf eine Antwort." },
+        { "icon": "calendar", "title": "Bericht in 3 Werktagen", "text": "Nach dem Flug liegt der Befundbericht innerhalb von 3 Werktagen bei Ihnen." },
+        { "icon": "price", "title": "Festpreis vor dem Flug", "text": "Der Preis steht fest, bevor wir starten." }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Lernen Sie uns bei einem ersten Einsatz kennen",
+      "text": "Berechnen Sie den Richtpreis oder lassen Sie sich zurückrufen.",
+      "primary": { "label": "Preis berechnen", "href": "/anfrage", "intent": "calculator" },
+      "secondary": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" }
+    }
+  ]
+}

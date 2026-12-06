@@ -1,0 +1,115 @@
+{
+  "_note": "Branchenseite Kommunen (Copy Agent Branchen). Recherche und Quellen: 03_content/research-branchen.md, Abschnitt 8. Für diese Branche gab es keine eigene Suchrunde mehr (Suchkontingent erschöpft), die Seite stützt sich auf direkt abgerufene Regelwerke. Belege außerhalb der Faktenliste: Hinweise der Bauministerkonferenz für die Überprüfung der Standsicherheit, Fassung September 2006, empfehlend: Gebäude mit Stützweiten über 12 m wie Sporthallen, Hallenbäder und Schulen, Begehung alle 2 bis 3 Jahre, Sichtkontrolle durch eine fachkundige Person alle 4 bis 5 Jahre, eingehende Überprüfung alle 12 bis 15 Jahre (https://bau.bremen.de/sixcms/media.php/13/Hinweise%20zur%20Standsicherheit_September%202006.pdf). Muster F 2.3 der Richtlinie für den Landesbau in Rheinland-Pfalz fragt nach Dachentwässerung, fehlender Dachabdeckung und losen Fassadenteilen (https://fm.rlp.de/fileadmin/04/Themen/Staatsbau/Richtlinie_RLBau/Muster_und_Formulare/F_2.3_Muster_Protokoll_fuer_Standsicherheitsbegehungen.pdf). Abstand von 100 m zu Liegenschaften der Polizei und zu Krankenhäusern: § 21h Abs. 3 Nr. 4 und Nr. 10 Luftverkehrs Ordnung, abgerufen am 03.12.2026 (https://www.gesetze-im-internet.de/luftvo_2015/__21h.html). F38 nennt allgemein „Behörden“, das Gesetz meint nur Verfassungsorgane, oberste und obere Behörden von Bund und Ländern, Polizei und Sicherheitsbehörden, also nicht Rathaus oder Schule. Datenschutz F45. Bewusst ohne Aussage zu Vergaberecht und Förderung (Leitfaden Abschnitt 3). Nicht belegt und deshalb weggelassen: Vergleich mit den amtlichen Luftbildern der Länder. Dachflächen im Rechenbeispiel sind Beispielwerte, der Button übergibt 1.200 m² an den Rechner. Annahmen (Flug an Schulen und Kitas außerhalb der Betriebszeiten, mehrere Objekte an einem Tag mit einer Anfahrt, keine Überwachung im Angebot) stehen in 03_content/FAKTEN_OFFEN-branchen.md.",
+  "type": "industry",
+  "teaser": "Für Kommunen: Zustand, Maße und Bilder von Liegenschaften und Baustellen als Unterlage für Planung und Beschluss.",
+  "seo": {
+    "title": "Drohne für Kommune und Gemeinde | {marke}",
+    "description": "Drohne für die Kommune im Saarland und in Rheinland-Pfalz: Zustand, Maße und Bilder Ihrer Liegenschaften als Unterlage. Festpreise ab {preis:dach-check} netto.",
+    "primaryKeyword": "drohne kommune",
+    "secondaryKeywords": ["dachinspektion", "drohnenvermessung", "gebäudethermografie", "baudokumentation", "geländevermessung"]
+  },
+  "hero": {
+    "eyebrow": "Für Städte und Gemeinden",
+    "h1": "Drohne für die Kommune: Unterlagen für Planung und Beschluss",
+    "sub": "Viele Liegenschaften, wenig Personal, und jede Entscheidung braucht Unterlagen. Die Drohne für die Kommune liefert in einem Flug Zustand, Maße und Bilder für Planung und Beschluss.",
+    "bullets": ["Bericht mit Prioritätenliste", "Schriftlicher Festpreis vor dem Flug", "Im Saarland und in Rheinland-Pfalz"],
+    "primaryCta": { "label": "Preis berechnen", "href": "/anfrage?leistung=dachinspektion", "intent": "calculator" },
+    "secondaryCta": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" },
+    "visual": "hero-branche-kommunen",
+    "priceFrom": "dach-check",
+    "note": "Richtpreis in einer Minute. Kontaktdaten erst am Ende."
+  },
+  "sections": [
+    {
+      "type": "problem",
+      "title": "Was Bauamt und Gebäudemanagement Zeit kostet",
+      "items": [
+        { "icon": "landmark", "title": "Viele Dächer, wenige Leute", "text": "Schule, Halle, Feuerwehrhaus, Bauhof: Jedes Dach will angesehen werden, aber nicht für jedes stehen Gerüst oder Hubsteiger bereit." },
+        { "icon": "calendar", "title": "Standsicherheit im Blick", "text": "Für Sporthallen, Hallenbäder und Schulen mit Stützweiten über 12 m empfiehlt die Bauministerkonferenz alle 2 bis 3 Jahre eine Begehung. Dazu gehört der Blick auf Dach und Entwässerung." },
+        { "icon": "clipboard", "title": "Vorlage ohne Bild", "text": "Der Rat soll über Sanierung oder Reparatur entscheiden. Ohne aktuelle Bilder und Maße bleibt die Beschlussvorlage eine Schätzung." }
+      ],
+      "conclusion": "Ein Flug liefert Zustand, Maße und Bilder. Die fachliche Bewertung bleibt bei Ihrem Bauamt oder Ihrem Planer."
+    },
+    {
+      "type": "useCases",
+      "id": "einsaetze",
+      "title": "Typische Einsätze der Drohne für Liegenschaften und Bauamt",
+      "items": [
+        { "icon": "roof", "title": "Dächer öffentlicher Gebäude", "text": "Zoomaufnahmen von Deckung, Abdichtung, Entwässerung und Fassade. Der Bericht nennt, was zuerst zu prüfen ist.", "href": "/leistungen/dachinspektion", "linkLabel": "Zur Dachinspektion" },
+        { "icon": "ruler", "title": "Flächen und Haufwerke", "text": "Sportplatz, Friedhof, Bauhof oder Erdlager als Orthofoto und 3D Modell mit Volumen.", "href": "/leistungen/drohnenvermessung", "linkLabel": "Zur Drohnenvermessung" },
+        { "icon": "thermal", "title": "Wärmebild von Schule und Rathaus", "text": "In der Heizperiode zeigen Wärmebilder, wo die Gebäudehülle auffällig ist. Eine Energieberatung ersetzen sie nicht.", "href": "/leistungen/gebaeudethermografie", "linkLabel": "Zur Gebäudethermografie" },
+        { "icon": "construction", "title": "Kommunale Baustellen", "text": "Ein Flug im Monat hält den Bautenstand von Kita, Halle oder Feuerwehrhaus für Bauamt und Rat fest.", "href": "/leistungen/baudokumentation", "linkLabel": "Zur Baudokumentation" },
+        { "icon": "solar", "title": "PV auf kommunalen Dächern", "text": "Wärmebild und Sichtprüfung der Module, als Vorbereitung für die Prüfung durch die Elektrofachkraft.", "href": "/leistungen/pv-thermografie", "linkLabel": "Zur PV Thermografie" }
+      ],
+      "cta": { "label": "Preis berechnen", "href": "/anfrage?leistung=dachinspektion", "intent": "calculator" }
+    },
+    {
+      "type": "process",
+      "id": "ablauf",
+      "tone": "muted",
+      "title": "So passt der Flug in Haushalt, Vorlage und Ratssitzung",
+      "steps": [
+        { "title": "Angebot", "text": "Sie erhalten ein schriftliches Angebot mit Festpreis und Beschreibung der Leistung. Alle Paketpreise stehen offen auf der Seite [Preise](/preise)." },
+        { "title": "Flug", "text": "Zu Liegenschaften der Polizei und zu Krankenhäusern gilt ein Abstand von 100 m, solange die zuständige Stelle oder der Betreiber nicht ausdrücklich zustimmt. An Schulen und Kitas fliegen wir außerhalb der Betriebszeiten." },
+        { "title": "Vorlage", "text": "Der Flugbefund kommt als PDF: ein Bericht mit Bild, Lage und Priorität je Befund. Er lässt sich der Beschlussvorlage beilegen." },
+        { "title": "Sitzung", "text": "Im Ausschuss zeigen Sie die Bilder im Online Viewer. Ein Flug im Folgejahr zeigt, was sich verändert hat." }
+      ],
+      "note": "Unser Ablauf: Preis berechnen, Festpreis und Termin, Flug vor Ort, Flugbefund erhalten."
+    },
+    {
+      "type": "richText",
+      "id": "rechenbeispiel",
+      "title": "Rechenbeispiel: Schule mit Sporthalle",
+      "content": [
+        {
+          "type": "table",
+          "head": ["Posten", "Beispiel"],
+          "rows": [
+            ["Objekte", "Schulgebäude mit 450 m² und Sporthalle mit 1.200 m² Dachfläche (Beispielwerte)"],
+            ["Schulgebäude", "Dach und Fassaden Check für {preis:dach-check} bis 500 m² Dachfläche"],
+            ["Sporthalle", "{preis:dach-check} und 700 m² zu je {preis:dach-m2-zuschlag}"],
+            ["Anfahrt", "einmal, bis 50 km ab {ort} im Preis enthalten"],
+            ["Angebot", "schriftlich, Antwort am selben Werktag bei Anfragen bis 15 Uhr"],
+            ["Flugbefund", "je Gebäude innerhalb von 3 Werktagen nach dem Flug"]
+          ]
+        }
+      ],
+      "cta": { "label": "Preis berechnen", "href": "/anfrage?leistung=dachinspektion&m2=1200", "intent": "calculator" }
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "title": "Häufige Fragen aus Kommunen zum Einsatz der Drohne",
+      "items": [
+        {
+          "question": "Brauchen wir für den Auftrag eine Ausschreibung?",
+          "answer": "Das richtet sich nach Ihren Vergaberegeln und dem Auftragswert, dazu beraten wir nicht. Von uns erhalten Sie ein schriftliches Angebot mit Festpreis und Beschreibung der Leistung. Die Paketpreise stehen auf der Seite [Preise](/preise), damit Sie den Auftragswert vorab einordnen können."
+        },
+        {
+          "question": "Was ist mit Datenschutz an Schule, Kita und Friedhof?",
+          "answer": "Wir nehmen das beauftragte Objekt auf, nicht die Menschen dort. Sobald Personen erkennbar im Bild sind, gilt für Kameradrohnen die Datenschutz Grundverordnung. Den Termin an Schule oder Kita legen wir deshalb mit Ihnen auf eine Zeit ohne Betrieb. Nachbargrundstücke überfliegen wir nur mit Zustimmung."
+        },
+        {
+          "question": "Ersetzt der Flug die Begehung zur Standsicherheit?",
+          "answer": "Nein. Die Hinweise der Bauministerkonferenz sehen Begehung, Sichtkontrolle durch eine fachkundige Person und eingehende Überprüfung vor. Der Flug liefert dafür Bilder von Dach, Entwässerung und Fassade, die vom Boden aus nicht zu sehen sind. Das Tragwerk beurteilt er nicht, und der Flugbefund ist kein Gutachten."
+        },
+        {
+          "question": "Können wir mehrere Liegenschaften an einem Tag prüfen lassen?",
+          "answer": "Ja. Liegen die Objekte nah beieinander, fliegen wir sie an einem Tag und nennen einen Festpreis für alle. Die Anfahrt fällt dann einmal an. Jedes Gebäude bekommt seinen eigenen Flugbefund, damit Sie die Berichte getrennt ablegen und vorlegen können."
+        },
+        {
+          "question": "Fliegen Sie auch für Ordnungsamt oder Veranstaltungen?",
+          "answer": "Nein, Überwachung bieten wir zurzeit nicht an. Wir fliegen für Zustand, Maße und Dokumentation von Gebäuden, Flächen und Baustellen. Luftaufnahmen für die Öffentlichkeitsarbeit der Kommune sind möglich, wenn dabei keine Menschenansammlung überflogen wird."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "In einer Minute zum Richtpreis für Ihre Liegenschaft",
+      "text": "Nennen Sie Gebäude, Dachfläche und Ort. Wir fliegen für Kommunen im Saarland und in Rheinland-Pfalz, Basis ist {ort} im Landkreis Neunkirchen.",
+      "bullets": ["Unverbindlich und kostenlos", "Festpreis vor dem Flug", "Antwort am selben Werktag"],
+      "primary": { "label": "Preis berechnen", "href": "/anfrage?leistung=dachinspektion", "intent": "calculator" },
+      "secondary": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" }
+    }
+  ]
+}

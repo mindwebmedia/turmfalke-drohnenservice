@@ -1,0 +1,938 @@
+{
+  "$meta": {
+    "stand": "2026-12-03",
+    "quelle": "scripts/build_slot_map.py",
+    "bibliothek": "visuals/brand-visuals.js",
+    "hinweis": "seed ist der Name des Bildplatzes, wenn opts keinen seed nennt. quelle: code = bleibt Marken Visual, ki = Foto vom Bild Agenten, foto = echtes Foto von Joel, initialen = Kachel mit Initialen."
+  },
+  "slots": {
+    "hero-startseite": {
+      "quelle": "code",
+      "fn": "dreiSichten",
+      "opts": {
+        "rings": true
+      },
+      "art": "Beispiel",
+      "motiv": "Ein Hallendach in drei Sichten, Beispielwerte",
+      "sicht": "Zoom, Wärmebild, 3D",
+      "alt": "Ein Hallendach mit Solaranlage in drei Darstellungen: Zoomaufnahme, Wärmebild und 3D Aufmaß",
+      "gruppe": "Allgemein",
+      "ratio": "3:2"
+    },
+    "og-standard": {
+      "quelle": "code",
+      "fn": "hoehenlinien",
+      "opts": {
+        "tone": "nacht",
+        "labels": false
+      },
+      "art": "Grafik",
+      "motiv": "Höhenlinien um einen Punkt",
+      "sicht": "Grafik",
+      "alt": "Höhenlinien um einen Punkt auf dunklem Grund",
+      "gruppe": "Allgemein",
+      "ratio": "1200x630"
+    },
+    "bericht-beispiel": {
+      "quelle": "code",
+      "fn": "bericht",
+      "opts": {},
+      "art": "Beispiel",
+      "motiv": "Seiten eines Flugbefunds, Beispielwerte",
+      "sicht": "Bericht",
+      "alt": "Drei Seiten eines Beispielberichts: Deckblatt, Prioritätenliste und Befund mit Wärmebild und Lageplan",
+      "gruppe": "Allgemein",
+      "ratio": "4:3"
+    },
+    "viewer-beispiel": {
+      "quelle": "code",
+      "fn": "punktwolke",
+      "opts": {
+        "tone": "nacht"
+      },
+      "art": "Beispiel",
+      "motiv": "Gewerbehalle im Online Viewer",
+      "sicht": "Punktwolke",
+      "alt": "Punktwolke einer Gewerbehalle, schräg von oben",
+      "gruppe": "Allgemein",
+      "ratio": "16:10"
+    },
+    "einsatzgebiet-karte": {
+      "quelle": "code",
+      "fn": "einsatzgebiet",
+      "opts": {},
+      "art": "Grafik",
+      "motiv": "Einsatzgebiet ab Ottweiler",
+      "sicht": "Karte, Luftlinie",
+      "gruppe": "Allgemein",
+      "ratio": "3:2"
+    },
+    "ablauf-flug": {
+      "quelle": "foto",
+      "fn": "flugraster",
+      "opts": {},
+      "art": "Grafik",
+      "motiv": "Flugbahn über einem Grundstück",
+      "sicht": "Flugplan",
+      "gruppe": "Allgemein",
+      "ratio": "3:2"
+    },
+    "auswertung-arbeitsplatz": {
+      "quelle": "code",
+      "fn": "dreiSichten",
+      "opts": {
+        "seed": "auswertung"
+      },
+      "art": "Beispiel",
+      "motiv": "Ein Hallendach in drei Sichten, Beispielwerte",
+      "sicht": "Zoom, Wärmebild, 3D",
+      "alt": "Ein Hallendach in drei Darstellungen der Auswertung: Zoomaufnahme, Wärmebild und 3D Aufmaß",
+      "gruppe": "Allgemein",
+      "ratio": "3:2"
+    },
+    "drei-sichten": {
+      "quelle": "code",
+      "fn": "dreiSichten",
+      "opts": {},
+      "art": "Beispiel",
+      "motiv": "Ein Hallendach in drei Sichten, Beispielwerte",
+      "sicht": "Zoom, Wärmebild, 3D",
+      "alt": "Ein Hallendach in drei Darstellungen: Zoomaufnahme, Wärmebild und 3D Aufmaß",
+      "gruppe": "Allgemein",
+      "ratio": "3:2"
+    },
+    "demo-pv-foto": {
+      "quelle": "code",
+      "fn": "modulraster",
+      "opts": {
+        "seed": "demo-pv",
+        "ratio": 1.6,
+        "befunde": [
+          {
+            "x": 32,
+            "y": 41,
+            "art": "zelle"
+          },
+          {
+            "x": 68,
+            "y": 63,
+            "art": "strang"
+          }
+        ],
+        "marken": false,
+        "labels": false,
+        "mode": "luftbild"
+      },
+      "art": "Beispiel",
+      "motiv": "PV Anlage auf einem Hallendach",
+      "sicht": "Sichtbares Licht",
+      "alt": "Modulfeld einer PV Anlage von oben im sichtbaren Licht, gezeichnet",
+      "gruppe": "Demo",
+      "ratio": "16:10"
+    },
+    "demo-pv-waermebild": {
+      "quelle": "code",
+      "fn": "modulraster",
+      "opts": {
+        "seed": "demo-pv",
+        "ratio": 1.6,
+        "befunde": [
+          {
+            "x": 32,
+            "y": 41,
+            "art": "zelle"
+          },
+          {
+            "x": 68,
+            "y": 63,
+            "art": "strang"
+          }
+        ],
+        "marken": false,
+        "labels": false,
+        "mode": "thermal"
+      },
+      "art": "Beispiel",
+      "motiv": "PV Anlage auf einem Hallendach, Beispielwerte",
+      "sicht": "Wärmebild",
+      "alt": "Dasselbe Modulfeld als Wärmebild: eine Zelle und eine Modulreihe sind wärmer",
+      "gruppe": "Demo",
+      "ratio": "16:10"
+    },
+    "demo-gebaeude-foto": {
+      "quelle": "code",
+      "fn": "dachaufsicht",
+      "opts": {
+        "seed": "demo-gebaeude",
+        "marken": false,
+        "labels": false,
+        "tone": "hell",
+        "mode": "luftbild"
+      },
+      "art": "Beispiel",
+      "motiv": "Wohnhaus mit Schieferdach",
+      "sicht": "Sichtbares Licht",
+      "alt": "Schieferdach eines Wohnhauses von oben im sichtbaren Licht, gezeichnet",
+      "gruppe": "Demo",
+      "ratio": "16:10"
+    },
+    "demo-gebaeude-waermebild": {
+      "quelle": "code",
+      "fn": "dachaufsicht",
+      "opts": {
+        "seed": "demo-gebaeude",
+        "marken": false,
+        "labels": false,
+        "tone": "nacht"
+      },
+      "art": "Beispiel",
+      "motiv": "Wohnhaus mit Schieferdach, Beispielwerte",
+      "sicht": "Wärmebild",
+      "alt": "Dasselbe Dach als Wärmebild mit warmen Stellen an First, Dachfenstern und Traufe",
+      "gruppe": "Demo",
+      "ratio": "16:10"
+    },
+    "demo-punktwolke-halle": {
+      "quelle": "code",
+      "fn": "punktwolke",
+      "opts": {
+        "tone": "nacht",
+        "labels": false
+      },
+      "art": "Beispiel",
+      "motiv": "Gewerbehalle",
+      "sicht": "Punktwolke",
+      "gruppe": "Demo",
+      "ratio": "16:10"
+    },
+    "hero-pv-thermografie": {
+      "quelle": "code",
+      "fn": "modulraster",
+      "opts": {
+        "mode": "thermal",
+        "rings": true,
+        "legende": true
+      },
+      "art": "Beispiel",
+      "motiv": "Hallendach mit PV Anlage, Beispielwerte",
+      "sicht": "Wärmebild",
+      "alt": "Wärmebild einer PV Anlage auf einem Hallendach von oben, drei Auffälligkeiten sind markiert",
+      "gruppe": "Leistung",
+      "ratio": "3:2"
+    },
+    "hero-dachinspektion": {
+      "quelle": "ki",
+      "fn": "dachaufsicht",
+      "opts": {},
+      "art": "Grafik",
+      "motiv": "Wohnhaus, Dach von oben mit Prüfpunkten",
+      "sicht": "Plan",
+      "gruppe": "Leistung",
+      "ratio": "3:2"
+    },
+    "hero-gebaeudethermografie": {
+      "quelle": "code",
+      "fn": "dachaufsicht",
+      "opts": {
+        "tone": "nacht",
+        "legende": true
+      },
+      "art": "Beispiel",
+      "motiv": "Wohnhaus, Dach von oben, Beispielwerte",
+      "sicht": "Wärmebild",
+      "alt": "Wärmebild eines Wohnhausdachs von oben mit warmen Stellen an First, Dachfenstern und Traufe",
+      "gruppe": "Leistung",
+      "ratio": "3:2"
+    },
+    "hero-drohnenvermessung": {
+      "quelle": "code",
+      "fn": "gelaendeschnitt",
+      "opts": {},
+      "art": "Beispiel",
+      "motiv": "Halde mit Schnitt und Volumen, Beispielwerte",
+      "sicht": "Höhenlinien, Schnitt",
+      "alt": "Höhenlinien einer Halde mit Schnitt von A nach B und berechnetem Volumen",
+      "gruppe": "Leistung",
+      "ratio": "3:2"
+    },
+    "hero-3d-modell": {
+      "quelle": "code",
+      "fn": "punktwolke",
+      "opts": {},
+      "art": "Beispiel",
+      "motiv": "Gewerbehalle, Beispielwerte",
+      "sicht": "Punktwolke",
+      "alt": "Punktwolke einer Gewerbehalle, schräg von oben, mit Maß der Längsseite",
+      "gruppe": "Leistung",
+      "ratio": "3:2"
+    },
+    "hero-baudokumentation": {
+      "quelle": "ki",
+      "fn": "flugraster",
+      "opts": {},
+      "art": "Grafik",
+      "motiv": "Flugbahn über einem Grundstück",
+      "sicht": "Flugplan",
+      "gruppe": "Leistung",
+      "ratio": "3:2"
+    },
+    "hero-3d-visualisierung": {
+      "quelle": "ki",
+      "fn": "punktwolke",
+      "opts": {
+        "tone": "nacht",
+        "labels": false
+      },
+      "art": "Grafik",
+      "motiv": "Gewerbehalle",
+      "sicht": "Punktwolke",
+      "gruppe": "Leistung",
+      "ratio": "3:2"
+    },
+    "hero-luftaufnahmen": {
+      "quelle": "ki",
+      "fn": "hoehenlinien",
+      "opts": {
+        "labels": false
+      },
+      "art": "Grafik",
+      "motiv": "Höhenlinien, kein Kartenausschnitt",
+      "sicht": "Grafik",
+      "gruppe": "Leistung",
+      "ratio": "3:2"
+    },
+    "hero-industrieinspektion": {
+      "quelle": "ki",
+      "fn": "modulraster",
+      "opts": {
+        "mode": "plan"
+      },
+      "art": "Grafik",
+      "motiv": "Hallendach mit Prüfpunkten",
+      "sicht": "Plan",
+      "gruppe": "Leistung",
+      "ratio": "3:2"
+    },
+    "hero-wild-und-landwirtschaft": {
+      "quelle": "ki",
+      "fn": "hoehenlinien",
+      "opts": {
+        "tone": "nacht",
+        "labels": false
+      },
+      "art": "Grafik",
+      "motiv": "Ein Punkt in der Fläche",
+      "sicht": "Grafik",
+      "gruppe": "Leistung",
+      "ratio": "3:2"
+    },
+    "detail-pv-zelle": {
+      "quelle": "code",
+      "fn": "modulraster",
+      "opts": {
+        "seed": "hero-pv-thermografie",
+        "mode": "thermal",
+        "marken": false,
+        "labels": false,
+        "ausschnitt": [
+          352,
+          44,
+          138,
+          104
+        ]
+      },
+      "art": "Beispiel",
+      "motiv": "Module mit einer wärmeren Zelle, Beispielwerte",
+      "sicht": "Wärmebild",
+      "gruppe": "Leistung",
+      "ratio": "4:3"
+    },
+    "detail-dach-schaden": {
+      "quelle": "ki",
+      "fn": "dachaufsicht",
+      "opts": {
+        "labels": false,
+        "ausschnitt": [
+          296,
+          96,
+          208,
+          156
+        ]
+      },
+      "art": "Grafik",
+      "motiv": "Dachfenster und First mit Prüfpunkten",
+      "sicht": "Plan",
+      "gruppe": "Leistung",
+      "ratio": "4:3"
+    },
+    "detail-aufmass-plan": {
+      "quelle": "code",
+      "fn": "dachaufsicht",
+      "opts": {},
+      "art": "Beispiel",
+      "motiv": "Wohnhaus, Dach von oben, Beispielwerte",
+      "sicht": "Plan mit Maßen",
+      "gruppe": "Leistung",
+      "ratio": "4:3"
+    },
+    "detail-baustelle-vergleich": {
+      "quelle": "ki",
+      "fn": "flugraster",
+      "opts": {
+        "tone": "nacht"
+      },
+      "art": "Grafik",
+      "motiv": "Flugbahn über einem Grundstück",
+      "sicht": "Flugplan",
+      "gruppe": "Leistung",
+      "ratio": "4:3"
+    },
+    "hero-branche-solar": {
+      "quelle": "ki",
+      "fn": "modulraster",
+      "opts": {
+        "mode": "luftbild",
+        "marken": false
+      },
+      "art": "Grafik",
+      "motiv": "PV Anlage auf einem Hallendach",
+      "sicht": "Sichtbares Licht",
+      "gruppe": "Branche",
+      "ratio": "3:2"
+    },
+    "hero-branche-dachdecker": {
+      "quelle": "ki",
+      "fn": "dachaufsicht",
+      "opts": {
+        "mode": "luftbild",
+        "marken": false
+      },
+      "art": "Grafik",
+      "motiv": "Wohnhaus mit Schieferdach",
+      "sicht": "Sichtbares Licht",
+      "gruppe": "Branche",
+      "ratio": "3:2"
+    },
+    "hero-branche-bauunternehmen": {
+      "quelle": "ki",
+      "fn": "flugraster",
+      "opts": {},
+      "art": "Grafik",
+      "motiv": "Flugbahn über einem Grundstück",
+      "sicht": "Flugplan",
+      "gruppe": "Branche",
+      "ratio": "3:2"
+    },
+    "hero-branche-architekten": {
+      "quelle": "ki",
+      "fn": "punktwolke",
+      "opts": {},
+      "art": "Beispiel",
+      "motiv": "Gewerbehalle, Beispielwerte",
+      "sicht": "Punktwolke",
+      "gruppe": "Branche",
+      "ratio": "3:2"
+    },
+    "hero-branche-hausverwaltung": {
+      "quelle": "ki",
+      "fn": "dachaufsicht",
+      "opts": {},
+      "art": "Grafik",
+      "motiv": "Wohnhaus, Dach von oben mit Prüfpunkten",
+      "sicht": "Plan",
+      "gruppe": "Branche",
+      "ratio": "3:2"
+    },
+    "hero-branche-industrie": {
+      "quelle": "ki",
+      "fn": "modulraster",
+      "opts": {
+        "mode": "plan"
+      },
+      "art": "Grafik",
+      "motiv": "Hallendach mit Prüfpunkten",
+      "sicht": "Plan",
+      "gruppe": "Branche",
+      "ratio": "3:2"
+    },
+    "hero-branche-landwirtschaft-jagd": {
+      "quelle": "ki",
+      "fn": "flugraster",
+      "opts": {
+        "feld": true
+      },
+      "art": "Beispiel",
+      "motiv": "Feld mit markierter Fläche, Beispielwerte",
+      "sicht": "Plan",
+      "gruppe": "Branche",
+      "ratio": "3:2"
+    },
+    "hero-branche-kommunen": {
+      "quelle": "ki",
+      "fn": "flugraster",
+      "opts": {
+        "tone": "nacht"
+      },
+      "art": "Grafik",
+      "motiv": "Flugbahn über einem Grundstück",
+      "sicht": "Flugplan",
+      "gruppe": "Branche",
+      "ratio": "3:2"
+    },
+    "hero-branche-versicherungen": {
+      "quelle": "ki",
+      "fn": "dachaufsicht",
+      "opts": {},
+      "art": "Grafik",
+      "motiv": "Wohnhaus, Dach von oben mit Prüfpunkten",
+      "sicht": "Plan",
+      "gruppe": "Branche",
+      "ratio": "3:2"
+    },
+    "hero-branche-energieberater": {
+      "quelle": "code",
+      "fn": "dachaufsicht",
+      "opts": {
+        "tone": "nacht",
+        "legende": true
+      },
+      "art": "Beispiel",
+      "motiv": "Wohnhaus, Dach von oben, Beispielwerte",
+      "sicht": "Wärmebild",
+      "alt": "Wärmebild eines Wohnhausdachs von oben mit warmen Stellen an First, Dachfenstern und Traufe",
+      "gruppe": "Branche",
+      "ratio": "3:2"
+    },
+    "hero-region-saarland": {
+      "quelle": "foto",
+      "fn": "einsatzgebiet",
+      "opts": {
+        "fokus": [
+          "Saarbrücken",
+          "Neunkirchen",
+          "Homburg",
+          "Saarlouis",
+          "St. Wendel"
+        ]
+      },
+      "art": "Grafik",
+      "motiv": "Kernorte im Saarland ab Ottweiler",
+      "sicht": "Karte, Luftlinie",
+      "gruppe": "Region",
+      "ratio": "3:2"
+    },
+    "hero-region-rheinland-pfalz": {
+      "quelle": "foto",
+      "fn": "einsatzgebiet",
+      "opts": {
+        "fokus": [
+          "Kaiserslautern",
+          "Trier",
+          "Mainz"
+        ]
+      },
+      "art": "Grafik",
+      "motiv": "Kernorte in Rheinland-Pfalz ab Ottweiler",
+      "sicht": "Karte, Luftlinie",
+      "gruppe": "Region",
+      "ratio": "3:2"
+    },
+    "hero-region-saarbruecken": {
+      "quelle": "foto",
+      "fn": "einsatzgebiet",
+      "opts": {
+        "fokus": [
+          "Saarbrücken"
+        ]
+      },
+      "art": "Grafik",
+      "motiv": "Saarbrücken und Ottweiler",
+      "sicht": "Karte, Luftlinie",
+      "gruppe": "Region",
+      "ratio": "3:2"
+    },
+    "hero-region-neunkirchen": {
+      "quelle": "foto",
+      "fn": "einsatzgebiet",
+      "opts": {
+        "fokus": [
+          "Neunkirchen"
+        ]
+      },
+      "art": "Grafik",
+      "motiv": "Neunkirchen und Ottweiler",
+      "sicht": "Karte, Luftlinie",
+      "gruppe": "Region",
+      "ratio": "3:2"
+    },
+    "hero-region-homburg": {
+      "quelle": "foto",
+      "fn": "einsatzgebiet",
+      "opts": {
+        "fokus": [
+          "Homburg"
+        ]
+      },
+      "art": "Grafik",
+      "motiv": "Homburg und Ottweiler",
+      "sicht": "Karte, Luftlinie",
+      "gruppe": "Region",
+      "ratio": "3:2"
+    },
+    "hero-region-saarlouis": {
+      "quelle": "foto",
+      "fn": "einsatzgebiet",
+      "opts": {
+        "fokus": [
+          "Saarlouis"
+        ]
+      },
+      "art": "Grafik",
+      "motiv": "Saarlouis und Ottweiler",
+      "sicht": "Karte, Luftlinie",
+      "gruppe": "Region",
+      "ratio": "3:2"
+    },
+    "hero-region-st-wendel": {
+      "quelle": "foto",
+      "fn": "einsatzgebiet",
+      "opts": {
+        "fokus": [
+          "St. Wendel"
+        ]
+      },
+      "art": "Grafik",
+      "motiv": "St. Wendel und Ottweiler",
+      "sicht": "Karte, Luftlinie",
+      "gruppe": "Region",
+      "ratio": "3:2"
+    },
+    "hero-region-kaiserslautern": {
+      "quelle": "foto",
+      "fn": "einsatzgebiet",
+      "opts": {
+        "fokus": [
+          "Kaiserslautern"
+        ]
+      },
+      "art": "Grafik",
+      "motiv": "Kaiserslautern und Ottweiler",
+      "sicht": "Karte, Luftlinie",
+      "gruppe": "Region",
+      "ratio": "3:2"
+    },
+    "hero-region-trier": {
+      "quelle": "foto",
+      "fn": "einsatzgebiet",
+      "opts": {
+        "fokus": [
+          "Trier"
+        ]
+      },
+      "art": "Grafik",
+      "motiv": "Trier und Ottweiler",
+      "sicht": "Karte, Luftlinie",
+      "gruppe": "Region",
+      "ratio": "3:2"
+    },
+    "hero-region-mainz": {
+      "quelle": "foto",
+      "fn": "einsatzgebiet",
+      "opts": {
+        "fokus": [
+          "Mainz"
+        ]
+      },
+      "art": "Grafik",
+      "motiv": "Mainz und Ottweiler",
+      "sicht": "Karte, Luftlinie",
+      "gruppe": "Region",
+      "ratio": "3:2"
+    },
+    "hero-leistungen": {
+      "quelle": "code",
+      "fn": "dreiSichten",
+      "opts": {},
+      "art": "Beispiel",
+      "motiv": "Ein Hallendach in drei Sichten, Beispielwerte",
+      "sicht": "Zoom, Wärmebild, 3D",
+      "alt": "Ein Hallendach in drei Darstellungen: Zoomaufnahme, Wärmebild und 3D Aufmaß",
+      "gruppe": "Seite",
+      "ratio": "3:2"
+    },
+    "hero-branchen": {
+      "quelle": "ki",
+      "fn": "flugraster",
+      "opts": {},
+      "art": "Grafik",
+      "motiv": "Flugbahn über einem Grundstück",
+      "sicht": "Flugplan",
+      "gruppe": "Seite",
+      "ratio": "3:2"
+    },
+    "hero-einsatzgebiet": {
+      "quelle": "ki",
+      "fn": "hoehenlinien",
+      "opts": {
+        "labels": false
+      },
+      "art": "Grafik",
+      "motiv": "Höhenlinien, kein Kartenausschnitt",
+      "sicht": "Grafik",
+      "gruppe": "Seite",
+      "ratio": "3:2"
+    },
+    "hero-preise": {
+      "quelle": "code",
+      "fn": "bericht",
+      "opts": {
+        "seed": "preise"
+      },
+      "art": "Beispiel",
+      "motiv": "Seiten eines Flugbefunds, Beispielwerte",
+      "sicht": "Bericht",
+      "alt": "Drei Seiten eines Beispielberichts: Deckblatt, Prioritätenliste und Befund mit Wärmebild und Lageplan",
+      "gruppe": "Seite",
+      "ratio": "3:2"
+    },
+    "hero-projekte": {
+      "quelle": "code",
+      "fn": "gelaendeschnitt",
+      "opts": {},
+      "art": "Beispiel",
+      "motiv": "Halde mit Schnitt und Volumen, Beispielwerte",
+      "sicht": "Höhenlinien, Schnitt",
+      "alt": "Höhenlinien einer Halde mit Schnitt von A nach B und berechnetem Volumen",
+      "gruppe": "Seite",
+      "ratio": "3:2"
+    },
+    "hero-technik": {
+      "quelle": "code",
+      "fn": "drohne",
+      "opts": {},
+      "art": "Grafik",
+      "motiv": "Drohne, vereinfacht. Zeigt nicht das eingesetzte Modell",
+      "sicht": "Draufsicht, Seitenansicht",
+      "alt": "Vereinfachte Zeichnung einer Drohne mit Ringrahmen in Draufsicht und Seitenansicht",
+      "gruppe": "Seite",
+      "ratio": "3:2"
+    },
+    "hero-ratgeber": {
+      "quelle": "code",
+      "fn": "hoehenlinien",
+      "opts": {
+        "labels": false
+      },
+      "art": "Grafik",
+      "motiv": "Höhenlinien, kein Kartenausschnitt",
+      "sicht": "Grafik",
+      "alt": "Höhenlinien um einen Punkt",
+      "gruppe": "Seite",
+      "ratio": "3:2"
+    },
+    "hero-ueber-uns": {
+      "quelle": "foto",
+      "fn": "einsatzgebiet",
+      "opts": {
+        "seed": "ueber-uns"
+      },
+      "art": "Grafik",
+      "motiv": "Basis Ottweiler mit Kernorten",
+      "sicht": "Karte, Luftlinie",
+      "gruppe": "Seite",
+      "ratio": "3:2"
+    },
+    "hero-partner": {
+      "quelle": "foto",
+      "fn": "flugraster",
+      "opts": {
+        "tone": "nacht"
+      },
+      "art": "Grafik",
+      "motiv": "Flugbahn über einem Grundstück",
+      "sicht": "Flugplan",
+      "gruppe": "Seite",
+      "ratio": "3:2"
+    },
+    "hero-kontakt": {
+      "quelle": "foto",
+      "fn": "einsatzgebiet",
+      "opts": {
+        "seed": "kontakt"
+      },
+      "art": "Grafik",
+      "motiv": "Basis Ottweiler mit Kernorten",
+      "sicht": "Karte, Luftlinie",
+      "gruppe": "Seite",
+      "ratio": "3:2"
+    },
+    "hero-ratgeber-pv-thermografie-kosten": {
+      "quelle": "code",
+      "fn": "modulraster",
+      "opts": {
+        "mode": "luftbild"
+      },
+      "art": "Grafik",
+      "motiv": "PV Anlage auf einem Hallendach mit Prüfpunkten",
+      "sicht": "Sichtbares Licht",
+      "alt": "PV Anlage auf einem Hallendach von oben, gezeichnet, mit drei Prüfpunkten",
+      "gruppe": "Ratgeber",
+      "ratio": "3:2"
+    },
+    "hero-ratgeber-dachinspektion-drohne-kosten": {
+      "quelle": "code",
+      "fn": "dachaufsicht",
+      "opts": {},
+      "art": "Beispiel",
+      "motiv": "Wohnhaus, Dach von oben mit Prüfpunkten, Beispielwerte",
+      "sicht": "Plan mit Maßen",
+      "alt": "Dachaufsicht eines Wohnhauses mit Maßen und drei Prüfpunkten an First, Dachfenster und Traufe",
+      "gruppe": "Ratgeber",
+      "ratio": "3:2"
+    },
+    "hero-ratgeber-drohnenvermessung-genauigkeit-kosten": {
+      "quelle": "ki",
+      "fn": "gelaendeschnitt",
+      "opts": {},
+      "art": "Beispiel",
+      "motiv": "Halde mit Schnitt und Volumen, Beispielwerte",
+      "sicht": "Höhenlinien, Schnitt",
+      "gruppe": "Ratgeber",
+      "ratio": "3:2"
+    },
+    "hero-ratgeber-waermebildkamera-leihen-oder-beauftragen": {
+      "quelle": "ki",
+      "fn": "dachaufsicht",
+      "opts": {
+        "tone": "nacht"
+      },
+      "art": "Beispiel",
+      "motiv": "Wohnhaus, Dach von oben, Beispielwerte",
+      "sicht": "Wärmebild",
+      "gruppe": "Ratgeber",
+      "ratio": "3:2"
+    },
+    "hero-ratgeber-drohnenflug-regeln-saarland-rheinland-pfalz": {
+      "quelle": "code",
+      "fn": "flugraster",
+      "opts": {},
+      "art": "Grafik",
+      "motiv": "Flugbahn innerhalb einer Grundstücksgrenze",
+      "sicht": "Flugplan",
+      "alt": "Flugbahn in Bahnen innerhalb einer Grundstücksgrenze, mit Startpunkt",
+      "gruppe": "Ratgeber",
+      "ratio": "3:2"
+    },
+    "hero-ratgeber-kitzrettung-drohne-ablauf": {
+      "quelle": "ki",
+      "fn": "hoehenlinien",
+      "opts": {
+        "tone": "nacht",
+        "labels": false
+      },
+      "art": "Grafik",
+      "motiv": "Ein Punkt in der Fläche",
+      "sicht": "Grafik",
+      "gruppe": "Ratgeber",
+      "ratio": "3:2"
+    },
+    "beispiel-pv-befund": {
+      "quelle": "code",
+      "fn": "modulraster",
+      "opts": {
+        "mode": "thermal",
+        "legende": true,
+        "hotCol": 10
+      },
+      "art": "Beispiel",
+      "motiv": "Hallendach mit PV Anlage, Beispielwerte",
+      "sicht": "Wärmebild",
+      "alt": "Wärmebild einer PV Dachanlage von oben mit drei nummerierten Auffälligkeiten",
+      "gruppe": "Beispiel",
+      "ratio": "3:2"
+    },
+    "beispiel-dach-befund": {
+      "quelle": "code",
+      "fn": "dachaufsicht",
+      "opts": {},
+      "art": "Beispiel",
+      "motiv": "Wohnhaus, Dach von oben mit Prüfpunkten, Beispielwerte",
+      "sicht": "Plan mit Maßen",
+      "alt": "Dachaufsicht eines Wohnhauses mit Maßen und drei nummerierten Prüfpunkten",
+      "gruppe": "Beispiel",
+      "ratio": "3:2"
+    },
+    "beispiel-aufmass": {
+      "quelle": "code",
+      "fn": "gelaendeschnitt",
+      "opts": {},
+      "art": "Beispiel",
+      "motiv": "Halde mit Schnitt und Volumen, Beispielwerte",
+      "sicht": "Höhenlinien, Schnitt",
+      "alt": "Höhenlinien einer Halde mit Schnitt von A nach B und berechnetem Volumen",
+      "gruppe": "Beispiel",
+      "ratio": "3:2"
+    },
+    "beispiel-baustelle": {
+      "quelle": "code",
+      "fn": "flugraster",
+      "opts": {},
+      "art": "Grafik",
+      "motiv": "Flugbahn über einer Baustelle mit Aufnahmepunkten",
+      "sicht": "Flugplan",
+      "alt": "Flugbahn in Bahnen über einem Baugrundstück mit Aufnahmepunkten",
+      "gruppe": "Beispiel",
+      "ratio": "3:2"
+    },
+    "beispiel-3d-modell": {
+      "quelle": "code",
+      "fn": "punktwolke",
+      "opts": {
+        "tone": "nacht"
+      },
+      "art": "Beispiel",
+      "motiv": "Gewerbehalle, Beispielwerte",
+      "sicht": "Punktwolke",
+      "alt": "Punktwolke einer Gewerbehalle, schräg von oben",
+      "gruppe": "Beispiel",
+      "ratio": "3:2"
+    },
+    "beispiel-wildschaden": {
+      "quelle": "code",
+      "fn": "flugraster",
+      "opts": {
+        "feld": true
+      },
+      "art": "Beispiel",
+      "motiv": "Feld mit markierter Schadfläche, Beispielwerte",
+      "sicht": "Plan",
+      "alt": "Feld von oben mit markierter Schadfläche und Flächenangabe",
+      "gruppe": "Beispiel",
+      "ratio": "3:2"
+    },
+    "team-joel-westenburger": {
+      "quelle": "initialen",
+      "fn": null,
+      "opts": {
+        "initialen": "JW"
+      },
+      "art": "",
+      "motiv": "",
+      "sicht": "",
+      "gruppe": "Team",
+      "ratio": "4:5"
+    },
+    "team-luca-weigerding": {
+      "quelle": "initialen",
+      "fn": null,
+      "opts": {
+        "initialen": "LW"
+      },
+      "art": "",
+      "motiv": "",
+      "sicht": "",
+      "gruppe": "Team",
+      "ratio": "4:5"
+    }
+  }
+}

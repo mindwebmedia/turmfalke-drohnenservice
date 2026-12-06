@@ -1,0 +1,158 @@
+{
+  "_note": "Seite Projekte vom Lead Copywriter. Es gibt noch keine Kundenprojekte. Die Seite zeigt nur Beispielergebnisse, jedes als Beispiel gekennzeichnet. Sobald echte Projekte vorliegen: nur mit schriftlicher Zustimmung des Kunden zeigen, Beispiele als Beispiele stehen lassen. Offene Punkte in FAKTEN_OFFEN.md: Aufbau des Berichts (Z17), Beispielbericht als PDF fehlt noch.",
+  "type": "projects",
+  "label": "Projekte",
+  "teaser": "Beispielergebnisse aus Wärmebild, Inspektion und Vermessung. So sehen Flugbefund und Online Viewer aus.",
+  "seo": {
+    "title": "Beispielbericht und Ergebnisse | {marke}",
+    "description": "So sehen die Ergebnisse aus: Beispielbericht, Wärmebild und 3D Modell zum Ansehen. Alle Abbildungen sind als Beispiel gekennzeichnet, keine Kundenprojekte.",
+    "primaryKeyword": "drohnenservice beispiele",
+    "secondaryKeywords": ["thermografie bericht beispiel", "punktwolke", "3d modell gebäude"]
+  },
+  "hero": {
+    "eyebrow": "Projekte",
+    "h1": "Drohnenservice Beispiele: So sehen die Ergebnisse aus",
+    "sub": "Die Sparte ist neu. Deshalb zeigen wir Beispielergebnisse statt Referenzen. So sehen Sie, was Sie nach einem Flug in der Hand halten.",
+    "bullets": ["Beispielbericht zum Ansehen", "Wärmebild, Aufmaß und 3D Modell", "Jede Abbildung als Beispiel gekennzeichnet"],
+    "primaryCta": { "label": "Preis berechnen", "href": "/anfrage", "intent": "calculator" },
+    "secondaryCta": { "label": "Beispielbericht ansehen", "href": "#beispielbericht", "intent": "sample" },
+    "visual": "hero-projekte"
+  },
+  "sections": [
+    {
+      "type": "richText",
+      "id": "ehrlich",
+      "title": "Warum hier noch keine Kundenprojekte stehen",
+      "content": [
+        { "type": "p", "text": "{marke} ist neu am Start. Es gibt noch keine Kundenprojekte mit der Drohne, die wir zeigen könnten. Erfundene Referenzen zeigen wir nicht." },
+        { "type": "p", "text": "Stattdessen sehen Sie hier, wie die Ergebnisse aufgebaut sind: Bericht, Wärmebild, Aufmaß und 3D Modell. Alle Abbildungen sind Beispiele zur Veranschaulichung. Echte Projekte folgen an dieser Stelle, sobald Kunden der Veröffentlichung zugestimmt haben." }
+      ]
+    },
+    {
+      "type": "deliverables",
+      "id": "beispielbericht",
+      "tone": "muted",
+      "title": "Der Beispielbericht: so ist ein Flugbefund aufgebaut",
+      "intro": "Der Flugbefund ist der Bericht, den Sie nach dem Flug erhalten. Er hat bei jeder Inspektion denselben Aufbau.",
+      "items": [
+        { "icon": "checklist", "title": "Prioritätenliste auf Seite 1", "text": "Drei Stufen: Zuerst prüfen, Beobachten, Unauffällig. Sie sehen auf einen Blick, womit Sie anfangen." },
+        { "icon": "image", "title": "Jeder Befund mit Bild und Lage", "text": "Wärmebild oder Zoomaufnahme, Foto und Position im Lageplan stehen nebeneinander." },
+        { "icon": "info", "title": "Einschätzung in klarer Sprache", "text": "Was zu sehen ist, was die mögliche Ursache ist und wer es prüfen sollte." },
+        { "icon": "monitor", "title": "Dieselben Befunde im Online Viewer", "text": "Sie öffnen den Link im Browser und geben ihn an Fachbetrieb, Eigentümer oder Versicherung weiter.", "format": "Link" }
+      ],
+      "visual": "bericht-beispiel",
+      "note": "Abbildung zeigt einen Beispielbericht. Kein Kundenprojekt. Der Bericht liefert Befunde und Hinweise. Er ist kein Sachverständigengutachten.",
+      "cta": { "label": "Preis berechnen", "href": "/anfrage", "intent": "calculator" }
+    },
+    {
+      "type": "examples",
+      "id": "beispiele",
+      "title": "Beispielergebnisse nach Leistung",
+      "intro": "Sechs Beispiele zeigen, welche Unterlagen bei welcher Leistung entstehen.",
+      "items": [
+        {
+          "title": "PV Anlage auf einem Hallendach",
+          "text": "Wärmebildkarte einer Dachanlage mit markierten Auffälligkeiten und einer Liste der betroffenen Module.",
+          "visual": "beispiel-pv-befund",
+          "badge": "Beispiel",
+          "service": "pv-thermografie",
+          "facts": [{ "label": "Ergebnis", "value": "Flugbefund, Wärmebildkarte, Modulliste" }],
+          "href": "/leistungen/pv-thermografie",
+          "linkLabel": "Zur PV Thermografie"
+        },
+        {
+          "title": "Steildach eines Wohnhauses",
+          "text": "Zoomaufnahmen von First, Kamin und Anschlüssen mit einer Einschätzung je Befund.",
+          "visual": "beispiel-dach-befund",
+          "badge": "Beispiel",
+          "service": "dachinspektion",
+          "facts": [{ "label": "Ergebnis", "value": "Flugbefund mit Prioritätenliste" }],
+          "href": "/leistungen/dachinspektion",
+          "linkLabel": "Zur Dachinspektion"
+        },
+        {
+          "title": "Aufmaß eines Grundstücks",
+          "text": "Orthofoto mit Flächen und Höhen als Grundlage für Planung und Angebot.",
+          "visual": "beispiel-aufmass",
+          "badge": "Beispiel",
+          "service": "drohnenvermessung",
+          "facts": [{ "label": "Ergebnis", "value": "Orthofoto, Punktwolke, Aufmaß" }],
+          "href": "/leistungen/drohnenvermessung",
+          "linkLabel": "Zur Drohnenvermessung"
+        },
+        {
+          "title": "Baustelle im Monatsvergleich",
+          "text": "Zwei Orthofotos derselben Baustelle aus demselben Blickwinkel zeigen den Baufortschritt.",
+          "visual": "beispiel-baustelle",
+          "badge": "Beispiel",
+          "service": "baudokumentation",
+          "facts": [{ "label": "Ergebnis", "value": "Orthofoto je Monat, Vergleich zum Vormonat" }],
+          "href": "/leistungen/baudokumentation",
+          "linkLabel": "Zur Baudokumentation"
+        },
+        {
+          "title": "Bestandsgebäude als 3D Modell",
+          "text": "Ein Gebäude als 3D Modell mit Messfunktion im Online Viewer, per Link teilbar.",
+          "visual": "beispiel-3d-modell",
+          "badge": "Beispiel",
+          "service": "3d-modell",
+          "facts": [{ "label": "Ergebnis", "value": "3D Modell im Online Viewer" }],
+          "href": "/leistungen/3d-modell",
+          "linkLabel": "Zum 3D Modell"
+        },
+        {
+          "title": "Wildschaden im Maisfeld",
+          "text": "Luftbild mit vermessener Schadfläche als Unterlage für den Wildschadensschätzer.",
+          "visual": "beispiel-wildschaden",
+          "badge": "Beispiel",
+          "service": "wild-und-landwirtschaft",
+          "facts": [{ "label": "Ergebnis", "value": "Bildbericht mit Flächenmaß" }],
+          "href": "/leistungen/wild-und-landwirtschaft",
+          "linkLabel": "Zu Wild und Landwirtschaft"
+        }
+      ],
+      "note": "Alle Abbildungen sind Beispiele zur Veranschaulichung, keine Kundenprojekte. Echte Projekte zeigen wir hier, sobald Kunden zugestimmt haben."
+    },
+    {
+      "type": "viewer",
+      "id": "waermebild",
+      "tone": "muted",
+      "title": "Wärmebild und Foto eines Wohnhauses im Vergleich",
+      "intro": "Schieben Sie den Regler. Das Wärmebild zeigt, wo die Gebäudehülle von außen auffällig ist. Es zeigt nicht, wie viel Energie verloren geht.",
+      "mode": "thermal-slider",
+      "badge": "Beispiel",
+      "caption": "Beispiel zur Veranschaulichung. Kein Kundenprojekt.",
+      "thermal": {
+        "visible": "demo-gebaeude-foto",
+        "thermal": "demo-gebaeude-waermebild",
+        "visibleLabel": "Foto",
+        "thermalLabel": "Wärmebild"
+      }
+    },
+    {
+      "type": "viewer",
+      "id": "punktwolke",
+      "title": "Punktwolke zum Drehen: so sieht ein 3D Ergebnis aus",
+      "intro": "Ziehen Sie mit Maus oder Finger. So bewegen Sie sich später im Online Viewer um Ihr eigenes Objekt.",
+      "mode": "pointcloud",
+      "badge": "Beispiel",
+      "caption": "Beispiel zur Veranschaulichung. Kein Kundenprojekt.",
+      "pointcloud": {
+        "scene": "wohnhaus",
+        "poster": "demo-punktwolke-halle",
+        "facts": [
+          { "label": "Darstellung", "value": "Punktwolke" },
+          { "label": "Ausgabe", "value": "Punktwolke, Orthofoto, 3D Modell" }
+        ]
+      }
+    },
+    {
+      "type": "cta",
+      "title": "Berechnen Sie, was Ihr eigener Flugbefund kostet",
+      "text": "Der Rechner nennt in einer Minute den Richtpreis für Ihr Objekt. Den Festpreis erhalten Sie vor dem Flug.",
+      "bullets": ["Unverbindlich und kostenlos", "Festpreis vor dem Flug"],
+      "primary": { "label": "Preis berechnen", "href": "/anfrage", "intent": "calculator" },
+      "secondary": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" }
+    }
+  ]
+}

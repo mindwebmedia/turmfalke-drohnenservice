@@ -1,0 +1,123 @@
+{
+  "_note": "Branchenseite Solar (Copy Agent Branchen). Recherche und Quellen: 03_content/research-branchen.md, Abschnitt 1. Belege außerhalb der Faktenliste: Leitfaden VdS 3145:2025-06 der Versicherer, Abschnitte 4.6 und 4.7.1 (Sichtprüfung jährlich, wiederkehrende Prüfung mindestens alle 4 Jahre, Sichtkontrolle nach Sturm, Thermografie ersetzt die Prüfung nicht): https://shop.vds.de/download/vds-3145. Wetterwerte F02, Zeitvergleich F08 (Internationale Energieagentur), Grenzen F06 und F07. Rechenbeispiel: Die Anlagengröße ist ein Beispielwert, der Rechenweg (bis 100 kWp Paket, darüber Zuschlag je kWp) folgt site.config.ts. Die Seite nennt bewusst keine Summe, weil Preise dem Umschalter folgen. Der Button nach dem Rechenbeispiel übergibt 250 kWp an den Rechner. Annahmen stehen in 03_content/FAKTEN_OFFEN-branchen.md.",
+  "type": "industry",
+  "teaser": "Für Betreiber von PV Anlagen und Solarteure: auffällige Module finden, Dach aufmessen, Übergabe dokumentieren. Mit Rechenbeispiel.",
+  "seo": {
+    "title": "PV Anlage prüfen mit der Drohne | {marke}",
+    "description": "PV Anlage prüfen im Saarland und in Rheinland-Pfalz: Wärmebild für Betreiber, Dachaufmaß für Solarteure. PV Check Gewerbe für {preis:pv-check-gewerbe} netto.",
+    "primaryKeyword": "pv anlage prüfen",
+    "secondaryKeywords": ["pv anlage mit drohne prüfen", "pv anlage wartung", "photovoltaik wartung", "pv inspektion", "dachaufmaß"]
+  },
+  "hero": {
+    "eyebrow": "Für Betreiber und Solarteure",
+    "h1": "PV Anlage prüfen mit der Drohne: für Betreiber und Solarteure",
+    "sub": "Der Ertrag stimmt nicht, und niemand weiß, wie es den Modulen geht. Wir prüfen Ihre PV Anlage aus der Luft und nennen die Module, die zuerst geprüft werden sollten.",
+    "bullets": ["PV Check Gewerbe bis 100 kWp", "Bericht mit Prioritätenliste", "Im Saarland und in Rheinland-Pfalz"],
+    "primaryCta": { "label": "Preis berechnen", "href": "/anfrage?leistung=pv-thermografie", "intent": "calculator" },
+    "secondaryCta": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" },
+    "visual": "hero-branche-solar",
+    "priceFrom": "pv-check-gewerbe",
+    "note": "Richtpreis in einer Minute. Kontaktdaten erst am Ende."
+  },
+  "sections": [
+    {
+      "type": "problem",
+      "title": "Was Betreiber und Solarteure bei der Wartung aufhält",
+      "items": [
+        { "icon": "trending-down", "title": "Minderertrag ohne Ort", "text": "Das Monitoring meldet, dass Ertrag fehlt. Welches Modul auf dem Dach dahintersteckt, sagt die Zahl am Wechselrichter nicht." },
+        { "icon": "calendar", "title": "Prüfungen stehen an", "text": "Der Leitfaden VdS 3145 der Versicherer nennt eine jährliche Sichtprüfung und mindestens alle 4 Jahre eine wiederkehrende Prüfung." },
+        { "icon": "clipboard", "title": "Übergabe ohne Bild", "text": "Nach Montage oder Wartung fehlt ein Bild, das den Zustand der Module an diesem Tag zeigt." }
+      ],
+      "conclusion": "Ein Flug zeigt die auffälligen Module mit Bild und Lage. Gemessen wird danach gezielt."
+    },
+    {
+      "type": "useCases",
+      "id": "einsaetze",
+      "title": "Typische Einsätze, wenn Sie eine PV Anlage prüfen lassen",
+      "items": [
+        { "icon": "thermal", "title": "Wärmebild der laufenden Anlage", "text": "Thermografie bei Sonne im laufenden Betrieb. Auffällige Module, Zellstränge und Zellen stehen mit Bild und Lage im Bericht.", "href": "/leistungen/pv-thermografie", "linkLabel": "Zur PV Thermografie" },
+        { "icon": "zoom", "title": "Sichtkontrolle nach Sturm", "text": "Der Leitfaden VdS 3145 nennt nach Sturm oder Gewitter eine Sichtkontrolle. Zoomaufnahmen zeigen Module, Halterungen und Dach.", "href": "/leistungen/dachinspektion", "linkLabel": "Zur Dachinspektion" },
+        { "icon": "ruler", "title": "Dachaufmaß vor der Planung", "text": "Dachflächen und Dachaufbauten messen Sie im 3D Modell nach, bevor Sie Belegung und Angebot planen.", "href": "/leistungen/drohnenvermessung", "linkLabel": "Zur Drohnenvermessung" },
+        { "icon": "camera", "title": "Bilder der fertigen Anlage", "text": "Luftaufnahmen der fertigen Anlage für die Übergabe, Ihre Website und das nächste Angebot.", "href": "/leistungen/luftaufnahmen", "linkLabel": "Zu den Luftaufnahmen" }
+      ],
+      "cta": { "label": "Preis berechnen", "href": "/anfrage?leistung=pv-thermografie", "intent": "calculator" }
+    },
+    {
+      "type": "process",
+      "id": "ablauf",
+      "tone": "muted",
+      "title": "So passt der Flug in Übergabe, Wartung und Reklamation",
+      "steps": [
+        { "title": "Bei der Übergabe", "text": "Der Flugbefund hält den Zustand der Module am Tag der Übergabe fest: ein Bericht mit Bild, Lage und Priorität je Befund." },
+        { "title": "Vor der Wartung", "text": "Der Flug liegt vor dem Wartungstermin. Ihr Monteur weiß dann, an welche Module er mit dem Messgerät geht." },
+        { "title": "Bei der Reklamation", "text": "Auffällige Module stehen mit Wärmebild, Foto und Position im Bericht. Ursache und Leistungsverlust klärt Ihr Fachbetrieb mit einer elektrischen Messung." }
+      ],
+      "note": "Unser Ablauf: Preis berechnen, Festpreis und Termin, Flug vor Ort, Flugbefund erhalten."
+    },
+    {
+      "type": "richText",
+      "id": "rechenbeispiel",
+      "title": "Rechenbeispiel: Hallendach mit 250 kWp prüfen",
+      "content": [
+        {
+          "type": "table",
+          "head": ["Posten", "Beispiel"],
+          "rows": [
+            ["Anlage", "250 kWp auf einem Hallendach (Beispielwert)"],
+            ["Preis", "PV Check Gewerbe für {preis:pv-check-gewerbe} bis 100 kWp, dazu 150 kWp zu je {preis:pv-kwp-zuschlag}"],
+            ["Anfahrt", "bis 50 km ab {ort} im Preis enthalten"],
+            ["Wetter", "Sonne mit mindestens 600 W/m², Wind unter 28 km/h (IEC TS 62446-3)"],
+            ["Festpreis", "Antwort am selben Werktag bei Anfragen bis 15 Uhr"],
+            ["Flugbefund", "innerhalb von 3 Werktagen nach dem Flug"]
+          ]
+        },
+        { "type": "p", "text": "Zum Vergleich: Für eine Anlage mit 4 MWp nennt ein Bericht der Internationalen Energieagentur rund 15 bis 20 Stunden mit der Handkamera. Mit der Drohne sind es 5 bis 10 Stunden, jeweils unter idealen Bedingungen." }
+      ],
+      "cta": { "label": "Preis berechnen", "href": "/anfrage?leistung=pv-thermografie&kwp=250", "intent": "calculator" }
+    },
+    {
+      "type": "cta",
+      "id": "partner",
+      "tone": "muted",
+      "title": "Für Solarbetriebe mit Wartungsverträgen: das Partner Abo",
+      "text": "Im Partner Abo fliegen wir 2 oder 4 Einsätze im Monat für Ihren Betrieb, zum festen Monatspreis. Zu jedem Einsatz gehören der Flugbefund und ein kurzer Film für Ihre Kanäle.",
+      "primary": { "label": "Zum Partner Abo", "href": "/partner", "intent": "link" },
+      "showPhone": false
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "title": "Häufige Fragen von Betreibern und Solarteuren",
+      "items": [
+        {
+          "question": "Reicht nicht das Monitoring meiner PV Anlage?",
+          "answer": "Nein, das Monitoring ersetzt das Wärmebild nicht. Es meldet, dass Ertrag fehlt oder ein Wechselrichter ausfällt. Das Wärmebild zeigt, welches Modul auffällig ist und wo es auf dem Dach liegt. So weiß Ihr Fachbetrieb, wo er misst."
+        },
+        {
+          "question": "Ersetzt die Thermografie die Prüfung durch die Elektrofachkraft?",
+          "answer": "Nein. Thermografie ergänzt die Sichtkontrolle und die Messungen des Fachbetriebs, sie ersetzt sie nicht. Der Flugbefund ist kein Sachverständigengutachten. Er zeigt, welche Module zuerst geprüft werden sollten."
+        },
+        {
+          "question": "Erkennt der Hersteller den Bericht bei einer Reklamation an?",
+          "answer": "Das entscheidet der Hersteller, zusagen können wir es nicht. Der Flugbefund nennt jedes auffällige Modul mit Wärmebild, Foto und Lage. Nicht jede warme Stelle ist ein Schaden am Modul, auch Verschattung und Schmutz erzeugen solche Bilder. Deshalb gehört die elektrische Messung Ihres Fachbetriebs dazu."
+        },
+        {
+          "question": "Muss die Anlage für den Flug abgeschaltet werden?",
+          "answer": "Nein, die Anlage muss laufen. PV Thermografie wird bei Sonne im laufenden Betrieb gemacht. Die Spezifikation IEC TS 62446-3 nennt mindestens 600 W/m² Einstrahlung, Wind unter 28 km/h und wenig Bewölkung. Passt das Wetter nicht, stimmen wir einen neuen Termin ab."
+        },
+        {
+          "question": "Lohnt sich eine eigene Wärmebilddrohne für unseren Betrieb?",
+          "answer": "Das hängt von der Zahl Ihrer Einsätze ab. Zur Drohne gehören die Registrierung als Betreiber, die Haftpflichtversicherung und je nach Gerät und Einsatz ein Zeugnis für den Piloten. Dazu kommt die Auswertung: aus Wärmebildern einen Bericht machen, den Ihr Kunde versteht."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "In einer Minute zum Richtpreis für Ihre PV Anlage",
+      "text": "Nennen Sie Leistung und Standort der Anlage. Wir fliegen im Saarland und in Rheinland-Pfalz, den Festpreis erhalten Sie vor dem Flug.",
+      "bullets": ["Unverbindlich und kostenlos", "Festpreis vor dem Flug", "Antwort am selben Werktag"],
+      "primary": { "label": "Preis berechnen", "href": "/anfrage?leistung=pv-thermografie", "intent": "calculator" },
+      "secondary": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" }
+    }
+  ]
+}

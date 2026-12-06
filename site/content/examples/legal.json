@@ -1,0 +1,42 @@
+{
+  "_placeholder": true,
+  "_note": "Beispielseite für den Seitentyp legal. Keine Rechtsberatung. Anschrift und Pflichtangaben stehen im Impressum von mindwebmedia.de und müssen vor dem Livegang bestätigt und hier eingetragen werden (site/FAKTEN_OFFEN.md).",
+  "type": "legal",
+  "label": "Impressum",
+  "seo": {
+    "title": "Impressum | {marke}",
+    "description": "Impressum von {kurzmarke}, einer Marke der {firma} aus {ort} im Saarland. Angaben zu Anbieter, Kontakt und Verantwortung für die Inhalte.",
+    "primaryKeyword": "impressum",
+    "secondaryKeywords": []
+  },
+  "hero": { "h1": "Impressum" },
+  "sections": [
+    {
+      "type": "legalText",
+      "sections": [
+        {
+          "title": "Anbieter",
+          "content": [
+            { "type": "p", "text": "{marke} ist eine Marke der {firma}." },
+            { "type": "p", "text": "Vertreten durch die Gesellschafter Joel Westenburger und Luca Weigerding." },
+            {
+              "type": "callout",
+              "variant": "warning",
+              "title": "Vor dem Livegang ergänzen",
+              "text": "Anschrift und weitere Pflichtangaben werden aus dem Impressum der {firma} übernommen und von Joel bestätigt."
+            }
+          ]
+        },
+        {
+          "title": "Kontakt",
+          "content": [
+            {
+              "type": "ul",
+              "items": ["Telefon: [{telefon}](tel:{telefon})", "E-Mail: [{email}](mailto:{email})"]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

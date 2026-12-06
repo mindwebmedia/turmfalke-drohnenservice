@@ -1,0 +1,60 @@
+{
+  "_note": "Anfragestrecke vom Lead Copywriter. Die Strecke selbst baut der Interaktiv Agent, hier stehen nur die Texte. Fristen sind noch nicht bestätigt (FAKTEN_OFFEN.md Z07 bis Z09).",
+  "type": "funnel",
+  "label": "Anfrage",
+  "seo": {
+    "title": "Preis berechnen und anfragen | {marke}",
+    "description": "In vier Schritten zum Richtpreis für Ihren Drohneneinsatz im Saarland und in Rheinland-Pfalz. Kontaktdaten erst am Ende, Festpreis vor dem Flug.",
+    "primaryKeyword": "drohneneinsatz anfragen",
+    "secondaryKeywords": ["drohnenservice anfrage", "drohnenservice kosten"]
+  },
+  "hero": {
+    "h1": "Preis berechnen und Drohneneinsatz anfragen",
+    "sub": "Vier kurze Schritte, etwa eine Minute. Ihre Kontaktdaten brauchen wir erst am Ende, wenn Sie den Festpreis anfordern."
+  },
+  "sections": [
+    {
+      "type": "funnel",
+      "id": "strecke",
+      "steps": [
+        { "title": "Leistung wählen", "text": "Was sollen wir prüfen, messen oder aufnehmen? Wählen Sie, was am nächsten liegt." },
+        { "title": "Objekt beschreiben", "text": "Art und Größe des Objekts. Eine Schätzung reicht." },
+        { "title": "Ort und Zeitraum", "text": "Wo steht das Objekt und bis wann brauchen Sie das Ergebnis?" },
+        { "title": "Richtpreis und Kontakt", "text": "Sie sehen den Richtpreis. Mit Ihren Kontaktdaten fordern Sie den Festpreis an." }
+      ],
+      "assurances": ["Unverbindlich und kostenlos", "Festpreis vor dem Flug", "Antwort am selben Werktag", "Kein Konto nötig"],
+      "submitLabel": "Festpreis anfordern",
+      "privacyNote": "Wir nutzen Ihre Angaben nur, um Ihre Anfrage zu beantworten. Mehr dazu in der [Datenschutzerklärung](/datenschutz)."
+    },
+    {
+      "type": "process",
+      "id": "danach",
+      "tone": "muted",
+      "title": "Was nach Ihrer Anfrage passiert",
+      "steps": [
+        { "title": "Wir prüfen", "text": "Standort, Luftraum und Umfang des Einsatzes. Bei Rückfragen rufen wir kurz an." },
+        { "title": "Sie erhalten den Festpreis", "text": "Schriftlich, mit Terminvorschlag.", "duration": "am selben Werktag" },
+        { "title": "Sie entscheiden", "text": "Erst mit Ihrer Zusage wird daraus ein Auftrag." }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "title": "Kurze Antworten vor dem Absenden",
+      "items": [
+        {
+          "question": "Ist die Anfrage verbindlich?",
+          "answer": "Nein, die Anfrage ist unverbindlich und kostenlos. Sie erhalten zuerst den Festpreis mit Terminvorschlag. Ein Auftrag entsteht erst, wenn Sie dem Festpreis zustimmen. Bis dahin entstehen Ihnen keine Kosten."
+        },
+        {
+          "question": "Welche Angaben brauche ich?",
+          "answer": "Sie brauchen die Art des Objekts, eine ungefähre Größe, den Ort und Ihren Wunschzeitraum. Bei PV Anlagen hilft die Leistung in kWp, bei Dächern die Dachfläche in m², bei Flächen die Größe in Hektar. Eine Schätzung reicht."
+        },
+        {
+          "question": "Was passiert mit meinen Daten?",
+          "answer": "Wir nutzen Ihre Angaben nur, um Ihre Anfrage zu beantworten und den Festpreis zu nennen. Die Website setzt keine Analyse ohne Ihre Einwilligung ein. Einzelheiten stehen in der [Datenschutzerklärung](/datenschutz)."
+        }
+      ]
+    }
+  ]
+}

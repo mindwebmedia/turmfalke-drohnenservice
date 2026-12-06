@@ -1,0 +1,81 @@
+/*
+ * Schriften: Sofia Sans (Text) und Sofia Sans Condensed (Überschriften, Buttons, Preise), beide SIL OFL 1.1,
+ * selbst gehostet aus den npm Paketen @fontsource-variable/sofia-sans und @fontsource-variable/sofia-sans-condensed.
+ * Kein Aufruf fremder Server. Nur latin und latin-ext, nur der aufrechte Schnitt (keine Kursive).
+ *
+ * Vorschau (Vite): diese Regeln laden die Schriften. Next: src/app/layout.tsx lädt die beiden latin Dateien zusätzlich
+ * über next/font/local (Vorladen, Ersatzschrift mit berechneten Maßen). Diese Regeln bleiben dort ungenutzt,
+ * außer für Zeichen aus latin-ext, und kosten dann keinen Download.
+ *
+ * Die Pfade sind bewusst relativ zu node_modules: so lösen Next (PostCSS) und Vite sie gleich auf.
+ * Ersatzschriften mit angepassten Maßen (design-system.md 4.6): Während die Webschrift lädt, steht der Text
+ * schon fast genau so breit und hoch da. Das hält die Verschiebung des Layouts klein (CLS).
+ */
+
+@font-face {
+  font-family: 'Sofia Sans Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 1 1000;
+  src: url('../../node_modules/@fontsource-variable/sofia-sans/files/sofia-sans-latin-wght-normal.woff2') format('woff2-variations');
+  unicode-range:
+    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
+    U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Sofia Sans Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 1 1000;
+  src: url('../../node_modules/@fontsource-variable/sofia-sans/files/sofia-sans-latin-ext-wght-normal.woff2') format('woff2-variations');
+  unicode-range:
+    U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020,
+    U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'Sofia Sans Condensed Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 1 1000;
+  src: url('../../node_modules/@fontsource-variable/sofia-sans-condensed/files/sofia-sans-condensed-latin-wght-normal.woff2') format('woff2-variations');
+  unicode-range:
+    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
+    U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Sofia Sans Condensed Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 1 1000;
+  src: url('../../node_modules/@fontsource-variable/sofia-sans-condensed/files/sofia-sans-condensed-latin-ext-wght-normal.woff2') format('woff2-variations');
+  unicode-range:
+    U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020,
+    U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+/*
+ * Ersatzschriften mit angepassten Maßen. Solange die Webschrift lädt, steht der Text schon
+ * fast genau so breit und hoch da. Das hält die Verschiebung des Layouts klein (CLS).
+ * Werte gerechnet aus den Schriftmaßen (capsize Metriken): siehe design-system.md, Abschnitt 4.6.
+ */
+@font-face {
+  font-family: 'Sofia Sans Fallback';
+  src: local('Arial'), local('ArialMT'), local('Liberation Sans'), local('Helvetica');
+  size-adjust: 96.46%;
+  ascent-override: 93.31%;
+  descent-override: 31.1%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: 'Sofia Sans Condensed Fallback';
+  font-weight: 700;
+  src: local('Arial Bold'), local('Arial-BoldMT'), local('Liberation Sans Bold'), local('Helvetica Bold');
+  size-adjust: 72.74%;
+  ascent-override: 123.73%;
+  descent-override: 41.24%;
+  line-gap-override: 0%;
+}

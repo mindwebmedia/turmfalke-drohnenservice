@@ -1,0 +1,130 @@
+{
+  "_note": "Stadtseite Kaiserslautern vom Copy Agenten Regionen. Quellen je Aussage: 03_content/research-regionen.md, Abschnitte 1, 2.2, 3 und 6.6 (Verbotszone der US Luftwaffe laut 86th Airlift Wing, Lage der Air Base und Angaben zur Stadt laut Wikipedia). Strecke 55 km und 47 Minuten oder 63,6 km und 48 Minuten, je nach Routenrechner. WICHTIG: Nach Straßenkilometern liegt Kaiserslautern in der zweiten Anfahrtszone, nach Luftlinie (42,6 km) in der ersten. Die Seite rechnet nach Straße (Auftrag). Joel muss entscheiden (FAKTEN_OFFEN-regionen.md). Nicht geprüft und deshalb offen formuliert: Ausdehnung der Kontrollzone Ramstein, Lage einzelner Kasernen.",
+  "type": "region",
+  "teaser": "Etwa 55 bis 64 km ab {ort}, zweite Anfahrtszone. Mit Hinweisen zu Air Base Ramstein, militärischen Liegenschaften und Pfälzerwald.",
+  "seo": {
+    "title": "Drohnenservice Kaiserslautern | {marke}",
+    "description": "Drohnenservice in Kaiserslautern: PV Thermografie, Dachinspektion und Vermessung. Basis {ort}, etwa 55 bis 64 km, Anfahrt plus {preis:anfahrt-zone-2} netto.",
+    "primaryKeyword": "drohnenservice kaiserslautern",
+    "secondaryKeywords": ["pv thermografie kaiserslautern", "dachinspektion kaiserslautern", "drohnenvermessung kaiserslautern", "drohnenpilot kaiserslautern"]
+  },
+  "hero": {
+    "eyebrow": "Einsatzgebiet Rheinland-Pfalz",
+    "h1": "Drohnenservice in Kaiserslautern",
+    "sub": "Sie sehen, was an Dach, Halle oder PV Anlage zuerst zu tun ist. Der Drohnenservice für Kaiserslautern startet in {ort} im Saarland, etwa 55 bis 64 km entfernt.",
+    "bullets": ["Etwa 55 bis 64 km, rund 50 Minuten", "Zweite Anfahrtszone: plus {preis:anfahrt-zone-2}", "Festpreis vor dem Flug"],
+    "primaryCta": { "label": "Preis berechnen", "href": "/anfrage?ort=Kaiserslautern", "intent": "calculator" },
+    "secondaryCta": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" },
+    "visual": "hero-region-kaiserslautern",
+    "note": "Richtpreis in einer Minute. Kontaktdaten erst am Ende."
+  },
+  "sections": [
+    {
+      "type": "trust",
+      "items": [
+        { "icon": "clock", "label": "Antwort am selben Werktag" },
+        { "icon": "report", "label": "Bericht in 3 Werktagen" },
+        { "icon": "shield", "label": "EU Fernpilotenzeugnis A2" }
+      ]
+    },
+    {
+      "type": "useCases",
+      "id": "leistungen",
+      "title": "Drohnenservice in Kaiserslautern: Leistungen und Preise",
+      "intro": "Zu jedem Preis kommt in Kaiserslautern die Anfahrt der zweiten Zone dazu.",
+      "items": [
+        { "icon": "solar", "title": "PV Thermografie", "text": "Sie sehen, welche Module auffällig sind und welche zuerst geprüft werden sollten. Ab {preis:pv-check-gewerbe} für Anlagen bis 100 kWp.", "href": "/leistungen/pv-thermografie", "linkLabel": "Zur PV Thermografie" },
+        { "icon": "roof", "title": "Dachinspektion", "text": "Ein Bericht mit Bildern und Prioritäten für Eigentümer und Verwalter. Ab {preis:dach-check} für Gebäude bis 500 m² Dachfläche.", "href": "/leistungen/dachinspektion", "linkLabel": "Zur Dachinspektion" },
+        { "icon": "ruler", "title": "Drohnenvermessung", "text": "Bestand als maßhaltiges 3D Modell für Architekten und Planer. Ab {preis:aufmass-3d} für ein Gebäude oder bis 1 Hektar.", "href": "/leistungen/drohnenvermessung", "linkLabel": "Zur Drohnenvermessung" }
+      ],
+      "cta": { "label": "Preis berechnen", "href": "/anfrage?ort=Kaiserslautern", "intent": "calculator" },
+      "secondaryCta": { "label": "Alle Preise ansehen", "href": "/preise", "intent": "link" }
+    },
+    {
+      "type": "richText",
+      "id": "luftraum",
+      "tone": "muted",
+      "title": "Fliegen in Kaiserslautern: Air Base Ramstein und Pfälzerwald",
+      "content": [
+        { "type": "p", "text": "Rund um Kaiserslautern lebt die größte Gemeinschaft des US Militärs außerhalb der USA. Das prägt, was vor einem Flug zu prüfen ist:" },
+        {
+          "type": "ul",
+          "items": [
+            "**Air Base Ramstein:** Der Flugplatz der US Luftwaffe liegt etwa 10 km westlich der Stadt. Die US Luftwaffe nennt eine Verbotszone für Drohnen von 1,5 km um die Basis.",
+            "**Kontrollzone:** Ob Ihr Objekt in der Kontrollzone der Air Base liegt, prüfen wir auf der Karte. Dort braucht jeder Flug eine Freigabe der zuständigen Flugverkehrskontrolle.",
+            "**Militärische Liegenschaften:** Kasernen und Wohnsiedlungen wie Vogelweh liegen im Stadtgebiet. Über ihnen und im Abstand von 100 m ist ein Flug nur mit Zustimmung der zuständigen Stelle zulässig.",
+            "**Pfälzerwald:** Der Süden der Stadt gehört zum Naturpark Pfälzerwald, einem Teil des Biosphärenreservats. In Naturschutzgebieten gelten besondere Bedingungen.",
+            "**Stadion und Klinikum:** Menschenansammlungen wie am Fritz-Walter-Stadion überfliegen wir nicht. Um das Westpfalz-Klinikum gilt ein Abstand von 100 m."
+          ]
+        },
+        { "type": "p", "text": "Für Ihre Anschrift lesen wir die Gebiete auf der Karte der Digitalen Plattform Unbemannte Luftfahrt (dipul) ab. Vor jedem Einsatz prüfen wir, ob und unter welchen Auflagen am Standort geflogen werden darf. Den Überblick gibt der [Ratgeber zu den Regeln für Drohnenflüge](/ratgeber/drohnenflug-regeln-saarland-rheinland-pfalz)." }
+      ]
+    },
+    {
+      "type": "richText",
+      "id": "objekte",
+      "title": "Typische Objekte und Aufgaben in Kaiserslautern",
+      "content": [
+        { "type": "p", "text": "Kaiserslautern hat rund 101.000 Einwohner, eine Technische Universität, eine Hochschule und mehrere Forschungsinstitute. Typisch sind:" },
+        {
+          "type": "ul",
+          "items": [
+            "Hallen und Gewerbebauten mit PV Anlage",
+            "Bauten von Hochschulen und Instituten, als Bestandsaufnahme für Planer",
+            "Wohnhäuser in Stadtteilen wie Dansenberg, Hohenecken und Morlautern"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "serviceArea",
+      "id": "anfahrt",
+      "tone": "muted",
+      "title": "Anfahrt nach Kaiserslautern: etwa 55 bis 64 km",
+      "intro": "Kaiserslautern liegt in der zweiten Anfahrtszone von 50 bis 100 km. Zum Paketpreis kommen {preis:anfahrt-zone-2} für die Anfahrt dazu.",
+      "hints": ["Strecke: etwa 55 bis 64 km, je nach Route", "Fahrzeit: rund 50 Minuten ohne Verkehr"],
+      "showTravelCosts": true,
+      "cta": { "label": "Preis berechnen", "href": "/anfrage?ort=Kaiserslautern", "intent": "calculator" }
+    },
+    {
+      "type": "richText",
+      "id": "projekte",
+      "title": "Projekte aus Kaiserslautern: Referenzen folgen",
+      "content": [
+        { "type": "p", "text": "Aus Kaiserslautern gibt es noch kein Projekt. Hier stehen später Projekte aus der Westpfalz, jeweils mit Zustimmung des Kunden. Was ein Bericht enthält, zeigt der [Beispielbericht](/projekte#beispielbericht)." }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "tone": "muted",
+      "title": "Häufige Fragen zum Drohnenservice in Kaiserslautern",
+      "items": [
+        {
+          "question": "Was kostet die Anfahrt nach Kaiserslautern?",
+          "answer": "Für die Anfahrt nach Kaiserslautern kommen {preis:anfahrt-zone-2} zum Paketpreis dazu. Die Stadt liegt je nach Route etwa 55 bis 64 km von {ort} entfernt und damit in der zweiten Anfahrtszone. Den Betrag sehen Sie im Festpreis, bevor wir fliegen."
+        },
+        {
+          "question": "Darf in der Nähe der Air Base Ramstein geflogen werden?",
+          "answer": "Nicht ohne Weiteres. Die US Luftwaffe nennt eine Verbotszone von 1,5 km um die Air Base. Über ihren Liegenschaften in der Region erlaubt sie Drohnenflüge nur mit ihrer Genehmigung. Nach deutschem Recht gilt um militärische Anlagen ein Abstand von 100 m. Wir prüfen jeden Standort, bevor wir den Festpreis nennen."
+        },
+        {
+          "question": "Können Sie Flächen im Pfälzerwald befliegen?",
+          "answer": "Das hängt von der Fläche ab. Über Naturschutzgebieten ist ein Flug nur unter besonderen Bedingungen zulässig, zum Beispiel mit Zustimmung der Naturschutzbehörde. Zuständige Luftfahrtbehörde ist in Rheinland-Pfalz der Landesbetrieb Mobilität."
+        },
+        {
+          "question": "Fliegen Sie auch in Pirmasens?",
+          "answer": "Ja. Pirmasens liegt etwa 58 km von {ort} entfernt und damit wie Kaiserslautern in der zweiten Anfahrtszone. Auch dort kommen {preis:anfahrt-zone-2} für die Anfahrt dazu."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Richtpreis für Kaiserslautern berechnen, Festpreis mit Anfahrt",
+      "text": "Den Festpreis mit Anfahrt nennen wir, sobald der Standort geprüft ist.",
+      "bullets": ["Festpreis vor dem Flug", "Antwort am selben Werktag", "Bericht in 3 Werktagen"],
+      "primary": { "label": "Preis berechnen", "href": "/anfrage?ort=Kaiserslautern", "intent": "calculator" },
+      "secondary": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" }
+    }
+  ]
+}

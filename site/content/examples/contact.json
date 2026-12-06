@@ -1,0 +1,32 @@
+{
+  "_placeholder": true,
+  "_note": "Beispielseite für den Seitentyp contact. Telefon und E-Mail kommen aus site.config.ts. Erreichbarkeit ist ein Vorschlag (site/FAKTEN_OFFEN.md).",
+  "type": "contact",
+  "label": "Kontakt",
+  "seo": {
+    "title": "Kontakt und Rückruf | {marke}",
+    "description": "So erreichen Sie {marke} in {ort}: Telefon {telefon}, E-Mail oder Rückruf. Wir melden uns am selben Werktag bei Ihnen zurück.",
+    "primaryKeyword": "drohnenservice kontakt",
+    "secondaryKeywords": []
+  },
+  "hero": { "h1": "Kontakt zum Drohnenservice in Ottweiler", "sub": "Rufen Sie an, schreiben Sie uns oder lassen Sie sich zurückrufen." },
+  "sections": [
+    {
+      "type": "contact",
+      "id": "rueckruf",
+      "title": "Rückruf anfordern",
+      "intro": "Nennen Sie uns Ihre Nummer und eine Zeit, die Ihnen passt.",
+      "form": "callback",
+      "formTitle": "Wir rufen Sie zurück",
+      "submitLabel": "Rückruf anfordern",
+      "availability": "Montag bis Freitag von 8 bis 18 Uhr",
+      "privacyNote": "Wir nutzen Ihre Angaben nur für den Rückruf. Mehr dazu in der [Datenschutzerklärung](/datenschutz)."
+    },
+    {
+      "type": "cta",
+      "title": "Sie wollen zuerst den Preis wissen?",
+      "text": "Der Rechner nennt in einer Minute einen Richtpreis.",
+      "primary": { "label": "Preis berechnen", "href": "/anfrage", "intent": "calculator" }
+    }
+  ]
+}

@@ -1,0 +1,228 @@
+{
+  "_note": "Leistungsseite PV Thermografie, Copy Agent Leistungen A. Aufbau: erster Bildschirm, Vertrauen, Problem, Ergebnis, Demo, Ablauf, Preise mit Rechner, Vergleich, Bedingungen und Technik, für wen, Fragen, Querverweise, Abschluss. Ein eigener Nutzenblock entfällt, der Hauptbutton steht nach dem Ergebnisblock. Quellen über die Faktenliste hinaus: Zeiten für 4 MWp (IEA PVPS T13-10:2018, Seite 12). Absturzsicherung ab mehr als 2 m Absturzhöhe (DGUV Vorschrift 38 § 9, https://vorschriften.bgn-branchenwissen.de/daten/dguv/101_038/9.htm). Wind und zu wenig Einstrahlung (Testo, https://static.testo.com/image/upload/v1710332740/HQ/pv-inspection-2024-checklist-de.pdf). Haarrisse und Handkamera für Stecker und Wechselrichter (https://www.oekovolt.com/ratgeber/pv-thermografie-drohne). Prüfung alle 2 bis 4 Jahre und Anlässe (top agrar vom 13.08.2026, https://www.topagrar.com/energie/news/pv-anlage-warten-thermografie-erkennt-brandrisiken-und-ertragsverluste-20028180.html). Vollständig in 03_content/research-leistungen-a.md Abschnitt 1. Annahmen in 03_content/FAKTEN_OFFEN-leistungen-a.md. Die zwei Befunde im Schieber liegen wie auf der Startseite bei 32/41 und 68/63. Schritt „Flug vor Ort“ ohne Dauer (Leitfaden Abschnitt 12).",
+  "type": "service",
+  "teaser": "Wärmebild Ihrer PV Anlage aus der Luft. Sie erhalten eine Liste der auffälligen Module mit Lage und Priorität.",
+  "seo": {
+    "title": "PV Thermografie ab {preis:pv-check-gewerbe} netto | {marke}",
+    "description": "PV Thermografie im Saarland und in Rheinland-Pfalz: Wärmebild der Anlage mit Liste auffälliger Module. PV Check Gewerbe bis 100 kWp für {preis:pv-check-gewerbe} netto.",
+    "primaryKeyword": "pv thermografie",
+    "secondaryKeywords": ["photovoltaik thermografie", "thermografie drohne", "pv anlage prüfen", "pv inspektion", "pv anlage mit drohne prüfen", "pv thermografie kosten", "pv anlage wartung"]
+  },
+  "hero": {
+    "eyebrow": "Leistung",
+    "h1": "PV Thermografie per Drohne im Saarland und in Rheinland-Pfalz",
+    "sub": "Sie sehen nach einem Flug, welche Module auffällig sind und welche Ihr Fachbetrieb zuerst prüfen sollte. Für die PV Thermografie bleibt die Anlage in Betrieb.",
+    "bullets": ["PV Check Gewerbe bis 100 kWp zum Festpreis", "Liste der auffälligen Module mit Priorität", "Bericht in 3 Werktagen beim PV Check Gewerbe"],
+    "primaryCta": { "label": "Preis berechnen", "href": "/anfrage?leistung=pv-thermografie", "intent": "calculator" },
+    "secondaryCta": { "label": "Beispielbericht ansehen", "href": "/projekte#beispielbericht", "intent": "sample" },
+    "visual": "hero-pv-thermografie",
+    "priceFrom": "pv-check-gewerbe",
+    "note": "Richtpreis in einer Minute. Kontaktdaten erst am Ende."
+  },
+  "sections": [
+    {
+      "type": "trust",
+      "items": [
+        { "icon": "price", "label": "Festpreis vor dem Flug", "text": "Schriftlich, für den vereinbarten Umfang." },
+        { "icon": "badge", "label": "EU Fernpilotenzeugnis A2", "text": "Jeder Flug ist haftpflichtversichert." },
+        { "icon": "thermal", "label": "Wärmebild mit 1280 × 1024 Pixeln", "text": "Herstellerangabe zur DJI Matrice 5T." },
+        { "icon": "pin", "label": "Basis Ottweiler", "text": "Einsatz im Saarland und in Rheinland-Pfalz." }
+      ]
+    },
+    {
+      "type": "problem",
+      "id": "ausgangslage",
+      "title": "PV Anlage prüfen: woran es in der Praxis scheitert",
+      "intro": "Eine Anlage kann jahrelang weniger liefern, als sie könnte. Vom Boden aus sieht niemand, an welchen Modulen es liegt.",
+      "items": [
+        { "icon": "trending-down", "title": "Minderertrag ohne Ursache", "text": "Die Überwachung meldet weniger Ertrag an einem Strang. Welches Modul dahintersteckt, bleibt ohne Überwachung je Modul offen." },
+        { "icon": "eye", "title": "Die Sichtprüfung zeigt nur Sichtbares", "text": "Glasbruch und Schmutz erkennt das Auge. Eine überhitzte Zelle oder einen ausgefallenen Zellstrang erkennt es nicht." },
+        { "icon": "clock", "title": "Die Handkamera braucht Zeit und Zugang", "text": "Wer Modul für Modul prüft, muss aufs Dach und braucht eine Absturzsicherung." }
+      ],
+      "conclusion": "Die Drohne erfasst die ganze Anlage in einem Flug, mit Wärmebild und Zoom."
+    },
+    {
+      "type": "deliverables",
+      "id": "ergebnis",
+      "tone": "muted",
+      "title": "PV Anlage mit Drohne prüfen: das bekommen Sie danach",
+      "intro": "Mit diesen Unterlagen weiß Ihr Fachbetrieb, wo er zuerst misst.",
+      "items": [
+        { "icon": "report", "title": "Flugbefund als PDF", "text": "Der Flugbefund ist Ihr Bericht: jede Auffälligkeit mit Wärmebild, Foto, Lage im Modulfeld und Priorität.", "format": "PDF" },
+        { "icon": "checklist", "title": "Prioritätenliste auf Seite 1", "text": "Drei Stufen: Zuerst prüfen, Beobachten, Unauffällig." },
+        { "icon": "map", "title": "Wärmebildkarte im Online Viewer", "text": "Die ganze Anlage als Karte im Browser. Sie zoomen bis zum einzelnen Modul und geben den Link weiter.", "format": "Link" },
+        { "icon": "clipboard", "title": "Liste der auffälligen Module", "text": "Position, Art der Auffälligkeit und Stufe als Tabelle für Ihren Solarteur.", "format": "Tabelle" }
+      ],
+      "visual": "beispiel-pv-befund",
+      "note": "Beispiel zur Veranschaulichung. Kein Kundenprojekt. Das Wärmebild zeigt Auffälligkeiten. Ursache und Leistungsverlust klärt Ihr Fachbetrieb mit einer elektrischen Messung.",
+      "cta": { "label": "Preis berechnen", "href": "/anfrage?leistung=pv-thermografie", "intent": "calculator" },
+      "secondaryCta": { "label": "Beispielbericht ansehen", "href": "/projekte#beispielbericht", "intent": "sample" }
+    },
+    {
+      "type": "viewer",
+      "id": "beispiel",
+      "title": "Foto und Wärmebild derselben Modulfläche im Vergleich",
+      "intro": "Schieben Sie den Regler. Im Foto sehen alle Module gleich aus, im Wärmebild fallen zwei Stellen auf.",
+      "mode": "thermal-slider",
+      "badge": "Beispiel",
+      "caption": "Beispiel zur Veranschaulichung. Kein Kundenprojekt.",
+      "thermal": {
+        "visible": "demo-pv-foto",
+        "thermal": "demo-pv-waermebild",
+        "visibleLabel": "Foto",
+        "thermalLabel": "Wärmebild",
+        "findings": [
+          { "x": 32, "y": 41, "label": "Einzelne Zelle deutlich wärmer", "text": "Mögliche Ursache: Verschattung oder defekte Zelle. Stufe: Zuerst prüfen.", "severity": "critical" },
+          { "x": 68, "y": 63, "label": "Modulreihe gleichmäßig wärmer", "text": "Mögliche Ursache: Die Module liefern keinen Strom. Stufe: Zuerst prüfen.", "severity": "notice" }
+        ]
+      }
+    },
+    {
+      "type": "process",
+      "id": "ablauf",
+      "tone": "muted",
+      "title": "So läuft die PV Thermografie ab: vier Schritte",
+      "steps": [
+        { "title": "Preis berechnen", "text": "Sie nennen Leistung in kWp und Standort. Der Rechner zeigt sofort den Richtpreis.", "duration": "1 Minute" },
+        { "title": "Festpreis und Termin", "text": "Wir prüfen Standort und Luftraum. Sie erhalten den Festpreis schriftlich und einen Terminvorschlag für einen sonnigen Tag.", "duration": "am selben Werktag" },
+        { "title": "Flug vor Ort", "text": "Geflogen wird bei Sonne und laufender Anlage. Sie schalten nichts ab, aufs Dach steigt niemand." },
+        { "title": "Flugbefund erhalten", "text": "Sie erhalten Flugbefund, Modulliste und den Link zum Online Viewer.", "duration": "3 Werktage" }
+      ],
+      "note": "Die Fristen gelten für Anfragen an Werktagen bis 15 Uhr und für den PV Check Gewerbe. Beim PV Check Groß steht der Termin für den Bericht im Festpreis."
+    },
+    {
+      "type": "pricing",
+      "id": "preise",
+      "title": "Was kostet eine PV Thermografie?",
+      "intro": "Der Preis richtet sich nach der Leistung der Anlage in kWp. Alle Preise stehen auf der Seite [Preise](/preise).",
+      "packages": [
+        {
+          "name": "PV Check Gewerbe",
+          "priceId": "pv-check-gewerbe",
+          "description": "Für PV Anlagen bis 100 kWp.",
+          "features": ["Wärmebild und Sichtprüfung der Anlage", "Flugbefund mit Prioritätenliste", "Befunde im Online Viewer", "Anfahrt bis 50 km ab {ort}"],
+          "note": "Größere Anlagen: {preis:pv-kwp-zuschlag} je kWp über 100 kWp.",
+          "highlight": true,
+          "cta": { "label": "Preis berechnen", "href": "/anfrage?leistung=pv-thermografie", "intent": "calculator" }
+        },
+        {
+          "name": "PV Check Groß",
+          "priceId": "pv-check-gross",
+          "description": "Für Solarparks ab 1 MWp, je Einsatztag.",
+          "features": ["Wärmebild und Sichtprüfung je Einsatztag", "Flugbefund mit Prioritätenliste", "Befunde im Online Viewer"],
+          "note": "Zahl der Einsatztage und Termin für den Bericht stehen im Festpreis.",
+          "cta": { "label": "Preis berechnen", "href": "/anfrage?leistung=pv-thermografie&kwp=1000", "intent": "calculator" }
+        }
+      ],
+      "note": "Unternehmen sehen Nettopreise zzgl. USt. Privatkunden sehen über den Umschalter die Preise inklusive 19 % USt. Die Anfahrtszonen zeigt die Seite [Einsatzgebiet](/einsatzgebiet)."
+    },
+    {
+      "type": "calculator",
+      "id": "rechner",
+      "tone": "muted",
+      "title": "Richtpreis für Ihre Anlage berechnen",
+      "intro": "Geben Sie die Leistung Ihrer Anlage in kWp ein.",
+      "service": "pv-thermografie",
+      "note": "Richtpreis nach Ihren Angaben. Der Festpreis folgt, wenn Standort und Luftraum geprüft sind."
+    },
+    {
+      "type": "compare",
+      "id": "vergleich",
+      "title": "PV Inspektion mit Drohne oder Handkamera im Vergleich",
+      "intro": "Beide Wege brauchen Sonne mit mindestens 600 W/m². Sie unterscheiden sich in Zeit, Zugang und Reichweite.",
+      "criterionLabel": "Kriterium",
+      "columns": ["Drohne", "Handkamera"],
+      "highlightColumn": 0,
+      "rows": [
+        { "label": "Zeit für 4 MWp", "values": ["5 bis 10 Stunden", "15 bis 20 Stunden"] },
+        { "label": "Zugang zum Dach", "values": ["nicht nötig", "nötig, mit Absturzsicherung"] },
+        { "label": "Stecker und Wechselrichter", "values": ["nicht erfasst", "aus der Nähe prüfbar"] }
+      ],
+      "note": "Zeiten unter idealen Bedingungen laut Internationaler Energieagentur (Bericht T13-10:2018). Absturzsicherung laut DGUV Vorschrift 38."
+    },
+    {
+      "type": "tech",
+      "id": "technik",
+      "tone": "muted",
+      "title": "Thermografie Drohne: Bedingungen und Technik in Kürze",
+      "intro": "Geflogen wird mit der DJI Matrice 5T. Ob das Wärmebild etwas aussagt, entscheidet das Wetter.",
+      "groups": [
+        {
+          "title": "Bedingungen am Flugtag",
+          "specs": [
+            { "label": "Einstrahlung", "value": "mindestens 600 W/m²", "note": "Laut Spezifikation IEC TS 62446-3. Bei weniger Sonne können Auffälligkeiten unentdeckt bleiben." },
+            { "label": "Wind", "value": "unter 28 km/h", "note": "Wind kühlt die Module und verwischt Unterschiede." },
+            { "label": "Bewölkung", "value": "wenig und stabil", "note": "Ein Modul braucht 5 bis 15 Minuten, bis sich seine Temperatur einstellt." }
+          ]
+        },
+        {
+          "title": "Wärmebildkamera",
+          "specs": [
+            { "label": "Auflösung", "value": "1280 × 1024 Pixel", "note": "Viermal so viele Bildpunkte wie bei üblichen 640 × 512 Pixeln." },
+            { "label": "Thermische Empfindlichkeit", "value": "bis 50 mK", "note": "Kleine Temperaturunterschiede werden sichtbar." }
+          ]
+        }
+      ],
+      "note": "Kameradaten: Herstellerangaben. Bedingungen: IEC TS 62446-3 und Internationale Energieagentur. Mehr auf der Seite [Technik](/technik)."
+    },
+    {
+      "type": "useCases",
+      "id": "fuer-wen",
+      "title": "Für wen sich die Prüfung per Drohne eignet",
+      "items": [
+        { "icon": "solar", "title": "Solarteure", "text": "Nach Inbetriebnahme oder Wartung übergeben Sie Ihrem Kunden einen Bericht über den Zustand der Module.", "href": "/branchen/solar", "linkLabel": "Zu Solar und PV" },
+        { "icon": "factory", "title": "Industrie und Gewerbe", "text": "Sie prüfen Hallendächer mit vielen Modulen im laufenden Betrieb.", "href": "/branchen/industrie", "linkLabel": "Zu Industrie und Gewerbe" },
+        { "icon": "building", "title": "Hausverwaltungen und Kommunen", "text": "Je Liegenschaft erhalten Sie einen Bericht mit Prioritäten als Unterlage für Beschluss und Unterhaltung.", "href": "/branchen/hausverwaltung", "linkLabel": "Zur Hausverwaltung" }
+      ]
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "title": "Häufige Fragen zur Photovoltaik Thermografie",
+      "items": [
+        {
+          "question": "Was kostet eine PV Thermografie?",
+          "answer": "Eine PV Thermografie kostet im PV Check Gewerbe {preis:pv-check-gewerbe} für Anlagen bis 100 kWp. Darüber kommen {preis:pv-kwp-zuschlag} je kWp über 100 kWp dazu. Solarparks ab 1 MWp fliegen wir für {preis:pv-check-gross} je Einsatztag.\n\nDie Anfahrt bis 50 km ab {ort} ist enthalten. Was den Preis bestimmt, steht im [Ratgeber PV Thermografie Kosten](/ratgeber/pv-thermografie-kosten)."
+        },
+        {
+          "question": "Bei welchem Wetter ist die Thermografie möglich?",
+          "answer": "Die Thermografie einer PV Anlage braucht Sonne. Die Spezifikation IEC TS 62446-3 nennt mindestens 600 W/m² Einstrahlung, Wind unter 28 km/h und wenig Bewölkung. Passt das Wetter am Termin nicht, stimmen wir einen neuen Termin mit Ihnen ab."
+        },
+        {
+          "question": "Ersetzt der Flugbefund ein Gutachten oder die Messung des Elektrikers?",
+          "answer": "Nein, der Flugbefund ist kein Sachverständigengutachten und ersetzt keine elektrische Messung. Das Wärmebild zeigt Auffälligkeiten. Ursache und Leistungsverlust klärt Ihr Fachbetrieb mit einer elektrischen Messung. Verschattung und Schmutz erzeugen ähnliche Bilder wie ein Fehler im Modul. Nicht jeder Fehler wird warm: Haarrisse ohne Einfluss auf den Stromfluss sieht die Kamera nicht."
+        },
+        {
+          "question": "Wann und wie oft sollte eine PV Anlage geprüft werden?",
+          "answer": "Ein Fachbetrieb sollte die PV Anlage alle 2 bis 4 Jahre prüfen und messen, so die Empfehlung im Fachmagazin top agrar. Die Thermografie ergänzt diese Prüfung, sie ersetzt sie nicht. Sinnvolle Anlässe: nach der Inbetriebnahme, vor Ablauf der Gewährleistung, nach Hagel oder Sturm und bei sinkendem Ertrag."
+        },
+        {
+          "question": "Brauchen Sie eine Genehmigung für den Flug über meine Anlage?",
+          "answer": "Das hängt vom Standort der Anlage ab. Vor jedem Einsatz prüfen wir, ob und unter welchen Auflagen am Standort geflogen werden darf. Von Ihnen brauchen wir die Zustimmung als Eigentümer oder Betreiber. Zu Bahnanlagen und Bundesfernstraßen gilt ein seitlicher Abstand von 100 m, mit Ausnahmen. Mehr im [Ratgeber zu den Regeln für Drohnenflüge](/ratgeber/drohnenflug-regeln-saarland-rheinland-pfalz)."
+        },
+        {
+          "question": "Was ist mit Datenschutz und Nachbargrundstücken?",
+          "answer": "Wir nehmen das beauftragte Objekt auf. Nachbargrundstücke überfliegen wir nur mit Zustimmung. Der gewerbliche Einsatz von Kameradrohnen fällt unter die Datenschutz Grundverordnung, sobald Personen erkennbar erfasst werden. Informieren Sie deshalb Beschäftigte und Mieter vor dem Flugtag."
+        }
+      ]
+    },
+    {
+      "type": "links",
+      "source": "related",
+      "title": "Passend dazu: Branchen, Regionen und weitere Leistungen",
+      "items": [
+        { "label": "Ratgeber: PV Thermografie Kosten", "href": "/ratgeber/pv-thermografie-kosten", "text": "Was den Preis bestimmt." },
+        { "label": "Dachinspektion im selben Einsatz", "href": "/leistungen/dachinspektion", "text": "Zoomaufnahmen vom Dach unter der Anlage." },
+        { "label": "Partner Abo für Solarteure", "href": "/partner", "text": "Regelmäßige Einsätze zum festen Preis im Monat." }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "In einer Minute zum Richtpreis für Ihre PV Anlage",
+      "text": "Nennen Sie Leistung in kWp und Standort. Den Festpreis erhalten Sie schriftlich vor dem Flug.",
+      "bullets": ["Unverbindlich und kostenlos", "Festpreis vor dem Flug", "Antwort am selben Werktag"],
+      "primary": { "label": "Preis berechnen", "href": "/anfrage?leistung=pv-thermografie", "intent": "calculator" },
+      "secondary": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" }
+    }
+  ]
+}

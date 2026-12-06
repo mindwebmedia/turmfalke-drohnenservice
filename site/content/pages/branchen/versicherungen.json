@@ -1,0 +1,116 @@
+{
+  "_note": "Branchenseite Versicherungen und Sachverständige (Copy Agent Branchen). Recherche und Quellen: 03_content/research-branchen.md, Abschnitt 9. Für diese Branche gab es keine eigene Suchrunde mehr (Suchkontingent erschöpft), die Seite stützt sich auf direkt abgerufene Musterbedingungen. Belege außerhalb der Faktenliste: Sturm ab Windstärke 8 (Musterbedingungen des GDV, VGB 2022 A 5.1.1: https://www.gdv.de/resource/blob/37090/78ea743a90b81b8a6339ca209229b16e/allgemeine-wohngebaeude-versicherungsbedingungen-vgb-2022-wohnflaechenmodell--data.pdf). Schadenbild bis zur Freigabe unverändert lassen, bei unumgänglichen Veränderungen dokumentieren, zum Beispiel durch Fotos (Gemeinsamer Allgemeiner Teil des GDV, B3.3.2.2, Stand Juni 2026: https://www.gdv.de/resource/blob/5882/d546ded40b4992d4a83aac7a04d57e89/gemeinsamer-allgemeiner-teil-fuer-die-allgemeine-haftpflichtversicherung-die-sachversicherung-und-die-technischen-versicherungen-ohne-projektgeschaeft-monoline-variante-data.pdf). Die Musterbedingungen sind unverbindlich, Verträge können abweichen. Maßnahmen gegen Absturz ab 2,0 m (DGUV). Zustimmung F36, Inhalt der Wildschadensschätzung F51. Einsätze bis etwa 2 Stunden Fahrt: Briefing, Abschnitt Einsatzgebiet. Abweichung vom Leitfaden Abschnitt 3: Der Nutzensatz nennt dort „Datum, Lage und Maßstab“. Einen Maßstab haben nur Orthofoto und 3D Modell (Paket Aufmaß und 3D Modell). Deshalb steht auf der Seite „Datum und Lage“, das Aufmaß ist ein eigener Posten im Rechenbeispiel. Dachfläche im Rechenbeispiel ist ein Beispielwert, der Button übergibt 300 m² an den Rechner. Offen und in 03_content/FAKTEN_OFFEN-branchen.md geführt: Lieferung der Originalbilder mit Aufnahmezeit und Position, vollständige Aufnahme des Dachs als Arbeitsweise.",
+  "type": "industry",
+  "teaser": "Für Versicherer und Sachverständige: Bilddaten nach Sturm und Hagel mit Datum und Lage. Die Bewertung bleibt bei Ihnen.",
+  "seo": {
+    "title": "Drohne zur Schadensdokumentation | {marke}",
+    "description": "Schadensdokumentation per Drohne im Saarland und in Rheinland-Pfalz: Bilddaten mit Datum und Lage nach Sturm und Hagel. Festpreise ab {preis:dach-check} netto.",
+    "primaryKeyword": "drohne schadensdokumentation",
+    "secondaryKeywords": ["sturmschaden dach", "hagelschaden gutachter", "beweissicherung bau", "wildschaden", "dachinspektion drohne"]
+  },
+  "hero": {
+    "eyebrow": "Für Versicherer und Sachverständige",
+    "h1": "Schadensdokumentation per Drohne für Versicherer und Sachverständige",
+    "sub": "Nach Sturm oder Hagel fehlen schnelle, vollständige Bilder vom Dach. Die Schadensdokumentation per Drohne liefert sie mit Datum und Lage. Die Bewertung bleibt bei Ihnen.",
+    "bullets": ["Bilddaten mit Datum und Lage", "Antwort am selben Werktag", "Im Saarland und in Rheinland-Pfalz"],
+    "primaryCta": { "label": "Preis berechnen", "href": "/anfrage?leistung=dachinspektion", "intent": "calculator" },
+    "secondaryCta": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" },
+    "visual": "hero-branche-versicherungen",
+    "priceFrom": "dach-check",
+    "note": "Richtpreis in einer Minute. Kontaktdaten erst am Ende."
+  },
+  "sections": [
+    {
+      "type": "problem",
+      "title": "Was die Schadenaufnahme am Dach schwierig macht",
+      "items": [
+        { "icon": "clock", "title": "Schadenbild vor der Notabdichtung", "text": "Nach den Musterbedingungen des GDV bleibt das Schadenbild bis zur Freigabe unverändert. Ist die Notabdichtung unumgänglich, wird es vorher dokumentiert, zum Beispiel durch Fotos." },
+        { "icon": "helmet", "title": "Ortstermin auf dem Dach", "text": "Wer das Dach selbst ansehen will, braucht Leiter, Gerüst oder Hubsteiger. Für Arbeiten ab 2 m Höhe sind Maßnahmen gegen Absturz vorgeschrieben." },
+        { "icon": "image", "title": "Fotos ohne Ort und Maß", "text": "Bilder vom Boden zeigen nicht die ganze Dachfläche. Position, Maßstab und der Blick von oben fehlen." }
+      ],
+      "conclusion": "Wir liefern die Bilddaten. Schadenursache, Schadenhöhe und Regulierung bleiben bei Ihnen."
+    },
+    {
+      "type": "useCases",
+      "id": "einsaetze",
+      "title": "Typische Einsätze: Sturmschaden am Dach, Hagel, Wildschaden",
+      "items": [
+        { "icon": "roof", "title": "Sturm und Hagel am Dach", "text": "Zoomaufnahmen der ganzen Dachfläche mit Deckung, First, Anschlüssen und Rinnen, jede Aufnahme mit Datum und Position.", "href": "/leistungen/dachinspektion", "linkLabel": "Zur Dachinspektion" },
+        { "icon": "factory", "title": "Schaden an Halle und Anlage", "text": "Übersicht und Details von Hallendach, Fassade und Anlagen, ohne dass jemand die Schadenstelle betritt.", "href": "/leistungen/industrieinspektion", "linkLabel": "Zur Industrieinspektion" },
+        { "icon": "ruler", "title": "Maße und Flächen", "text": "Im Orthofoto und im 3D Modell messen Sie betroffene Flächen selbst nach.", "href": "/leistungen/drohnenvermessung", "linkLabel": "Zur Drohnenvermessung" },
+        { "icon": "wheat", "title": "Wildschaden auf dem Feld", "text": "Die Schadfläche wird vermessen. Der Bildbericht dient dem Wildschadensschätzer als Unterlage.", "href": "/leistungen/wild-und-landwirtschaft", "linkLabel": "Zu Wild und Landwirtschaft" }
+      ],
+      "cta": { "label": "Preis berechnen", "href": "/anfrage?leistung=dachinspektion", "intent": "calculator" }
+    },
+    {
+      "type": "process",
+      "id": "ablauf",
+      "tone": "muted",
+      "title": "So passen die Bilddaten in Schadenaufnahme und Regulierung",
+      "steps": [
+        { "title": "Auftrag", "text": "Versicherer, Sachverständiger oder Versicherungsnehmer nennen Adresse und Schadennummer. Der Eigentümer stimmt dem Flug zu." },
+        { "title": "Aufnahme", "text": "Wir nehmen das ganze Dach auf, nicht nur die Schadenstelle. So sind auch die unbeschädigten Flächen belegt." },
+        { "title": "Übergabe", "text": "Sie erhalten den Flugbefund: einen Bericht mit Bild, Lage und Priorität je Befund. Den Link zum Online Viewer geben Sie weiter." },
+        { "title": "Bewertung", "text": "Ursache, Umfang und Höhe des Schadens beurteilen Sie. Der Flugbefund ist kein Gutachten." }
+      ],
+      "note": "Unser Ablauf: Preis berechnen, Festpreis und Termin, Flug vor Ort, Flugbefund erhalten."
+    },
+    {
+      "type": "richText",
+      "id": "rechenbeispiel",
+      "title": "Rechenbeispiel: Sturmschaden an einem Wohnhaus",
+      "content": [
+        {
+          "type": "table",
+          "head": ["Posten", "Beispiel"],
+          "rows": [
+            ["Objekt", "Wohnhaus mit 300 m² Dachfläche (Beispielwert)"],
+            ["Paket", "Dach und Fassaden Check für {preis:dach-check} bis 500 m² Dachfläche"],
+            ["Maße", "auf Wunsch Aufmaß und 3D Modell für {preis:aufmass-3d} je Gebäude"],
+            ["Anfahrt", "bis 50 km ab {ort} enthalten, von 50 bis 100 km {preis:anfahrt-zone-2} dazu"],
+            ["Festpreis", "Antwort am selben Werktag bei Anfragen bis 15 Uhr"],
+            ["Flug", "sobald Wetter und Luftraum es zulassen, nicht bei starkem Wind"],
+            ["Flugbefund", "innerhalb von 3 Werktagen nach dem Flug"],
+            ["Begehung", "für die Aufnahme muss niemand aufs Dach"]
+          ]
+        }
+      ],
+      "cta": { "label": "Preis berechnen", "href": "/anfrage?leistung=dachinspektion&m2=300", "intent": "calculator" }
+    },
+    {
+      "type": "faq",
+      "id": "faq",
+      "title": "Häufige Fragen zur Schadensdokumentation mit der Drohne",
+      "items": [
+        {
+          "question": "Ersetzt der Flugbefund den Hagelschaden Gutachter?",
+          "answer": "Nein, der Flugbefund ist kein Sachverständigengutachten. Er liefert Bilddaten und Befunde mit Datum und Lage. Schadenursache und Schadenhöhe bewertet er nicht. Sachverständige und Regulierer können die Daten als Grundlage ihrer eigenen Bewertung nutzen."
+        },
+        {
+          "question": "Wer ist Auftraggeber: Versicherer, Sachverständiger oder Kunde?",
+          "answer": "Alle drei können beauftragen. Auftraggeber ist, wer den Festpreis bestätigt, und er erhält die Daten. Über Wohngrundstücken fliegen wir nur mit Zustimmung des Eigentümers oder Nutzungsberechtigten. Am einfachsten gibt sie der Versicherungsnehmer selbst."
+        },
+        {
+          "question": "Wie schnell sind Sie nach einem Unwetter vor Ort?",
+          "answer": "Einen Flugtermin nach einem Unwetter können wir vorab nicht zusagen, er hängt von Wetter und Luftraum ab. Auf Anfragen, die an einem Werktag bis 15 Uhr eingehen, antworten wir am selben Tag mit Festpreis oder einer Rückfrage. Die Basis ist {ort}, sinnvoll sind Einsätze bis etwa 2 Stunden Fahrt."
+        },
+        {
+          "question": "In welcher Form bekommen wir die Daten?",
+          "answer": "Sie erhalten den Flugbefund als PDF und den Link zum Online Viewer. Die Originalbilder mit Aufnahmezeit und Position liefern wir auf Wunsch mit. Nennen Sie in der Anfrage, was Ihr Schadensystem braucht."
+        },
+        {
+          "question": "Gilt das Unwetter überhaupt als Sturm?",
+          "answer": "Das beurteilen wir nicht. Die Musterbedingungen des GDV für Wohngebäude nennen als Sturm eine wetterbedingte Luftbewegung von mindestens Windstärke 8. Ob diese Stärke am Schadenort erreicht wurde, klären Versicherer und Sachverständige mit Wetterdaten. Unsere Bilder zeigen, wie das Dach nach dem Ereignis aussieht."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "In einer Minute zum Richtpreis für die Schadenaufnahme",
+      "text": "Nennen Sie Objekt, Dachfläche und Ort im Saarland oder in Rheinland-Pfalz. Beauftragen können Versicherer, Sachverständige oder Versicherungsnehmer.",
+      "bullets": ["Unverbindlich und kostenlos", "Festpreis vor dem Flug", "Bericht in 3 Werktagen"],
+      "primary": { "label": "Preis berechnen", "href": "/anfrage?leistung=dachinspektion", "intent": "calculator" },
+      "secondary": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" }
+    }
+  ]
+}
