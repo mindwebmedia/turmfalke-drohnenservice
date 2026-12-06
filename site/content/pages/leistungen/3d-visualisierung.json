@@ -169,7 +169,7 @@
       "type": "pricing",
       "id": "preise",
       "title": "Was kostet eine 3D Visualisierung?",
-      "intro": "Die 3D Visualisierung hat einen Projektpreis. Der Richtwert gilt für einen Neubau oder Anbau mit fünf Ansichten.",
+      "intro": "Die 3D Visualisierung kostet ab {preis:visualisierung} als Projektpreis. Der Richtwert gilt für einen Neubau oder Anbau mit fünf Ansichten.",
       "packages": [
         {
           "name": "3D Visualisierung",
@@ -242,7 +242,7 @@
     },
     {
       "type": "tech",
-      "title": "Technik und Werkzeuge in Kürze",
+      "title": "Technik und Werkzeuge der 3D Visualisierung in Kürze",
       "intro": "Vom Flug bis zum Bild bleiben alle Schritte in einem Haus.",
       "groups": [
         {
@@ -345,7 +345,7 @@
     {
       "type": "links",
       "source": "related",
-      "title": "Verwandte Leistungen, Branchen und Regionen",
+      "title": "Passend zur 3D Visualisierung: Branchen, Regionen, Ratgeber",
       "items": [
         {
           "label": "3D Modell",

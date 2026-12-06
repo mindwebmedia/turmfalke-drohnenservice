@@ -520,7 +520,7 @@ def terrain(name, size, res, hfn, mat, attrs=None, coll=None, center=(0, 0)):
 
 
 def mat_land(name='Flur', field_scale=0.0055, palette=None, lawn_mask=True, hedge=True, frost=0.0, seed=0.0,
-             forest_floor='#2E3A24', stripes=True, dry=0.0):
+             forest_floor='#2E3A24', stripes=True, dry=0.0, stripe_amp=(0.93, 1.04), tram=0.0, stretch=1.0):
     """Felder als Voronoi Zellen mit Bearbeitungsstreifen, Hecken an den Rändern, Waldboden über Attribut 'wald',
     Wiese über Attribut 'wiese' (1 = gemähte Wiese)."""
     if name in _MATS:
@@ -531,6 +531,7 @@ def mat_land(name='Flur', field_scale=0.0055, palette=None, lawn_mask=True, hedg
     co = _objco(nt, (-1600, 0))
     mp = node(nt, 'ShaderNodeMapping', (-1450, 0))
     mp.inputs['Location'].default_value = (seed * 137.0, seed * 71.0, 0)
+    mp.inputs['Scale'].default_value = (1.0, stretch, 1.0)
     nt.links.new(co, mp.inputs[0])
     co2 = mp.outputs[0]
     vor = node(nt, 'ShaderNodeTexVoronoi', (-1200, 300), voronoi_dimensions='2D', feature='F1')
@@ -559,10 +560,21 @@ def mat_land(name='Flur', field_scale=0.0055, palette=None, lawn_mask=True, hedg
         wv.inputs['Distortion'].default_value = 0.4
         wv.inputs['Detail'].default_value = 2
         nt.links.new(rot.outputs[0], wv.inputs['Vector'])
-        sr = _ramp(nt, wv.outputs['Fac'], [(0.2, (0.93, 0.93, 0.93, 1)), (0.8, (1.04, 1.04, 1.04, 1))], (-400, -300))
+        lo, hi = stripe_amp
+        sr = _ramp(nt, wv.outputs['Fac'], [(0.2, (lo, lo, lo, 1)), (0.8, (hi, hi, hi, 1))], (-400, -300))
+        if tram > 0:
+            # Fahrgassen: schmale dunkle Linien alle 20 m in Bearbeitungsrichtung
+            sx_ = _sep(nt, rot.outputs[0], (-800, -700))
+            tw = _math(nt, 'DIVIDE', sx_[0], 20.0, (-650, -700))
+            tf = _math(nt, 'FRACT', tw, None, (-500, -700))
+            tr = _ramp(nt, tf, [(0.0, (1 - tram, 1 - tram, 1 - tram, 1)), (0.012, (1, 1, 1, 1)), (0.988, (1, 1, 1, 1)),
+                                (1.0, (1 - tram, 1 - tram, 1 - tram, 1))], (-350, -700))
+            sr_out = _mixc(nt, 1.0, sr.outputs[0], tr.outputs[0], (-250, -600), 'MULTIPLY')
+        else:
+            sr_out = sr.outputs[0]
         # Stärke der Streifen je Feld
         amt = _ramp(nt, cs.outputs[1], [(0.25, (0, 0, 0, 1)), (0.4, (1, 1, 1, 1))], (-400, -550))
-        sm = _mixc(nt, amt.outputs[0], (1, 1, 1, 1), sr.outputs[0], (-200, -400))
+        sm = _mixc(nt, amt.outputs[0], (1, 1, 1, 1), sr_out, (-200, -400))
         col = _mixc(nt, 1.0, col, sm, (-200, 300), 'MULTIPLY')
     # großflächige und feine Variation
     n1 = _noise(nt, co2, 0.012, 5, 0.55, (-800, 700))
@@ -723,9 +735,12 @@ def scatter(target, coll, density_attr=None, density=0.001, seed=0, scale=(0.75,
         dens = mr.outputs['Result']
     if edge:
         pos = node(ng, 'GeometryNodeInputPosition', (-1100, -300))
+        st = node(ng, 'ShaderNodeVectorMath', (-1030, -300), operation='MULTIPLY')
+        st.inputs[1].default_value = (1.0, edge.get('stretch', 1.0), 1.0)
+        ng.links.new(pos.outputs[0], st.inputs[0])
         mp = node(ng, 'ShaderNodeVectorMath', (-950, -300), operation='ADD')
         mp.inputs[1].default_value = (edge.get('seed', 0) * 137.0, edge.get('seed', 0) * 71.0, 0)
-        ng.links.new(pos.outputs[0], mp.inputs[0])
+        ng.links.new(st.outputs[0], mp.inputs[0])
         vo = node(ng, 'ShaderNodeTexVoronoi', (-800, -300), voronoi_dimensions='2D', feature='DISTANCE_TO_EDGE')
         vo.inputs['Scale'].default_value = edge['scale']
         vo.inputs['Randomness'].default_value = 0.85

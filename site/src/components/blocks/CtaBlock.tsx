@@ -1,5 +1,6 @@
 import type { BlockOf } from '@/content/types';
 import { cn } from '@/lib/cn';
+import { headingId } from '@/lib/heading-id';
 import { Section } from '@/components/layout/Section';
 import { CtaLink, CtaRow } from '@/components/ui/CtaLink';
 import { Inline } from '@/components/ui/Inline';
@@ -20,14 +21,14 @@ export function CtaBlock({ block, final = false }: { block: BlockOf<'cta'>; fina
   // Im Abschluss steht genau ein Button: die Hauptaktion, wenn es sie gibt, sonst der erste Button der Inhalte.
   const main = block.secondary?.intent === 'calculator' && block.primary.intent !== 'calculator' ? block.secondary : block.primary;
   return (
-    <Section id={block.id} tone={tone} block="cta" compact={!final} className={cn(final && 'lg:py-40')}>
+    <Section id={block.id} heading={block.title} tone={tone} block="cta" compact={!final} className={cn(final && 'lg:py-40')}>
       <div data-reveal className="mx-auto flex max-w-[44rem] flex-col items-center text-center" data-final={final ? 'true' : undefined}>
         {block.eyebrow && !final ? (
           <p className="mb-3 text-base font-semibold text-brand">
             <Inline text={block.eyebrow} />
           </p>
         ) : null}
-        <h2 className="text-h2 text-ink">
+        <h2 id={headingId(block.title)} className="text-h2 text-ink">
           <Inline text={block.title} hyphens />
         </h2>
         {block.text ? (

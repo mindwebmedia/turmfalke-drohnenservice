@@ -144,13 +144,19 @@ export function SimpleTable({
   );
 }
 
-/** Inhaltsknoten für richText, legalText und articleBody: p, h3, ul, ol, table, callout, visual. */
+/**
+ * Inhaltsknoten für richText, legalText und articleBody: p, h3, ul, ol, table, callout, visual.
+ * tableCaption: Unterschrift für Tabellen ohne eigene Unterschrift (meist die Überschrift des Abschnitts), nur für
+ * Vorleseprogramme und Suchmaschinen sichtbar. Jede Tabelle hat damit eine caption.
+ */
 export function ContentNodes({
   nodes,
   className,
+  tableCaption,
 }: {
   nodes: readonly ContentNode[];
   className?: string;
+  tableCaption?: string;
 }) {
   return (
     <div className={cn("flex flex-col gap-5 text-ink-muted", className)}>
@@ -207,7 +213,8 @@ export function ContentNodes({
                 key={index}
                 head={node.head}
                 rows={node.rows}
-                caption={node.caption}
+                caption={node.caption ?? tableCaption}
+                captionHidden={!node.caption}
               />
             );
           case "callout": {
@@ -238,20 +245,27 @@ export function ContentNodes({
             );
           }
           case "visual":
-            return (
+            // Mit eigener Bildunterschrift: figure mit figcaption. Ohne: Visual mit Plankopf ist selbst ein figure.
+            return node.caption ? (
               <figure key={index} className="my-2">
                 <Visual
                   name={node.visual}
-                  frame={node.caption ? "bare" : "plankopf"}
-                  className={node.caption ? "tf-rounded" : undefined}
+                  frame="bare"
+                  className="tf-rounded"
                   sizes="(min-width: 768px) 40rem, 100vw"
                 />
-                {node.caption ? (
-                  <figcaption className="tf-caption">
-                    <Inline text={node.caption} />
-                  </figcaption>
-                ) : null}
+                <figcaption className="tf-caption">
+                  <Inline text={node.caption} />
+                </figcaption>
               </figure>
+            ) : (
+              <div key={index} className="my-2">
+                <Visual
+                  name={node.visual}
+                  frame="plankopf"
+                  sizes="(min-width: 768px) 40rem, 100vw"
+                />
+              </div>
             );
         }
       })}

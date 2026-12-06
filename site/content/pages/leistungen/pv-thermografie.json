@@ -94,7 +94,7 @@
       "type": "pricing",
       "id": "preise",
       "title": "Was kostet eine PV Thermografie?",
-      "intro": "Der Preis richtet sich nach der Leistung der Anlage in kWp. Alle Preise stehen auf der Seite [Preise](/preise).",
+      "intro": "Der PV Check Gewerbe kostet {preis:pv-check-gewerbe} für Anlagen bis 100 kWp. Darüber kommen {preis:pv-kwp-zuschlag} je kWp dazu, ab 1 MWp gilt der PV Check Groß. Alle Preise stehen auf der Seite [Preise](/preise).",
       "packages": [
         {
           "name": "PV Check Gewerbe",
@@ -209,7 +209,7 @@
     {
       "type": "links",
       "source": "related",
-      "title": "Passend dazu: Branchen, Regionen und weitere Leistungen",
+      "title": "Passend zur PV Thermografie: Branchen, Regionen, Ratgeber",
       "items": [
         { "label": "Ratgeber: PV Thermografie Kosten", "href": "/ratgeber/pv-thermografie-kosten", "text": "Was den Preis bestimmt." },
         { "label": "Dachinspektion im selben Einsatz", "href": "/leistungen/dachinspektion", "text": "Zoomaufnahmen vom Dach unter der Anlage." },

@@ -11,7 +11,7 @@ import { BlockCtas, BlockNote } from './shared';
 /** Beispielergebnisse. Jede Karte trägt die Kennzeichnung „Beispiel“ im Bild, solange es kein Kundenprojekt ist. */
 export function ExamplesBlock({ block }: { block: BlockOf<'examples'> }) {
   return (
-    <Section id={block.id} tone={block.tone} block="examples">
+    <Section id={block.id} heading={block.title} tone={block.tone} block="examples">
       <BlockHeader eyebrow={block.eyebrow} title={block.title} intro={block.intro} />
       <ul className={cn('grid gap-x-6 gap-y-10 sm:grid-cols-2', block.items.length % 3 === 0 || block.items.length > 4 ? 'lg:grid-cols-3' : 'lg:grid-cols-2')}>
         {block.items.map((item, index) => {

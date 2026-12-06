@@ -10,7 +10,7 @@
  * Rein funktional, ohne React. Der Renderer steht in src/components/ui/Inline.tsx.
  */
 import { siteConfig, type PriceId } from '@config';
-import { isPriceId, priceText } from '@/lib/pricing';
+import { getPrice, isPriceId, priceText } from '@/lib/pricing';
 
 export const TEXT_TOKENS = ['marke', 'kurzmarke', 'firma', 'telefon', 'email', 'domain', 'ort', 'gebiet'] as const;
 export type TextToken = (typeof TEXT_TOKENS)[number];
@@ -142,6 +142,26 @@ export function parseInline(text: string): InlineNode[] {
 /** Linkadressen aus [Text](adresse) in einem Text. Für den Validator. */
 export function findLinks(text: string): string[] {
   return [...text.matchAll(/\[[^\]]+\]\(([^)\s]+)\)/g)].map((match) => match[1] ?? '');
+}
+
+/**
+ * Reiner Text wie auf der Seite in der Ansicht für Unternehmen: Hinter dem ersten Preis jedes Absatzes steht „zzgl. USt.“,
+ * genau wie Inline und Paragraphs ihn zeigen. Für strukturierte Daten, die den sichtbaren Text wiedergeben (FAQPage).
+ */
+export function plainTextAsShown(text: string): string {
+  return text
+    .split(/\n{2,}/)
+    .map((part) => {
+      let done = false;
+      const withVat = part.replace(TOKEN_RE, (raw, name: string, arg?: string) => {
+        if (done || name !== 'preis' || !arg || !isPriceId(arg) || getPrice(arg).amount <= 0) return raw;
+        done = true;
+        return `${priceText(arg)} zzgl. USt.`;
+      });
+      return plainText(withVat);
+    })
+    .filter(Boolean)
+    .join(' ');
 }
 
 /** Reiner Text ohne Auszeichnung, Platzhalter ersetzt. Für Titel, Beschreibung, strukturierte Daten, Längenprüfung. */

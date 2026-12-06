@@ -18,7 +18,7 @@ s = T.reset()
 T.render_settings(s, W * pct // 100, H * pct // 100, samples=spp, look='AgX - Base Contrast', threshold=0.03)
 abend = cam_name == 'dorf'
 if abend:
-    sun_e, sun_r = 12, 235
+    sun_e, sun_r = 17, 252
     T.sky_world(s, sun_elev=sun_e, sun_rot=sun_r, strength=0.09, aerosol=2.6, sun_disc=False)
     T.sun_light(s, sun_e, sun_r, strength=5.5, angle=1.2, color=(1.0, 0.8, 0.6, 1))
     T.set_haze(color=T.srgb('#CDBFAF'), dist=2200, mx=0.8, ground_amount=0.0, strength=0.42)
@@ -32,7 +32,20 @@ else:
 RIVER_Y = -170
 
 
+WGX = 240.0
+WGY = RIVER_Y + 70 + 25 * math.sin(240 / 260.0)
+
+
 def hfn(x, y):
+    # Hofstelle des Weinguts eben, sonst Hang
+    d = math.hypot((x - WGX) / 1.15, y - (WGY + 9))
+    f = Wd.smoothstep(30, 62, d)
+    if f >= 1.0:
+        return hfn0(x, y)
+    return hfn0(x, y) * f + hfn0(WGX, WGY + 4) * (1 - f)
+
+
+def hfn0(x, y):
     bend = 25 * math.sin(x / 260.0)
     yy = y - bend
     n = 10 * Wd.fbm(x, y, 260, 3, 1.1)
@@ -63,6 +76,8 @@ def wald(x, y, z):
 
 
 def vine_ok(x, y):
+    if math.hypot((x - WGX) / 1.15, y - (WGY + 9)) < 44:
+        return False
     z = hfn(x, y)
     return 14 < z < 195 and abs(x) < 430 and wald(x, y, z) < 0.3 and slope_y(x, y) > 0.25
 
@@ -75,6 +90,20 @@ land = Wd.mat_land('Flur', field_scale=0.008, seed=8.8, lawn_mask=False,
                    palette=['#76874C', '#8A9556', '#6C7C46', '#A39A66', '#B3A97B', '#8E7D5C', '#7A8B50'])
 ter = Wd.terrain('Gelände', 4800, (320, 360), hfn, land, attrs={'wald': wald, 'frei': frei})
 trees = Wd.make_trees(seed=19)
+PATCH = (WGX - 190, WGY - 70, WGX + 190, WGY + 230)  # feines Gelände um das Weingut (Nahsicht)
+if cam_name == 'dorf':
+    import bmesh
+    bm = bmesh.new()
+    bm.from_mesh(ter.data)
+    rm = [f for f in bm.faces if all(PATCH[0] + 16 < v.co.x < PATCH[2] - 16 and PATCH[1] + 16 < v.co.y < PATCH[3] - 16
+                                     for v in f.verts)]
+    bmesh.ops.delete(bm, geom=rm, context='FACES')
+    bm.to_mesh(ter.data)
+    bm.free()
+    fine = Wd.terrain('Gelände fein', (PATCH[2] - PATCH[0], PATCH[3] - PATCH[1]), (190, 150), lambda x, y: hfn(x, y) + 0.03,
+                      land, attrs={'wald': wald, 'frei': frei},
+                      center=((PATCH[0] + PATCH[2]) / 2, (PATCH[1] + PATCH[3]) / 2))
+    Wd.scatter(fine, trees, density_attr='wald', density=0.024, seed=5, scale=(0.85, 1.4), name='Wald fein', pick=[0, 7])
 Wd.scatter(ter, trees, density_attr='wald', density=0.024, seed=3, scale=(0.85, 1.4), name='Wald', pick=[0, 7])
 
 # ---------------------------------------------------------------- Wasser
@@ -131,7 +160,8 @@ for (x0, y0, PX, PY) in parcels:
             continue
         along_y = rnd.random() < 0.88
         gm = schiefer if rnd.random() < 0.25 else soil
-        nn = 4
+        near_wg = PATCH[0] < cxp < PATCH[2] and PATCH[1] < cyp < PATCH[3]
+        nn = 12 if near_wg else 4
         for i in range(nn):
             for j in range(nn):
                 ax = x0 + (PX) * i / nn; bx = x0 + (PX) * (i + 1) / nn
@@ -202,19 +232,23 @@ gz = hfn(gx, gy)
 mbh = Wd.MB()
 wm = dict(hm[0]); wm['wall'] = Wd.mat_plaster('Sandstein Weingut', '#C8A184'); wm['roof'] = slate; wm['ridge'] = slate
 Wd.house(mbh, (gx, gy, gz), 18, 11, 6.5, 45, wm, rot=0.1, chimney=True, seed=4)
-Wd.house(mbh, (gx + 16, gy + 14, gz + 2), 11, 24, 4.5, 40, wm, rot=0.1 + math.pi / 2 * 0, chimney=False, seed=5)
-Wd.house(mbh, (gx - 15, gy + 14, gz + 2), 10, 20, 4.0, 40, wm, rot=0.1, chimney=False, seed=6)
-mbh.face([(gx - 10, gy + 5, gz + 0.3), (gx + 10, gy + 5, gz + 0.3), (gx + 10, gy + 20, gz + 2.3), (gx - 10, gy + 20, gz + 2.3)],
+Wd.house(mbh, (gx + 15.5, gy + 15, gz), 22, 10, 4.5, 42, wm, rot=0.1 + math.pi / 2, chimney=False, seed=5)
+Wd.house(mbh, (gx - 14.5, gy + 14, gz), 19, 9, 3.8, 42, wm, rot=0.1 + math.pi / 2, chimney=False, seed=6)
+mbh.face([(gx - 10, gy + 5, gz + 0.06), (gx + 10, gy + 5, gz + 0.06), (gx + 10, gy + 24, gz + 0.06), (gx - 10, gy + 24, gz + 0.06)],
          Wd.mat_pavers('Hofpflaster', '#A69B8C', w=0.25, h=0.12))
 mbh.build('Weingut')
+# Hofbaum und Bäume an der Zufahrt
+Wd.place_instances(trees, [(gx - 2, gy + 16, gz, 1, 0.75, 0.4), (gx + 24, gy - 8, hfn(gx + 24, gy - 8), 3, 0.7, 1.3),
+                           (gx - 26, gy - 6, hfn(gx - 26, gy - 6), 0, 0.8, 2.1), (gx - 30, gy + 30, hfn(gx - 30, gy + 30), 3, 0.75, 0.2)],
+                   name='Hofbäume')
 
 if cam_name == 'schraeg':
     tgt = Vector((-40, RIVER_Y + 170, 90))
     cam = T.camera(s, tgt + Vector((150, -500, 70)), tgt, lens=40)
     cam.data.shift_y = 0.04
 elif cam_name == 'dorf':
-    tgt = Vector((150, RIVER_Y + 80, 20))
-    cam = T.camera(s, tgt + Vector((-60, -260, 150)), tgt, lens=40)
+    tgt = Vector((gx + 6, gy + 22, gz + 6))
+    cam = T.camera(s, tgt + Vector((-62, -112, 104)), tgt, lens=40)
 
 t = time.time()
 T.render(s, f'{T.RAW}/wein-{cam_name}.png')

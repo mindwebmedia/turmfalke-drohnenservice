@@ -122,7 +122,7 @@ export function ThermalSlider({ data, visible, thermal }: ThermalSliderProps) {
         {/* Kante mit Griff. Der Griff zeigt den Fokus des versteckten Reglers. */}
         <div aria-hidden="true" data-thermal-edge className="pointer-events-none absolute inset-y-0 w-0.5 -translate-x-1/2 bg-[var(--ds-viz-white)]" style={{ left: `${position}%` }}>
           <span className="absolute top-1/2 left-1/2 flex size-12 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-pill bg-[var(--ds-viz-white)] text-[var(--ds-viz-ink)] shadow-[inset_0_0_0_1.5px_var(--ds-viz-ink),var(--ds-shadow-md)] group-has-[input:focus-visible]/stage:outline-3 group-has-[input:focus-visible]/stage:outline-offset-2 group-has-[input:focus-visible]/stage:outline-focus">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+            <svg aria-hidden="true" focusable="false" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
               <path d="M9 7 4 12l5 5M15 7l5 5-5 5" />
             </svg>
           </span>

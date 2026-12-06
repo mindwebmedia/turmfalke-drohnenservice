@@ -55,7 +55,7 @@ export function ServiceAreaBlock({
       </table>
     );
   return (
-    <Section id={block.id} tone={block.tone} block="serviceArea">
+    <Section id={block.id} heading={block.title} tone={block.tone} block="serviceArea">
       <div className="grid gap-10 lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)] lg:items-center lg:gap-16">
         <div>
           <BlockHeader

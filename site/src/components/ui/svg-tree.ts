@@ -77,3 +77,44 @@ export function renderSvg(node: SvgNode, prefix: string, rootProps?: Record<stri
   };
   return build(node, undefined, true);
 }
+
+function escapeText(value: string): string {
+  return value.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+}
+
+function escapeAttr(value: string): string {
+  return escapeText(value).replace(/"/g, '&quot;');
+}
+
+/** Baum als SVG Text, ids und url(#...) mit Präfix. Nur für Kinder des äußeren svg. */
+function serialize(node: SvgNode | string, prefix: string): string {
+  if (typeof node === 'string') return escapeText(node);
+  const attrs = Object.entries(node.attrs)
+    .map(([name, raw]) => {
+      let value = raw;
+      if (name === 'id') value = `${prefix}${raw}`;
+      else if (value.includes('url(#')) value = value.replace(/url\(#/g, `url(#${prefix}`);
+      return ` ${name}="${escapeAttr(value)}"`;
+    })
+    .join('');
+  const inner = node.children.map((child) => serialize(child, prefix)).join('');
+  return inner ? `<${node.tag}${attrs}>${inner}</${node.tag}>` : `<${node.tag}${attrs}/>`;
+}
+
+/**
+ * Wie renderSvg, aber nur das äußere svg ist ein React Element. Der Inhalt (oft tausende Linien und Punkte) steht als
+ * fertiger SVG Text darin. Das spart am Handy viel Zeit: React muss diese Knoten weder in den Seitendaten (RSC) noch beim
+ * Hydrieren einzeln anfassen. Der Text stammt nur aus unserem eigenen Code (brand-visuals.ts), nie aus Inhalten.
+ */
+export function renderSvgStatic(node: SvgNode, prefix: string, rootProps?: Record<string, unknown>): ReactElement {
+  const props: Record<string, unknown> = {};
+  for (const [name, raw] of Object.entries(node.attrs)) {
+    let value = raw;
+    if (name === 'id') value = `${prefix}${raw}`;
+    else if (value.includes('url(#')) value = value.replace(/url\(#/g, `url(#${prefix}`);
+    props[propName(name)] = name === 'style' ? styleObject(value) : value;
+  }
+  if (rootProps) Object.assign(props, rootProps);
+  props.dangerouslySetInnerHTML = { __html: node.children.map((child) => serialize(child, prefix)).join('') };
+  return createElement(node.tag, props);
+}

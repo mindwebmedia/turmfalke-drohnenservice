@@ -191,6 +191,7 @@
       "type": "pricing",
       "id": "preise",
       "title": "Was kosten Wildschaden Doku und Kitzrettung?",
+      "intro": "Die Wildschaden Doku kostet {preis:wildschaden-doku} für Flächen bis 5 Hektar. Die Kitzrettung ist kostenlos, als Ehrenamt nach Verfügbarkeit.",
       "packages": [
         {
           "name": "Wildschaden Doku",
@@ -297,7 +298,7 @@
     {
       "type": "tech",
       "tone": "muted",
-      "title": "Technik in Kürze",
+      "title": "Wärmebilddrohne für Kitzrettung und Wildschaden in Kürze",
       "intro": "Geflogen wird mit der DJI Matrice 5T.",
       "groups": [
         {
@@ -324,7 +325,7 @@
     },
     {
       "type": "useCases",
-      "title": "Für wen sich das lohnt",
+      "title": "Für wen sich Kitzrettung und Wildschaden Doku lohnen",
       "items": [
         {
           "icon": "tractor",
@@ -381,7 +382,7 @@
     {
       "type": "links",
       "source": "related",
-      "title": "Verwandte Leistungen, Branchen und Regionen",
+      "title": "Passend zu Kitzrettung und Wildschaden: Branchen, Regionen, Ratgeber",
       "items": [
         {
           "label": "Drohnenvermessung",

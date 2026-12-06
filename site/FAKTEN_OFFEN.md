@@ -55,3 +55,14 @@ Alle Seitentexte sind zurzeit Platzhalter (`"_placeholder": true`). Die Copy Age
 | --- | --- | --- | --- |
 | 29 | Motivideen und Alternativtexte der 71 Bildplätze sind Vorschläge. Alternativtext anpassen, wenn das Motiv abweicht. Mit KI erzeugte Bilder brauchen die Kennzeichnung im Feld `label` | `content/visuals.json`, `04_images/SLOTS.md` | eigener Vorschlag |
 | 30 | Regionen und Team: nur echte Aufnahmen, sonst bleibt das Marken Visual | `content/visuals.json` (Hinweis je Bildplatz) | Briefing 2 |
+
+## SEO (06.12.2026, SEO Lead)
+
+| Nr. | Punkt | Fundstelle | Quelle |
+| --- | --- | --- | --- |
+| 33 | „Stand“ der Leistungsseiten ist ein Platzhalter (06.12.2026). Vor dem Livegang auf den Tag der Prüfung durch Joel setzen, danach bei echten Änderungen pflegen (oder `meta.updatedAt` je Seite) | `site.config.ts` `editorial.stand` | `03_content/research-seo-2026.md` Abschnitt 3 |
+| 34 | Autor der Ratgeber und Leistungsseiten: heute steht die Marke („Von Turmfalke Drohnenservice“). Eine Person (zum Beispiel Joel Westenburger, Fernpilot) erst nach Zustimmung eintragen | `site.config.ts` `editorial.author` | Leitfaden 10.1 Nr. 12 |
+| 35 | Anschrift in den strukturierten Daten nur Ort, Bundesland, Land. Straße, Postleitzahl und `geo` (mindestens 5 Nachkommastellen) erst nach Bestätigung eintragen, dann erscheinen sie automatisch | `site.config.ts` `address`, `src/seo/jsonld.ts` | Google LocalBusiness Doku |
+| 36 | Google Unternehmensprofil anlegen (Kategorie, Leistungen, Servicegebiet Saarland und Rheinland-Pfalz oder Anschrift in Ottweiler), danach Profil Adresse in `profiles` eintragen (sameAs) | `site.config.ts` `profiles` | Whitespark 2026 |
+| 37 | Search Console: Domain bestätigen, Sitemap einreichen, Schalter für KI Funktionen der Suche prüfen (soll an sein) | außerhalb der Website | Google Blog 03.06.2026 |
+| 38 | Zuordnung Leistung zu Ratgeber für die interne Verlinkung (zum Beispiel Industrieinspektion zu PV Thermografie Kosten) ist ein Vorschlag | `site.config.ts` `services[...].articles` | eigene Einschätzung |

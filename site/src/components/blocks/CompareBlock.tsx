@@ -6,7 +6,7 @@ import { BlockCtas, BlockNote } from './shared';
 /** Vergleichstabelle, zum Beispiel Drohne gegen Gerüst. */
 export function CompareBlock({ block }: { block: BlockOf<'compare'> }) {
   return (
-    <Section id={block.id} tone={block.tone} block="compare">
+    <Section id={block.id} heading={block.title} tone={block.tone} block="compare">
       <BlockHeader eyebrow={block.eyebrow} title={block.title} intro={block.intro} />
       <SimpleTable
         caption={block.title}

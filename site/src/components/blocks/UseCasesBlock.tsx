@@ -17,7 +17,7 @@ export function UseCasesBlock({ block }: { block: BlockOf<'useCases'> }) {
   const count = block.items.length;
   const pictures = block.items.some((item) => item.visual);
   return (
-    <Section id={block.id} tone={block.tone} block="useCases">
+    <Section id={block.id} heading={block.title} tone={block.tone} block="useCases">
       <BlockHeader eyebrow={block.eyebrow} title={block.title} intro={block.intro} />
       <ul className={cn('grid sm:grid-cols-2', pictures ? 'gap-x-6 gap-y-10' : 'gap-4 lg:gap-5', count % 3 === 0 || count > 4 ? 'lg:grid-cols-3' : 'lg:grid-cols-2')}>
         {block.items.map((item, index) => {

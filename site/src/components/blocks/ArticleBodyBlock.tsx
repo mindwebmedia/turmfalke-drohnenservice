@@ -14,7 +14,7 @@ export function ArticleBodyBlock({ block }: { block: BlockOf<'articleBody'> }) {
   const sections = block.sections.map((section, index) => ({ ...section, anchor: section.id ?? `abschnitt-${index + 1}` }));
   const toc = block.toc !== false && sections.length > 1;
   return (
-    <Section id={block.id} tone={block.tone} block="articleBody" compact>
+    <Section id={block.id} tone={block.tone} block="articleBody" compact label="Ratgeber">
       <div className="grid gap-10 lg:grid-cols-[minmax(0,40rem)_minmax(0,16rem)] lg:justify-between lg:gap-16">
         <article className="flex min-w-0 flex-col gap-10 lg:row-start-1">
           <aside aria-label={plainText(block.summary.title ?? 'Kurz gesagt')} className="rounded-lg bg-brand-soft p-5 sm:p-6">
@@ -35,17 +35,17 @@ export function ArticleBodyBlock({ block }: { block: BlockOf<'articleBody'> }) {
           ) : null}
 
           {sections.map((section) => (
-            <section key={section.anchor} id={section.anchor} className="flex flex-col gap-5">
-              <h2 className="text-h2 text-ink">
+            <section key={section.anchor} id={section.anchor} aria-labelledby={`${section.anchor}-titel`} className="flex flex-col gap-5">
+              <h2 id={`${section.anchor}-titel`} className="text-h2 text-ink">
                 <Inline text={section.title} hyphens />
               </h2>
-              <ContentNodes nodes={section.content} className="text-lg" />
+              <ContentNodes nodes={section.content} className="text-lg" tableCaption={section.title} />
             </section>
           ))}
 
           {block.sources && block.sources.length > 0 ? (
-            <section aria-label="Quellen" className="border-t border-line pt-6">
-              <h2 className="mb-3 text-h3 text-ink">Quellen</h2>
+            <section aria-labelledby="quellen-titel" className="border-t border-line pt-6">
+              <h2 id="quellen-titel" className="mb-3 text-h3 text-ink">Quellen zu diesem Ratgeber</h2>
               <ol className="flex list-decimal flex-col gap-2 pl-5 text-sm text-ink-muted marker:text-ink-subtle">
                 {block.sources.map((source, index) => (
                   <li key={index}>

@@ -92,7 +92,7 @@
       "type": "pricing",
       "id": "preise",
       "title": "Was kostet eine Drohnenvermessung?",
-      "intro": "Ein Paket deckt ein Gebäude oder eine Fläche bis 1 Hektar ab. Alle Preise stehen auf der Seite [Preise](/preise).",
+      "intro": "Aufmaß und 3D Modell kosten {preis:aufmass-3d} für ein Gebäude oder eine Fläche bis 1 Hektar, mit Volumenberechnung. Jeder weitere Hektar kostet {preis:aufmass-hektar-zuschlag}. Alle Preise stehen auf der Seite [Preise](/preise).",
       "packages": [
         {
           "name": "Aufmaß und 3D Modell",
@@ -209,7 +209,7 @@
     {
       "type": "links",
       "source": "related",
-      "title": "Passend zur Vermessung: Branchen, Regionen, weitere Leistungen",
+      "title": "Passend zur Drohnenvermessung: Branchen, Regionen, Ratgeber",
       "items": [
         { "label": "Ratgeber: Drohnenvermessung Kosten", "href": "/ratgeber/drohnenvermessung-genauigkeit-kosten", "text": "Genauigkeit und Kosten im Überblick." },
         { "label": "3D Modell vom Gebäude", "href": "/leistungen/3d-modell", "text": "Bestand als Modell im Online Viewer." },

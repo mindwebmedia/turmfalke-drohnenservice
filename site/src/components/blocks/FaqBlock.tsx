@@ -11,7 +11,7 @@ import { BlockCtas } from './shared';
  */
 export function FaqBlock({ block }: { block: BlockOf<'faq'> }) {
   return (
-    <Section id={block.id} tone={block.tone} block="faq">
+    <Section id={block.id} heading={block.title} tone={block.tone} block="faq">
       <div className="tf-split">
         <div className="tf-split__head">
           <BlockHeader eyebrow={block.eyebrow} title={block.title} intro={block.intro} />

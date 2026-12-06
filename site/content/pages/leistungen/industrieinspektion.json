@@ -161,6 +161,7 @@
       "id": "preise",
       "tone": "muted",
       "title": "Was kostet eine Drohneninspektion?",
+      "intro": "Eine Drohneninspektion kostet ab {preis:industrie-einsatz} je Einsatz für ein Objekt, ein ganzer Einsatztag {preis:industrie-einsatztag}. Alle Preise stehen auf der Seite [Preise](/preise).",
       "packages": [
         {
           "name": "Industrieinspektion je Einsatz",
@@ -367,7 +368,7 @@
     {
       "type": "links",
       "source": "related",
-      "title": "Verwandte Leistungen, Branchen und Regionen",
+      "title": "Passend zur Drohneninspektion: Branchen, Regionen, Ratgeber",
       "items": [
         {
           "label": "PV Thermografie",

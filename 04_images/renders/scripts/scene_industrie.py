@@ -12,7 +12,7 @@ import world as Wd
 cam_name = sys.argv[1] if len(sys.argv) > 1 else 'schraeg'
 pct = int(sys.argv[2]) if len(sys.argv) > 2 else 100
 spp = int(sys.argv[3]) if len(sys.argv) > 3 else 64
-W, H = (2400, 1600) if cam_name != 'dach' else (1800, 1200)
+W, H = (2400, 1600) if cam_name not in ('dach', 'dachnah') else (1800, 1200)
 
 s = T.reset()
 T.render_settings(s, W * pct // 100, H * pct // 100, samples=spp, look='AgX - Base Contrast', threshold=0.03)
@@ -57,7 +57,7 @@ asphalt = Wd.mat_ground('Asphalt', '#5E5F63', var=0.08, scale=0.1, rough=0.85, b
 conc = Wd.mat_concrete('Hofbeton', '#A9A7A1')
 mats = {
     'wall': Wd.mat_cladding('Halle Wand', '#BFC3C8', rib=0.28),
-    'roof': Wd.mat_membrane('Halle Dach', '#A3A6A9'),
+    'roof': Wd.mat_membrane('Halle Dach', '#A7AAAD'),
     'trim': Wd.mat_simple('Attika', '#9EA2A8', rough=0.4, metal=0.7),
     'glass': glass,
     'door': Wd.mat_cladding('Tor', '#7D8289', rib=0.6, rough=0.5),
@@ -67,7 +67,7 @@ mats = {
     'unit': Wd.mat_simple('Lüftung', '#C5C8CC', rough=0.35, metal=0.5),
 }
 pipe = Wd.mat_simple('Rohr', '#B4B7BB', rough=0.3, metal=0.9)
-pipe2 = Wd.mat_simple('Rohr gelb', '#C2A24A', rough=0.4, metal=0.3)
+pipe2 = Wd.mat_simple('Rohr grau', '#7D8894', rough=0.35, metal=0.6)
 tray = Wd.mat_simple('Kabeltrasse', '#8C9096', rough=0.4, metal=0.8)
 grate = Wd.mat_simple('Steg', '#9A9EA3', rough=0.5, metal=0.7)
 
@@ -121,16 +121,118 @@ mb.cyl((cx, cy, 43.0), 1.5, 0.5, Wd.mat_simple('Kopf', '#3E3B39', rough=0.8), se
 NX, NY, NL, NW, NH = 46, -8, 70, 44, 11.5
 Wd.flat_hall(mb, L(NX, NY), NL, NW, NH, mats, rot=ROT, skylights=0, seed=7)
 rnd = random.Random(3)
-# Lichtkuppeln in zwei Reihen
+# feine Körnung und Verschmutzung der Dachbahn (für die Nahsicht)
+_rm = bpy.data.materials['Halle Dach']
+_nt = _rm.node_tree
+_p = [n for n in _nt.nodes if n.type == 'BSDF_PRINCIPLED'][0]
+_co = Wd._objco(_nt, (-900, -900))
+_fn = Wd._noise(_nt, _co, 22.0, 5, 0.7, (-700, -900))
+_nt.links.new(Wd._bump(_nt, _fn.outputs['Fac'], 0.18, 0.01, (-300, -900)), _p.inputs['Normal'])
+_src = _p.inputs['Base Color'].links[0].from_socket
+_dn = Wd._noise(_nt, _co, 0.35, 6, 0.7, (-700, -1200))
+_dr = Wd._ramp(_nt, _dn.outputs['Fac'], [(0.5, (1, 1, 1, 1)), (0.72, (0.8, 0.8, 0.79, 1))], (-450, -1200))
+_nt.links.new(Wd._mixc(_nt, 1.0, _src, _dr.outputs[0], (-150, -1100), 'MULTIPLY'), _p.inputs['Base Color'])
+
+skyl = Wd.mat_simple('Kuppel', '#AAB4BE', rough=0.45, spec=0.35)
+upst = Wd.mat_simple('Aufsatzkranz', '#B9BCC0', rough=0.5)
+
+
+def dome(name, c, lx, ly, h):
+    import bmesh
+    bm = bmesh.new()
+    bmesh.ops.create_uvsphere(bm, u_segments=32, v_segments=16, radius=1.0)
+    bmesh.ops.delete(bm, geom=[v for v in bm.verts if v.co.z < -1e-4], context='VERTS')
+    for v in bm.verts:
+        v.co = Vector((v.co.x * lx / 2, v.co.y * ly / 2, v.co.z * h))
+    ob = T.from_bmesh(name, bm, skyl, smooth=True)
+    ob.location = c
+    ob.rotation_euler = (0, 0, ROT)
+    return ob
+
+
+# Lichtkuppeln in zwei Reihen: Aufsatzkranz und gewölbte Kuppel
+SKY = []
 for row in (-12, 12):
     for k in range(7):
         x = NX - NL / 2 + 8 + k * 9
-        mb.box(L(x, NY + row, NH + 0.3), (2.2, 1.6, 0.6), mats['trim'], R=R, top=mats['skylight'])
-# Lüftungsgeräte
+        SKY.append((x, NY + row))
+        mb.box(L(x, NY + row, NH + 0.22), (2.3, 1.7, 0.44), upst, R=R)
+        mb.box(L(x, NY + row, NH + 0.46), (2.42, 1.82, 0.05), mats['trim'], R=R)
+        dome(f'Kuppel {row} {k}', L(x, NY + row, NH + 0.48), 2.2, 1.6, 0.42)
+
+# Blitzschutz: Fangleitungen auf Betonklötzchen
+bl = Wd.mat_simple('Blitzschutz', '#B5B8BC', rough=0.35, metal=0.9)
+blk = Wd.mat_concrete('Klotz', '#9E9C97')
+for yy in (NY - 20.5, NY - 3.5, NY + 3.0, NY + 20.5):
+    Wd.strut(mb, L(NX - NL / 2 + 1.0, yy, NH + 0.16), L(NX + NL / 2 - 1.0, yy, NH + 0.16), 0.016, bl)
+    for k in range(24):
+        mb.box(L(NX - NL / 2 + 1.5 + k * 2.95, yy, NH + 0.06), (0.22, 0.22, 0.12), blk, R=R)
+for xx in range(int(NX - NL / 2 + 1), int(NX + NL / 2), 10):
+    Wd.strut(mb, L(xx, NY - 20.5, NH + 0.16), L(xx, NY + 20.5, NH + 0.16), 0.016, bl)
+
+# Pfützen in Senken, Dachabläufe, Blasen und eine offene Naht an einer Lichtkuppel
+water = Wd.mat_simple('Pfütze', '#3F4A53', rough=0.02, spec=1.0)
+wet = Wd.mat_simple('Nassrand', '#7F8387', rough=0.5)
+drain = Wd.mat_simple('Ablauf', '#2B2D31', rough=0.6)
+
+
+def puddle(cx, cy, rx, ry, seed, z=0.012):
+    for (sc, mat, dz) in ((1.12, wet, 0.0), (1.0, water, 0.002)):
+        pts = []
+        n = 64
+        for i in range(n):
+            a = 2 * math.pi * i / n
+            f = 1 + 0.16 * Wd.fbm(math.cos(a) * 1.2, math.sin(a) * 1.2, 1.0, 2, seed)
+            pts.append(L(cx + rx * sc * f * math.cos(a), cy + ry * sc * f * math.sin(a), NH + z + dz))
+        mb.face(pts, mat)
+
+
+for (cx, cy, rx, ry, sd) in ((NX - 22, NY - 7, 2.6, 1.6, 1.1), (NX + 9, NY + 15, 3.4, 2.0, 2.2), (NX + 27, NY - 15, 1.8, 1.2, 3.3),
+                             (NX - 8, NY + 1, 1.5, 1.0, 4.4)):
+    puddle(cx, cy, rx, ry, sd)
+    mb.cyl(L(cx + rx * 0.3, cy, NH + 0.02), 0.16, 0.012, drain, segs=16)
+# Detail an der Lichtkuppel k = 3, Reihe +12 (Nahsicht, abseits von Steg und Geländer)
+DX, DY = SKY[10]
+puddle(DX + 0.3, DY + 2.5, 1.5, 0.8, 7.7, z=0.014)
+rs = random.Random(8)
+import bmesh
+for k in range(7):
+    bx = DX + 2.4 + rs.uniform(-0.2, 1.6)
+    by = DY - 0.3 + rs.uniform(-1.3, 1.0)
+    r = rs.uniform(0.16, 0.34)
+    bm = bmesh.new()
+    bmesh.ops.create_uvsphere(bm, u_segments=24, v_segments=12, radius=1.0)
+    bmesh.ops.delete(bm, geom=[v for v in bm.verts if v.co.z < -1e-4], context='VERTS')
+    for v in bm.verts:
+        v.co = Vector((v.co.x * r, v.co.y * r * rs.uniform(0.7, 1.0), v.co.z * r * 0.13))
+    ob = T.from_bmesh(f'Blase {k}', bm, mats['roof'], smooth=True)
+    ob.location = L(bx, by, NH + 0.004)
+# offene Naht: dunkle Fuge am Kranz und abstehende Bahnkante
+gap = Wd.mat_simple('Fuge offen', '#1E1F22', rough=0.8)
+mb.box(L(DX - 0.25, DY + 0.97, NH + 0.006), (1.7, 0.16, 0.012), gap, R=R)
+a = L(DX - 1.1, DY + 1.05, NH + 0.012); b = L(DX + 0.6, DY + 1.05, NH + 0.012)
+c = L(DX + 0.5, DY + 1.3, NH + 0.12); d = L(DX - 1.0, DY + 1.32, NH + 0.16)
+mb.face([a, b, c, d], mats['roof'])
+mb.face([d, c, b, a], mats['roof'])
+# Dachausstieg mit Geländer
+mb.box(L(NX - 30, NY - 14, NH + 0.4), (1.3, 1.3, 0.8), mats['unit'], R=R, top=mats['trim'])
+for (ax, ay, bx2, by2) in ((-31, -15.2, -27.5, -15.2), (-31, -12.8, -27.5, -12.8)):
+    Wd.strut(mb, L(NX + ax, NY + ay, NH + 1.1), L(NX + bx2, NY + by2, NH + 1.1), 0.05, mats['unit'])
+    for xx in (ax, bx2):
+        Wd.strut(mb, L(NX + xx, NY + ay, NH), L(NX + xx, NY + ay, NH + 1.1), 0.05, mats['unit'])
+# Lüftungsgeräte mit Ventilatoren, Kanälen und Sockel
+fan = Wd.mat_simple('Ventilator', '#3A3D42', rough=0.5, metal=0.4)
+duct = Wd.mat_simple('Kanal', '#C9CCD0', rough=0.35, metal=0.7)
 for (x, y, l, w) in ((NX - 18, NY - 2, 7, 3), (NX + 4, NY + 2, 9, 3.4), (NX + 22, NY - 4, 6, 3)):
-    mb.box(L(x, y, NH + 1.1), (l, w, 2.2), mats['unit'], R=R)
+    mb.box(L(x, y, NH + 0.15), (l + 0.6, w + 0.6, 0.3), blk if False else Wd.mat_concrete('Sockel', '#A3A19C'), R=R)
+    mb.box(L(x, y, NH + 1.25), (l, w, 1.9), mats['unit'], R=R)
+    mb.box(L(x, y, NH + 2.22), (l + 0.08, w + 0.08, 0.06), mats['trim'], R=R)
     for k in range(int(l // 2.4)):
-        mb.cyl(tuple(L(x - l / 2 + 1.3 + k * 2.4, y, NH + 2.2)), 0.85, 0.08, mats['trim'], segs=20)
+        cx_ = L(x - l / 2 + 1.3 + k * 2.4, y, NH + 2.24)
+        mb.cyl(tuple(cx_), 0.92, 0.06, mats['trim'], segs=28)
+        mb.cyl(tuple(cx_ + Vector((0, 0, 0.02))), 0.82, 0.05, fan, segs=28)
+    # Kanal vom Gerät in das Dach
+    mb.box(L(x + l / 2 + 0.9, y, NH + 0.5), (1.8, 1.0, 0.8), duct, R=R)
 # Rohrleitungen auf Stützen über die ganze Länge
 for (y, r, m) in ((NY + 6.5, 0.35, pipe), (NY + 7.4, 0.22, pipe2), (NY + 8.1, 0.22, pipe)):
     a = L(NX - NL / 2 + 2, y, NH + 1.1); b = L(NX + NL / 2 - 2, y, NH + 1.1)
@@ -138,11 +240,20 @@ for (y, r, m) in ((NY + 6.5, 0.35, pipe), (NY + 7.4, 0.22, pipe2), (NY + 8.1, 0.
 for k in range(12):
     x = NX - NL / 2 + 3 + k * 6
     mb.box(L(x, NY + 7.3, NH + 0.45), (0.2, 2.6, 0.9), tray, R=R)
-# Kabeltrasse
-Wd.strut(mb, L(NX - NL / 2 + 2, NY - 9, NH + 0.5), L(NX + NL / 2 - 2, NY - 9, NH + 0.5), 0.12, tray)
-mb.box(L(NX, NY - 9, NH + 0.55), (NL - 4, 0.6, 0.08), tray, R=R)
-# Wartungssteg mit Geländer
+# Kabeltrasse mit Kabeln auf Stützen
+for k in range(23):
+    mb.box(L(NX - NL / 2 + 3 + k * 3, NY - 9, NH + 0.22), (0.25, 0.7, 0.44), blk, R=R)
+mb.box(L(NX, NY - 9, NH + 0.48), (NL - 4, 0.6, 0.05), tray, R=R)
+for side in (-0.3, 0.3):
+    mb.box(L(NX, NY - 9 + side, NH + 0.56), (NL - 4, 0.03, 0.14), tray, R=R)
+cab = Wd.mat_simple('Kabel', '#222327', rough=0.5)
+for k, off in enumerate((-0.16, -0.05, 0.06, 0.17)):
+    Wd.strut(mb, L(NX - NL / 2 + 2, NY - 9 + off, NH + 0.54), L(NX + NL / 2 - 2, NY - 9 + off, NH + 0.54), 0.05, cab)
+# Wartungssteg (Gitterrost) mit Geländer
+grate = Wd.mat_pavers('Gitterrost', '#A4A8AD', w=0.034, h=0.1)
 mb.box(L(NX - 6, NY - 16, NH + 0.35), (40, 1.2, 0.08), grate, R=R)
+for k in range(14):
+    mb.box(L(NX - 25.5 + k * 3, NY - 16, NH + 0.16), (0.12, 1.1, 0.32), blk, R=R)
 for side in (-0.6, 0.6):
     Wd.strut(mb, L(NX - 26, NY - 16 + side, NH + 1.4), L(NX + 14, NY - 16 + side, NH + 1.4), 0.05, mats['unit'])
 # Hof, Parkplatz, Lkw
@@ -188,8 +299,13 @@ if cam_name == 'schraeg':
     cam = T.camera(s, tgt + Vector((78, -132, 92)), tgt, lens=36)
     cam.data.shift_y = 0.06
 elif cam_name == 'dach':
-    tgt = L(NX - 2, NY - 2, NH)
-    cam = T.camera(s, tgt + Vector((22, -46, 40)), tgt, lens=40)
+    # Steilblick auf das Hallendach, etwa 65 Grad
+    tgt = L(NX - 4, NY - 3, NH)
+    cam = T.camera(s, tgt + R @ Vector((9, -24, 50)), tgt, lens=36)
+elif cam_name == 'dachnah':
+    # Nahsicht: Lichtkuppel mit offener Naht, Pfütze und Blasen in der Dachbahn
+    tgt = L(DX + 0.9, DY + 0.9, NH + 0.1)
+    cam = T.camera(s, tgt + R @ Vector((2.4, 5.2, 7.0)), tgt, lens=35, dof=0, fstop=7.1)
 elif cam_name == 'hoch':
     tgt = Vector((0, 30, 0))
     cam = T.camera(s, tgt + Vector((-220, -420, 320)), tgt, lens=35)

@@ -1,6 +1,7 @@
 import type { ReactNode } from 'react';
 import type { Tone } from '@/content/types';
 import { cn } from '@/lib/cn';
+import { headingId } from '@/lib/heading-id';
 import { Inline } from '@/components/ui/Inline';
 
 interface SectionProps {
@@ -13,19 +14,27 @@ interface SectionProps {
   compact?: boolean;
   /** Name des Blocks, zum Beispiel "faq". Für Tests und Gestaltung (data-block). */
   block?: string;
+  /** Name des Abschnitts ohne sichtbare Überschrift (aria-label). Nur, wenn es keine Überschrift gibt. */
   label?: string;
+  /**
+   * Text der Überschrift des Abschnitts (meist block.title). Daraus entsteht aria-labelledby auf die H2 mit derselben id
+   * (headingId). BlockHeader setzt die id selbst, eigene Überschriften setzen id={headingId(title)}.
+   */
+  heading?: string;
   className?: string;
   children: ReactNode;
 }
 
 /** Rahmen jedes Blocks: Abstand, Breite, Ton. Viel Weißraum, keine Linien zwischen den Blöcken (Apple Fassung). */
-export function Section({ id, tone = 'default', width = 'page', compact = false, block, label, className, children }: SectionProps) {
+export function Section({ id, tone = 'default', width = 'page', compact = false, block, label, heading, className, children }: SectionProps) {
+  const labelledBy = heading ? headingId(heading) : undefined;
   return (
     <section
       id={id}
       data-tone={tone}
       data-block={block}
-      aria-label={label}
+      aria-labelledby={labelledBy}
+      aria-label={labelledBy ? undefined : label}
       className={cn('bg-bg text-ink', compact ? 'py-section-sm' : 'py-section', className)}
     >
       <div className={cn('mx-auto w-full px-gutter', width === 'narrow' ? 'max-w-narrow' : 'max-w-page')}>{children}</div>
@@ -57,7 +66,7 @@ export function BlockHeader({ eyebrow, title, intro, center = false, className }
         </p>
       ) : null}
       {title ? (
-        <h2 className="text-h2 text-ink">
+        <h2 id={headingId(title)} className="text-h2 text-ink">
           <Inline text={title} hyphens />
         </h2>
       ) : null}

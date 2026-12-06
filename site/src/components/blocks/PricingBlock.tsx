@@ -43,7 +43,7 @@ function sharedCta(packages: BlockOf<'pricing'>['packages']): Cta | undefined {
 export function PricingBlock({ block }: { block: BlockOf<'pricing'> }) {
   const main = block.cta ?? sharedCta(block.packages);
   return (
-    <Section id={block.id} tone={block.tone} block="pricing">
+    <Section id={block.id} heading={block.title} tone={block.tone} block="pricing">
       <div className="flex flex-col items-center gap-6">
         <BlockHeader eyebrow={block.eyebrow} title={block.title} intro={block.intro} center className="mb-0!" />
         <PriceModeToggle />

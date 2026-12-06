@@ -85,7 +85,7 @@ site = Wd.terrain('Baufeld', (SITE[2] - SITE[0], SITE[3] - SITE[1]), (248, 164),
 gravel = Wd.mat_ground('Schotter', '#A39D92', var=0.1, scale=0.3, fine=6, bump=0.5)
 conc = Wd.mat_concrete('Beton', '#BAB8B2')
 ks = Wd.mat_tiles('Kalksandstein', '#D8D5CD', var=0.04, row=0.25, width=0.5)
-form = Wd.mat_simple('Schalung', '#C8A447', rough=0.6, noise_scale=1.0, noise_amt=0.08)
+form = Wd.mat_simple('Schalung', '#C8A447' if cam_name != 'decke' else '#A68E68', rough=0.6, noise_scale=1.0, noise_amt=0.08)
 ply = Wd.mat_simple('Schaltafel', '#B88F5C', rough=0.75, noise_scale=2.0, noise_amt=0.1)
 rebar = Wd.mat_simple('Bewehrung', '#5B4A3B', rough=0.6, metal=0.5)
 steel = Wd.mat_simple('Kran', '#D7B640', rough=0.5, metal=0.3)
@@ -155,6 +155,29 @@ for k in range(int(BL * 0.4 / 0.25)):
 for k in range(int(BW / 0.25)):
     yy = y0 + 0.2 + k * 0.25
     Wd.strut(mb, (x0 + BL * 0.6 + 0.1, yy, zc + 0.16), (x1 - 0.1, yy, zc + 0.16), 0.03, rebar)
+# obere Bewehrungslage etwas versetzt, Abstandhalter
+for k in range(int(BL * 0.4 / 0.25)):
+    xx = x0 + BL * 0.6 + 0.27 + k * 0.25
+    Wd.strut(mb, (xx, y0 + 0.25, zc + 0.19), (xx, y1 - 0.25, zc + 0.19), 0.022, rebar)
+spacer = Wd.mat_simple('Abstandhalter', '#8E8C86', rough=0.8)
+rs_ = random.Random(2)
+for k in range(60):
+    mb.box((x0 + BL * 0.6 + 0.4 + rs_.uniform(0, BL * 0.4 - 0.8), y0 + 0.4 + rs_.uniform(0, BW - 0.8), zc + 0.07), (0.05, 0.05, 0.07), spacer)
+# Leerrohre (grau, flexibel) und ein Bündel Stabstahl auf der Bewehrung
+if cam_name == 'decke':
+    tube_m = Wd.mat_simple('Leerrohr', '#8A8E94', rough=0.5)
+    for k, (ya, yb, xo) in enumerate(((y0 + 0.6, y0 + 5.2, 1.2), (y0 + 0.3, y0 + 6.0, 2.6), (y0 + 1.5, y0 + 5.5, 4.4))):
+        pts_ = []
+        for j in range(25):
+            f = j / 24
+            xx = x0 + BL * 0.6 + xo + 0.6 * math.sin(f * 3.1 + k) + 1.4 * f
+            yy = ya + (yb - ya) * f
+            pts_.append(Vector((xx, yy, zc + 0.13)))
+        for a_, b_ in zip(pts_, pts_[1:]):
+            Wd.strut(mb, a_, b_, 0.032, tube_m)
+    for j in range(7):
+        Wd.strut(mb, (x0 + BL * 0.6 + 2.0 + j * 0.03, y0 + 4.0, zc + 0.23 + (j % 2) * 0.02),
+                 (x0 + BL * 0.6 + 6.5 + j * 0.03, y0 + 5.6, zc + 0.23 + (j % 2) * 0.02), 0.022, rebar)
 # Randschalung
 for yy in (y0 - 0.2, y1 + 0.2):
     mb.box((x0 + BL * 0.8, yy, zc + 0.2), (BL * 0.4, 0.06, 0.4), form)
@@ -241,8 +264,10 @@ for i in range(9):
 Wd.place_instances(trees, pts)
 
 if cam_name == 'decke':
-    tgt = Vector((x0 + BL * 0.66, y0 + 1.5, zc))
-    cam = T.camera(s, tgt + Vector((4.5, -8.5, 7.5)), tgt, lens=32, dof=0, fstop=8)
+    # senkrecht von oben auf die Grenze zwischen betoniertem und geschaltem Teil der Decke
+    tgt = Vector((x0 + BL * 0.6 + 3.0, y0 + 2.7, zc))
+    cam = T.camera(s, tgt + Vector((0, -0.01, 9.2)), tgt, lens=35)
+    cam.rotation_euler = (0, 0, 0)
 elif cam_name == 'aufsicht':
     tgt = Vector((-2, 0, 0))
     cam = T.camera(s, (2, -0.01, 92), tgt, lens=35)

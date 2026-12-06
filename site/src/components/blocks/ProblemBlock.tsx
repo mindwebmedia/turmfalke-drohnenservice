@@ -8,7 +8,7 @@ import { Visual } from '@/components/ui/Visual';
 export function ProblemBlock({ block }: { block: BlockOf<'problem'> }) {
   const withVisual = Boolean(block.visual);
   return (
-    <Section id={block.id} tone={block.tone} block="problem">
+    <Section id={block.id} heading={block.title} tone={block.tone} block="problem">
       <div className={cn('grid gap-10', withVisual && 'lg:grid-cols-[minmax(0,6fr)_minmax(0,5fr)] lg:items-start lg:gap-16')}>
         <div>
           <BlockHeader eyebrow={block.eyebrow} title={block.title} intro={block.intro} />

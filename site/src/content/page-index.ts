@@ -12,6 +12,7 @@ import {
   industryPath,
   regionPath,
   articlePath,
+  type ArticleId,
   type IndustryId,
   type RegionId,
   type ServiceId,
@@ -141,11 +142,42 @@ export interface RelatedGroup {
  * Automatische Querverweise Leistung, Branche, Region aus der Zuordnung in site.config.ts.
  * Leistung: passende Branchen, Einsatzgebiet. Branche: ihre Leistungen, Einsatzgebiet. Region: alle Leistungen, weitere Orte.
  */
+/** „im Saarland“, „in Rheinland-Pfalz“, „in Trier“: Verhältniswort passend zum Ort. */
+export function inPlace(label: string): string {
+  return label === 'Saarland' ? 'im Saarland' : `in ${label}`;
+}
+
+/** Ratgeber, die zu den Leistungen gehören (site.config.ts, services[...].articles), ohne Doppelte. */
+function articlesFor(services: readonly ServiceId[]): ArticleId[] {
+  const found: ArticleId[] = [];
+  for (const id of services) {
+    for (const article of (siteConfig.services[id] as { articles?: readonly ArticleId[] }).articles ?? []) {
+      if (!found.includes(article)) found.push(article);
+    }
+  }
+  return found;
+}
+
+/** Ratgeber, die für jede Region passen: Regeln für Drohnenflüge und die beiden Kostenfragen mit der meisten Nachfrage. */
+const REGION_ARTICLES: readonly ArticleId[] = ['drohnenflug-regeln-saarland-rheinland-pfalz', 'dachinspektion-drohne-kosten', 'pv-thermografie-kosten'];
+
+/**
+ * Querverweise (Hub und Spoke): Leistung zu Branchen, Regionen, weiteren Leistungen und Ratgebern. Branche zu Leistungen,
+ * Ratgebern und Regionen. Region zu Leistungen, Ratgebern und weiteren Orten. Ratgeber zu passenden Leistungen und weiteren
+ * Ratgebern. Ankertext ist der Kurzname der Zielseite (Ratgeber: ihre Frage), dadurch variieren die Texte von selbst.
+ */
 export function relatedGroups(slug: string, index: PageIndex): RelatedGroup[] {
-  const ref = registryRef(slug);
-  if (!ref) return [];
   const regions = pick(index, REGION_IDS.map(regionPath));
   const groups: RelatedGroup[] = [];
+  const articleId = slug.startsWith('ratgeber/') ? (slug.slice('ratgeber/'.length) as ArticleId) : undefined;
+  if (articleId && (ARTICLE_IDS as readonly string[]).includes(articleId)) {
+    const services = SERVICE_IDS.filter((id) => articlesFor([id]).includes(articleId));
+    groups.push({ title: 'Passende Leistungen', items: pick(index, services.map(servicePath)) });
+    groups.push({ title: 'Weitere Ratgeber', items: pick(index, ARTICLE_IDS.filter((id) => id !== articleId).map(articlePath)) });
+    return groups.filter((group) => group.items.length > 0);
+  }
+  const ref = registryRef(slug);
+  if (!ref) return [];
 
   if (ref.kind === 'service') {
     const industries = INDUSTRY_IDS.filter((id) => (siteConfig.industries[id].services as readonly ServiceId[]).includes(ref.id));
@@ -153,15 +185,28 @@ export function relatedGroups(slug: string, index: PageIndex): RelatedGroup[] {
     groups.push({ title: 'Für Ihre Branche', items: pick(index, industries.map(industryPath)) });
     groups.push({ title: 'In Ihrer Region', items: regions });
     groups.push({ title: 'Weitere Leistungen', items: pick(index, others.map(servicePath)) });
+    groups.push({ title: 'Ratgeber', items: pick(index, articlesFor([ref.id]).map(articlePath)) });
   } else if (ref.kind === 'industry') {
-    groups.push({ title: 'Passende Leistungen', items: pick(index, siteConfig.industries[ref.id].services.map(servicePath)) });
+    const services = siteConfig.industries[ref.id].services;
+    groups.push({ title: 'Passende Leistungen', items: pick(index, services.map(servicePath)) });
+    groups.push({ title: 'Ratgeber', items: pick(index, articlesFor(services).slice(0, 3).map(articlePath)) });
     groups.push({ title: 'Einsatzgebiet', items: regions });
   } else {
     const ordered = [...siteConfig.featuredServices, ...SERVICE_IDS.filter((id) => !siteConfig.featuredServices.includes(id))];
-    groups.push({ title: `Leistungen in ${registryLabel(ref)}`, items: pick(index, ordered.map(servicePath)) });
+    groups.push({ title: `Leistungen ${inPlace(registryLabel(ref))}`, items: pick(index, ordered.map(servicePath)) });
+    groups.push({ title: 'Ratgeber', items: pick(index, REGION_ARTICLES.map(articlePath)) });
     groups.push({ title: 'Weitere Orte im Einsatzgebiet', items: regions.filter((item) => item.slug !== slug) });
   }
   return groups.filter((group) => group.items.length > 0);
+}
+
+/** Überschrift des automatischen Blocks mit Querverweisen: nennt das Thema der Seite statt „Passend dazu“. */
+export function relatedTitle(slug: string): string {
+  const ref = registryRef(slug);
+  if (ref?.kind === 'service') return `${registryLabel(ref)}: passende Branchen, Orte und Ratgeber`;
+  if (ref?.kind === 'industry') return `Drohnenservice für ${registryLabel(ref)}: Leistungen und Orte`;
+  if (ref?.kind === 'region') return `Drohnenservice ${inPlace(registryLabel(ref))}: Leistungen und Nachbarorte`;
+  return 'Weitere Seiten zum Thema';
 }
 
 /** Seitentypen, die automatische Querverweise bekommen. */

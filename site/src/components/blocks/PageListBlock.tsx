@@ -28,7 +28,7 @@ export function PageListBlock({ block, index }: { block: BlockOf<'pageList'>; in
   // Viele Karten (zehn Leistungen): am Handy und Tablet zum Wischen, am Desktop fünf in einer Reihe.
   const rail = !list && items.length > 6;
   return (
-    <Section id={block.id} tone={block.tone} block="pageList">
+    <Section id={block.id} heading={block.title} tone={block.tone} block="pageList">
       <BlockHeader eyebrow={block.eyebrow} title={block.title} intro={block.intro} center={!list || !showPrice} />
       {list && showPrice ? (
         <>

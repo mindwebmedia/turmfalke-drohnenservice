@@ -16,15 +16,22 @@ spp = int(sys.argv[3]) if len(sys.argv) > 3 else 64
 
 s = T.reset()
 abend = cam_name == 'abend'
-W, H = (2400, 1600) if cam_name in ('schraeg',) else (1800, 1200)
+W, H = (2400, 1600) if cam_name in ('schraeg', 'solar') else (1800, 1200)
 T.render_settings(s, W * pct // 100, H * pct // 100, samples=spp, look='AgX - Base Contrast', exposure=0.0, threshold=0.03)
 
 # ---------------------------------------------------------------- Licht und Dunst
 if abend:
-    sun_e, sun_r = 9, 255
-    T.sky_world(s, sun_elev=sun_e, sun_rot=sun_r, strength=0.12, aerosol=2.5, air=1.2, sun_disc=False)
-    T.sun_light(s, sun_e, sun_r, strength=3.2, angle=1.5, color=(1.0, 0.78, 0.55, 1))
-    T.set_haze(color=T.srgb('#C9B8A6'), dist=2600, mx=0.8, ground_amount=0.0, strength=0.4)
+    # Abend: tiefe Sonne aus Westsüdwest, Wärme zurückgenommen (art-direction 1.3)
+    sun_e, sun_r = 11, 250
+    T.sky_world(s, sun_elev=sun_e, sun_rot=sun_r, strength=0.1, aerosol=2.4, air=1.1, sun_disc=False)
+    T.sun_light(s, sun_e, sun_r, strength=6.0, angle=1.2, color=(1.0, 0.8, 0.6, 1))
+    T.set_haze(color=T.srgb('#CDBFB2'), dist=2400, mx=0.8, ground_amount=0.0, strength=0.42)
+elif cam_name in ('aufsicht', 'solar'):
+    # PV: klare Sonne am Vormittag, kurze Schatten
+    sun_e, sun_r = 42, 150
+    T.sky_world(s, sun_elev=sun_e, sun_rot=sun_r, strength=0.07, aerosol=1.8, air=1.0, sun_disc=False)
+    T.sun_light(s, sun_e, sun_r, strength=6.2, angle=0.9, color=(1.0, 0.95, 0.88, 1))
+    T.set_haze(color=T.srgb('#B9C4D6'), dist=3000, mx=0.8, ground_amount=0.0, strength=0.42)
 else:
     sun_e, sun_r = 19, 112
     T.sky_world(s, sun_elev=sun_e, sun_rot=sun_r, strength=0.075, aerosol=2.0, air=1.0, sun_disc=False)
@@ -107,6 +114,19 @@ Wd.flat_hall(mb, L(55, -6), 22, 15, 7.2, office, rot=ROT, units=1, seed=5)
 for fl in (1.0, 4.4):
     a = L(44.2, -13.55, fl); b = L(65.8, -13.55, fl); c = L(65.8, -13.55, fl + 1.6); d = L(44.2, -13.55, fl + 1.6)
     mb.face([a, b, c, d], mats['glass'])
+# Dachdetails der PV Halle: Kabeltrasse in der Gasse, Wechselrichter an der Attika, Fangleitungen
+trayM = Wd.mat_simple('Kabeltrasse', '#8C9096', rough=0.4, metal=0.8)
+invM = Wd.mat_simple('Wechselrichter', '#C9CCD0', rough=0.4, metal=0.3)
+for yy in range(-18, 19, 3):
+    mb.box(L(0, yy, 10.5 + 0.12), (0.2, 0.5, 0.24), Wd.mat_concrete('Klotz', '#9E9C97'), R=R)
+mb.box(L(0, 0, 10.5 + 0.27), (0.42, 37.0, 0.06), trayM, R=R)
+for k in range(5):
+    mb.box(L(-5.0 + k * 2.5, 18.9, 10.5 + 0.45), (0.7, 0.32, 0.9), invM, R=R)
+blitz = Wd.mat_simple('Blitzschutz', '#B5B8BC', rough=0.35, metal=0.9)
+for yy in (-19.4, 19.4):
+    Wd.strut(mb, L(-38.6, yy, 10.5 + 0.15), L(38.6, yy, 10.5 + 0.15), 0.02, blitz)
+for xx in (-38.6, 38.6):
+    Wd.strut(mb, L(xx, -19.4, 10.5 + 0.15), L(xx, 19.4, 10.5 + 0.15), 0.02, blitz)
 hall = mb.build('Werk')
 
 # Hof, Parkplatz, Zufahrt
@@ -173,6 +193,17 @@ for i in range(6):
     p = L(88 + rnd.uniform(-2, 2), -50 + i * 11)
     pts.append((p.x, p.y, 0, rnd.randrange(4), rnd.uniform(0.6, 0.9), rnd.uniform(0, 6.28)))
 
+# Baumreihe an der Süd und Ostgrenze des Geländes, Hecke am Parkplatz
+for i in range(14):
+    p = L(-60 + i * 10.5 + rnd.uniform(-1.5, 1.5), -62 + rnd.uniform(-1.5, 1.5))
+    pts.append((p.x, p.y, 0, rnd.randrange(4), rnd.uniform(0.7, 1.0), rnd.uniform(0, 6.28)))
+for i in range(9):
+    p = L(100 + rnd.uniform(-1.5, 1.5), -50 + i * 11 + rnd.uniform(-1.5, 1.5))
+    pts.append((p.x, p.y, 0, rnd.randrange(4), rnd.uniform(0.7, 1.0), rnd.uniform(0, 6.28)))
+for i in range(30):
+    p = L(41 + i * 1.25, -50.5)
+    pts.append((p.x, p.y, 0, 4 + (i % 2), rnd.uniform(0.8, 1.1), rnd.uniform(0, 6.28)))
+
 Wd.place_instances(trees, pts)
 
 # ---------------------------------------------------------------- Kamera
@@ -181,22 +212,29 @@ if cam_name == 'schraeg':
     cam = T.camera(s, tgt + Vector((150, -185, 112)), tgt, lens=38)
     cam.data.shift_y = 0.1
 elif cam_name == 'aufsicht':
-    tgt = L(-4, 0, 10)
-    cam = T.camera(s, tgt + Vector((6, -22, 95)), tgt, lens=35)
-    cam.rotation_euler.z = ROT + cam.rotation_euler.z * 0
-    cam.rotation_euler = (math.radians(14), 0, ROT)
+    # fast senkrecht, Hallenkanten parallel zum Bildrand
+    tgt = L(-1, -2, 10)
+    tilt = math.radians(5)
+    hgt = 108
+    cam = T.camera(s, tgt + R @ Vector((0, -math.sin(tilt) * hgt, math.cos(tilt) * hgt)), tgt, lens=35)
+    cam.rotation_euler = (tilt, 0, ROT)
 elif cam_name == 'nah':
-    tgt = L(-4, -20, 8)
-    cam = T.camera(s, L(18, -118, 26), tgt, lens=45)
+    # Steiler Blick auf Tore und Dach, kein Himmel. Drohne klein rechts, vor Hof und Fassade
+    tgt = L(-4, -14, 3)
+    cam = T.camera(s, L(26, -112, 46), tgt, lens=42)
     fwd = (tgt - cam.location).normalized()
     right = fwd.cross(Vector((0, 0, 1))).normalized()
     up = right.cross(fwd).normalized()
     d = drone.build(rotor='disc')
-    d.location = cam.location + fwd * 17.0 + right * 3.6 - up * 1.6
-    d.rotation_euler = (math.radians(-6), 0, ROT + math.radians(200))
+    d.location = cam.location + fwd * 15.5 + right * 3.6 - up * 0.2
+    d.rotation_euler = (math.radians(-8), math.radians(4), ROT + math.radians(205))
+elif cam_name == 'solar':
+    # Steilblick über die Modulreihen, Dachkante und Hof im Bild
+    tgt = L(6, 2, 10.5)
+    cam = T.camera(s, tgt + R @ Vector((34, -46, 62)), tgt, lens=40)
 elif cam_name == 'abend':
-    tgt = L(10, -5, 3)
-    cam = T.camera(s, tgt + Vector((-150, -190, 115)), tgt, lens=42)
+    tgt = L(12, -6, 3)
+    cam = T.camera(s, tgt + Vector((-112, -150, 128)), tgt, lens=44)
 
 t = time.time()
 T.render(s, f'{T.RAW}/halle-{cam_name}.png')

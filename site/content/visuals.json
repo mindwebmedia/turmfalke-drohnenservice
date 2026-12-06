@@ -65,9 +65,10 @@
       "ratio": "3:2",
       "group": "Allgemein",
       "idea": "Pilot von hinten mit Fernsteuerung vor einer Gewerbehalle, Blick nach oben zum Dach. Warnweste, ruhige Szene.",
-      "alt": "Pilot mit Fernsteuerung vor einer Gewerbehalle",
+      "alt": "Kleine, vereinfachte Drohne mit Ringrahmen fliegt vor einer Gewerbehalle mit Solaranlage auf dem Dach",
       "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo. Echtes Foto von Joel. Kein KI Bild.",
-      "use": "Block process, Seite Über uns"
+      "use": "Block process, Seite Über uns",
+      "label": "Symbolbild, 3D Rendering"
     },
     "auswertung-arbeitsplatz": {
       "ratio": "3:2",
@@ -124,8 +125,9 @@
       "ratio": "3:2",
       "group": "Leistung",
       "idea": "PV Anlage auf einem Hallendach aus der Luft. Ein Teil des Modulfelds ist als Wärmebild überblendet, zwei Zellen leuchten heller.",
-      "alt": "Wärmebild einer PV Anlage auf einem Hallendach von oben, drei Auffälligkeiten sind markiert",
-      "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo."
+      "alt": "Flachdach einer Gewerbehalle mit langen Reihen aufgeständerter Solarmodule senkrecht von oben im Vormittagslicht",
+      "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo.",
+      "label": "Symbolbild, 3D Rendering"
     },
     "hero-dachinspektion": {
       "ratio": "3:2",
@@ -179,15 +181,17 @@
       "ratio": "3:2",
       "group": "Leistung",
       "idea": "Firmengelände im warmen Abendlicht, schräg von oben, mit Hof und Zufahrt.",
-      "alt": "Firmengelände eines Handwerksbetriebs im Abendlicht aus der Luft, mit Halle, Bürotrakt, Hof und Parkplätzen",
-      "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo."
+      "alt": "Firmengelände mit Halle, Solardach, Bürogebäude, Hof und Parkplatz im warmen Abendlicht aus der Luft",
+      "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo.",
+      "label": "Symbolbild, 3D Rendering"
     },
     "hero-industrieinspektion": {
       "ratio": "3:2",
       "group": "Leistung",
       "idea": "Industriehalle mit Dachaufbauten und Rohrleitungen aus der Luft. Ein eingeblendeter Ausschnitt zeigt ein Detail in starker Vergrößerung.",
-      "alt": "Dach einer Industriehalle aus der Luft mit Lüftungsgeräten, Rohrleitungen, Kabeltrassen, Lichtkuppeln und Wartungssteg",
-      "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo."
+      "alt": "Dach einer Industriehalle aus der Luft mit Lüftungsgeräten, Rohrleitungen, Kabeltrasse, Lichtkuppeln und Wartungssteg",
+      "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo.",
+      "label": "Symbolbild, 3D Rendering"
     },
     "hero-wild-und-landwirtschaft": {
       "ratio": "3:2",
@@ -435,8 +439,9 @@
       "ratio": "3:2",
       "group": "Seite",
       "idea": "Aufgeschlagener Befundbericht mit Notizen und Kaffeetasse, ruhige Draufsicht.",
-      "alt": "Höhenlinien um einen Punkt",
-      "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo."
+      "alt": "Schreibtisch von oben mit aufgeklapptem Laptop, Notizbuch mit leeren Seiten, Stift, Kaffeetasse und Akku",
+      "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo.",
+      "label": "Symbolbild, 3D Rendering"
     },
     "hero-ueber-uns": {
       "ratio": "3:2",
@@ -464,8 +469,9 @@
       "ratio": "3:2",
       "group": "Ratgeber",
       "idea": "PV Dachanlage aus der Luft, daneben eine schlichte Preisstaffel als Grafik.",
-      "alt": "PV Anlage auf einem Hallendach von oben, gezeichnet, mit drei Prüfpunkten",
-      "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo."
+      "alt": "Solaranlage in langen Modulreihen auf dem Flachdach einer Gewerbehalle senkrecht von oben",
+      "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo.",
+      "label": "Symbolbild, 3D Rendering"
     },
     "hero-ratgeber-dachinspektion-drohne-kosten": {
       "ratio": "3:2",
@@ -479,8 +485,9 @@
       "ratio": "3:2",
       "group": "Ratgeber",
       "idea": "Passpunkt (Messmarke) am Boden in Nahaufnahme, dahinter unscharf ein Baugrundstück.",
-      "alt": "Messmarke mit schwarz weißem Schachmuster auf Schotter, dahinter unscharf ein Baugrundstück mit Holzpflöcken",
-      "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo."
+      "alt": "Messmarke mit schwarz weißem Schachmuster auf Schotter, dahinter unscharf ein Baufeld mit Bagger und Erdhaufen",
+      "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo.",
+      "label": "Symbolbild, 3D Rendering"
     },
     "hero-ratgeber-waermebildkamera-leihen-oder-beauftragen": {
       "ratio": "3:2",
@@ -493,8 +500,9 @@
       "ratio": "3:2",
       "group": "Ratgeber",
       "idea": "Karte mit Luftraum Zonen als abstrahierte Grafik über einer Landschaft.",
-      "alt": "Flugbahn in Bahnen innerhalb einer Grundstücksgrenze, mit Startpunkt",
-      "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo."
+      "alt": "Vereinfachte Drohne auf einer runden Startmatte am Rand eines Feldwegs senkrecht von oben",
+      "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo.",
+      "label": "Symbolbild, 3D Rendering"
     },
     "hero-ratgeber-kitzrettung-drohne-ablauf": {
       "ratio": "3:2",
@@ -671,6 +679,60 @@
       "alt": "Gewerbegebiet mit altem Backsteinbau, Schornstein und neuen Hallen aus der Luft, kein bestimmter Ort",
       "note": "Symbolbild als 3D Rendering. Keine echten Firmennamen, Adressen oder Kennzeichen im Bild.",
       "use": "/drohnenservice-saarland, nach useCases",
+      "label": "Symbolbild, 3D Rendering"
+    },
+    "ablauf-vorbereitung": {
+      "ratio": "3:2",
+      "group": "Ablauf",
+      "idea": "Startplatz vor dem Flug von oben: Drohne auf Startmatte, Koffer mit Akkus",
+      "alt": "Startplatz am Feldweg von oben: Drohne auf runder Startmatte, daneben offener Koffer mit Akkus",
+      "note": "Symbolbild als 3D Rendering (Render Agent Runde 2). Eigene vereinfachte Drohne, kein Nachbau der DJI Matrice 5T.",
+      "use": "Ablauf, Schritt Flug vor Ort",
+      "label": "Symbolbild, 3D Rendering"
+    },
+    "ablauf-auswertung": {
+      "ratio": "3:2",
+      "group": "Ablauf",
+      "idea": "Arbeitsplatz der Auswertung mit Laptop und Drohne",
+      "alt": "Arbeitsplatz zur Auswertung: Laptop mit abgewandtem Bildschirm, dahinter vereinfachte Drohne, Akku und Tasse",
+      "note": "Symbolbild als 3D Rendering (Render Agent Runde 2). Eigene vereinfachte Drohne, kein Nachbau der DJI Matrice 5T.",
+      "use": "Ablauf, Schritt Flugbefund",
+      "label": "Symbolbild, 3D Rendering"
+    },
+    "zwischen-industrieinspektion": {
+      "ratio": "3:2",
+      "group": "Zwischenbild",
+      "idea": "Flachdach einer Halle in Nahaufnahme mit typischen Schäden",
+      "alt": "Flachdach in Nahaufnahme mit Blasen in der Dachbahn, Pfütze und offener Naht an einer Lichtkuppel",
+      "note": "Symbolbild als 3D Rendering (Render Agent Runde 2). Eigene vereinfachte Drohne, kein Nachbau der DJI Matrice 5T.",
+      "use": "/leistungen/industrieinspektion, nach problem",
+      "label": "Symbolbild, 3D Rendering"
+    },
+    "ueber-uns-ausruestung": {
+      "ratio": "3:2",
+      "group": "Allgemein",
+      "idea": "Ausrüstung im Koffer am Startplatz von oben",
+      "alt": "Offener Transportkoffer mit Akkus und Fernsteuerung am Feldweg von oben, daneben die Drohne auf der Startmatte",
+      "note": "Symbolbild als 3D Rendering (Render Agent Runde 2). Eigene vereinfachte Drohne, kein Nachbau der DJI Matrice 5T.",
+      "use": "/ueber-uns",
+      "label": "Symbolbild, 3D Rendering"
+    },
+    "zwischen-pv-thermografie": {
+      "ratio": "3:2",
+      "group": "Zwischenbild",
+      "idea": "Solarmodule in Nahaufnahme mit Verschmutzung",
+      "alt": "Solarmodule in Nahaufnahme mit Staub an den Rahmen und Vogelkot auf dem Glas",
+      "note": "Symbolbild als 3D Rendering (Render Agent Runde 2). Alt Text angepasst: ein Sprung im Glas ist im Bild nicht zu erkennen.",
+      "use": "/leistungen/pv-thermografie, nach problem",
+      "label": "Symbolbild, 3D Rendering"
+    },
+    "zwischen-ratgeber-drohnenvermessung-genauigkeit-kosten": {
+      "ratio": "3:2",
+      "group": "Zwischenbild",
+      "idea": "Vermessungspflock auf der Baustelle",
+      "alt": "Holzpflock mit rot weißer Markierung auf Schotter, dahinter unscharf ein Bagger und Erdhaufen",
+      "note": "Symbolbild als 3D Rendering (Render Agent Runde 2).",
+      "use": "/ratgeber/drohnenvermessung-genauigkeit-kosten",
       "label": "Symbolbild, 3D Rendering"
     }
   }

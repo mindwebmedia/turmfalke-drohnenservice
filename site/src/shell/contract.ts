@@ -5,7 +5,7 @@
  * NIE aus next/* und NIE aus vite. Alles, was je Hülle anders ist, kommt über den Alias @shell/*:
  *
  *   Alias               Next Hülle (src/shell/next)            Vorschau (src/shell/preview)
- *   @shell/link         AppLink über next/link                 AppLink als Hash Link (#leistungen--pv-thermografie)
+ *   @shell/link         AppLink als a Element (ohne next/link)  AppLink als Hash Link (#leistungen--pv-thermografie)
  *   @shell/navigation   Parameter als Query (?leistung=...)    Parameter als App State, kein pushState
  *   @shell/assets       assetUrl("images/x.webp") = /images/x  assetUrl(...) = ./images/x (relativ)
  *   @shell/image        ShellImage über next/image             ShellImage als <img>

@@ -89,7 +89,7 @@
       "type": "pricing",
       "id": "preise",
       "title": "Was kostet eine Gebäudethermografie per Drohne?",
-      "intro": "Der Wärme Check Gebäude hat einen festen Preis für ein Gebäude. Alle Preise stehen auf der Seite [Preise](/preise).",
+      "intro": "Der Wärme Check Gebäude kostet {preis:waerme-check} für ein Gebäude, geflogen wird in der Heizperiode am frühen Morgen. Alle Preise stehen auf der Seite [Preise](/preise).",
       "packages": [
         {
           "name": "Wärme Check Gebäude",
@@ -197,7 +197,7 @@
     {
       "type": "links",
       "source": "related",
-      "title": "Passend zum Wärmebild: Branchen, Regionen, weitere Leistungen",
+      "title": "Passend zur Gebäudethermografie: Branchen, Regionen, Ratgeber",
       "items": [
         { "label": "Ratgeber: Wärmebildkamera leihen oder beauftragen", "href": "/ratgeber/waermebildkamera-leihen-oder-beauftragen", "text": "Wann die eigene Kamera reicht und wann nicht." },
         { "label": "Dachinspektion mit Zoom", "href": "/leistungen/dachinspektion", "text": "Zustand von Dach und Fassade in Detailaufnahmen." },

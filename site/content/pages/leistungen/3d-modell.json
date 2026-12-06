@@ -90,7 +90,7 @@
       "type": "pricing",
       "id": "preise",
       "title": "Was kostet ein 3D Modell vom Gebäude?",
-      "intro": "Das 3D Modell gehört zum Paket Aufmaß und 3D Modell. Alle Preise stehen auf der Seite [Preise](/preise).",
+      "intro": "Das 3D Modell kostet {preis:aufmass-3d} im Paket Aufmaß und 3D Modell, für ein Gebäude oder bis 1 Hektar, mit Online Viewer. Alle Preise stehen auf der Seite [Preise](/preise).",
       "packages": [
         {
           "name": "Aufmaß und 3D Modell",
@@ -208,7 +208,7 @@
     {
       "type": "links",
       "source": "related",
-      "title": "Passend zum 3D Modell: Branchen, Regionen, weitere Leistungen",
+      "title": "Passend zum 3D Modell: Branchen, Regionen, Ratgeber",
       "items": [
         { "label": "Drohnenvermessung", "href": "/leistungen/drohnenvermessung", "text": "Aufmaß und Volumen im Gelände." },
         { "label": "3D Visualisierung", "href": "/leistungen/3d-visualisierung", "text": "Geplanter Neubau in echter Umgebung." }

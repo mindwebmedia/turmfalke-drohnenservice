@@ -26,6 +26,7 @@
     "axe-core": "^4.14.1",
     "geodata-kit-postal": "0.5.0",
     "image-size": "^2.3.0",
+    "lighthouse": "^13.7.0",
     "lucide": "^1.87.0",
     "postcss": "^8.5.34",
     "tailwindcss": "^4.3.5",
@@ -41,7 +42,7 @@
     "build:preview": "npm run gen && vite build --config vite.config.ts && tsx scripts/check-preview.ts",
     "validate": "tsx scripts/validate.ts",
     "typecheck": "npm run gen && tsc --noEmit -p tsconfig.json && tsc --noEmit -p tsconfig.preview.json",
-    "gen": "tsx scripts/gen-visuals.ts && npm run --silent gen:travel",
+    "gen": "tsx scripts/gen-visuals.ts && tsx scripts/gen-llms.ts && npm run --silent gen:travel",
     "gen:travel": "node src/features/shared/build-plz-table.mjs",
     "gen:icons": "tsx scripts/gen-icons.ts",
     "seed": "tsx scripts/seed-placeholders.ts",
@@ -52,10 +53,14 @@
     "qa:next": "python3 scripts/qa-next.py",
     "docs": "tsx scripts/gen-docs.ts",
     "docs:check": "tsx scripts/gen-docs.ts --check",
-    "check": "npm run validate && npm run docs:check && npm run check:boundaries && npm run typecheck && npm test && npm run test:validator && npm run build && npm run check:next && npm run build:preview",
+    "check": "npm run validate && npm run docs:check && npm run check:boundaries && npm run typecheck && npm test && npm run test:validator && npm run build && npm run check:next && npm run seo:audit && npm run build:preview",
     "qa": "npm run qa:preview && npm run qa:next",
     "test": "tsx --test --test-reporter=spec tests/*.test.ts",
     "test:validator": "python3 scripts/test-validator.py",
-    "qa:interaktiv": "python3 scripts/qa-interaktiv.py"
+    "qa:interaktiv": "python3 scripts/qa-interaktiv.py",
+    "seo": "npm run build && npm run seo:audit",
+    "seo:audit": "python3 scripts/seo-audit.py",
+    "seo:launch": "bash scripts/seo-launch.sh",
+    "lighthouse": "bash scripts/seo-launch.sh --lighthouse"
   }
 }

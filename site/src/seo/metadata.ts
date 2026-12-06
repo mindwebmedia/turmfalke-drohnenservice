@@ -38,6 +38,40 @@ export function shareImage(page: Page, visuals: VisualManifest): SeoData['image'
   return undefined;
 }
 
+/** Bild der Seite selbst (seo.ogImage oder erster Bildschirm), ohne Ersatzbild. Für primaryImageOfPage und Service.image. */
+export function pageImage(page: Page, visuals: VisualManifest): SeoData['image'] {
+  for (const name of [page.seo.ogImage, page.hero.visual]) {
+    const entry = name ? visuals[name] : undefined;
+    if (entry?.src && entry.width && entry.height) {
+      return { url: absoluteUrl(`/${entry.src}`), width: entry.width, height: entry.height, alt: entry.alt ?? '' };
+    }
+  }
+  return undefined;
+}
+
+/**
+ * Alle Bilder, die eine Seite zeigt und die als Datei vorliegen: jeder Bildplatz, den die Inhalte der Seite nennen
+ * (erster Bildschirm, Bildbänder, Blöcke), dazu die Bilder der Karten in Listen (Hubs). Für image:image in der Sitemap.
+ */
+export function pageImages(page: Page, visuals: VisualManifest, listed: readonly string[] = []): string[] {
+  const names = new Set<string>();
+  const walk = (value: unknown): void => {
+    if (typeof value === 'string') {
+      if (visuals[value]?.src) names.add(value);
+    } else if (Array.isArray(value)) value.forEach(walk);
+    else if (value && typeof value === 'object') Object.values(value).forEach(walk);
+  };
+  walk(page.hero);
+  walk(page.sections);
+  listed.forEach(walk);
+  return [...names].map((name) => absoluteUrl(`/${visuals[name]?.src ?? ''}`));
+}
+
+/** Stand einer Seite: meta.updatedAt, sonst meta.publishedAt, bei Leistungsseiten sonst der Stand aus der Konfiguration. */
+export function pageStand(page: Page): string | undefined {
+  return page.meta?.updatedAt ?? page.meta?.publishedAt ?? (page.type === 'service' ? siteConfig.editorial.stand : undefined);
+}
+
 export function buildSeo(page: Page, visuals: VisualManifest): SeoData {
   const image = shareImage(page, visuals);
   return {

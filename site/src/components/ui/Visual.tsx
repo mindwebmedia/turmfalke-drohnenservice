@@ -40,12 +40,15 @@ export function captionFor(head: PlanHead): string {
   return head.art;
 }
 
-/** Eine dezente Zeile unter dem Bild statt Plankopf mit Feldern. Der Name bleibt für Prüfungen (data-plankopf). */
+/**
+ * Eine dezente Zeile unter dem Bild statt Plankopf mit Feldern. Der Name bleibt für Prüfungen (data-plankopf).
+ * Immer figcaption: Wer die Zeile nutzt, setzt sie als direktes Kind in ein figure (Bildunterschrift für Suche und Vorleser).
+ */
 export function PlanHeadRow({ head, text, className }: { head: PlanHead; text?: string; className?: string }) {
   return (
-    <p data-plankopf className={cn('tf-caption', className)}>
+    <figcaption data-plankopf className={cn('tf-caption', className)}>
       {text ?? captionFor(head)}
-    </p>
+    </figcaption>
   );
 }
 
@@ -64,8 +67,10 @@ export function Visual({ name, ratio, sizes = '(min-width: 1024px) 50vw, 100vw',
     : brandPlanHead(name);
   // Alternativtext eines Marken Visuals: aus visuals.json nur bei Bildplätzen, die dauerhaft aus Code kommen.
   const brandLabel = alt ?? (slot?.quelle === 'code' && entry?.alt ? entry.alt : undefined);
+  // Mit Bildunterschrift ist der Rahmen ein figure (Bild und Zeile gehören zusammen), sonst ein div.
+  const Frame = frame === 'plankopf' && !initials ? 'figure' : 'div';
   return (
-    <div className={cn('tf-frame', frame === 'bare' && 'tf-frame--bare', className)} data-visual={name}>
+    <Frame className={cn('tf-frame', frame === 'bare' && 'tf-frame--bare', className)} data-visual={name}>
       <div className="tf-frame__media" style={{ aspectRatio: ratio ?? entry?.ratio ?? '3 / 2' }}>
         {hasFile ? (
           <ShellImage
@@ -87,6 +92,6 @@ export function Visual({ name, ratio, sizes = '(min-width: 1024px) 50vw, 100vw',
         ) : null}
       </div>
       {frame === 'plankopf' && !initials ? <PlanHeadRow head={head} text={slot?.caption} /> : null}
-    </div>
+    </Frame>
   );
 }

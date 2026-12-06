@@ -14,7 +14,7 @@ const COLUMNS: Record<number, string> = {
 /** Serviceversprechen. Nur Zusagen, die bestätigt sind. Die Bedingung steht sichtbar unter jeder Zusage. */
 export function PromiseBlock({ block }: { block: BlockOf<'promise'> }) {
   return (
-    <Section id={block.id} tone={block.tone} block="promise">
+    <Section id={block.id} heading={block.title} tone={block.tone} block="promise">
       <BlockHeader eyebrow={block.eyebrow} title={block.title} intro={block.intro} />
       <ul className={cn('grid gap-4 lg:gap-6', COLUMNS[block.items.length])}>
         {block.items.map((item, index) => (

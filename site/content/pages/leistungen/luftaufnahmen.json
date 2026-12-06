@@ -156,7 +156,7 @@
       "id": "preise",
       "tone": "muted",
       "title": "Was kosten Luftaufnahmen und Drohnenvideo?",
-      "intro": "Zwei Pakete, beide mit Festpreis vor dem Flug. Der Preis richtet sich nach Zahl der Standorte und Motive, beim Film auch nach dem Schnitt.",
+      "intro": "Das Fotopaket kostet ab {preis:luftaufnahmen-foto}, ein Film ab {preis:luftaufnahmen-film}, beide mit Festpreis vor dem Flug. Der Preis richtet sich nach Standorten und Motiven, beim Film auch nach dem Schnitt.",
       "packages": [
         {
           "name": "Fotopaket",
@@ -368,7 +368,7 @@
     {
       "type": "links",
       "source": "related",
-      "title": "Verwandte Leistungen, Branchen und Regionen",
+      "title": "Passend zu Luftaufnahmen: Branchen, Regionen, Ratgeber",
       "items": [
         {
           "label": "3D Visualisierung",

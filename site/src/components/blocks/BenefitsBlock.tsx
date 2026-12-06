@@ -6,7 +6,7 @@ import { BlockCtas, IconBadge } from './shared';
 /** Nutzenblock: kleine Icons frei stehend, ohne Karten und ohne Linien. Danach steht die Hauptaktion. */
 export function BenefitsBlock({ block }: { block: BlockOf<'benefits'> }) {
   return (
-    <Section id={block.id} tone={block.tone} block="benefits">
+    <Section id={block.id} heading={block.title} tone={block.tone} block="benefits">
       <BlockHeader eyebrow={block.eyebrow} title={block.title} intro={block.intro} />
       <ul className="grid gap-x-12 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
         {block.items.map((item, index) => (

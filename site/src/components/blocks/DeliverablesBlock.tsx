@@ -13,21 +13,24 @@ import { BlockCtas, BlockNote } from './shared';
  */
 export function DeliverablesBlock({ block }: { block: BlockOf<'deliverables'> }) {
   return (
-    <Section id={block.id} tone={block.tone} block="deliverables">
+    <Section id={block.id} heading={block.title} tone={block.tone} block="deliverables">
       <div className={cn('grid gap-10', block.visual && 'lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)] lg:items-start lg:gap-16')}>
         <div className={cn(block.visual && 'lg:order-2')}>
           <BlockHeader eyebrow={block.eyebrow} title={block.title} intro={block.intro} />
           <ul className="flex flex-col gap-6">
             {block.items.map((item, index) => (
               <li key={index} className="flex flex-col gap-1">
-                <h3 className="flex flex-wrap items-baseline gap-x-2.5 text-[1.3125rem] leading-snug text-ink">
-                  <Inline text={item.title} hyphens />
+                {/* Das Format steht neben der Überschrift, nicht in ihr: die H3 nennt nur das Ergebnis. */}
+                <div className="flex flex-wrap items-baseline gap-x-2.5">
+                  <h3 className="text-[1.3125rem] leading-snug text-ink">
+                    <Inline text={item.title} hyphens />
+                  </h3>
                   {item.format ? (
                     <span className="font-sans text-sm font-medium tracking-normal text-ink-subtle">
                       <Inline text={item.format} />
                     </span>
                   ) : null}
-                </h3>
+                </div>
                 {item.text ? (
                   <p className="max-w-[36rem] text-ink-muted">
                     <Inline text={item.text} />
@@ -39,16 +42,14 @@ export function DeliverablesBlock({ block }: { block: BlockOf<'deliverables'> })
           <BlockCtas cta={block.cta} secondaryCta={block.secondaryCta} />
         </div>
         {block.visual ? (
-          <figure className="lg:order-1 lg:mt-3">
-            {block.note ? (
-              <>
-                <Visual name={block.visual} ratio="4 / 3" frame="bare" sizes="(min-width: 1024px) 34rem, 100vw" className="tf-rounded" />
-                <PlanHeadRow head={brandPlanHead(block.visual)} text={plainText(block.note)} />
-              </>
-            ) : (
-              <Visual name={block.visual} ratio="4 / 3" frame="plankopf" sizes="(min-width: 1024px) 34rem, 100vw" />
-            )}
-          </figure>
+          block.note ? (
+            <figure className="lg:order-1 lg:mt-3">
+              <Visual name={block.visual} ratio="4 / 3" frame="bare" sizes="(min-width: 1024px) 34rem, 100vw" className="tf-rounded" />
+              <PlanHeadRow head={brandPlanHead(block.visual)} text={plainText(block.note)} />
+            </figure>
+          ) : (
+            <Visual name={block.visual} ratio="4 / 3" frame="plankopf" sizes="(min-width: 1024px) 34rem, 100vw" className="lg:order-1 lg:mt-3" />
+          )
         ) : (
           <BlockNote text={block.note} />
         )}

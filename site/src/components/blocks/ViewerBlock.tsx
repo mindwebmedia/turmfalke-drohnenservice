@@ -9,7 +9,7 @@ import { BlockCtas } from './shared';
  */
 export function ViewerBlock({ block }: { block: BlockOf<'viewer'> }) {
   return (
-    <Section id={block.id} tone={block.tone} block="viewer">
+    <Section id={block.id} heading={block.title} tone={block.tone} block="viewer">
       <BlockHeader eyebrow={block.eyebrow} title={block.title} intro={block.intro} center />
       <div className="mx-auto max-w-[64rem]">
         <Viewer block={block} />

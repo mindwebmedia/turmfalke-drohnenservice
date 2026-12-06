@@ -1,5 +1,6 @@
 import type { BlockOf } from '@/content/types';
 import { Section } from '@/components/layout/Section';
+import { headingId } from '@/lib/heading-id';
 import { Inline } from '@/components/ui/Inline';
 
 /**
@@ -10,9 +11,9 @@ import { Inline } from '@/components/ui/Inline';
 export function TrustBlock({ block }: { block: BlockOf<'trust'> }) {
   const items = block.items.slice(0, 3);
   return (
-    <Section id={block.id} tone={block.tone ?? 'default'} block="trust" compact label={block.title ? undefined : 'Auf einen Blick'}>
+    <Section id={block.id} heading={block.title} tone={block.tone ?? 'default'} block="trust" compact label={block.title ? undefined : 'Auf einen Blick'}>
       {block.title ? (
-        <h2 className="mb-4 text-h3 text-ink">
+        <h2 id={headingId(block.title)} className="mb-4 text-h3 text-ink">
           <Inline text={block.title} hyphens />
         </h2>
       ) : null}

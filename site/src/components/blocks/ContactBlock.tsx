@@ -12,7 +12,7 @@ export function ContactBlock({ block }: { block: BlockOf<'contact'> }) {
   const form = block.form ?? 'message';
   const place = [address.street, [address.postalCode, address.city].filter(Boolean).join(' ')].filter(Boolean).join(', ');
   return (
-    <Section id={block.id} tone={block.tone} block="contact">
+    <Section id={block.id} heading={block.title} tone={block.tone} block="contact">
       <div className="grid gap-10 lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)] lg:gap-16">
         <div>
           <BlockHeader eyebrow={block.eyebrow} title={block.title} intro={block.intro} />

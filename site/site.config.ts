@@ -18,8 +18,15 @@ const BRAND_NAME = 'Turmfalke Drohnenservice';
 const BRAND_SHORT = 'Turmfalke';
 /** Hauptdomain (decision.json, domainPrimary). Nur Vorschlag, nichts ist registriert. */
 const DOMAIN = 'turmfalke-drohnenservice.de';
-/** Schalter für den Livegang. Solange false: noindex für alles, robots.txt sperrt alles. */
-const LAUNCH = false;
+/**
+ * Schalter für den Livegang (EINE Stelle). Solange false: noindex für alles, robots.txt sperrt alles, Kopfzeile X-Robots-Tag.
+ * Mit true: Index frei, robots.txt erlaubt alles und nennt die Sitemap, keine X-Robots-Tag Kopfzeile.
+ * Zum Prüfen ohne Änderung der Datei: SITE_LAUNCH=1 beim Build (npm run seo:launch baut so in einer Kopie und prüft).
+ * Die Variable wirkt nur beim Bauen auf dem Server (Metadaten, robots.txt, Kopfzeilen), nie im Browser.
+ */
+const LAUNCH_DEFAULT = false;
+const LAUNCH_ENV = (globalThis as { process?: { env?: Record<string, string | undefined> } }).process?.env?.['SITE_LAUNCH'];
+const LAUNCH = LAUNCH_DEFAULT || LAUNCH_ENV === '1' || LAUNCH_ENV === 'true';
 
 /* ------------------------------------------------------------------ */
 /* 2. Typen                                                            */
@@ -119,6 +126,18 @@ const prices = {
 
 export type PriceId = keyof typeof prices;
 
+/** Ratgeber Artikel unter /ratgeber/<id>. */
+const articles = [
+  'pv-thermografie-kosten',
+  'dachinspektion-drohne-kosten',
+  'drohnenvermessung-genauigkeit-kosten',
+  'waermebildkamera-leihen-oder-beauftragen',
+  'drohnenflug-regeln-saarland-rheinland-pfalz',
+  'kitzrettung-drohne-ablauf',
+] as const;
+
+export type ArticleId = (typeof articles)[number];
+
 /* ------------------------------------------------------------------ */
 /* 4. Leistungen mit Preislogik                                        */
 /* ------------------------------------------------------------------ */
@@ -133,11 +152,14 @@ interface ServiceDef {
   /** Preise, die in der Preistabelle unter dieser Leistung stehen. */
   prices: readonly PriceId[];
   calc: CalcModel;
+  /** Ratgeber zur Leistung (interne Verlinkung Leistung, Branche, Region zu Ratgeber). Reihenfolge = Priorität. */
+  articles?: readonly ArticleId[];
 }
 
 const services = {
   'pv-thermografie': {
     label: 'PV Thermografie',
+    articles: ['pv-thermografie-kosten', 'waermebildkamera-leihen-oder-beauftragen', 'drohnenflug-regeln-saarland-rheinland-pfalz'],
     icon: 'solar',
     priceFrom: 'pv-check-gewerbe',
     prices: ['pv-check-gewerbe', 'pv-kwp-zuschlag', 'pv-check-gross'],
@@ -158,6 +180,7 @@ const services = {
   },
   'dachinspektion': {
     label: 'Dachinspektion',
+    articles: ['dachinspektion-drohne-kosten', 'waermebildkamera-leihen-oder-beauftragen', 'drohnenflug-regeln-saarland-rheinland-pfalz'],
     icon: 'roof',
     priceFrom: 'dach-check',
     prices: ['dach-check', 'dach-m2-zuschlag', 'dach-waermebild'],
@@ -177,6 +200,7 @@ const services = {
   },
   'gebaeudethermografie': {
     label: 'Gebäudethermografie',
+    articles: ['waermebildkamera-leihen-oder-beauftragen', 'dachinspektion-drohne-kosten'],
     icon: 'thermal',
     priceFrom: 'waerme-check',
     prices: ['waerme-check'],
@@ -184,6 +208,7 @@ const services = {
   },
   'drohnenvermessung': {
     label: 'Drohnenvermessung',
+    articles: ['drohnenvermessung-genauigkeit-kosten', 'drohnenflug-regeln-saarland-rheinland-pfalz'],
     icon: 'ruler',
     priceFrom: 'aufmass-3d',
     prices: ['aufmass-3d', 'aufmass-hektar-zuschlag'],
@@ -203,6 +228,7 @@ const services = {
   },
   '3d-modell': {
     label: '3D Modell',
+    articles: ['drohnenvermessung-genauigkeit-kosten', 'drohnenflug-regeln-saarland-rheinland-pfalz'],
     icon: 'cube',
     priceFrom: 'aufmass-3d',
     prices: ['aufmass-3d', 'aufmass-hektar-zuschlag'],
@@ -222,6 +248,7 @@ const services = {
   },
   'baudokumentation': {
     label: 'Baudokumentation',
+    articles: ['drohnenvermessung-genauigkeit-kosten', 'drohnenflug-regeln-saarland-rheinland-pfalz'],
     icon: 'construction',
     priceFrom: 'baustellen-abo-monatlich',
     prices: ['baustellen-abo-monatlich', 'baustellen-abo-14-taegig', 'baustellen-abo-woechentlich'],
@@ -236,6 +263,7 @@ const services = {
   },
   '3d-visualisierung': {
     label: '3D Visualisierung',
+    articles: ['drohnenvermessung-genauigkeit-kosten'],
     icon: 'layers',
     priceFrom: 'visualisierung',
     prices: ['visualisierung'],
@@ -243,6 +271,7 @@ const services = {
   },
   'luftaufnahmen': {
     label: 'Luftaufnahmen',
+    articles: ['drohnenflug-regeln-saarland-rheinland-pfalz'],
     icon: 'camera',
     priceFrom: 'luftaufnahmen-foto',
     prices: ['luftaufnahmen-foto', 'luftaufnahmen-film'],
@@ -256,6 +285,7 @@ const services = {
   },
   'industrieinspektion': {
     label: 'Industrieinspektion',
+    articles: ['drohnenflug-regeln-saarland-rheinland-pfalz', 'pv-thermografie-kosten'],
     icon: 'factory',
     priceFrom: 'industrie-einsatz',
     prices: ['industrie-einsatz', 'industrie-einsatztag'],
@@ -269,6 +299,7 @@ const services = {
   },
   'wild-und-landwirtschaft': {
     label: 'Wild und Landwirtschaft',
+    articles: ['kitzrettung-drohne-ablauf', 'drohnenflug-regeln-saarland-rheinland-pfalz'],
     icon: 'leaf',
     priceFrom: 'wildschaden-doku',
     prices: ['wildschaden-doku', 'kitzrettung'],
@@ -333,17 +364,6 @@ const regions = {
 
 export type RegionId = keyof typeof regions;
 
-/** Ratgeber Artikel unter /ratgeber/<id>. */
-const articles = [
-  'pv-thermografie-kosten',
-  'dachinspektion-drohne-kosten',
-  'drohnenvermessung-genauigkeit-kosten',
-  'waermebildkamera-leihen-oder-beauftragen',
-  'drohnenflug-regeln-saarland-rheinland-pfalz',
-  'kitzrettung-drohne-ablauf',
-] as const;
-
-export type ArticleId = (typeof articles)[number];
 
 /* ------------------------------------------------------------------ */
 /* 6. Konfiguration                                                    */
@@ -401,6 +421,25 @@ export const siteConfig = {
       { id: 'zone-3', label: '100 bis 150 km', fromKm: 100, toKm: 150, price: 'anfahrt-zone-3' },
     ] as readonly { id: string; label: string; fromKm: number; toKm: number; price: PriceId | null }[],
   },
+
+  /**
+   * Stand und Verantwortung der Inhalte (E-E-A-T, Google: Wer, Wie, Warum). Sichtbar auf Leistungsseiten und Ratgebern
+   * und in den strukturierten Daten. Platzhalter bis zur Bestätigung durch Joel (FAKTEN_OFFEN.md).
+   */
+  editorial: {
+    /** Stand der Leistungsseiten (Texte und Preise), solange eine Seite kein eigenes meta.updatedAt hat. JJJJ-MM-TT. */
+    stand: '2026-12-06',
+    /**
+     * Autor der Ratgeber und verantwortliche Person, zum Beispiel { name: 'Joel Westenburger', jobTitle: 'Fernpilot' }.
+     * null: Es steht die Marke als Herausgeber. Eine Person erst nach Zustimmung von Joel eintragen (Leitfaden 10.1 Nr. 12).
+     */
+    author: null as null | { name: string; jobTitle?: string },
+    /** Seite über die Menschen hinter der Marke. Ziel des Links „Von …“ und url des Autors in den Daten. */
+    aboutPath: '/ueber-uns',
+  },
+
+  /** Profile der Marke (Unternehmensprofil bei Google, LinkedIn, Instagram). Leer, bis es sie gibt. Gehen als sameAs in die Daten. */
+  profiles: [] as readonly string[],
 
   /** Umsatzsteuer für die Bruttoanzeige (Privatkunden). */
   vatRate: 0.19,

@@ -67,7 +67,7 @@ export function PriceTableBlock({ block }: { block: BlockOf<'priceTable'> }) {
   const services = block.services ?? SERVICE_IDS;
   const travel = siteConfig.area.travel.flatMap((zone) => (zone.price ? [zone.price] : []));
   return (
-    <Section id={block.id} tone={block.tone} block="priceTable">
+    <Section id={block.id} heading={block.title} tone={block.tone} block="priceTable">
       <div className="flex flex-wrap items-end justify-between gap-x-8 gap-y-4">
         <BlockHeader eyebrow={block.eyebrow} title={block.title} intro={block.intro} className="mb-0!" />
         <div className="flex flex-col items-start gap-1.5 sm:items-end">

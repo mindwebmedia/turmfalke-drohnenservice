@@ -107,7 +107,7 @@
       "type": "pricing",
       "id": "preise",
       "title": "Was kostet eine Dachinspektion mit Drohne?",
-      "intro": "Der Preis richtet sich nach der Dachfläche. Alle Preise stehen auf der Seite [Preise](/preise).",
+      "intro": "Der Dach und Fassaden Check kostet {preis:dach-check} für Gebäude bis 500 m² Dachfläche. Darüber kommen {preis:dach-m2-zuschlag} je m² dazu. Alle Preise stehen auf der Seite [Preise](/preise).",
       "packages": [
         {
           "name": "Dach und Fassaden Check",
@@ -224,7 +224,7 @@
     {
       "type": "links",
       "source": "related",
-      "title": "Passend zum Dach: Branchen, Regionen und weitere Leistungen",
+      "title": "Passend zur Dachinspektion: Branchen, Regionen, Ratgeber",
       "items": [
         { "label": "Ratgeber: Dachinspektion Drohne Kosten", "href": "/ratgeber/dachinspektion-drohne-kosten", "text": "Kosten und Einflussgrößen im Überblick." },
         { "label": "Gebäudethermografie", "href": "/leistungen/gebaeudethermografie", "text": "Wärmebilder der Gebäudehülle in der Heizperiode." },

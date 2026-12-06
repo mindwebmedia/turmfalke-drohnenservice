@@ -3,10 +3,10 @@
 Inhalt: Szene zurücksetzen, Render Einstellungen, Materialien, Dunst als Node Gruppe,
 Himmel, Studio, Hilfen für Meshes. Die Drohne steht in drone.py, Landschaft und Gebäude in world.py.
 """
-import bpy, bmesh, math, random
+import bpy, bmesh, math, random, os
 from mathutils import Vector, Matrix, Euler
 
-RAW = '/home/claude/company/04_images/renders/raw'
+RAW = os.environ.get('TF_RAW', '/home/claude/company/04_images/renders/raw')
 BLEND = '/home/claude/company/04_images/renders/blend'
 
 

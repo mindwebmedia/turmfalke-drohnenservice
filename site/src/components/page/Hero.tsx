@@ -3,11 +3,11 @@ import type { Crumb, Page } from '@/content/types';
 import { cn } from '@/lib/cn';
 import { getPrice } from '@/lib/pricing';
 import { Breadcrumbs } from '@/components/layout/Breadcrumbs';
-import { formatDate } from '@/components/blocks/shared';
 import { CtaRow } from '@/components/ui/CtaLink';
 import { Inline } from '@/components/ui/Inline';
 import { PriceTag } from '@/components/ui/Price';
 import { Visual } from '@/components/ui/Visual';
+import { PageStamp } from './PageStamp';
 
 /**
  * Erster Bildschirm jeder Seite (Briefing Abschnitt 10, design-system.md 8.17, Apple Fassung).
@@ -28,7 +28,7 @@ export function Hero({ page, crumbs }: { page: Page; crumbs: readonly Crumb[] })
   const trustFollows = page.sections[0]?.type === 'trust';
   const bullets = !trustFollows && hero.bullets && hero.bullets.length > 0 ? hero.bullets : [];
   return (
-    <section data-hero data-tone="default" data-block="hero" className={cn('bg-bg text-ink', compact ? 'pb-6 lg:pb-10' : 'pb-section-sm')}>
+    <section data-hero data-tone="default" data-block="hero" aria-labelledby="seitentitel" className={cn('bg-bg text-ink', compact ? 'pb-6 lg:pb-10' : 'pb-section-sm')}>
       <div className={cn('mx-auto max-w-page px-gutter', compact ? 'pt-10 lg:pt-16' : 'pt-10 lg:pt-20')}>
         <div className={cn(crumbs.length > 1 ? 'hidden lg:mb-10 lg:flex lg:justify-center' : 'hidden')}>
           <Breadcrumbs crumbs={crumbs} />
@@ -39,7 +39,7 @@ export function Hero({ page, crumbs }: { page: Page; crumbs: readonly Crumb[] })
               <Inline text={hero.eyebrow} />
             </p>
           ) : null}
-          <h1 className={cn('tf-h1 text-ink', compact ? 'text-h2' : 'text-h1')}>
+          <h1 id="seitentitel" className={cn('tf-h1 text-ink', compact ? 'text-h2' : 'text-h1')}>
             <Inline text={hero.h1} hyphens />
           </h1>
           {hero.sub ? (
@@ -48,11 +48,10 @@ export function Hero({ page, crumbs }: { page: Page; crumbs: readonly Crumb[] })
             </p>
           ) : null}
           {page.type === 'article' && meta ? (
-            <p className="mt-4 flex flex-wrap justify-center gap-x-5 gap-y-1 text-sm text-ink-subtle">
-              {meta.author ? <span>Von {meta.author}</span> : null}
-              {meta.updatedAt || meta.publishedAt ? <span>Stand: {formatDate(meta.updatedAt ?? meta.publishedAt ?? '')}</span> : null}
+            <div className="mt-4 flex flex-wrap justify-center gap-x-5 gap-y-1 text-sm text-ink-subtle">
+              <PageStamp stand={meta.updatedAt ?? meta.publishedAt} author={meta.author} center />
               {meta.readingMinutes ? <span>Lesezeit: {meta.readingMinutes} Minuten</span> : null}
-            </p>
+            </div>
           ) : null}
           {bullets.length > 0 ? (
             <ul className="mt-6 flex flex-col items-center gap-x-8 gap-y-2 text-ink md:flex-row md:flex-wrap md:justify-center">

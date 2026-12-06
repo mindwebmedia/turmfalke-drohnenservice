@@ -1,4 +1,4 @@
-import type { ReactNode } from 'react';
+import { Suspense, type ReactNode } from 'react';
 import { PriceModeProvider } from '@/lib/price-mode';
 import { Footer } from './Footer';
 import { Header } from './Header';
@@ -14,7 +14,10 @@ export function SiteLayout({ children }: { children: ReactNode }) {
       <main id="inhalt" tabIndex={-1} className="outline-none">
         {children}
       </main>
-      <Footer />
+      {/* Eigene Suspense Grenze: die Fußzeile wird nach dem Inhalt hydriert (kürzere Tasks am Handy). */}
+      <Suspense fallback={null}>
+        <Footer />
+      </Suspense>
     </PriceModeProvider>
   );
 }

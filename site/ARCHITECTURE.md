@@ -44,9 +44,13 @@ Alle Befehle im Ordner `site`. Node 22.12 oder neuer.
 | `npm run check:preview` | prüft `preview-dist`: Dateizahl, Größe, relative Pfade, keine fremden Hosts |
 | `npm run qa:preview` / `npm run qa:next` | Prüfung im echten Browser (Playwright, Chrome), mit axe-core. Screenshots in `.qa/` |
 | `npm run qa:interaktiv` | Rechner, Anfragestrecke und Viewer im Browser (nach `npm run build:preview`), Screenshots in `.qa/interaktiv/` |
-| `npm run check` | alles außer Browser: validate, docs:check, boundaries, typecheck, Tests, beide Builds |
+| `npm run seo` | Next Build und SEO Prüfung des erzeugten HTML aller 52 Seiten (`scripts/seo-audit.py`, Regeln im Kopf der Datei und in `03_content/research-seo-2026.md`) |
+| `npm run seo:audit` | nur die SEO Prüfung auf dem vorhandenen Build (läuft in `npm run check`) |
+| `npm run seo:launch` | baut eine Kopie mit dem Schalter für den Livegang (`SITE_LAUNCH=1`) und prüft, dass dann Index, robots.txt und Kopfzeilen offen sind |
+| `npm run lighthouse` | wie `seo:launch`, danach Lighthouse am Handy für Startseite, eine Leistung, eine Region (`scripts/lighthouse.mjs`, Berichte in `.qa/lighthouse`) |
+| `npm run check` | alles außer Browser: validate, docs:check, boundaries, typecheck, Tests, beide Builds, SEO Prüfung |
 | `npm run qa` | beide Browserprüfungen (vorher bauen) |
-| `npm run gen` | Bildlisten aus `content/visuals.json` und `public/images` erzeugen (läuft vor dev, build, typecheck automatisch) |
+| `npm run gen` | Bildlisten aus `content/visuals.json` und `public/images` erzeugen, dazu `public/llms.txt` aus den Inhalten (läuft vor dev, build, typecheck automatisch) |
 | `npm run gen:icons` | Icon Pfade aus `src/content/icon-map.ts` erzeugen |
 | `npm run docs` / `npm run docs:check` | `SCHEMA.md` und `SLOTS.md` erzeugen oder auf Aktualität prüfen |
 | `npm run seed` | fehlende Inhaltsdateien anlegen (Beispielseite des Seitentyps aus `content/examples`, sonst kurzer Platzhalter). Überschreibt nie eine vorhandene Datei |
@@ -139,10 +143,14 @@ Gilt für `src/components`, `src/features`, `src/content`, `src/lib`, `src/seo`,
 - **Routing:** eine Route `src/app/[[...slug]]/page.tsx`. `generateStaticParams` liefert alle Slugs aus `content/pages`, `dynamicParams = false`. Jede Seite wird statisch erzeugt, unbekannte Adressen liefern 404.
 - **Fehlerseite:** `src/app/not-found.tsx` zeigt `content/pages/404.json`.
 - **Metadata:** `generateMetadata` aus `seo` der Seite (`src/seo/metadata.ts`): Title (absolut), Description, canonical, OpenGraph, Twitter, robots.
-- **launch:** Solange `launch` in `site.config.ts` false ist: Meta robots `noindex, nofollow` auf jeder Seite, `robots.txt` sperrt alles, Kopfzeile `X-Robots-Tag` (`next.config.ts`). Mit `launch: true`: Index frei, `robots.txt` nennt die Sitemap. Danke Seite, Fehlerseite und Seiten mit `seo.noindex` bleiben immer draußen.
-- **Sitemap:** `src/app/sitemap.ts`, alle indexierbaren Seiten.
-- **JSON-LD:** `src/seo/jsonld.ts`, ein `@graph` je Seite: `ProfessionalService` mit `areaServed` und ohne Bewertungen, `WebSite` (Startseite), `Service` (Leistungsseiten), `FAQPage` (wo ein Block `faq` steht), `BreadcrumbList`, `Article` (Ratgeber).
-- **Querverweise:** Leistungs, Branchen und Regionsseiten bekommen automatisch einen Block mit Links (`relatedGroups` in `src/content/page-index.ts`, Zuordnung `industries[...].services` in `site.config.ts`).
+- **launch:** Schalter `LAUNCH_DEFAULT` in `site.config.ts` (eine Stelle). Solange false: Meta robots `noindex, nofollow` auf jeder Seite, `robots.txt` sperrt alles, Kopfzeile `X-Robots-Tag` (`next.config.ts`). Mit true: Index frei, `robots.txt` erlaubt alles und nennt die Sitemap, keine Kopfzeile. Danke Seite, Fehlerseite und Seiten mit `seo.noindex` bleiben immer draußen. Zum Prüfen ohne Änderung der Datei: `SITE_LAUNCH=1` beim Build (nur Server, `npm run seo:launch`).
+- **Sitemap:** `src/app/sitemap.ts`, alle indexierbaren Seiten mit `lastmod` (Stand) und ihren Bildern (`image:image`, auf Übersichten auch die Bilder der Karten).
+- **JSON-LD:** `src/seo/jsonld.ts`, ein `@graph` je Seite, Knoten über `@id` verbunden: `Organization` (Marke, Logo, Kontakt, Rechtsträger), `ProfessionalService` (Ort, Bundesland, Land, `areaServed` mit Ländern und Städten, ohne Straße und `geo`, solange nicht bestätigt, ohne Bewertungen), `WebSite`, `WebPage` (AboutPage, ContactPage, CollectionPage je Seitentyp, mit Brotkrumen, Bild, Stand), `Service` (Leistungsseiten, `offers` je Paket mit `valueAddedTaxIncluded: false`), `Article` (Ratgeber), `FAQPage` (wo ein Block `faq` steht, Antworttext gleich dem sichtbaren Text), `BreadcrumbList`. Geprüft gegen schema.org (`scripts/data/schemaorg-vocab.json`, Version 29.4) in `npm run seo`.
+- **Stand und Herausgeber:** `siteConfig.editorial` (Stand der Leistungsseiten, Autor als Person erst nach Zustimmung von Joel, sonst die Marke). Sichtbar über `components/page/PageStamp.tsx` (Leistungsseiten am Ende, Ratgeber im ersten Bildschirm) mit `time datetime` und Link auf `/ueber-uns`.
+- **Gliederung für Suche und Vorleser:** Jede `section` im main hat `aria-labelledby` auf ihre Überschrift. `Section` bekommt `heading={block.title}`, `BlockHeader` setzt dieselbe id an die H2 (`src/lib/heading-id.ts`). Bilder mit Bildunterschrift sind `figure` mit `figcaption` (`Visual` mit `frame="plankopf"`, `PlanHeadRow`). Tabellen ohne eigene Unterschrift bekommen die Überschrift des Abschnitts als unsichtbare `caption`.
+- **Links:** `@shell/link` rendert in der Next Hülle immer ein `a` Element, auch intern (kein `next/link`, kein Prefetch). Grund: rund 150 hydrierte Links und vorab geladene Ziele kosteten am Handy über eine Sekunde Hauptthread. Seitenwechsel laden das fertige statische HTML.
+- **llms.txt:** `public/llms.txt` entsteht in `npm run gen` aus den Inhalten (`scripts/gen-llms.ts`). Google nutzt die Datei nicht, sie schadet nicht.
+- **Querverweise (Hub und Spoke):** Leistungs, Branchen und Regionsseiten bekommen automatisch einen Block mit Links, Ratgeber zeigen unter ihrer Linkliste passende Leistungen und weitere Ratgeber (`relatedGroups` und `relatedTitle` in `src/content/page-index.ts`, Zuordnung `industries[...].services` und `services[...].articles` in `site.config.ts`). Die Überschrift nennt das Thema der Seite, nie nur „Passend dazu“. `npm run seo` verlangt mindestens 3 eingehende Links aus dem Inhalt anderer Seiten.
 - **Parameter:** `useRouteParams` nutzt `useSearchParams`. Komponenten, die es verwenden, stehen in `<Suspense>` (siehe `FunnelLazy.tsx`). Die Seite bleibt statisch, der Teil entsteht im Browser.
 - **Schriften:** Sofia Sans und Sofia Sans Condensed (`@fontsource-variable/*`, nur latin und latin-ext). Next lädt sie über `next/font/local` in `src/app/layout.tsx` (vorgeladen, `font-display: swap`, Variablen `--ds-font-sans-next` und `--ds-font-display-next`). Die Vorschau nutzt die `@font-face` Regeln in `src/styles/fonts.css`. Kein `next/font/google`.
 - **TypeScript 5.9:** bewusst festgelegt. Next 15.5 prüft Typen mit der klassischen Compiler Schnittstelle. TypeScript 7 ist dafür nicht getestet.
@@ -362,6 +370,7 @@ Die Browserprüfungen hängen an Merkmalen der Komponenten und nicht an Texten. 
 
 - Fotos fehlen in `public/images`. Die 22 Fotos liegen nur bei Higgsfield, die Arbeitsumgebung erreicht die Bildserver nicht. Einmal `node scripts/pull-images.mjs` auf einem Rechner mit Internet, danach `npm run gen` und `npm run docs`. Bis dahin zeigt jeder Bildplatz sein Marken Visual (SVG aus `VisualPlaceholder.tsx`), Alternativtext und Kennzeichnung „Symbolbild, mit KI erzeugt“ stehen schon in `content/visuals.json`.
 - Formulare haben kein Ziel (`forms.endpoint` ist `null`). Es wird nichts gesendet.
+- Tempo am Handy: Lighthouse Performance 76 bis 82 (SEO, Barrierefreiheit, Best Practices je 100, LCP bis 2,2 s, CLS 0). Grenze ist die Total Blocking Time durch Laden und Hydrieren von React und Next. Messung und nächste Schritte: `03_content/SEO_AUDIT.md`, Abschnitt 4.
 - Kein ESLint eingerichtet. Typen prüft `tsc`, Regeln prüft `check:boundaries`.
 - Vorschaubild beim Teilen: heute `og-standard.png`. Sobald Fotos da sind, nimmt die Seite das Bild des ersten Bildschirms als WebP (siehe `FAKTEN_OFFEN.md` Nr. 32).
 - Die Karte des Einsatzgebiets (`einsatzgebiet-karte`) setzt die Orte nach gerundeten Koordinaten, ohne Kartengrundlage. Vor dem Livegang einmal gegen eine Karte prüfen.

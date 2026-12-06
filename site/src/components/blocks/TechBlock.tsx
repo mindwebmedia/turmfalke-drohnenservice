@@ -12,7 +12,7 @@ import { BlockCtas, BlockNote } from './shared';
  */
 export function TechBlock({ block }: { block: BlockOf<'tech'> }) {
   return (
-    <Section id={block.id} tone={block.tone} block="tech">
+    <Section id={block.id} heading={block.title} tone={block.tone} block="tech">
       <BlockHeader eyebrow={block.eyebrow} title={block.title} intro={block.intro} center />
       {block.visual ? (
         <Visual

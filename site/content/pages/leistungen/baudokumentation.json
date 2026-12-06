@@ -159,7 +159,7 @@
       "id": "preise",
       "tone": "muted",
       "title": "Was kostet die Baudokumentation mit Drohne?",
-      "intro": "Der Preis richtet sich nach dem Takt der Flüge. Jeder Preis gilt je Baustelle.",
+      "intro": "Das Baustellen Abo kostet {preis:baustellen-abo-monatlich} im Monat für einen Flug im Monat. Mehr Flüge kosten mehr, siehe Pakete. Jeder Preis gilt je Baustelle.",
       "packages": [
         {
           "name": "Baustellen Abo",
@@ -378,7 +378,7 @@
     {
       "type": "links",
       "source": "related",
-      "title": "Verwandte Leistungen, Branchen und Regionen",
+      "title": "Passend zur Baudokumentation: Branchen, Regionen, Ratgeber",
       "items": [
         {
           "label": "Drohnenvermessung",

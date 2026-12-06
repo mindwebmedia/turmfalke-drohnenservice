@@ -50,7 +50,9 @@ const RULES: Rule[] = [
   { pattern: /\.(?:pushState|replaceState)\s*\(/, problem: 'pushState und replaceState sind in der Vorschau verboten. Navigation über @shell/navigation' },
   { pattern: /(?<![\w$.])localStorage\b/, problem: 'localStorage nur über src/lib/storage.ts (mit try und catch)', except: (file) => file === 'src/lib/storage.ts' },
   { pattern: /(?<![\w$.])fetch\s*\(/, problem: 'fetch im gemeinsamen Code. Netzwerkzugriffe gehören in die Next Hülle (src/shell/next)' },
-  { pattern: /dangerouslySetInnerHTML/, problem: 'Kein HTML aus Inhalten. Texte laufen über die Komponente Inline' },
+  // Ausnahme svg-tree.ts: SVG Text der Marken Visuals aus eigenem Code (brand-visuals.ts), nie aus Inhalten. Als fertiger Text
+  // spart er am Handy Seitendaten und Hydrieren (SEO Lead, 06.12.2026, Lighthouse Total Blocking Time).
+  { pattern: /dangerouslySetInnerHTML/, problem: 'Kein HTML aus Inhalten. Texte laufen über die Komponente Inline', except: (file) => file === 'src/components/ui/svg-tree.ts' },
 ];
 
 const files = [...SHARED_DIRS.flatMap(walk), 'site.config.ts'];

@@ -41,7 +41,7 @@ export function ProcessBlock({ block }: { block: BlockOf<'process'> }) {
   );
   if (row) {
     return (
-      <Section id={block.id} tone={block.tone} block="process">
+      <Section id={block.id} heading={block.title} tone={block.tone} block="process">
         <BlockHeader eyebrow={block.eyebrow} title={block.title} intro={block.intro} center />
         {steps}
         <BlockNote text={block.note} center className="mt-10" />
@@ -50,7 +50,7 @@ export function ProcessBlock({ block }: { block: BlockOf<'process'> }) {
     );
   }
   return (
-    <Section id={block.id} tone={block.tone} block="process">
+    <Section id={block.id} heading={block.title} tone={block.tone} block="process">
       <div className="tf-split">
         <div className="tf-split__head">
           <BlockHeader eyebrow={block.eyebrow} title={block.title} intro={block.intro} />

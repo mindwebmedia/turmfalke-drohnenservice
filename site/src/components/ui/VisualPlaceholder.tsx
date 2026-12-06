@@ -1,5 +1,5 @@
 import { VISUAL_FUNCTIONS, hoehenlinien, type VisualOptions } from './brand-visuals';
-import { parseSvg, renderSvg, type SvgNode } from './svg-tree';
+import { parseSvg, renderSvgStatic, type SvgNode } from './svg-tree';
 import { VISUAL_SLOTS, type PlanHead } from './visual-slots';
 
 /**
@@ -67,5 +67,6 @@ export function VisualPlaceholder({ name, label, decorative = false, className }
   } else {
     props['aria-label'] = label ?? `${head.art}: ${head.motiv}`;
   }
-  return renderSvg(svgFor(name), `v-${name}-`, props);
+  // Inhalt als fertiger SVG Text (renderSvgStatic): weniger Seitendaten und weniger Arbeit beim Hydrieren am Handy.
+  return renderSvgStatic(svgFor(name), `v-${name}-`, props);
 }

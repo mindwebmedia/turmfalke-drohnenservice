@@ -1,4 +1,4 @@
-import { Fragment } from 'react';
+import { Fragment, Suspense } from 'react';
 import { IS_PREVIEW } from '@shell/env';
 import { breadcrumbs, hasAutoLinks } from '@/content/page-index';
 import type { Block, Crumb, Page, PageIndex, Tone } from '@/content/types';
@@ -8,6 +8,8 @@ import { CtaEmphasisProvider } from '@/components/ui/cta-emphasis';
 import { VisualBand } from '@/components/ui/VisualBand';
 import { BlockRenderer } from './BlockRenderer';
 import { Hero } from './Hero';
+import { PageStamp } from './PageStamp';
+import { pageStand } from '@/seo/metadata';
 
 /**
  * Leistungs, Branchen und Regionsseiten bekommen automatische Querverweise.
@@ -101,13 +103,26 @@ export function PageView({ page, index }: { page: Page; index: PageIndex }) {
             {/* Am Handy stehen die Brotkrumen am Ende der Seite, vor dem Abschlussblock (design-system.md 8.17). */}
             {crumbs.length > 1 && (last ? block.type === 'cta' : false) ? <MobileCrumbs crumbs={crumbs} /> : null}
             {block.band ? <VisualBand name={block.band} tone={block.tone ?? 'default'} /> : null}
-            <CtaEmphasisProvider value={emphasis}>
-              <BlockRenderer block={block} page={page} index={index} last={last} collapsed={afterPricing} />
-            </CtaEmphasisProvider>
+            {/*
+              Jeder Block ist eine eigene Suspense Grenze. Das HTML steht vollständig da (nichts wartet), aber React hydriert
+              die Blöcke einzeln in kurzen Schritten statt in einem langen Task. Das senkt am Handy die Total Blocking Time.
+            */}
+            <Suspense fallback={null}>
+              <CtaEmphasisProvider value={emphasis}>
+                <BlockRenderer block={block} page={page} index={index} last={last} collapsed={afterPricing} />
+              </CtaEmphasisProvider>
+            </Suspense>
             {crumbs.length > 1 && last && block.type !== 'cta' ? <MobileCrumbs crumbs={crumbs} /> : null}
           </Fragment>
         );
       })}
+      {page.type === 'service' ? (
+        <div data-tone="default" className="bg-bg">
+          <div className="mx-auto max-w-page px-gutter pb-10">
+            <PageStamp stand={pageStand(page)} author={page.meta?.author} center />
+          </div>
+        </div>
+      ) : null}
     </div>
   );
 }

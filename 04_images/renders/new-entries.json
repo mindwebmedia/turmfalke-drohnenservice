@@ -1,0 +1,114 @@
+[
+ {
+  "slot": "hero-pv-thermografie",
+  "file": "/images/hero-pv-thermografie.webp",
+  "width": 1800,
+  "height": 1200,
+  "alt": "Flachdach einer Gewerbehalle mit langen Reihen aufgeständerter Solarmodule senkrecht von oben im Vormittagslicht",
+  "label": "Symbolbild, 3D Rendering"
+ },
+ {
+  "slot": "hero-industrieinspektion",
+  "file": "/images/hero-industrieinspektion.webp",
+  "width": 1800,
+  "height": 1200,
+  "alt": "Dach einer Industriehalle aus der Luft mit Lüftungsgeräten, Rohrleitungen, Kabeltrasse, Lichtkuppeln und Wartungssteg",
+  "label": "Symbolbild, 3D Rendering"
+ },
+ {
+  "slot": "hero-luftaufnahmen",
+  "file": "/images/hero-luftaufnahmen.webp",
+  "width": 1800,
+  "height": 1200,
+  "alt": "Firmengelände mit Halle, Solardach, Bürogebäude, Hof und Parkplatz im warmen Abendlicht aus der Luft",
+  "label": "Symbolbild, 3D Rendering"
+ },
+ {
+  "slot": "hero-ratgeber",
+  "file": "/images/hero-ratgeber.webp",
+  "width": 1800,
+  "height": 1200,
+  "alt": "Schreibtisch von oben mit aufgeklapptem Laptop, Notizbuch mit leeren Seiten, Stift, Kaffeetasse und Akku",
+  "label": "Symbolbild, 3D Rendering"
+ },
+ {
+  "slot": "hero-ratgeber-pv-thermografie-kosten",
+  "file": "/images/hero-ratgeber-pv-thermografie-kosten.webp",
+  "width": 1800,
+  "height": 1200,
+  "alt": "Solaranlage in langen Modulreihen auf dem Flachdach einer Gewerbehalle senkrecht von oben",
+  "label": "Symbolbild, 3D Rendering"
+ },
+ {
+  "slot": "hero-ratgeber-drohnenvermessung-genauigkeit-kosten",
+  "file": "/images/hero-ratgeber-drohnenvermessung-genauigkeit-kosten.webp",
+  "width": 1800,
+  "height": 1200,
+  "alt": "Messmarke mit schwarz weißem Schachmuster auf Schotter, dahinter unscharf ein Baufeld mit Bagger und Erdhaufen",
+  "label": "Symbolbild, 3D Rendering"
+ },
+ {
+  "slot": "hero-ratgeber-drohnenflug-regeln-saarland-rheinland-pfalz",
+  "file": "/images/hero-ratgeber-drohnenflug-regeln-saarland-rheinland-pfalz.webp",
+  "width": 1800,
+  "height": 1200,
+  "alt": "Vereinfachte Drohne auf einer runden Startmatte am Rand eines Feldwegs senkrecht von oben",
+  "label": "Symbolbild, 3D Rendering"
+ },
+ {
+  "slot": "ablauf-flug",
+  "file": "/images/ablauf-flug.webp",
+  "width": 1800,
+  "height": 1200,
+  "alt": "Kleine, vereinfachte Drohne mit Ringrahmen fliegt vor einer Gewerbehalle mit Solaranlage auf dem Dach",
+  "label": "Symbolbild, 3D Rendering"
+ },
+ {
+  "slot": "ablauf-vorbereitung",
+  "file": "/images/ablauf-vorbereitung.webp",
+  "width": 1800,
+  "height": 1200,
+  "alt": "Startplatz am Feldweg von oben: Drohne auf runder Startmatte, daneben offener Koffer mit Akkus",
+  "label": "Symbolbild, 3D Rendering"
+ },
+ {
+  "slot": "ablauf-auswertung",
+  "file": "/images/ablauf-auswertung.webp",
+  "width": 1800,
+  "height": 1200,
+  "alt": "Arbeitsplatz zur Auswertung: Laptop mit abgewandtem Bildschirm, dahinter vereinfachte Drohne, Akku und Tasse",
+  "label": "Symbolbild, 3D Rendering"
+ },
+ {
+  "slot": "zwischen-pv-thermografie",
+  "file": "/images/zwischen-pv-thermografie.webp",
+  "width": 1800,
+  "height": 1200,
+  "alt": "Solarmodule in Nahaufnahme mit Staub am Rahmen, Vogelkot und einem feinen Sprung im Glas",
+  "label": "Symbolbild, 3D Rendering"
+ },
+ {
+  "slot": "zwischen-industrieinspektion",
+  "file": "/images/zwischen-industrieinspektion.webp",
+  "width": 1800,
+  "height": 1200,
+  "alt": "Flachdach in Nahaufnahme mit Blasen in der Dachbahn, Pfütze und offener Naht an einer Lichtkuppel",
+  "label": "Symbolbild, 3D Rendering"
+ },
+ {
+  "slot": "zwischen-ratgeber-drohnenvermessung-genauigkeit-kosten",
+  "file": "/images/zwischen-ratgeber-drohnenvermessung-genauigkeit-kosten.webp",
+  "width": 1800,
+  "height": 1200,
+  "alt": "Holzpflock mit rot weißer Markierung auf Schotter, dahinter unscharf ein Bagger und Erdhaufen",
+  "label": "Symbolbild, 3D Rendering"
+ },
+ {
+  "slot": "ueber-uns-ausruestung",
+  "file": "/images/ueber-uns-ausruestung.webp",
+  "width": 1800,
+  "height": 1200,
+  "alt": "Offener Transportkoffer mit Akkus, Fernsteuerung und Ersatzpropellern von oben am Feldweg",
+  "label": "Symbolbild, 3D Rendering"
+ }
+]
