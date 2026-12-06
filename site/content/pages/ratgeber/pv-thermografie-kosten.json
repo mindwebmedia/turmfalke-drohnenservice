@@ -127,7 +127,7 @@
           "content": [
             {
               "type": "p",
-              "text": "Bei {marke} kostet der PV Check Privat {preis:pv-check-privat} für Anlagen bis 30 kWp, zum Beispiel auf dem Einfamilienhaus. Der PV Check Gewerbe kostet {preis:pv-check-gewerbe} für Anlagen über 30 bis 100 kWp. Darüber kommen {preis:pv-kwp-zuschlag} je kWp über 100 kWp dazu. Für Solarparks ab 1 MWp gilt der PV Check Groß für {preis:pv-check-gross} je Einsatztag."
+              "text": "Bei {marke} kostet der PV Check Privat {preis:pv-check-privat} für Anlagen bis 30 kWp, zum Beispiel auf dem Einfamilienhaus. Im Sammeltermin ab drei Häusern im selben Ort sind es {preis:pv-check-sammeltermin} je Haus, weil die Anfahrt nur einmal anfällt. Der PV Check Gewerbe kostet {preis:pv-check-gewerbe} für Anlagen über 30 bis 100 kWp. Darüber kommen {preis:pv-kwp-zuschlag} je kWp über 100 kWp dazu. Für Solarparks ab 1 MWp gilt der PV Check Groß für {preis:pv-check-gross} je Einsatztag."
             },
             {
               "type": "p",

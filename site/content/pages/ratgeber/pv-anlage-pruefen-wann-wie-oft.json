@@ -213,7 +213,7 @@
           "content": [
             {
               "type": "p",
-              "text": "Bei {marke} kostet der PV Check Privat {preis:pv-check-privat} für Anlagen bis 30 kWp. Er enthält Wärmebild, Sichtbild, einen Kurzbericht mit Prioritätenliste und die Anfahrt bis 50 km ab {ort}. Der PV Check Gewerbe kostet {preis:pv-check-gewerbe} für Anlagen über 30 bis 100 kWp, darüber kommen {preis:pv-kwp-zuschlag} je kWp dazu. Solarparks ab 1 MWp fliegen wir für {preis:pv-check-gross} je Einsatztag."
+              "text": "Bei {marke} kostet der PV Check Privat {preis:pv-check-privat} für Anlagen bis 30 kWp. Er enthält Wärmebild, Sichtbild, einen Kurzbericht mit Prioritätenliste und die Anfahrt bis 50 km ab {ort}. Ab drei Häusern im selben Ort am selben Termin kostet der PV Check Privat im Sammeltermin {preis:pv-check-sammeltermin} je Haus. Der PV Check Gewerbe kostet {preis:pv-check-gewerbe} für Anlagen über 30 bis 100 kWp, darüber kommen {preis:pv-kwp-zuschlag} je kWp dazu. Solarparks ab 1 MWp fliegen wir für {preis:pv-check-gross} je Einsatztag."
             },
             {
               "type": "callout",

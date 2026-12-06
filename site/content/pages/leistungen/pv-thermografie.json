@@ -101,6 +101,7 @@
           "priceId": "pv-check-privat",
           "description": "Für PV Anlagen bis 30 kWp, zum Beispiel auf dem Einfamilienhaus.",
           "features": ["Wärmebild und Sichtbild der Anlage", "Kurzbericht mit Prioritätenliste", "Anfahrt bis 50 km ab {ort}"],
+          "note": "Mit Nachbarn im Sammeltermin: {preis:pv-check-sammeltermin} je Haus ab drei Häusern im selben Ort.",
           "cta": { "label": "Preis berechnen", "href": "/anfrage?leistung=pv-thermografie&kwp=10", "intent": "calculator" }
         },
         {
@@ -197,6 +198,10 @@
           "answer": "Für eine Anlage bis 30 kWp kostet der PV Check Privat {preis:pv-check-privat} mit Wärmebild, Sichtbild, Kurzbericht mit Prioritätenliste und Anfahrt bis 50 km ab {ort}. Privatkunden sehen über den Umschalter den Preis inklusive 19 % USt. Zum Vergleich: Das Vergleichsportal reduco.ai nennt für die Thermografie per Drohne auf dem Einfamilienhaus 250 bis 600 Euro brutto, das Fachportal photovoltaik.info 250 bis 500 Euro."
         },
         {
+          "question": "Wird es günstiger, wenn die Nachbarn mitmachen?",
+          "answer": "Ja. Ab drei Häusern im selben Ort am selben Termin kostet der PV Check Privat im Sammeltermin {preis:pv-check-sammeltermin} je Haus statt {preis:pv-check-privat}. Jedes Haus bekommt seinen eigenen Kurzbericht und seine eigene Rechnung. Nennen Sie die Adressen der Nachbarn einfach in der [Anfrage](/anfrage?leistung=pv-thermografie&kwp=10). Wir fliegen alle Dächer an einem sonnigen Vormittag nacheinander."
+        },
+        {
           "question": "Warum geht die PV Thermografie nur bei Sonne?",
           "answer": "Die PV Thermografie braucht Sonne, weil Auffälligkeiten nur an der laufenden Anlage warm werden. Erst unter Last heben sich auffällige Zellen, Zellstränge oder Module von ihren Nachbarn ab. Die Spezifikation IEC TS 62446-3 nennt mindestens 600 W/m² Einstrahlung, Wind unter 28 km/h und wenig Bewölkung. Bei zu wenig Einstrahlung können Auffälligkeiten unentdeckt bleiben. Passt das Wetter nicht, stimmen wir einen neuen Termin mit Ihnen ab."
         },
@@ -210,7 +215,7 @@
         },
         {
           "question": "Lohnt sich die Thermografie für eine kleine Anlage?",
-          "answer": "Auf einer kleinen Anlage lohnt sich die Thermografie vor allem bei einem Anlass: nach der Installation, vor Ende der Gewährleistung oder wenn der Ertrag sinkt. Ein Anbieter hält die Prüfung im Interview mit top agrar wegen der festen Grundkosten erst ab etwa 50 kW für lohnend. Für Anlagen bis 30 kWp gibt es bei uns den kleineren PV Check Privat mit Kurzbericht."
+          "answer": "Auf einer kleinen Anlage lohnt sich die Thermografie vor allem bei einem Anlass: nach der Installation, vor Ende der Gewährleistung oder wenn der Ertrag sinkt. Ein Anbieter hält die Prüfung im Interview mit top agrar wegen der festen Grundkosten erst ab etwa 50 kW für lohnend. Für Anlagen bis 30 kWp gibt es bei uns den kleineren PV Check Privat mit Kurzbericht, im Sammeltermin mit den Nachbarn wird er noch günstiger."
         },
         {
           "question": "Reicht eine eigene kleine Drohne, um die PV Anlage zu kontrollieren?",

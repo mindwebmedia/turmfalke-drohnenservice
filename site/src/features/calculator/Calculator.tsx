@@ -55,6 +55,13 @@ export function Calculator({ block }: CalculatorProps) {
   const placeLabel = travel.status === 'zone' || travel.status === 'beyond' ? (travel.placeLabel ?? travel.postalCode) : undefined;
   const subject = resultSubject(state, placeLabel);
   const total = quoteText(quote, mode);
+  const group = model.quantity?.entry?.group;
+  const entryUpTo = model.quantity?.entry?.upTo;
+  // Sammeltermin (Entscheidung Joel 06.12.2026): Hinweis nur im Bereich des Einstiegspakets, der Richtpreis bleibt je Objekt.
+  const groupHint =
+    group && entryUpTo !== undefined && state.quantity !== undefined && state.quantity <= entryUpTo
+      ? `**Sammeltermin:** Ab ${group.from} Häusern im selben Ort am selben Termin kostet der Check {preis:${group.price}} je Haus. Nennen Sie die Nachbarn einfach in der Anfrage.`
+      : undefined;
 
   // Ansage und Messpunkt erst, wenn die Eingaben eine Weile ruhen (Regler ziehen erzeugt viele Zwischenstufen).
   const settled = useDebounced(`${state.service}|${quote.net}|${quote.kind}|${total}`, 700);
@@ -207,6 +214,11 @@ export function Calculator({ block }: CalculatorProps) {
           </div>
           <QuoteLines quote={quote} mode={mode} />
           <QuoteNotes quote={quote} assumedText={ASSUMED_TRAVEL} />
+          {groupHint ? (
+            <p data-calculator-group className="rounded-md bg-brand-soft px-4 py-3 text-sm text-ink">
+              <Inline text={groupHint} />
+            </p>
+          ) : null}
           {block.note ? (
             <p className="text-sm text-ink-subtle">
               <Inline text={block.note} />

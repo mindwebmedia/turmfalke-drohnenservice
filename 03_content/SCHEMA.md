@@ -16,28 +16,28 @@ Das Dokument ist lang. Lesen Sie Abschnitt 1 bis 5 ganz, dann gezielt den Block 
 | 3. Felder der Seite | 144 bis 202 |
 | 4. CTA Objekt | 205 bis 227 |
 | 5. Texte: Auszeichnung, Platzhalter, Links | 230 bis 274 |
-| 6. Daten aus site.config.ts | 277 bis 360 |
-| 7. Icons | 363 bis 379 |
-| 8. Blöcke | 382 bis 989 |
-| 9. Inhaltsknoten | 992 bis 1055 |
-| 10. Bildplätze | 1058 bis 1066 |
-| 11. Validator | 1069 bis 1114 |
-| 12.1 Beispiel home (Startseite) | 1117 bis 1337 |
-| 12.2 Beispiel hub (Übersichtsseite) | 1340 bis 1402 |
-| 12.3 Beispiel service (Leistungsseite) | 1405 bis 1664 |
-| 12.4 Beispiel industry (Branchenseite) | 1667 bis 1780 |
-| 12.5 Beispiel region (Regionsseite) | 1783 bis 1891 |
-| 12.6 Beispiel pricing (Preisseite) | 1894 bis 1997 |
-| 12.7 Beispiel funnel (Anfragestrecke) | 2000 bis 2040 |
-| 12.8 Beispiel thanks (Danke Seite) | 2043 bis 2085 |
-| 12.9 Beispiel projects (Projekte) | 2088 bis 2193 |
-| 12.10 Beispiel tech (Technik) | 2196 bis 2321 |
-| 12.11 Beispiel article (Ratgeber) | 2324 bis 2485 |
-| 12.12 Beispiel about (Über uns) | 2488 bis 2570 |
-| 12.13 Beispiel partner (Partnerprogramm) | 2573 bis 2663 |
-| 12.14 Beispiel contact (Kontakt) | 2666 bis 2703 |
-| 12.15 Beispiel legal (Rechtstext) | 2706 bis 2753 |
-| 12.16 Beispiel notFound (Fehlerseite) | 2756 bis 2791 |
+| 6. Daten aus site.config.ts | 277 bis 361 |
+| 7. Icons | 364 bis 380 |
+| 8. Blöcke | 383 bis 990 |
+| 9. Inhaltsknoten | 993 bis 1056 |
+| 10. Bildplätze | 1059 bis 1067 |
+| 11. Validator | 1070 bis 1115 |
+| 12.1 Beispiel home (Startseite) | 1118 bis 1338 |
+| 12.2 Beispiel hub (Übersichtsseite) | 1341 bis 1403 |
+| 12.3 Beispiel service (Leistungsseite) | 1406 bis 1665 |
+| 12.4 Beispiel industry (Branchenseite) | 1668 bis 1781 |
+| 12.5 Beispiel region (Regionsseite) | 1784 bis 1892 |
+| 12.6 Beispiel pricing (Preisseite) | 1895 bis 1998 |
+| 12.7 Beispiel funnel (Anfragestrecke) | 2001 bis 2041 |
+| 12.8 Beispiel thanks (Danke Seite) | 2044 bis 2086 |
+| 12.9 Beispiel projects (Projekte) | 2089 bis 2194 |
+| 12.10 Beispiel tech (Technik) | 2197 bis 2322 |
+| 12.11 Beispiel article (Ratgeber) | 2325 bis 2486 |
+| 12.12 Beispiel about (Über uns) | 2489 bis 2571 |
+| 12.13 Beispiel partner (Partnerprogramm) | 2574 bis 2664 |
+| 12.14 Beispiel contact (Kontakt) | 2667 bis 2704 |
+| 12.15 Beispiel legal (Rechtstext) | 2707 bis 2754 |
+| 12.16 Beispiel notFound (Fehlerseite) | 2757 bis 2792 |
 
 <!-- anchor:arbeiten -->
 ## 1. So arbeiten Copy Agenten
@@ -285,6 +285,7 @@ Alle Beträge netto. „Vorschlag“ heißt: Preis mit Stern im Briefing, Joel m
 | Preis ID | Bezeichnung | Anzeige | Umfang | Status |
 | --- | --- | --- | --- | --- |
 | `pv-check-privat` | PV Check Privat | 335,29 € | bis 30 kWp | aus dem Briefing |
+| `pv-check-sammeltermin` | PV Check Privat im Sammeltermin | 209,24 € | je Haus bis 30 kWp, ab 3 Häusern im selben Ort am selben Termin | aus dem Briefing |
 | `pv-check-gewerbe` | PV Check Gewerbe | 690 € | über 30 bis 100 kWp | aus dem Briefing |
 | `pv-kwp-zuschlag` | je kWp über 100 kWp | 1,50 € je kWp |  | Vorschlag |
 | `pv-check-gross` | PV Check Groß | 2.500 € je Einsatztag | Parks ab 1 MWp | aus dem Briefing |

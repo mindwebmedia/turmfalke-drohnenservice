@@ -49,6 +49,7 @@
           "type": "ul",
           "items": [
             "PV Thermografie: {preis:pv-check-privat} für Anlagen bis 30 kWp (PV Check Privat), {preis:pv-check-gewerbe} bis 100 kWp (PV Check Gewerbe). Darüber kommen {preis:pv-kwp-zuschlag} je kWp dazu. Parks ab 1 MWp rechnen wir mit {preis:pv-check-gross} je Einsatztag.",
+            "PV Check Privat im Sammeltermin: {preis:pv-check-sammeltermin} je Haus, ab drei Häusern im selben Ort am selben Termin.",
             "Dachinspektion: {preis:dach-check} für Gebäude bis 500 m² Dachfläche. Darüber kommen {preis:dach-m2-zuschlag} je m² dazu. Das Wärmebild zum Dach kostet {preis:dach-waermebild} zusätzlich.",
             "Gebäudethermografie: {preis:waerme-check} für den Wärme Check Gebäude, nur in der Heizperiode.",
             "Vermessung und 3D Modell: {preis:aufmass-3d} für ein Gebäude oder bis 1 Hektar, Volumenberechnung inklusive. Jeder weitere Hektar kostet {preis:aufmass-hektar-zuschlag}.",
@@ -103,7 +104,7 @@
         },
         {
           "question": "Was kostet die Prüfung der PV Anlage auf dem Einfamilienhaus?",
-          "answer": "Für PV Anlagen bis 30 kWp kostet der PV Check Privat {preis:pv-check-privat} mit Wärmebild, Sichtbild und Kurzbericht mit Prioritätenliste. Die Anfahrt bis 50 km ab {ort} ist enthalten. Privatkunden sehen über den Umschalter den Preis inklusive 19 % USt. Über 30 kWp gilt der PV Check Gewerbe, alle Stufen nennt die Seite [PV Thermografie](/leistungen/pv-thermografie)."
+          "answer": "Für PV Anlagen bis 30 kWp kostet der PV Check Privat {preis:pv-check-privat} mit Wärmebild, Sichtbild und Kurzbericht mit Prioritätenliste. Die Anfahrt bis 50 km ab {ort} ist enthalten. Privatkunden sehen über den Umschalter den Preis inklusive 19 % USt. Machen mindestens drei Häuser im selben Ort am selben Termin mit, kostet der Check im Sammeltermin {preis:pv-check-sammeltermin} je Haus. Über 30 kWp gilt der PV Check Gewerbe, alle Stufen nennt die Seite [PV Thermografie](/leistungen/pv-thermografie)."
         },
         {
           "question": "Kostet ein Flug im Wohngebiet mehr?",

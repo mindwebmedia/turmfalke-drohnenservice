@@ -1,6 +1,7 @@
 /** Preislogik gegen die Zahlen aus Briefing Abschnitt 4. `npm test` */
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
+import { siteConfig } from '@config';
 import { estimate, formatEuro, toGross, unitLabel } from '@/lib/pricing';
 
 test('formatEuro: deutsche Schreibweise mit geschütztem Leerzeichen', () => {
@@ -29,6 +30,15 @@ test('PV: PV Check Privat bis 30 kWp, 399 € brutto (Entscheidung Joel 06.12.20
     assert.equal(result.kind, 'festpreis');
     assert.equal(result.proposed, false);
   }
+});
+
+test('PV: Sammeltermin 249 € brutto je Haus, ab 3 Häusern, nur bis 30 kWp (Entscheidung Joel 06.12.2026)', () => {
+  assert.equal(toGross(209.24), 249);
+  const group = siteConfig.services['pv-thermografie'].calc?.quantity?.entry?.group;
+  assert.equal(group?.from, 3);
+  assert.equal(group?.price, 'pv-check-sammeltermin');
+  // Der Rechner rechnet weiter je Objekt mit dem PV Check Privat, der Sammeltermin ist ein Hinweis.
+  assert.equal(estimate({ service: 'pv-thermografie', quantity: 10 }).net, 335.29);
 });
 
 test('PV: Festpreis PV Check Gewerbe über 30 bis 100 kWp', () => {

@@ -69,7 +69,15 @@ export interface CalcQuantity {
    * Kleines Einstiegspaket: Bis einschließlich dieser Menge gilt price statt des Grundpakets (Staffel nach Menge).
    * Beispiel PV: bis 30 kWp PV Check Privat, darüber PV Check Gewerbe bis 100 kWp, dann Zuschlag je kWp, ab 1 MWp Tagessatz.
    */
-  entry?: { upTo: number; price: PriceId };
+  entry?: {
+    upTo: number;
+    price: PriceId;
+    /**
+     * Sammeltermin: Ab from Objekten im selben Ort am selben Termin gilt price je Objekt.
+     * Der Rechner zeigt das als Hinweis und rechnet weiter mit einem Objekt (Entscheidung Joel 06.12.2026).
+     */
+    group?: { from: number; price: PriceId };
+  };
   /**
    * Schnellwahl in Alltagssprache für Rechner und Anfragestrecke (ergänzt vom Interaktiv Agenten).
    * value ist eine typische Größe in der Einheit der Menge. Die Werte sind Annahmen und ändern keinen Preis
@@ -95,6 +103,8 @@ export interface CalcModel {
 const prices = {
   // Entscheidung von Joel vom 06.12.2026: 399 € brutto für Anlagen bis 30 kWp (Einfamilienhaus), als Nettopreis gespeichert.
   'pv-check-privat': { label: 'PV Check Privat', amount: 335.29, unit: 'einmalig', kind: 'paket', scope: 'bis 30 kWp' },
+  // Entscheidung von Joel vom 06.12.2026: Sammeltermin 249 € brutto je Haus ab drei Häusern im selben Ort am selben Termin.
+  'pv-check-sammeltermin': { label: 'PV Check Privat im Sammeltermin', amount: 209.24, unit: 'einmalig', kind: 'paket', scope: 'je Haus bis 30 kWp, ab 3 Häusern im selben Ort am selben Termin' },
   'pv-check-gewerbe': { label: 'PV Check Gewerbe', amount: 690, unit: 'einmalig', kind: 'paket', scope: 'über 30 bis 100 kWp' },
   'pv-kwp-zuschlag': { label: 'je kWp über 100 kWp', amount: 1.5, unit: 'kwp', kind: 'zuschlag', proposed: true },
   'pv-check-gross': { label: 'PV Check Groß', amount: 2500, unit: 'einsatztag', kind: 'paket', scope: 'Parks ab 1 MWp' },
@@ -174,13 +184,13 @@ const services = {
     articles: ['pv-thermografie-kosten', 'pv-anlage-pruefen-wann-wie-oft', 'drohne-wohngebiet-datenschutz', 'drohnenflug-regeln-saarland-rheinland-pfalz'],
     icon: 'solar',
     priceFrom: 'pv-check-privat',
-    prices: ['pv-check-privat', 'pv-check-gewerbe', 'pv-kwp-zuschlag', 'pv-check-gross'],
+    prices: ['pv-check-privat', 'pv-check-sammeltermin', 'pv-check-gewerbe', 'pv-kwp-zuschlag', 'pv-check-gross'],
     calc: {
       base: 'pv-check-gewerbe',
       quantity: {
         id: 'kwp', label: 'Leistung der Anlage', unit: 'kWp', included: 100, extra: 'pv-kwp-zuschlag',
         min: 10, max: 20000, step: 10, default: 100, dayRate: { from: 1000, price: 'pv-check-gross' },
-        entry: { upTo: 30, price: 'pv-check-privat' },
+        entry: { upTo: 30, price: 'pv-check-privat', group: { from: 3, price: 'pv-check-sammeltermin' } },
         presets: [
           { id: 'einfamilienhaus', label: 'Einfamilienhaus', value: 10 },
           { id: 'gewerbedach', label: 'Gewerbedach', value: 100 },

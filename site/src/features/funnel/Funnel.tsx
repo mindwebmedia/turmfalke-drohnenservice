@@ -401,7 +401,7 @@ export function Funnel({ block }: FunnelProps) {
                 <InputField label="E-Mail" name="email" type="email" inputMode="email" autoComplete="email" enterKeyHint="next" value={contact.email} onChange={(email) => setContact({ ...contact, email })} error={errors.email} field="email" />
                 <InputField label="Telefon" name="telefon" type="tel" inputMode="tel" autoComplete="tel" enterKeyHint="next" value={contact.phone} onChange={(phone) => setContact({ ...contact, phone })} error={errors.phone} field="phone" />
               </div>
-              <InputField label="Nachricht" name="nachricht" optional multiline hint="Zum Beispiel Zufahrt, Ansprechpartner vor Ort oder Wunschtermin." value={contact.message} onChange={(message) => setContact({ ...contact, message })} />
+              <InputField label="Nachricht" name="nachricht" optional multiline hint={answers.service === 'pv-thermografie' ? 'Zum Beispiel Zufahrt, Wunschtermin oder Nachbarn für einen Sammeltermin.' : 'Zum Beispiel Zufahrt, Ansprechpartner vor Ort oder Wunschtermin.'} value={contact.message} onChange={(message) => setContact({ ...contact, message })} />
             </fieldset>
             {block.privacyNote ? (
               <p className="text-sm text-ink-muted">
