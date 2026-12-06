@@ -32,7 +32,7 @@ Alle Preise netto für Unternehmen. Privatkunden bekommen Bruttopreise angezeigt
 
 | Leistung | Seite | Paket und Richtpreis |
 |---|---|---|
-| PV Thermografie | /leistungen/pv-thermografie | PV Check Privat 335,29 € (399 € brutto, Anlagen bis 30 kWp: Wärmebild plus Sichtbild, Kurzbericht mit Prioritätenliste, Anfahrt bis 50 km inklusive, Entscheidung Joel 06.12.2026). PV Check Gewerbe 690 € (über 30 bis 100 kWp). PV Check Groß 2.500 € je Einsatztag (Parks, ab 1 MWp). Dazwischen 690 € plus 1,50 € je kWp über 100 kWp* |
+| PV Thermografie | /leistungen/pv-thermografie | PV Check Privat 335,29 € (399 € brutto, Anlagen bis 30 kWp: Wärmebild plus Sichtbild, Kurzbericht mit Prioritätenliste, Anfahrt bis 50 km inklusive, Entscheidung Joel 06.12.2026). Sammeltermin: 209,24 € je Haus (249 € brutto) ab 3 Häusern im selben Ort am selben Termin, bis 30 kWp, jedes Haus mit eigenem Kurzbericht und eigener Rechnung (Entscheidung Joel 06.12.2026). PV Check Gewerbe 690 € (über 30 bis 100 kWp). PV Check Groß 2.500 € je Einsatztag (Parks, ab 1 MWp). Dazwischen 690 € plus 1,50 € je kWp über 100 kWp* |
 | Inspektion von Dach und Fassade | /leistungen/dachinspektion | Dach und Fassaden Check 590 € (Gebäude bis 500 m² Dachfläche), größere Flächen plus 0,40 € je m²*, Wärmebild dazu plus 150 €* |
 | Gebäudethermografie | /leistungen/gebaeudethermografie | Wärme Check Gebäude 590 € (nur in der Heizperiode sinnvoll, früh morgens) |
 | Vermessung und Aufmaß | /leistungen/drohnenvermessung | Aufmaß und 3D Modell 790 € (ein Gebäude oder bis 1 Hektar, Volumenberechnung inklusive), jeder weitere Hektar plus 120 €* |
