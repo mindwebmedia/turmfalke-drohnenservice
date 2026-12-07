@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "engines": {
-    "node": ">=22.12.0"
+    "node": "22.x"
   },
   "dependencies": {
     "@fontsource-variable/sofia-sans": "^5.3.0",
@@ -42,7 +42,7 @@
     "build:preview": "npm run gen && vite build --config vite.config.ts && tsx scripts/check-preview.ts",
     "validate": "tsx scripts/validate.ts",
     "typecheck": "npm run gen && tsc --noEmit -p tsconfig.json && tsc --noEmit -p tsconfig.preview.json",
-    "gen": "tsx scripts/gen-visuals.ts && tsx scripts/gen-llms.ts && npm run --silent gen:travel",
+    "gen": "tsx scripts/gen-visuals.ts && tsx scripts/gen-llms.ts && tsx scripts/gen-og.ts && npm run --silent gen:travel",
     "gen:travel": "node src/features/shared/build-plz-table.mjs",
     "gen:icons": "tsx scripts/gen-icons.ts",
     "seed": "tsx scripts/seed-placeholders.ts",
@@ -54,7 +54,8 @@
     "docs": "tsx scripts/gen-docs.ts",
     "docs:check": "tsx scripts/gen-docs.ts --check",
     "check": "npm run validate && npm run docs:check && npm run check:boundaries && npm run typecheck && npm test && npm run test:validator && npm run build && npm run check:next && npm run seo:audit && npm run build:preview",
-    "qa": "npm run qa:preview && npm run qa:next",
+    "qa": "npm run qa:preview && npm run qa:next && npm run qa:golive",
+    "qa:golive": "python3 scripts/qa-golive.py",
     "test": "tsx --test --test-reporter=spec tests/*.test.ts",
     "test:validator": "python3 scripts/test-validator.py",
     "qa:interaktiv": "python3 scripts/qa-interaktiv.py",

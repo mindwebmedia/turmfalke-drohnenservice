@@ -20,7 +20,7 @@ import { plainText, plainTextAsShown } from '@/content/inline';
 import { breadcrumbs, isNoindex, registryRef } from '@/content/page-index';
 import type { Page, PageIndex } from '@/content/types';
 import type { VisualManifest } from '@/shell/contract';
-import { absoluteUrl, pageImage, pageStand, shareImage } from './metadata';
+import { absoluteUrl, pageImage, pageLastModified, pageStand, shareImage } from './metadata';
 
 export { pageStand };
 
@@ -112,7 +112,8 @@ function business(page: Page, visuals: VisualManifest): Node {
 }
 
 function website(): Node {
-  return { '@type': 'WebSite', '@id': WEBSITE_ID, name: siteConfig.brand.name, url: `${siteConfig.url}/`, inLanguage: siteConfig.locale, publisher: { '@id': ORG_ID } };
+  // name und alternateName: Google nutzt sie für den Namen der Website im Suchergebnis (Site names).
+  return { '@type': 'WebSite', '@id': WEBSITE_ID, name: siteConfig.brand.name, alternateName: siteConfig.brand.shortName, url: `${siteConfig.url}/`, inLanguage: siteConfig.locale, publisher: { '@id': ORG_ID } };
 }
 
 /** Autor für Ratgeber und Leistungsseiten: eine Person aus der Konfiguration, sonst die Marke. */
@@ -126,7 +127,6 @@ function author(page: Page): Node {
 function webPage(page: Page, visuals: VisualManifest, hasCrumbs: boolean): Node {
   const type = page.type === 'about' ? 'AboutPage' : page.type === 'contact' ? 'ContactPage' : page.type === 'hub' ? 'CollectionPage' : 'WebPage';
   const image = pageImage(page, visuals);
-  const stand = pageStand(page);
   const ref = registryRef(page.slug);
   return {
     '@type': type,
@@ -141,7 +141,7 @@ function webPage(page: Page, visuals: VisualManifest, hasCrumbs: boolean): Node 
     ...(image ? { primaryImageOfPage: { '@type': 'ImageObject', url: image.url, width: image.width, height: image.height, caption: image.alt } } : {}),
     ...(hasCrumbs ? { breadcrumb: { '@id': crumbsId(page) } } : {}),
     ...(page.meta?.publishedAt ? { datePublished: page.meta.publishedAt } : {}),
-    ...(stand ? { dateModified: stand } : {}),
+    dateModified: pageLastModified(page),
   };
 }
 
@@ -225,7 +225,9 @@ function service(page: Page, visuals: VisualManifest): Node | undefined {
 
 function article(page: Page, visuals: VisualManifest): Node | undefined {
   if (page.type !== 'article') return undefined;
-  const image = shareImage(page, visuals);
+  // Google empfiehlt mehrere Seitenverhältnisse: Bild des ersten Bildschirms (3 zu 2) und Vorschaubild (1,91 zu 1).
+  const images = [pageImage(page, visuals), shareImage(page, visuals)].filter((item): item is NonNullable<typeof item> => item !== undefined);
+  const urls = [...new Set(images.map((item) => item.url))];
   const stand = pageStand(page);
   return {
     '@type': 'Article',
@@ -240,7 +242,7 @@ function article(page: Page, visuals: VisualManifest): Node | undefined {
     ...(stand ? { dateModified: stand } : {}),
     author: author(page),
     publisher: { '@id': ORG_ID },
-    ...(image ? { image: [image.url] } : {}),
+    ...(urls.length > 0 ? { image: urls } : {}),
   };
 }
 

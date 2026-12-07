@@ -477,11 +477,12 @@ export const siteConfig = {
   },
 
   /**
-   * Ziel für Formulare (Anfragestrecke, Rückruf, Nachricht) in der Next Hülle.
-   * null = Versand ist noch nicht eingerichtet. Das Formular sagt das dann ehrlich und nennt Telefon und E-Mail.
-   * Die Vorschau versendet nie etwas.
+   * Ziel für Formulare (Anfragestrecke, Rückruf, Nachricht) in der Next Hülle: eigene Route /api/anfrage
+   * (src/app/api/anfrage/route.ts). Sie leitet an LEAD_WEBHOOK_URL und, falls eingerichtet, per Resend als E-Mail weiter.
+   * Ohne diese Umgebungsvariablen antwortet sie „unconfigured“, das Formular sagt das ehrlich und nennt Telefon und E-Mail.
+   * null = gar nicht senden. Die Vorschau versendet nie etwas.
    */
-  forms: { endpoint: null as string | null },
+  forms: { endpoint: '/api/anfrage' as string | null },
 
   /** Parameter der Anfragestrecke. Next: Query (?leistung=...), Vorschau: App State. */
   funnelParams: ['leistung', 'variante', 'kwp', 'm2', 'hektar', 'optionen', 'kunde', 'ort', 'objekt'],

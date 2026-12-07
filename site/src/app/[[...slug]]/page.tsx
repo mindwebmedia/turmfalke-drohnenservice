@@ -45,6 +45,7 @@ export async function generateMetadata({ params }: RouteProps): Promise<Metadata
       card: seo.image ? 'summary_large_image' : 'summary',
       title: seo.title,
       description: seo.description,
+      ...(seo.image ? { images: [{ url: seo.image.url, alt: seo.image.alt }] } : {}),
     },
   };
 }

@@ -26,6 +26,7 @@ Ausgabe: eine Zeile je Prüfung (OK oder FAIL), am Ende eine Zeile QA mit den Za
 """
 from __future__ import annotations
 
+import os
 import socket
 import subprocess
 import sys
@@ -107,9 +108,17 @@ def axe_scan(page: Page, name: str) -> None:
 
 
 def free_port() -> int:
-    with socket.socket() as sock:
-        sock.bind(("127.0.0.1", 0))
-        return sock.getsockname()[1]
+    """Freier Port. QA_PORT_RANGE (zum Beispiel 9000-9099) begrenzt die Wahl, sonst wählt das System."""
+    low, _, high = os.environ.get("QA_PORT_RANGE", "").partition("-")
+    candidates = range(int(low), int(high) + 1) if low.isdigit() and high.isdigit() else [0]
+    for candidate in candidates:
+        with socket.socket() as sock:
+            try:
+                sock.bind(("127.0.0.1", candidate))
+            except OSError:
+                continue
+            return sock.getsockname()[1]
+    raise RuntimeError(f"kein freier Port in {os.environ.get('QA_PORT_RANGE')}")
 
 
 def wait_for_server(port: int, timeout: float = 10.0) -> None:

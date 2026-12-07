@@ -26,7 +26,13 @@ im ersten HTML sehen (ohne JavaScript). Regeln und Quellen: 03_content/research-
               Leistungsseiten nennen den Preis im ersten Bildschirm und fragen „Was kostet“ in der ersten Hälfte,
               Ratgeber und Leistungsseiten tragen Stand (time datetime) und Autor, keine Gedankenstriche,
               höchstens drei gelbe Buttons, kein Button in der Kopfzeile
-  Dateien     sitemap.xml mit allen indexierbaren Seiten und ihren Bildern (image:image), robots.txt passend zu launch
+  Dateien     sitemap.xml mit allen indexierbaren Seiten, lastmod und ihren Bildern (image:image), robots.txt passend zu
+              launch, manifest.webmanifest mit Icons
+  Livegang    (ergänzt 07.12.2026) Title mit Marke und Hauptkeyword vorn, Vorschaubild 1200 × 630 als PNG oder JPEG mit
+              passenden Maßen, Twitter Karte groß, Favicons und Manifest im Kopf, Schrift und Bild mit Vorrang vorgeladen,
+              Zoom nicht gesperrt, interne Links ohne Schrägstrich am Ende, keine erfundene Anschrift und keine fremden
+              Adressen in den Daten, vercel.json mit Sicherheits Kopfzeilen und Weiterleitung auf www, next.config ohne
+              statischen Export (sonst fehlt /api/anfrage), Node Version als Hauptversion für Vercel
 
 Aufruf:  python3 scripts/seo-audit.py [--app-dir .next/server/app] [--launch] [--json] [--quiet]
 Ausgabe: eine Zeile je Befund (ERROR oder WARN, Seite, Regel, Text), am Ende eine Zeile SEO mit Zahlen.
@@ -42,6 +48,7 @@ import sys
 import unicodedata
 import xml.etree.ElementTree as ET
 from collections import defaultdict
+from datetime import date
 from pathlib import Path
 from urllib.parse import parse_qs, unquote, urlsplit
 
@@ -123,6 +130,39 @@ def read_launch() -> bool:
     if not match:
         match = re.search(r"const LAUNCH\s*=\s*(true|false)", CONFIG.read_text(encoding="utf8"))
     return bool(match and match.group(1) == "true")
+
+
+def read_brand() -> str:
+    match = re.search(r"const BRAND_NAME\s*=\s*'([^']+)'", CONFIG.read_text(encoding="utf8"))
+    return match.group(1) if match else ""
+
+
+def read_address_confirmed() -> dict[str, bool]:
+    """Welche Teile der Anschrift site.config.ts bestätigt (nicht null)."""
+    config = CONFIG.read_text(encoding="utf8")
+    out = {}
+    for key in ("street", "postalCode"):
+        match = re.search(rf"\b{key}:\s*(null|'[^']*')", config)
+        out[key] = bool(match and match.group(1) != "null")
+    return out
+
+
+def image_size(file: Path) -> tuple[int, int] | None:
+    """Breite und Höhe aus dem Kopf einer PNG oder JPEG Datei, ohne Zusatzpakete."""
+    data = file.read_bytes()
+    if data[:8] == b"\x89PNG\r\n\x1a\n":
+        return int.from_bytes(data[16:20], "big"), int.from_bytes(data[20:24], "big")
+    if data[:2] == b"\xff\xd8":
+        index = 2
+        while index < len(data) - 9:
+            if data[index] != 0xFF:
+                index += 1
+                continue
+            marker = data[index + 1]
+            if marker in (0xC0, 0xC1, 0xC2):
+                return int.from_bytes(data[index + 7:index + 9], "big"), int.from_bytes(data[index + 5:index + 7], "big")
+            index += 2 + int.from_bytes(data[index + 2:index + 4], "big")
+    return None
 
 
 def read_site_url() -> str:
@@ -280,6 +320,8 @@ class Audit:
         self.app_dir = app_dir
         self.launch = launch
         self.site_url = read_site_url()
+        self.brand = read_brand()
+        self.address = read_address_confirmed()
         self.pages = load_pages()
         self.vocab = Vocab(VOCAB_FILE)
         self.soups: dict[str, BeautifulSoup] = {}
@@ -343,6 +385,35 @@ class Audit:
             if DASHES.search(value):
                 report("ERROR", p, "gedankenstrich", f"{label} enthält einen Gedankenstrich")
 
+        viewport = (head.find("meta", attrs={"name": "viewport"}) or {}).get("content", "") if head.find("meta", attrs={"name": "viewport"}) else ""
+        if re.search(r"user-scalable\s*=\s*(no|0)|maximum-scale\s*=\s*1(\.0)?\b", viewport):
+            report("ERROR", p, "viewport", f"Zoom gesperrt: „{viewport}“")
+        if not head.find("meta", attrs={"name": "theme-color"}):
+            report("ERROR", p, "theme-color", "meta theme-color fehlt")
+        if self.brand and self.brand not in title:
+            report("ERROR", p, "title-marke", f"Marke „{self.brand}“ fehlt im Title")
+        keyword = data.get("seo", {}).get("primaryKeyword", "")
+        if keyword and not noindex and ptype not in ("legal", "notFound", "thanks", "home"):
+            front = fold(title.split(" | ")[0])
+            if not any(word in front for word in fold(keyword).split()):
+                report("ERROR", p, "title-keyword-vorn", f"kein Wort aus dem Hauptkeyword „{keyword}“ vor der Marke: „{title}“")
+        icons = [link for link in head.find_all("link") if "icon" in (link.get("rel") or [])]
+        if not any((link.get("href") or "").endswith(".svg") for link in icons) or not any((link.get("href") or "").endswith(".ico") for link in icons):
+            report("ERROR", p, "favicon", "Favicon als SVG und ICO fehlt im Kopf")
+        if not head.find("link", rel="apple-touch-icon"):
+            report("ERROR", p, "favicon", "apple-touch-icon fehlt")
+        if not head.find("link", rel="manifest"):
+            report("ERROR", p, "manifest", "Verweis auf das Web App Manifest fehlt")
+        for link in icons + head.find_all("link", rel="apple-touch-icon"):
+            href = link.get("href", "")
+            if href.startswith("/") and not (PUBLIC / href.lstrip("/").split("?")[0]).exists():
+                report("ERROR", p, "favicon", f"Datei fehlt: {href}")
+        if not any("font" == (link.get("as") or "") for link in head.find_all("link", rel="preload")):
+            report("ERROR", p, "schrift-vorladen", "keine Schrift mit rel=preload")
+        hero_img = body.select_one("[data-hero] img[fetchpriority='high']")
+        if hero_img is not None and not any((link.get("as") == "image") and (link.get("fetchpriority") or link.get("fetchPriority") or "").lower() == "high" for link in head.find_all("link", rel="preload")):
+            report("ERROR", p, "bild-vorladen", "Bild mit Vorrang ohne preload im Kopf")
+
         robots = [m.get("content", "") for m in head.find_all("meta", attrs={"name": "robots"})]
         has_noindex = any("noindex" in r for r in robots)
         if len(robots) > 1 and not (ptype == "notFound" and all("noindex" in r for r in robots)):
@@ -377,8 +448,22 @@ class Audit:
         og_image = meta.get("og:image", "")
         if og_image:
             local = urlsplit(og_image).path
+            if not og_image.startswith(self.site_url + "/"):
+                report("ERROR", p, "social", f"og:image ist keine absolute Adresse der Website: {og_image}")
             if not (PUBLIC / local.lstrip("/")).exists():
                 report("ERROR", p, "social", f"og:image Datei fehlt: {local}")
+            elif not noindex:
+                if not re.search(r"\.(png|jpe?g)$", local, re.I):
+                    report("ERROR", p, "social-bild", f"og:image als {Path(local).suffix}, Netzwerke lesen sicher nur PNG und JPEG")
+                size = image_size(PUBLIC / local.lstrip("/"))
+                if (meta.get("og:image:width"), meta.get("og:image:height")) != ("1200", "630"):
+                    report("ERROR", p, "social-bild", f"og:image {meta.get('og:image:width')} × {meta.get('og:image:height')}, erwartet 1200 × 630")
+                elif size and size != (1200, 630):
+                    report("ERROR", p, "social-bild", f"Datei {local} hat {size[0]} × {size[1]} px, Kopf sagt 1200 × 630")
+            if not noindex and meta.get("twitter:card") != "summary_large_image":
+                report("ERROR", p, "social", f"twitter:card ist „{meta.get('twitter:card')}“, erwartet summary_large_image")
+            if meta.get("twitter:image") and meta["twitter:image"] != og_image:
+                report("ERROR", p, "social", "twitter:image weicht von og:image ab")
         if ptype == "article" and meta.get("og:type") != "article":
             report("ERROR", p, "social", "Ratgeber ohne og:type article")
 
@@ -597,6 +682,8 @@ class Audit:
                 report("WARN", p, "link-href", f"ungewöhnlicher Link: {href}")
                 continue
             parts = urlsplit(href)
+            if parts.path != "/" and parts.path.endswith("/"):
+                report("ERROR", p, "link-schraegstrich", f"interner Link mit Schrägstrich am Ende (Umleitung): {href}")
             target = parts.path.rstrip("/") or "/"
             if target.startswith(("/_next/", "/images/")) or "." in target.rsplit("/", 1)[-1]:
                 if not (PUBLIC / target.lstrip("/")).exists() and not target.startswith("/_next/"):
@@ -718,6 +805,27 @@ class Audit:
         if contains_key(graph, {"aggregateRating", "review", "reviews", "award"}):
             report("ERROR", p, "jsonld-bewertung", "Bewertungen oder Auszeichnungen in den strukturierten Daten (Briefing: keine)")
         visible = fold(text_of(main)) if main is not None else ""
+        # Adressen in den Daten: nur die eigene Domain (keine Testserver, keine Vorschau Adressen von Vercel)
+        def urls(node):
+            if isinstance(node, dict):
+                for value in node.values():
+                    yield from urls(value)
+            elif isinstance(node, list):
+                for value in node:
+                    yield from urls(value)
+            elif isinstance(node, str) and node.startswith(("http://", "https://")):
+                yield node
+        for url in urls(graph):
+            host = urlsplit(url).netloc
+            if any(bad in host for bad in ("localhost", "127.0.0.1", "vercel.app")) or (self.site_url.split("//")[1].replace("www.", "") in host and not url.startswith(self.site_url)):
+                report("ERROR", p, "jsonld-adresse", f"Adresse gehört nicht in die Daten: {url}")
+            if url.startswith(self.site_url + "/") and re.search(r"\.(png|jpe?g|webp|svg)$", url) and not (PUBLIC / urlsplit(url).path.lstrip("/")).exists():
+                report("ERROR", p, "jsonld-bild", f"Bilddatei fehlt: {url}")
+        websites_all = find_nodes(graph, "WebSite", self.vocab)
+        if len(websites_all) != 1:
+            report("ERROR", p, "jsonld-website", f"{len(websites_all)} WebSite Knoten statt einem")
+        if len(find_nodes(graph, "FAQPage", self.vocab)) > 1:
+            report("ERROR", p, "jsonld-faq", "mehr als eine FAQPage")
 
         business = find_nodes(graph, "LocalBusiness", self.vocab)
         if len(business) != 1:
@@ -730,6 +838,12 @@ class Audit:
             for key in ("addressLocality", "addressCountry"):
                 if not address.get(key):
                     report("ERROR", p, "jsonld-unternehmen", f"PostalAddress ohne {key}")
+            if address.get("streetAddress") and not self.address.get("street"):
+                report("ERROR", p, "jsonld-unternehmen", "streetAddress in den Daten, site.config.ts bestätigt keine Straße")
+            if address.get("postalCode") and not self.address.get("postalCode"):
+                report("ERROR", p, "jsonld-unternehmen", "postalCode in den Daten, site.config.ts bestätigt keine Postleitzahl")
+            if node.get("geo") and not self.address.get("street"):
+                report("ERROR", p, "jsonld-unternehmen", "geo ohne bestätigte Anschrift")
         orgs = [n for n in graph if "Organization" in as_list(n.get("@type"))]
         if p == "/" and not orgs:
             report("ERROR", p, "jsonld-organisation", "Startseite ohne Organization")
@@ -756,6 +870,8 @@ class Audit:
                     for key in ("price", "priceCurrency"):
                         if offer.get(key) in (None, ""):
                             report("ERROR", p, "jsonld-angebot", f"Offer ohne {key}")
+                    if offer.get("priceCurrency") not in (None, "", "EUR"):
+                        report("ERROR", p, "jsonld-angebot", f"priceCurrency {offer.get('priceCurrency')}, erwartet EUR")
                     spec = offer.get("priceSpecification") or {}
                     if spec.get("valueAddedTaxIncluded") is not False:
                         report("ERROR", p, "jsonld-angebot", "priceSpecification ohne valueAddedTaxIncluded false (Nettopreise)")
@@ -805,6 +921,8 @@ class Audit:
                 for key in ("datePublished", "dateModified"):
                     if node.get(key) and not re.match(r"^\d{4}-\d{2}-\d{2}", node[key]):
                         report("ERROR", p, "jsonld-artikel", f"{key} „{node[key]}“ ist kein ISO Datum")
+                if node.get("datePublished") and node.get("dateModified") and node["dateModified"][:10] < node["datePublished"][:10]:
+                    report("ERROR", p, "jsonld-artikel", "dateModified liegt vor datePublished")
                 for author in as_list(node.get("author")):
                     if isinstance(author, dict) and not (author.get("name") or author.get("@id")):
                         report("ERROR", p, "jsonld-artikel", "author ohne name")
@@ -847,6 +965,8 @@ class Audit:
                 report("ERROR", p, "verwaist", f"nur {count} Seiten verlinken im Inhalt hierher (mit Kopf und Fuß {total}), mindestens {MIN_INBOUND}")
         self.check_sitemap()
         self.check_robots()
+        self.check_manifest()
+        self.check_deploy()
 
     def check_sitemap(self) -> None:
         file = self.app_dir / "sitemap.xml.body"
@@ -864,8 +984,12 @@ class Audit:
             loc = (url.findtext("s:loc", default="", namespaces=ns) or "").strip()
             listed[loc.rstrip("/")] = [i.text or "" for i in url.findall("image:image/image:loc", ns)]
             lastmod = url.findtext("s:lastmod", default=None, namespaces=ns)
-            if lastmod and not re.match(r"^\d{4}-\d{2}-\d{2}", lastmod):
+            if not lastmod:
+                report("ERROR", "/sitemap.xml", "sitemap-lastmod", f"{loc}: lastmod fehlt")
+            elif not re.match(r"^\d{4}-\d{2}-\d{2}", lastmod):
                 report("ERROR", "/sitemap.xml", "sitemap", f"lastmod „{lastmod}“ ist kein Datum")
+            elif lastmod[:10] > date.today().isoformat():
+                report("ERROR", "/sitemap.xml", "sitemap-lastmod", f"{loc}: lastmod {lastmod} liegt in der Zukunft")
         expected = {(self.site_url + page_path(slug)).rstrip("/") for slug, data in self.pages.items() if not is_noindex(data)}
         for missing in sorted(expected - set(listed)):
             report("ERROR", "/sitemap.xml", "sitemap", f"fehlt: {missing}")
@@ -902,6 +1026,78 @@ class Audit:
         config = (ROOT / "next.config.ts").read_text(encoding="utf8")
         if "X-Robots-Tag" not in config:
             report("ERROR", "next.config.ts", "robots", "X-Robots-Tag vor dem Livegang fehlt")
+
+    def check_manifest(self) -> None:
+        file = self.app_dir / "manifest.webmanifest.body"
+        if not file.exists():
+            report("ERROR", "/manifest.webmanifest", "manifest", "fehlt")
+            return
+        try:
+            manifest = json.loads(file.read_text(encoding="utf8"))
+        except json.JSONDecodeError as error:
+            report("ERROR", "/manifest.webmanifest", "manifest", f"kein gültiges JSON: {error}")
+            return
+        for key in ("name", "short_name", "start_url", "icons", "theme_color", "background_color", "lang"):
+            if not manifest.get(key):
+                report("ERROR", "/manifest.webmanifest", "manifest", f"{key} fehlt")
+        sizes = set()
+        for icon in manifest.get("icons", []):
+            file_icon = PUBLIC / icon.get("src", "").lstrip("/")
+            if not file_icon.exists():
+                report("ERROR", "/manifest.webmanifest", "manifest", f"Icon fehlt: {icon.get('src')}")
+                continue
+            real = image_size(file_icon)
+            if real and f"{real[0]}x{real[1]}" != icon.get("sizes"):
+                report("ERROR", "/manifest.webmanifest", "manifest", f"{icon.get('src')} ist {real[0]}x{real[1]}, angegeben {icon.get('sizes')}")
+            sizes.add(icon.get("sizes"))
+        for needed in ("192x192", "512x512"):
+            if needed not in sizes:
+                report("ERROR", "/manifest.webmanifest", "manifest", f"Icon {needed} fehlt")
+
+    def check_deploy(self) -> None:
+        """Einstellungen für Vercel: vercel.json, next.config.ts, Node Version, Route der Formulare."""
+        vercel = ROOT / "vercel.json"
+        if not vercel.exists():
+            report("ERROR", "vercel.json", "vercel", "fehlt")
+        else:
+            try:
+                config = json.loads(vercel.read_text(encoding="utf8"))
+            except json.JSONDecodeError as error:
+                report("ERROR", "vercel.json", "vercel", f"kein gültiges JSON: {error}")
+                config = {}
+            if config.get("framework") not in (None, "nextjs"):
+                report("ERROR", "vercel.json", "vercel", f"framework ist {config.get('framework')}")
+            keys = {h["key"].lower() for rule in config.get("headers", []) if rule.get("source") == "/(.*)" for h in rule.get("headers", [])}
+            for needed in ("strict-transport-security", "x-content-type-options", "referrer-policy", "permissions-policy", "content-security-policy"):
+                if needed not in keys:
+                    report("ERROR", "vercel.json", "vercel-kopfzeilen", f"{needed} fehlt für /(.*)")
+            for rule in config.get("headers", []):
+                for header in rule.get("headers", []):
+                    if header["key"].lower() == "content-security-policy":
+                        csp = header["value"]
+                        for directive in ("default-src 'self'", "object-src 'none'", "base-uri 'self'", "frame-ancestors"):
+                            if directive not in csp:
+                                report("ERROR", "vercel.json", "vercel-csp", f"„{directive}“ fehlt in der Content Security Policy")
+                        if "'unsafe-eval'" in csp:
+                            report("ERROR", "vercel.json", "vercel-csp", "unsafe-eval ist nicht nötig")
+            host = urlsplit(self.site_url).netloc
+            apex = host.replace("www.", "", 1)
+            redirect = [r for r in config.get("redirects", []) if any(c.get("type") == "host" and c.get("value") == apex for c in r.get("has", []))]
+            if not redirect or not redirect[0].get("destination", "").startswith(self.site_url + "/") or not redirect[0].get("permanent"):
+                report("ERROR", "vercel.json", "vercel-weiterleitung", f"dauerhafte Weiterleitung {apex} auf {self.site_url} fehlt")
+        next_config = (ROOT / "next.config.ts").read_text(encoding="utf8")
+        if re.search(r"output\s*:\s*['\"]export['\"]", next_config):
+            report("ERROR", "next.config.ts", "next-export", "output: 'export' baut keine Route /api/anfrage")
+        if re.search(r"trailingSlash\s*:\s*true", next_config):
+            report("ERROR", "next.config.ts", "next-schraegstrich", "trailingSlash true passt nicht zu canonical ohne Schrägstrich")
+        package = json.loads((ROOT / "package.json").read_text(encoding="utf8"))
+        node = package.get("engines", {}).get("node", "")
+        if not re.fullmatch(r"\d{2}\.x", node):
+            report("ERROR", "package.json", "node-version", f"engines.node „{node}“: Vercel wählt nur Hauptversionen, bitte zum Beispiel 22.x")
+        if not (ROOT / "src" / "app" / "api" / "anfrage" / "route.ts").exists():
+            report("ERROR", "src/app/api/anfrage", "formular", "Route der Formulare fehlt")
+        if not (self.app_dir / "api" / "anfrage").exists() and not (self.app_dir / "api" / "anfrage.body").exists():
+            report("WARN", "/api/anfrage", "formular", "Route nicht im Build gefunden (dynamisch, kein HTML)")
 
     # ---------------------------------------------------------------- Ablauf
     def run(self) -> int:
