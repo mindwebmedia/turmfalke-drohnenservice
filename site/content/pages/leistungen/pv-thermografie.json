@@ -31,6 +31,7 @@
     },
     {
       "type": "problem",
+      "visual": "problem-pv-thermografie",
       "id": "ausgangslage",
       "title": "PV Anlage prüfen: woran es in der Praxis scheitert",
       "intro": "Eine Anlage kann jahrelang weniger liefern, als sie könnte. Vom Boden aus sieht niemand, an welchen Modulen es liegt.",
@@ -79,6 +80,7 @@
     },
     {
       "type": "process",
+      "band": "ablauf-pv-thermografie",
       "id": "ablauf",
       "tone": "muted",
       "title": "So läuft die PV Thermografie ab: vier Schritte",

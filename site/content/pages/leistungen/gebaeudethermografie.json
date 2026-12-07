@@ -31,6 +31,7 @@
     },
     {
       "type": "problem",
+      "visual": "problem-gebaeudethermografie",
       "id": "ausgangslage",
       "title": "Thermografie am Haus: woran sie in der Praxis scheitert",
       "intro": "Wärmebilder sind schnell gemacht. Ob eine Bauthermografie etwas aussagt, hängt an Jahreszeit, Uhrzeit und Blickwinkel.",
@@ -74,6 +75,7 @@
     },
     {
       "type": "process",
+      "band": "ablauf-gebaeudethermografie",
       "id": "ablauf",
       "tone": "muted",
       "title": "So läuft die Gebäudethermografie ab: vier Schritte",

@@ -338,6 +338,7 @@
     },
     {
       "type": "faq",
+      "band": "band-ratgeber-pv-thermografie-kosten",
       "id": "faq",
       "title": "Häufige Fragen zu den Kosten der PV Thermografie",
       "items": [

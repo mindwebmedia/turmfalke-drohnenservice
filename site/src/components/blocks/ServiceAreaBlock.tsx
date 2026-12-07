@@ -56,18 +56,20 @@ export function ServiceAreaBlock({
     );
   return (
     <Section id={block.id} heading={block.title} tone={block.tone} block="serviceArea">
-      <div className="grid gap-10 lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)] lg:items-center lg:gap-16">
-        <div>
-          <BlockHeader
-            eyebrow={block.eyebrow}
-            title={block.title}
-            intro={block.intro}
-          />
-          <p className="flex max-w-[36rem] items-start gap-3 text-ink">
-            <span aria-hidden="true" className="tf-dot mt-[0.2rem]" />
+      <BlockHeader eyebrow={block.eyebrow} title={block.title} intro={block.intro} center />
+      <div className="grid gap-10 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:items-start lg:gap-16">
+        <div className="flex flex-col gap-6">
+          {block.visual ? (
+            <Visual name={block.visual} ratio="3 / 2" frame="plankopf" sizes="(min-width: 1024px) 42rem, 100vw" className="max-sm:hidden" />
+          ) : (
+            travel
+          )}
+        </div>
+        <div className="lg:pt-2">
+          <p className="flex max-w-[36rem] items-start gap-3 text-lg text-ink">
+            <span aria-hidden="true" className="tf-dot mt-[0.3rem]" />
             <span>
-              <span className="font-semibold">Basis {area.base}</span> (
-              {address.district}). Einsatzgebiet: {area.summary}.
+              <span className="font-semibold">Basis {area.base}</span> ({address.district}). Einsatzgebiet: {area.summary}.
             </span>
           </p>
           {block.hints && block.hints.length > 0 ? (
@@ -86,16 +88,11 @@ export function ServiceAreaBlock({
           <BlockNote text={block.note} />
           {regions.length > 0 ? (
             <nav aria-label="Orte im Einsatzgebiet" className="mt-8">
-              <h3 className="mb-2 font-sans text-sm font-semibold tracking-normal text-ink-subtle">
-                Seiten zu den Orten
-              </h3>
+              <h3 className="mb-2 font-sans text-sm font-semibold tracking-normal text-ink-subtle">Seiten zu den Orten</h3>
               <ul className="grid grid-cols-2 gap-x-6 sm:grid-cols-3">
                 {regions.map((region) => (
                   <li key={region.path}>
-                    <AppLink
-                      href={region.path}
-                      className="flex min-h-11 items-center font-medium text-ink underline-offset-[0.2em] hover:text-link hover:underline"
-                    >
+                    <AppLink href={region.path} className="flex min-h-11 items-center font-medium text-ink underline-offset-[0.2em] hover:text-link hover:underline">
                       {region.label}
                     </AppLink>
                   </li>
@@ -104,19 +101,6 @@ export function ServiceAreaBlock({
             </nav>
           ) : null}
           <BlockCtas cta={block.cta} secondaryCta={block.secondaryCta} />
-        </div>
-        <div className="flex flex-col gap-6">
-          {block.visual ? (
-            <Visual
-              name={block.visual}
-              ratio="3 / 2"
-              frame="plankopf"
-              sizes="(min-width: 1024px) 36rem, 100vw"
-              className="max-sm:hidden"
-            />
-          ) : (
-            travel
-          )}
         </div>
       </div>
     </Section>

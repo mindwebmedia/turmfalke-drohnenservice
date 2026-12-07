@@ -71,6 +71,23 @@ Joel: „Mach es ein bisschen im Apple Style, weil es zur Drohne passt.“ Und: 
 | Bewegung | dezente Einblendung beim Scrollen (Überschriften steigen 32 px auf, Bühnenbilder wachsen von 94 auf 100 %), nur Bewegung, keine Deckkraft, ohne Skript (`animation-timeline: view()`). Aus bei `prefers-reduced-motion`. | 7 (kein Einblenden) |
 | Bilder | groß und präsent: Bühnenbild im ersten Bildschirm, Bildbänder, Karten mit Bild. Bilder der Drohne zeigen die eigene neutrale Drohne, Zeile darunter „Symbolbild. Echte Aufnahmen der eigenen Maschine folgen.“ | 2.2 (Drohne nie Hauptbild), 6 |
 
+### 0.2 Go Live Fassung (07.12.2026, Joel: „mehr Apple like, viele schöne Bilder“)
+
+Geht 0.1 und den älteren Abschnitten vor, wo sie widersprechen. Umgesetzt im Branch `golive-design` (`site/src/styles/tokens.css`, `components.css`, `src/components/ui/PhotoTile.tsx`).
+
+| Thema | Neu | ersetzt |
+|---|---|---|
+| Flächen | Weiß und **Silbergrau `#F5F5F7`** im Wechsel (Token `surface-muted`, neutral, damit Fotos tragen). Nachtviolett als Bühne für ein dunkles Kapitel je Seite: Technik, auf der Startseite direkt gefolgt vom Wärmebild (ein gemeinsames dunkles Kapitel) | Papierviolett `#F4F3FB`, „nie zwei dunkle hintereinander“ für Technik plus Wärmebild |
+| Hauptbutton | **Pille in Ultraviolett `#502FB0`** mit weißer Schrift (8,84:1), auf der dunklen Bühne Helles Ultraviolett `#7552DB` (5,27:1). Signalgelb ist aus der Oberfläche genommen. Weiter höchstens drei Hauptbuttons je Seite, nie dauerhaft sichtbar | 3.3 Signalgelb |
+| Typografie | H1 40 bis 88 px, H2 34 bis 68 px, Laufweite −0,022 em (H1) und −0,018 em (H2), Zeilenhöhe 1,02. Unterzeilen 19 bis 26 px in Grau. Überschriften in Lesetexten (Ratgeber) 30 bis 44 px | 0.1 Typografie |
+| Bilder | Bühnenbild im ersten Bildschirm bis 1360 px breit (Handy randlos 1:1, Tablet 3:2, Desktop 16:9, Radius 32 px). Bildbänder ebenso breit. Kartenbilder Radius 28 px | 0.1 Bilder |
+| Fotokacheln | Übersichten (Leistungen, Branchen, Ratgeber, Orte) als Bento Raster aus Fotokacheln: Bild füllt die Kachel, Titel und Preis in Weiß unten links auf einem Schutzverlauf in Nachtviolett (unter dem Text mindestens 72 % deckend, Weiß dort mindestens 7:1). Querverweise als Fotostreifen. Karten der Anwendungsfälle nehmen das Bild der verlinkten Seite | Karten mit kleinem Bild, Textlisten |
+| Kennzeichnung | Glasschild oben links im Bild (Weiß auf Nachtviolett 62 %, 5,0:1), auf kleinen Flächen kurz: „KI Symbolbild“, „3D Rendering“, „Beispiel“. Unter großen Bildern die volle Zeile | weißes Schild unten links |
+| Icons | Nutzenblöcke ohne Icons (keine Icon Raster), Ablauf mit großen Ziffern statt Punkten und Linien | 8.19, Icons im Nutzenblock |
+| Lesetext | Freitext, Fragen und Antworten in einer zentrierten Lesespalte (46 rem und 50 rem), Kapitelkopf darüber | Überschrift links, Text rechts |
+| Fehlendes Bild | Marken Visual aus Code. Auf Fotokacheln und in Bildbändern im Ton Nacht, damit es wie ein Bild wirkt. Nie ein leerer Kasten | |
+| Neue Bildplätze | 41 Plätze für KI Fotos (Ausgangslage je Leistung und Branche, Ablauf je Leistung, Bildband je Ratgeber, Preise, Technik). Liste mit Format und Motiv: `04_images/neue-slots-golive.json` | |
+
 ---
 
 ## 1. Recherche

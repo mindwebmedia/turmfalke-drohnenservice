@@ -3,18 +3,18 @@ import { cn } from '@/lib/cn';
 /**
  * Alle Buttons an einer Stelle (design-system.md 8.1, Apple Fassung vom 04.12.2026).
  *
- *   action     Hauptbutton, Signalgelb, Pille. NUR „Preis berechnen“ (CTA mit intent calculator). Höchstens drei je Seite,
+ *   action     Hauptbutton, Pille in Ultraviolett (Go Live, vorher Signalgelb). NUR „Preis berechnen“ (CTA mit intent calculator). Höchstens drei je Seite,
  *              nur im Inhalt (erster Bildschirm, ein Block in der Mitte, Abschluss). Nie dauerhaft sichtbar: keine feste
  *              Leiste, kein Button in der Kopfzeile, nichts mit position fixed oder sticky.
  *   primary    Pille in Ultraviolett: Schritte und Absenden in Formularen („Weiter zu …“, „Festpreis anfordern“).
  *   secondary  Pille mit Rand in Ultraviolett: zweite Aktion in Formularen („Rückruf anfordern“), Anruf.
  *   ghost      Textbutton: „Zurück“, „Ändern“, „Alle Preise ansehen“. Ohne Unterstreichung, beim Zeigen unterstrichen.
  *   link       Link mit Pfeil wie „Mehr erfahren ›“ (CtaLink hängt das Zeichen als Icon an): zweite Aktionen und jede
- *              weitere „Preis berechnen“ Stelle, sobald auf der Seite schon drei gelbe Buttons stehen.
+ *              weitere „Preis berechnen“ Stelle, sobald auf der Seite schon drei Hauptbuttons stehen.
  *
  * Größen: md 48 px (Karten, Formulare), lg 52 px (erster Bildschirm, Blockende).
  * Zustände: Ruhe, Zeigen, Fokus (Ring aus base.css, folgt der Pille), Gedrückt (leicht kleiner), Gesperrt (auch aria-disabled).
- * Auf dunklen Blöcken wechseln die Farben über die Tokens von selbst (Flieder), Signalgelb bleibt.
+ * Auf dunklen Blöcken wechseln die Farben über die Tokens von selbst (Flieder, Hauptbutton Helles Ultraviolett).
  */
 export type ButtonVariant = 'action' | 'primary' | 'secondary' | 'ghost' | 'link';
 export type ButtonSize = 'md' | 'lg';

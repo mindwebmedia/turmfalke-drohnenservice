@@ -21,8 +21,8 @@
   /* ---------- Farben: Flächen ---------- */
   --ds-color-bg: #ffffff; /* Seitenhintergrund: reines Weiß (Planpapier) */
   --ds-color-surface: #ffffff; /* Karten, Kopfzeile */
-  --ds-color-surface-muted: #f4f3fb; /* Papierviolett: ruhige Fläche, Blöcke mit tone muted */
-  --ds-color-surface-strong: #e8e6f5; /* betonte Fläche, Tabellenkopf, gesperrte Buttons */
+  --ds-color-surface-muted: #f5f5f7; /* Silbergrau (Go Live 07.12.2026, vorher Papierviolett #f4f3fb): ruhige Fläche im Wechsel mit Weiß, neutral, damit Fotos tragen */
+  --ds-color-surface-strong: #e8e8ed; /* betonte Fläche, Tabellenkopf, gesperrte Buttons. ink-subtle darauf 5,0:1 */
   --ds-color-contrast: #171234; /* Nachtviolett: dunkle Fläche, Fußzeile. Gleich thermal-1 */
 
   /* ---------- Farben: Text ---------- */
@@ -33,7 +33,7 @@
   --ds-color-on-contrast-muted: #cecae6; /* 11,27:1 auf Nachtviolett */
 
   /* ---------- Farben: Linien ---------- */
-  --ds-color-line: #d9d6e9; /* Trennlinien, Kartenrand (Dekor, kein Pflichtkontrast) */
+  --ds-color-line: #dcdbe3; /* Trennlinien in Tabellen, Fragen, Formularen (Dekor, kein Pflichtkontrast) */
   --ds-color-line-strong: #8582a0; /* Rand von Eingabefeldern und Kacheln. 3,69:1 auf Weiß (WCAG 1.4.11) */
 
   /* ---------- Farben: Marke (Ultraviolett) ---------- */
@@ -49,12 +49,14 @@
   --ds-color-on-accent: #ffffff; /* 5,27:1 */
   --ds-color-accent-soft: #e9e4fe;
 
-  /* ---------- NEU Farben: Aktion (Signalgelb). Nur Hauptbutton „Preis berechnen“ ---------- */
-  --ds-color-action: #ffd60f; /* NEU Fläche des Hauptbuttons. Schrift darauf (on-action) 12,69:1 */
-  --ds-color-action-hover: #f2c50c; /* NEU 10,89:1 */
-  --ds-color-action-active: #e6b701; /* NEU 9,50:1 */
-  --ds-color-on-action: #171234; /* NEU Schrift auf Signalgelb */
-  --ds-color-action-edge: rgb(23 18 52 / 0.24); /* NEU Unterkante innen, gibt dem Button auf Weiß eine Kontur */
+  /* ---------- Farben: Aktion. Go Live (07.12.2026, Joel „mehr Apple like“): Pille in Ultraviolett statt Signalgelb ----------
+     Der Hauptbutton „Preis berechnen“ ist eine Pille in der Markenfarbe, wie jeder Vollbutton. Signalgelb ist aus der
+     Oberfläche genommen (Wert bleibt nur als Referenz in 02_design). Höchstens drei Hauptbuttons je Seite bleiben Regel. */
+  --ds-color-action: #502fb0; /* Ultraviolett. Weiß darauf 8,84:1 */
+  --ds-color-action-hover: #3e1f8f; /* 11,68:1 */
+  --ds-color-action-active: #2f1273; /* 14,43:1 */
+  --ds-color-on-action: #ffffff;
+  --ds-color-action-edge: transparent; /* keine Kontur: die Pille steht als Fläche */
 
   /* ---------- Farben: Zustände ---------- */
   --ds-color-focus: #7552db; /* sichtbarer Tastaturfokus. 5,27:1 auf Weiß, 3,73:1 neben Signalgelb */
@@ -92,25 +94,28 @@
   --ds-text-lg: 1.25rem; /* 20 px: Einleitung, Unterzeile im ersten Bildschirm */
   --ds-text-xl: 1.4375rem; /* 23 px */
   /* Apple Fassung (04.12.2026): wenige, klar getrennte Stufen. Große Überschriften kurz, eng gesetzt, mit engerer Laufweite. */
-  --ds-text-lead: clamp(1.1875rem, 1.05rem + 0.6vw, 1.5rem); /* 19 bis 24 px: Unterzeile im ersten Bildschirm und unter großen H2 */
-  --ds-text-h3: clamp(1.375rem, 1.25rem + 0.6vw, 1.75rem); /* 22 bis 28 px */
-  --ds-text-h2: clamp(2rem, 1.35rem + 3vw, 3.5rem); /* 32 bis 56 px */
-  --ds-text-h1: clamp(2.375rem, 1.2rem + 5.4vw, 5rem); /* 38 bis 80 px: erster Bildschirm, zentriert */
-  --ds-text-stat: clamp(2.25rem, 1.7rem + 2.4vw, 3.75rem); /* NEU große Zahl in einer Kachel: 36 bis 60 px */
+  --ds-text-lead: clamp(1.1875rem, 1.02rem + 0.75vw, 1.625rem); /* 19 bis 26 px: Unterzeile im ersten Bildschirm und unter großen H2 */
+  --ds-text-h3: clamp(1.375rem, 1.2rem + 0.8vw, 1.875rem); /* 22 bis 30 px */
+  --ds-text-h2: clamp(2.125rem, 1.25rem + 3.6vw, 4.25rem); /* 34 bis 68 px: Kapitelüberschrift (Go Live) */
+  --ds-text-h1: clamp(2.5rem, 1.05rem + 5.9vw, 5.5rem); /* 40 bis 88 px: erster Bildschirm, zentriert (Go Live) */
+  --ds-text-stat: clamp(2.25rem, 1.6rem + 2.8vw, 4rem); /* NEU große Zahl in einer Kachel: 36 bis 64 px */
+  --ds-text-tile: clamp(1.5rem, 1.2rem + 1.2vw, 2.25rem); /* Go Live: Titel auf einer Fotokachel, 24 bis 36 px */
+  --ds-text-tile-lg: clamp(1.875rem, 1.3rem + 2.2vw, 3.25rem); /* Go Live: Titel auf der großen Fotokachel, 30 bis 52 px */
   --ds-text-price: clamp(2.5rem, 2rem + 2.4vw, 3.5rem); /* NEU Preiszahl: 40 bis 56 px */
 
-  --ds-leading-tight: 1.04; /* H1, H2: eng, Apple Fassung */
+  --ds-leading-tight: 1.02; /* H1, H2: eng (Go Live) */
   --ds-leading-snug: 1.15; /* H3, große Texte in der Überschriftenschrift */
   --ds-leading-normal: 1.55; /* Fließtext */
-  --ds-tracking-display: -0.018em; /* NEU H1 und große Zahlen: engere Laufweite in großen Größen */
-  --ds-tracking-heading: -0.01em; /* H2 */
+  --ds-tracking-display: -0.022em; /* H1 und große Zahlen: enge Laufweite in großen Größen (Go Live) */
+  --ds-tracking-heading: -0.018em; /* H2 (Go Live) */
   --ds-tracking-button: 0em; /* NEU */
 
   /* ---------- Radius (Apple Fassung): weich und groß, Buttons als Pillen ---------- */
   --ds-radius-sm: 0.5rem; /* 8 px: Kennzeichnungen, Segmente, kleine Tasten */
   --ds-radius-md: 0.75rem; /* 12 px: Eingabefelder, Auswahlkacheln */
   --ds-radius-lg: 1.25rem; /* 20 px: Bilder, Karten */
-  --ds-radius-xl: 1.75rem; /* 28 px: Kacheln im Bento Raster, Bühnenbilder, Rechner, Menüs */
+  --ds-radius-xl: 1.75rem; /* 28 px: Kacheln im Bento Raster, Fotokacheln, Rechner, Menüs */
+  --ds-radius-2xl: 2rem; /* 32 px: Bühnenbilder (erster Bildschirm, Technik, Bildbänder) */
   --ds-radius-pill: 999px; /* Buttons, Umschalter, Punkte */
 
   /* ---------- Schatten: in Nachtviolett getönt. Karten haben keinen Schatten ---------- */
@@ -121,10 +126,11 @@
 
   /* ---------- Abstände und Maße ---------- */
   --ds-space-gutter: clamp(1rem, 4vw, 2rem); /* Rand links und rechts: 16 bis 32 px */
-  --ds-space-section: clamp(4.5rem, 2.75rem + 7vw, 8.5rem); /* Abstand über und unter einem Block: 72 bis 136 px. Weißraum statt Linien */
+  --ds-space-section: clamp(5rem, 2.9rem + 8vw, 10rem); /* Abstand über und unter einem Block: 80 bis 160 px. Weißraum statt Linien (Go Live) */
   --ds-space-section-sm: clamp(2.5rem, 1.75rem + 3vw, 4.5rem);
   --ds-space-head: clamp(2rem, 1.5rem + 2vw, 3.5rem); /* Abstand zwischen Blockkopf und Inhalt */
-  --ds-container: 75rem; /* größte Inhaltsbreite: 1200 px */
+  --ds-container: 75rem; /* Inhaltsbreite: 1200 px */
+  --ds-container-wide: 85rem; /* Go Live: Bühnenbilder und Fotoraster, 1360 px */
   --ds-container-narrow: 36rem; /* Lesebreite: rund 74 Zeichen je Zeile bei 18 px Sofia Sans */
   --ds-header-h: 3.5rem; /* Kopfzeile: 56 px auf allen Breiten. Ruhig, ohne Button (kein dauerhaft sichtbarer CTA) */
   --ds-tap: 3rem; /* kleinste Tippfläche: 48 px */
@@ -145,7 +151,22 @@
 
 /* Kopfzeile: Weiß, leicht durchscheinend (Apple Fassung). Ohne backdrop-filter bleibt sie deckend weiß. */
 :root {
-  --ds-color-header: color-mix(in oklab, var(--ds-color-surface) 84%, transparent);
+  --ds-color-header: color-mix(in oklab, var(--ds-color-surface) 80%, transparent);
+}
+
+/*
+ * Go Live (07.12.2026): Text auf Fotos. Weiße Schrift steht nur auf einem Schutzverlauf in Nachtviolett.
+ * Unter dem Text ist der Verlauf mindestens 72 % deckend: Weiß hat dort auch über einem weißen Bild mindestens 7:1.
+ * Die Werte wechseln nicht mit data-tone (Fotos sehen auf hellen und dunklen Flächen gleich aus).
+ */
+:root {
+  --ds-scrim-strong: rgb(23 18 52 / 0.84);
+  --ds-scrim-text: rgb(23 18 52 / 0.72);
+  --ds-scrim-soft: rgb(23 18 52 / 0.36); /* Übergang oberhalb des Texts */
+  --ds-scrim-clear: rgb(23 18 52 / 0);
+  --ds-on-photo: #ffffff;
+  --ds-on-photo-muted: rgb(255 255 255 / 0.86); /* auf 72 % Nachtviolett über Weiß: 5,3:1 */
+  --ds-glass: rgb(23 18 52 / 0.62); /* Kennzeichnung auf Fotos (Glasschild). Weiß darauf über Weiß 5,0:1 */
 }
 
 /* Verlauf der Wärmebild Skala in OKLab gemischt (gleichmäßige Helligkeit). Ältere Browser nutzen den Rückfall oben. */
@@ -160,7 +181,7 @@
  */
 [data-tone='muted'] {
   --ds-color-bg: var(--ds-color-surface-muted);
-  --ds-color-surface-strong: #dedbee; /* NEU eine Stufe dunkler, damit Tabellenköpfe auf Papierviolett sichtbar bleiben */
+  --ds-color-surface-strong: #e1e1e7; /* eine Stufe dunkler, damit Tabellenköpfe auf Silbergrau sichtbar bleiben. ink-subtle darauf 4,8:1 */
 }
 
 [data-tone='contrast'] {
@@ -191,8 +212,11 @@
   --ds-color-danger-soft: rgb(255 159 159 / 0.14); /* NEU im dunklen Ton */
   --ds-color-info: #d4c9fb; /* NEU im dunklen Ton */
   --ds-color-info-soft: rgb(255 255 255 / 0.08); /* NEU im dunklen Ton */
-  --ds-color-action-edge: rgb(23 18 52 / 0.3); /* NEU im dunklen Ton */
-  /* action, action-hover, action-active und on-action bleiben gleich: Signalgelb trägt auf Hell und Dunkel. */
+  /* Hauptbutton auf der dunklen Bühne: helles Ultraviolett, Weiß darauf 5,27:1 (Zeigen 5,98:1, Gedrückt 7,1:1) */
+  --ds-color-action: #7552db;
+  --ds-color-action-hover: #6a48d6;
+  --ds-color-action-active: #5e3cc8;
+  --ds-color-on-action: #ffffff;
 }
 
 /*

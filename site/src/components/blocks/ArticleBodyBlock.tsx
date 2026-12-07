@@ -17,12 +17,12 @@ export function ArticleBodyBlock({ block }: { block: BlockOf<'articleBody'> }) {
     <Section id={block.id} tone={block.tone} block="articleBody" compact label="Ratgeber">
       <div className="grid gap-10 lg:grid-cols-[minmax(0,40rem)_minmax(0,16rem)] lg:justify-between lg:gap-16">
         <article className="flex min-w-0 flex-col gap-10 lg:row-start-1">
-          <aside aria-label={plainText(block.summary.title ?? 'Kurz gesagt')} className="rounded-lg bg-brand-soft p-5 sm:p-6">
+          <aside aria-label={plainText(block.summary.title ?? 'Kurz gesagt')} className="tf-soft rounded-xl p-6 sm:p-8">
             <p className="mb-1.5 flex items-center gap-2.5 text-sm font-semibold text-brand">
               <span aria-hidden="true" className="tf-dot" />
               <Inline text={block.summary.title ?? 'Kurz gesagt'} />
             </p>
-            <p className="text-lg text-ink">
+            <p className="text-lg text-ink lg:text-xl lg:leading-normal">
               <Inline text={block.summary.text} />
             </p>
           </aside>
@@ -36,7 +36,7 @@ export function ArticleBodyBlock({ block }: { block: BlockOf<'articleBody'> }) {
 
           {sections.map((section) => (
             <section key={section.anchor} id={section.anchor} aria-labelledby={`${section.anchor}-titel`} className="flex flex-col gap-5">
-              <h2 id={`${section.anchor}-titel`} className="text-h2 text-ink">
+              <h2 id={`${section.anchor}-titel`} className="text-[clamp(1.875rem,1.35rem+1.9vw,2.75rem)] leading-[1.06] text-ink">
                 <Inline text={section.title} hyphens />
               </h2>
               <ContentNodes nodes={section.content} className="text-lg" tableCaption={section.title} />

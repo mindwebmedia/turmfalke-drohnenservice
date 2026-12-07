@@ -22,6 +22,7 @@
   "sections": [
     {
       "type": "problem",
+      "visual": "problem-branche-kommunen",
       "title": "Was Bauamt und Gebäudemanagement Zeit kostet",
       "items": [
         { "icon": "landmark", "title": "Viele Dächer, wenige Leute", "text": "Schule, Halle, Feuerwehrhaus, Bauhof: Jedes Dach will angesehen werden, aber nicht für jedes stehen Gerüst oder Hubsteiger bereit." },

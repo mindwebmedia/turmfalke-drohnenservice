@@ -8,7 +8,7 @@ import { Inline } from '@/components/ui/Inline';
 
 /**
  * Buttons am Ende eines Blocks (design-system.md 8.22): groß, unter dem Inhalt. center: zentriert unter einem zentrierten Kopf.
- * Ob die Hauptaktion gelb oder als Link mit Pfeil erscheint, entscheidet die Seite (CtaEmphasisProvider in PageView).
+ * Ob die Hauptaktion als Pille oder als Link mit Pfeil erscheint, entscheidet die Seite (CtaEmphasisProvider in PageView).
  */
 export function BlockCtas({ cta, secondaryCta, location = 'block', className, center = false }: { cta?: Cta; secondaryCta?: Cta; location?: TrackLocation; className?: string; center?: boolean }) {
   if (!cta && !secondaryCta) return null;

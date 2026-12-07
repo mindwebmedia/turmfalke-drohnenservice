@@ -22,6 +22,7 @@
   "sections": [
     {
       "type": "problem",
+      "visual": "problem-branche-dachdecker",
       "title": "Was Dachdecker vor dem ersten Angebot Zeit kostet",
       "items": [
         { "icon": "ruler", "title": "Aufmaß auf dem Dach", "text": "Beim klassischen Aufmaß steigt jemand aufs Dach und misst mit Maßband und Zollstock. Die Skizze wird danach im Büro übertragen." },

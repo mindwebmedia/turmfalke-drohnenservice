@@ -8,21 +8,21 @@ import { BlockCtas, BlockNote } from './shared';
 const ROW_COLUMNS: Record<number, string> = { 1: 'lg:grid-cols-1', 2: 'lg:grid-cols-2', 3: 'lg:grid-cols-3', 4: 'lg:grid-cols-4' };
 
 /**
- * Ablauf in Schritten (design-system.md 8.19, ruhige Fassung): nummerierte Liste, weil die Reihenfolge eine echte Folge ist.
- * Kleiner Punkt mit Ziffer, feine Linie zum nächsten Schritt, Dauer als leise Zeile.
- * Bis vier Schritte stehen am Desktop nebeneinander unter dem Kopf (kurz und ruhig), mehr Schritte untereinander neben dem Kopf.
+ * Ablauf in Schritten (Go Live, 07.12.2026): nummerierte Liste, weil die Reihenfolge eine echte Folge ist.
+ * Große Ziffer in Ultraviolett statt Punkt und Linie, darunter Titel, ein Satz und die Dauer als leise Zeile.
+ * Bis vier Schritte nebeneinander unter einem zentrierten Kopf, mehr Schritte untereinander neben dem Kopf.
  */
 export function ProcessBlock({ block }: { block: BlockOf<'process'> }) {
   const row = block.steps.length <= 4;
   const steps = (
-    <ol className={cn('tf-steps flex flex-col gap-8', row ? cn('tf-steps--row lg:grid lg:gap-8', ROW_COLUMNS[block.steps.length]) : 'max-w-[38rem]')}>
+    <ol data-reveal className={cn('grid gap-10', row ? cn('sm:grid-cols-2 sm:gap-x-10 lg:gap-x-12', ROW_COLUMNS[block.steps.length]) : 'max-w-[38rem] gap-12')}>
       {block.steps.map((step, index) => (
-        <li key={index} className={cn('grid grid-cols-[2rem_minmax(0,1fr)] gap-x-5', row && 'lg:flex lg:flex-col lg:gap-4')}>
-          <span aria-hidden="true" className="relative z-[1] inline-flex size-8 items-center justify-center rounded-pill bg-brand font-display text-base leading-none font-bold text-on-brand">
+        <li key={index} className={cn('flex gap-5', row ? 'flex-col sm:gap-4' : 'flex-row')}>
+          <span aria-hidden="true" className="tf-stepnum shrink-0">
             {index + 1}
           </span>
-          <div className="flex flex-col gap-1 pt-0.5">
-            <h3 className="text-[1.3125rem] leading-snug text-ink">
+          <div className="flex flex-col gap-1.5">
+            <h3 className="text-[1.375rem] leading-snug text-ink lg:text-[1.5rem]">
               <span className="sr-only">Schritt {index + 1}: </span>
               <Inline text={step.title} hyphens />
             </h3>
@@ -30,7 +30,7 @@ export function ProcessBlock({ block }: { block: BlockOf<'process'> }) {
               <Inline text={step.text} />
             </p>
             {step.duration ? (
-              <p className="text-sm font-medium text-ink-subtle">
+              <p className="pt-1 text-sm font-semibold text-ink">
                 <Inline text={step.duration} />
               </p>
             ) : null}
@@ -44,7 +44,7 @@ export function ProcessBlock({ block }: { block: BlockOf<'process'> }) {
       <Section id={block.id} heading={block.title} tone={block.tone} block="process">
         <BlockHeader eyebrow={block.eyebrow} title={block.title} intro={block.intro} center />
         {steps}
-        <BlockNote text={block.note} center className="mt-10" />
+        <BlockNote text={block.note} center className="mt-12" />
         <BlockCtas cta={block.cta} secondaryCta={block.secondaryCta} center />
       </Section>
     );

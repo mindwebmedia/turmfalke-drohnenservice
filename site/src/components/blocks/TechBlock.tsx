@@ -12,18 +12,12 @@ import { BlockCtas, BlockNote } from './shared';
  */
 export function TechBlock({ block }: { block: BlockOf<'tech'> }) {
   return (
-    <Section id={block.id} heading={block.title} tone={block.tone} block="tech">
+    <Section id={block.id} heading={block.title} tone={block.tone} block="tech" width={block.visual ? 'wide' : 'page'}>
       <BlockHeader eyebrow={block.eyebrow} title={block.title} intro={block.intro} center />
       {block.visual ? (
-        <Visual
-          name={block.visual}
-          ratio="16 / 9"
-          frame="plankopf"
-          sizes="(min-width: 1280px) 75rem, 100vw"
-          className="tf-stage mb-section-sm"
-        />
+        <Visual name={block.visual} ratio="16 / 9" frame="plankopf" sizes="(min-width: 1360px) 85rem, 100vw" className="tf-stage mb-section-sm" />
       ) : null}
-      <div className="flex flex-col gap-12 lg:gap-16">
+      <div className="mx-auto flex max-w-page flex-col gap-12 lg:gap-16">
         {block.groups.map((group, index) => {
           const spans = bentoSpans(group.specs.length);
           const halves = mobileHalves(group.specs.map((spec) => spec.value), spans);

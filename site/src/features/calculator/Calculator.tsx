@@ -98,7 +98,7 @@ export function Calculator({ block }: CalculatorProps) {
 
   return (
     <div className="grid gap-6 lg:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)] lg:items-start lg:gap-8" data-feature="calculator" data-calculator-service={state.service}>
-      <form noValidate onSubmit={onSubmit} aria-label="Angaben für den Richtpreis" className="relative flex flex-col gap-8 rounded-xl border border-line bg-surface p-5 sm:p-7">
+      <form noValidate onSubmit={onSubmit} aria-label="Angaben für den Richtpreis" className="tf-soft relative flex flex-col gap-8 rounded-xl p-5 sm:p-8">
         {choices.length > 1 ? (
           <ChoiceGroup
             legend="Welche Leistung brauchen Sie?"
@@ -181,7 +181,7 @@ export function Calculator({ block }: CalculatorProps) {
         />
 
         {/* Am Handy: der Preis bleibt beim Ausfüllen sichtbar. */}
-        <div data-calculator-bar className="sticky bottom-0 z-10 -mx-5 -mb-5 flex items-center justify-between gap-3 rounded-b-xl border-t border-line bg-surface px-5 py-3 shadow-up sm:-mx-7 sm:-mb-7 sm:px-7 lg:hidden">
+        <div data-calculator-bar className="tf-soft sticky bottom-0 z-10 -mx-5 -mb-5 flex items-center justify-between gap-3 rounded-b-xl border-t border-line px-5 py-3 shadow-up sm:-mx-8 sm:-mb-8 sm:px-8 lg:hidden">
           <p className="min-w-0 text-sm text-ink-muted">
             <span className="block">Richtpreis</span>
             <span className="font-display text-[1.625rem] leading-none font-bold text-ink">{quote.free ? 'kostenlos' : `${quote.from ? 'ab ' : ''}${formatEuro(amountFor(quote.net, mode))}`}</span>
@@ -203,7 +203,7 @@ export function Calculator({ block }: CalculatorProps) {
           tabIndex={-1}
           aria-labelledby={`${id}-result`}
           data-calculator-result
-          className="flex scroll-mt-[calc(var(--ds-header-h)+1rem)] flex-col gap-4 rounded-xl bg-surface p-5 shadow-[inset_0_0_0_2px_var(--ds-color-brand)] outline-none sm:p-6"
+          className="tf-soft flex scroll-mt-[calc(var(--ds-header-h)+1rem)] flex-col gap-4 rounded-xl p-5 outline-none sm:p-7"
         >
           <h3 id={`${id}-result`} className="font-sans text-base leading-snug font-semibold tracking-normal text-ink-muted">
             Ihr Richtpreis: <span className="text-ink">{keepUnits(subject)}</span>
@@ -215,7 +215,7 @@ export function Calculator({ block }: CalculatorProps) {
           <QuoteLines quote={quote} mode={mode} />
           <QuoteNotes quote={quote} assumedText={ASSUMED_TRAVEL} />
           {groupHint ? (
-            <p data-calculator-group className="rounded-md bg-brand-soft px-4 py-3 text-sm text-ink">
+            <p data-calculator-group className="tf-inset rounded-md px-4 py-3 text-sm text-ink">
               <Inline text={groupHint} />
             </p>
           ) : null}

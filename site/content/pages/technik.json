@@ -96,6 +96,7 @@
     },
     {
       "type": "richText",
+      "band": "band-technik-wetter",
       "id": "bedingungen",
       "tone": "muted",
       "title": "Wetter und Jahreszeit: wann welche Aufnahme gelingt",

@@ -31,6 +31,7 @@
     },
     {
       "type": "problem",
+      "visual": "problem-3d-modell",
       "id": "ausgangslage",
       "title": "Woran die Bestandsaufnahme am Gebäude oft scheitert",
       "intro": "Wer umbaut, saniert oder ein Angebot schreibt, braucht das Gebäude, wie es heute dasteht.",
@@ -75,6 +76,7 @@
     },
     {
       "type": "process",
+      "band": "ablauf-3d-modell",
       "id": "ablauf",
       "tone": "muted",
       "title": "3D Modell erstellen lassen: der Ablauf in vier Schritten",

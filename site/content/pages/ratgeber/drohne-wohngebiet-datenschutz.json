@@ -312,6 +312,7 @@
     },
     {
       "type": "faq",
+      "band": "band-ratgeber-drohne-wohngebiet-datenschutz",
       "id": "faq",
       "title": "Häufige Fragen zu Drohnen im Wohngebiet",
       "items": [

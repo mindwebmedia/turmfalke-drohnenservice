@@ -38,7 +38,7 @@
   --color-on-brand: var(--ds-color-on-brand);
   --color-brand-soft: var(--ds-color-brand-soft);
   --color-link: var(--ds-color-link);
-  /* Aktionsfarbe Signalgelb: nur für den Hauptbutton „Preis berechnen“ (button.ts, Variante action) */
+  /* Aktionsfarbe: Hauptbutton „Preis berechnen“ (button.ts, Variante action). Go Live: Ultraviolett statt Signalgelb */
   --color-action: var(--ds-color-action);
   --color-action-hover: var(--ds-color-action-hover);
   --color-action-active: var(--ds-color-action-active);
@@ -60,6 +60,8 @@
   --color-thermal-3: var(--ds-color-thermal-3);
   --color-thermal-4: var(--ds-color-thermal-4);
   --color-thermal-5: var(--ds-color-thermal-5);
+  --color-on-photo: var(--ds-on-photo);
+  --color-on-photo-muted: var(--ds-on-photo-muted);
 
   /* Schriftfamilien: font-sans, font-display, font-mono */
   --font-sans: var(--ds-font-sans);
@@ -96,12 +98,17 @@
   --text-h1--line-height: var(--ds-leading-tight);
   --text-price: var(--ds-text-price);
   --text-price--line-height: 1;
+  --text-tile: var(--ds-text-tile);
+  --text-tile--line-height: 1.05;
+  --text-tile-lg: var(--ds-text-tile-lg);
+  --text-tile-lg--line-height: 1.02;
 
   /* Radius: rounded-sm (8), rounded-md (12), rounded-lg (20), rounded-xl (28), rounded-pill */
   --radius-sm: var(--ds-radius-sm);
   --radius-md: var(--ds-radius-md);
   --radius-lg: var(--ds-radius-lg);
   --radius-xl: var(--ds-radius-xl);
+  --radius-2xl: var(--ds-radius-2xl);
   --radius-pill: var(--ds-radius-pill);
 
   /* Schatten: shadow-sm, shadow-md, shadow-lg, shadow-up (Preiszeile im Rechner) */
@@ -124,6 +131,7 @@
   /* Breiten: max-w-page, max-w-narrow */
   --container-page: var(--ds-container);
   --container-narrow: var(--ds-container-narrow);
+  --container-wide: var(--ds-container-wide);
 
   /* Bewegung: ease-ds */
   --ease-ds: var(--ds-ease);

@@ -22,6 +22,7 @@
   "sections": [
     {
       "type": "problem",
+      "visual": "problem-branche-architekten",
       "title": "Woran die Bestandsaufnahme im Büro hängt",
       "items": [
         { "icon": "clipboard", "title": "Pläne passen nicht zum Bau", "text": "Archivpläne zeigen den Stand der Genehmigung. Was seither an Anbauten, Dachaufbauten und Gelände verändert wurde, fehlt darin." },

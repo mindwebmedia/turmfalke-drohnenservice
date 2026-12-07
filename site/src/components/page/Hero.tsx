@@ -13,7 +13,7 @@ import { PageStamp } from './PageStamp';
  * Erster Bildschirm jeder Seite (Briefing Abschnitt 10, design-system.md 8.17, Apple Fassung).
  * Enthält die einzige H1 der Seite. Zentriert, sehr ruhig, klare Rangfolge:
  *
- *   kleine Zeile, große kurze H1, ein Satz darunter, „ab“ Preis (Leistungsseiten), Hauptbutton als gelbe Pille mit zweiter
+ *   kleine Zeile, große kurze H1, ein Satz darunter, „ab“ Preis (Leistungsseiten), Hauptbutton als violette Pille mit zweiter
  *   Aktion als Link mit Pfeil, eine kurze Zeile. Darunter, über die ganze Breite, ein großes Bild (Handy: randlos).
  *
  * Belege stehen als Vertrauensleiste direkt darunter. Nur wenn die Seite keine Vertrauensleiste hat,
@@ -29,13 +29,13 @@ export function Hero({ page, crumbs }: { page: Page; crumbs: readonly Crumb[] })
   const bullets = !trustFollows && hero.bullets && hero.bullets.length > 0 ? hero.bullets : [];
   return (
     <section data-hero data-tone="default" data-block="hero" aria-labelledby="seitentitel" className={cn('bg-bg text-ink', compact ? 'pb-6 lg:pb-10' : 'pb-section-sm')}>
-      <div className={cn('mx-auto max-w-page px-gutter', compact ? 'pt-10 lg:pt-16' : 'pt-10 lg:pt-20')}>
+      <div className={cn('mx-auto max-w-page px-gutter', compact ? 'pt-10 lg:pt-16' : 'pt-12 lg:pt-20')}>
         <div className={cn(crumbs.length > 1 ? 'hidden lg:mb-10 lg:flex lg:justify-center' : 'hidden')}>
           <Breadcrumbs crumbs={crumbs} />
         </div>
-        <div className="mx-auto flex max-w-[60rem] min-w-0 flex-col items-center text-center">
+        <div className="mx-auto flex max-w-[66rem] min-w-0 flex-col items-center text-center">
           {hero.eyebrow ? (
-            <p className="mb-3 text-base font-semibold text-brand lg:mb-4 lg:text-lg">
+            <p className="mb-3 text-lg font-semibold text-brand lg:mb-5 lg:text-xl">
               <Inline text={hero.eyebrow} />
             </p>
           ) : null}
@@ -43,7 +43,7 @@ export function Hero({ page, crumbs }: { page: Page; crumbs: readonly Crumb[] })
             <Inline text={hero.h1} hyphens />
           </h1>
           {hero.sub ? (
-            <p className="mt-5 max-w-[42rem] text-lead text-ink-muted lg:mt-6">
+            <p className="mt-5 max-w-[44rem] text-lead text-ink-muted lg:mt-7">
               <Inline text={hero.sub} />
             </p>
           ) : null}
@@ -81,7 +81,7 @@ export function Hero({ page, crumbs }: { page: Page; crumbs: readonly Crumb[] })
               location="hero"
               size="lg"
               center
-              className={cn(hero.priceFrom ? 'mt-6' : 'mt-8', 'lg:mt-9')}
+              className={cn(hero.priceFrom ? 'mt-6' : 'mt-8', 'lg:mt-10')}
             />
           ) : null}
           {hero.note ? (
@@ -90,16 +90,13 @@ export function Hero({ page, crumbs }: { page: Page; crumbs: readonly Crumb[] })
             </p>
           ) : null}
         </div>
-        {withVisual && hero.visual ? (
-          <Visual
-            name={hero.visual}
-            priority
-            frame="plankopf"
-            sizes="(min-width: 1280px) 68rem, 100vw"
-            className="tf-bleed tf-stage mt-10 lg:mx-auto lg:mt-16 lg:max-w-[68rem]"
-          />
-        ) : null}
       </div>
+      {/* Bühnenbild: breiter als der Text (bis 1360 px), am Handy randlos und quadratisch, Desktop 16 zu 9 (components.css). */}
+      {withVisual && hero.visual ? (
+        <div className="mx-auto max-w-wide px-gutter">
+          <Visual name={hero.visual} priority frame="plankopf" sizes="(min-width: 1360px) 85rem, 100vw" className="tf-bleed tf-stage mt-10 lg:mt-16" />
+        </div>
+      ) : null}
     </section>
   );
 }

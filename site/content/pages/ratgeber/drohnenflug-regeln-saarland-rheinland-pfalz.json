@@ -204,6 +204,7 @@
     },
     {
       "type": "faq",
+      "band": "band-ratgeber-drohnenflug-regeln-saarland-rheinland-pfalz",
       "id": "faq",
       "title": "Häufige Fragen zu den Regeln für Drohnenflüge",
       "items": [

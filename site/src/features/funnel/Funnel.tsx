@@ -458,7 +458,7 @@ export function Funnel({ block }: FunnelProps) {
 
   return (
     <div className="grid gap-6 lg:grid-cols-[minmax(0,1.7fr)_minmax(0,1fr)] lg:items-start lg:gap-8" data-feature="funnel" data-step={step} data-screen={index + 1}>
-      <form ref={formRef} noValidate onSubmit={onSubmit} aria-labelledby={`${id}-heading`} className="relative flex min-h-[calc(100svh-var(--ds-header-h)-1.5rem)] min-w-0 flex-col gap-6 rounded-xl border border-line bg-surface p-5 sm:p-8 lg:min-h-[min(44rem,calc(100svh-var(--ds-header-h)-3rem))]">
+      <form ref={formRef} noValidate onSubmit={onSubmit} aria-labelledby={`${id}-heading`} className="tf-soft relative flex min-h-[calc(100svh-var(--ds-header-h)-1.5rem)] min-w-0 flex-col gap-6 rounded-xl p-5 sm:p-9 lg:min-h-[min(44rem,calc(100svh-var(--ds-header-h)-3rem))]">
         <Progress step={step} progress={progress} titles={kitz ? Object.values(KITZ_TITLES) : titles} />
 
         <div className="flex flex-col gap-1.5">
@@ -516,7 +516,7 @@ export function Funnel({ block }: FunnelProps) {
       </form>
 
       <aside aria-label="Ihre Auswahl" className="flex flex-col gap-6 lg:sticky lg:top-[calc(var(--ds-header-h)+1.5rem)]">
-        <div className="rounded-xl bg-surface p-5 shadow-[inset_0_0_0_2px_var(--ds-color-brand)] sm:p-6">
+        <div className="tf-soft rounded-xl p-5 sm:p-7">
           <p className="text-sm font-semibold text-ink-muted">Ihre Auswahl</p>
           {answers.service ? (
             <>
@@ -588,7 +588,7 @@ function Estimate({ quote, kitz, answers, mode, placeLabel }: { quote: Quote; ki
   const quantity = service ? getCalcModel(service).quantity : undefined;
   const subject = [service ? siteConfig.services[service].label : '', quantity && answers.quantity !== undefined ? quantityText(answers.quantity, quantity.unit) : '', placeLabel ? `in ${placeLabel}` : ''].filter(Boolean).join(', ');
   return (
-    <section data-funnel-estimate aria-label={kitz ? 'Kosten' : 'Ihr Richtpreis'} className="flex flex-col gap-2 rounded-xl bg-muted p-4 sm:p-5">
+    <section data-funnel-estimate aria-label={kitz ? 'Kosten' : 'Ihr Richtpreis'} className="tf-inset flex flex-col gap-2 rounded-lg p-4 sm:p-5">
       <p className="text-sm font-semibold text-ink-muted">
         {kitz ? 'Kosten' : 'Ihr Richtpreis'}
         {subject ? <span className="font-normal">: {keepUnits(subject)}</span> : null}

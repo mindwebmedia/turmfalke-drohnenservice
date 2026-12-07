@@ -62,6 +62,7 @@
     },
     {
       "type": "problem",
+      "visual": "problem-baudokumentation",
       "title": "Woran Baudokumentation auf der Baustelle scheitert",
       "intro": "Der Bautenstand wird ständig gebraucht: im Bautagebuch, bei der Abschlagsrechnung, im Gespräch über einen Nachtrag. Belegt ist er selten.",
       "items": [
@@ -129,6 +130,7 @@
     },
     {
       "type": "process",
+      "band": "ablauf-baudokumentation",
       "id": "ablauf",
       "title": "So läuft die Baudokumentation mit Drohne ab: vier Schritte",
       "steps": [

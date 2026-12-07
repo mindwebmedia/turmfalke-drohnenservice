@@ -22,6 +22,7 @@
   "sections": [
     {
       "type": "problem",
+      "visual": "problem-branche-industrie",
       "title": "Was die Instandhaltung auf Dach und Anlage bremst",
       "items": [
         { "icon": "alert", "title": "Dächer mit Lichtbändern", "text": "Die DGUV nennt für Januar 2009 bis Februar 2023 insgesamt 183 tödliche Arbeitsunfälle durch Stürze von oder durch Dachflächen. In 146 Fällen brachen nicht tragfähige Bauteile wie Lichtbänder, Lichtkuppeln oder Dachplatten." },

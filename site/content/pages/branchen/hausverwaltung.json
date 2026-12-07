@@ -22,6 +22,7 @@
   "sections": [
     {
       "type": "problem",
+      "visual": "problem-branche-hausverwaltung",
       "title": "Was Verwaltungen bei Dach und Fassade unter Druck setzt",
       "items": [
         { "icon": "shield", "title": "Verkehrssicherung", "text": "Löst sich ein Ziegel und kommt jemand zu Schaden, geht es um die Unterhaltung des Dachs. Das Gesetz nimmt auch den in die Pflicht, der die Unterhaltung des Gebäudes übernommen hat." },

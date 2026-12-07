@@ -37,7 +37,7 @@ function sharedCta(packages: BlockOf<'pricing'>['packages']): Cta | undefined {
 
 /**
  * Preiskarten (design-system.md 8.5, ruhige Fassung): Name, Umfang, Preis, Inhalt. Karten als ruhige Flächen ohne Rand.
- * Keine gelben Buttons in den Karten: jede Karte hat einen dezenten Link, darunter steht EIN gemeinsamer Hauptbutton.
+ * Keine Hauptbuttons in den Karten: jede Karte hat einen dezenten Link, darunter steht EIN gemeinsamer Hauptbutton.
  * Keine hervorgehobene Karte und kein Band „beliebt“. Preise folgen dem Umschalter.
  */
 export function PricingBlock({ block }: { block: BlockOf<'pricing'> }) {

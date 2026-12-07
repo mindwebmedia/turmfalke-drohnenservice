@@ -16,6 +16,7 @@
   "sections": [
     {
       "type": "contact",
+      "band": "hero-kontakt",
       "id": "rueckruf",
       "title": "Rückruf anfordern: wir melden uns zur Wunschzeit",
       "intro": "Nennen Sie uns Ihre Nummer und eine Zeit, die Ihnen passt. Ein Stichwort zum Objekt hilft uns bei der Vorbereitung.",

@@ -307,6 +307,7 @@
     },
     {
       "type": "faq",
+      "band": "band-ratgeber-gebaeudethermografie-innen-oder-aussen",
       "id": "faq",
       "title": "Häufige Fragen zur Thermografie am Haus",
       "items": [

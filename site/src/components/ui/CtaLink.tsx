@@ -21,7 +21,7 @@ interface CtaLinkProps {
 }
 
 /**
- * Art des Buttons zu einem CTA: Signalgelb nur für die Hauptaktion „Preis berechnen“ (design-system.md 3.3).
+ * Art des Buttons zu einem CTA: Aktionsfarbe nur für die Hauptaktion „Preis berechnen“ (design-system.md 0.2, Go Live: Ultraviolett).
  * Eine Hauptaktion mit eigenem Wortlaut (Kitzrettung anfragen, kostenlos) wird Vollbutton in Ultraviolett.
  * Alles andere ist eine zweite Aktion: ruhiger Textlink mit Pfeil (Anruf als Rahmenbutton mit Telefon).
  */

@@ -10,7 +10,7 @@ import { PhoneLink } from '@/components/ui/PhoneLink';
  * Handlungsaufforderung (Apple Fassung): zentriert, große kurze Überschrift, ein Satz, darunter die Aktion.
  *
  * Als letzter Block der Seite ist er der Abschlussblock (design-system.md 8.18): hell, viel Weißraum, EIN Button
- * (gelbe Pille, wenn es die Hauptaktion ist), darunter die Telefonnummer als schlichte Zeile. Belege und zweite Aktion
+ * (Pille in der Aktionsfarbe, wenn es die Hauptaktion ist), darunter die Telefonnummer als schlichte Zeile. Belege und zweite Aktion
  * aus den Inhalten entfallen hier.
  *
  * Mitten auf der Seite ist er ein ruhiger Zwischenruf auf Papierviolett: Überschrift, Text, Button, zweite Aktion als

@@ -127,7 +127,7 @@
     {
       "type": "viewer",
       "id": "beispiel",
-      "tone": "muted",
+      "tone": "contrast",
       "title": "So sieht ein Befund im Wärmebild aus",
       "intro": "Schieben Sie den Regler und vergleichen Sie Foto und Wärmebild derselben PV Fläche.",
       "mode": "thermal-slider",
@@ -190,6 +190,7 @@
     },
     {
       "type": "process",
+      "band": "ablauf-vorbereitung",
       "id": "ablauf",
       "tone": "default",
       "title": "So läuft ein Einsatz ab: vier Schritte",
@@ -276,7 +277,7 @@
       "id": "branchen",
       "title": "Drohnenservice für Ihre Branche",
       "source": "industries",
-      "layout": "list"
+      "layout": "cards"
     },
     {
       "type": "serviceArea",
