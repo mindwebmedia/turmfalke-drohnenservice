@@ -14,8 +14,8 @@ Ein Projekt, eine Komponenten und Inhaltsbasis, zwei Ausgaben:
 | Hülle | `src/shell/next/` | `src/shell/preview/` |
 | Navigation | echte Pfade, Parameter als Query | Hash Namen, Parameter als App State |
 | Inhalte laden | Dateisystem zur Buildzeit, mit Schemaprüfung | `import.meta.glob`, gebündelt |
-| Bilder | `next/image` | `<img>` mit Dateien aus `preview-dist/images` |
-| Formulare | Versand an `forms.endpoint`, solange leer: ehrlicher Hinweis | nie Versand, Satz „Vorschau: Die Anfrage wird hier nicht versendet.“ |
+| Bilder | `<img>` mit Attributen aus `getImageProps` (Bildoptimierer von Next, ohne Client Komponente) | `<img>` mit Dateien aus `preview-dist/images` |
+| Formulare | POST an die eigene Route `/api/anfrage` (Webhook und optional E-Mail per Resend), ohne Umgebungsvariablen ehrlicher Hinweis mit Telefon | nie Versand, Satz „Vorschau: Die Anfrage wird hier nicht versendet.“ |
 
 ```
 content/pages/**/*.json ──┐
@@ -47,9 +47,10 @@ Alle Befehle im Ordner `site`. Node 22.12 oder neuer.
 | `npm run seo` | Next Build und SEO Prüfung des erzeugten HTML aller 52 Seiten (`scripts/seo-audit.py`, Regeln im Kopf der Datei und in `03_content/research-seo-2026.md`) |
 | `npm run seo:audit` | nur die SEO Prüfung auf dem vorhandenen Build (läuft in `npm run check`) |
 | `npm run seo:launch` | baut eine Kopie mit dem Schalter für den Livegang (`SITE_LAUNCH=1`) und prüft, dass dann Index, robots.txt und Kopfzeilen offen sind |
-| `npm run lighthouse` | wie `seo:launch`, danach Lighthouse am Handy für Startseite, eine Leistung, eine Region (`scripts/lighthouse.mjs`, Berichte in `.qa/lighthouse`) |
+| `npm run lighthouse` | wie `seo:launch`, danach Lighthouse für fünf Seiten in drei Modi: Handy (Standard), Handy streng (CPU Drosselung nach Rechenleistung) und Desktop (`scripts/lighthouse.mjs`, Berichte in `.qa/lighthouse`, Port `LIGHTHOUSE_PORT`) |
 | `npm run check` | alles außer Browser: validate, docs:check, boundaries, typecheck, Tests, beide Builds, SEO Prüfung |
-| `npm run qa` | beide Browserprüfungen (vorher bauen) |
+| `npm run qa:golive` | Kopfzeilen aus `vercel.json` im Browser (CSP mit 3D Viewer, Strecke, Kontakt) und Versand Ende zu Ende über einen lokalen Webhook |
+| `npm run qa` | alle drei Browserprüfungen (vorher bauen). Ports: `QA_PORT_RANGE=9000-9099` |
 | `npm run gen` | Bildlisten aus `content/visuals.json` und `public/images` erzeugen, dazu `public/llms.txt` aus den Inhalten (läuft vor dev, build, typecheck automatisch) |
 | `npm run gen:icons` | Icon Pfade aus `src/content/icon-map.ts` erzeugen |
 | `npm run docs` / `npm run docs:check` | `SCHEMA.md` und `SLOTS.md` erzeugen oder auf Aktualität prüfen |
@@ -119,9 +120,9 @@ site/
 | `@shell/link` | `AppLink` | `next/link` für interne Ziele | Hash Link, Anker auf derselben Seite als Button |
 | `@shell/navigation` | `usePathname`, `useRouteParams`, `useNavigate`, `useSetRouteParams` | `next/navigation`, Parameter als Query | App State, kein pushState |
 | `@shell/assets` | `assetUrl("images/x.webp")` | `/images/x.webp` | `./images/x.webp` |
-| `@shell/image` | `ShellImage` | `next/image` | `<img>` |
+| `@shell/image` | `ShellImage` | `<img>` aus `getImageProps` (srcset, sizes, lazy), Bild mit Vorrang mit `preload` | `<img>` |
 | `@shell/visuals` | `visualManifest` | alle Bilder | Bilder innerhalb der Dateigrenze |
-| `@shell/lead` | `submitLead(payload)` | POST an `forms.endpoint` oder Ergebnis `unconfigured` | immer Ergebnis `preview`, kein Netzwerk |
+| `@shell/lead` | `submitLead(payload)` | POST an `forms.endpoint` (`/api/anfrage`), Ergebnis `sent`, `unconfigured` (503 der Route) oder `error` | immer Ergebnis `preview`, kein Netzwerk |
 | `@shell/env` | `SHELL`, `IS_PREVIEW` | `next`, false | `preview`, true |
 
 ## 5. Regeln der gemeinsamen Basis
@@ -149,6 +150,9 @@ Gilt für `src/components`, `src/features`, `src/content`, `src/lib`, `src/seo`,
 - **Stand und Herausgeber:** `siteConfig.editorial` (Stand der Leistungsseiten, Autor als Person erst nach Zustimmung von Joel, sonst die Marke). Sichtbar über `components/page/PageStamp.tsx` (Leistungsseiten am Ende, Ratgeber im ersten Bildschirm) mit `time datetime` und Link auf `/ueber-uns`.
 - **Gliederung für Suche und Vorleser:** Jede `section` im main hat `aria-labelledby` auf ihre Überschrift. `Section` bekommt `heading={block.title}`, `BlockHeader` setzt dieselbe id an die H2 (`src/lib/heading-id.ts`). Bilder mit Bildunterschrift sind `figure` mit `figcaption` (`Visual` mit `frame="plankopf"`, `PlanHeadRow`). Tabellen ohne eigene Unterschrift bekommen die Überschrift des Abschnitts als unsichtbare `caption`.
 - **Links:** `@shell/link` rendert in der Next Hülle immer ein `a` Element, auch intern (kein `next/link`, kein Prefetch). Grund: rund 150 hydrierte Links und vorab geladene Ziele kosteten am Handy über eine Sekunde Hauptthread. Seitenwechsel laden das fertige statische HTML.
+- **Vorschaubilder beim Teilen:** `scripts/gen-og.ts` (Teil von `npm run gen`) zeichnet je indexierbarer Seite ein PNG mit 1200 × 630 px nach `public/og/` (Marke, Zeile je Seitentyp, H1, Domain; Schriften als statische TTF in `assets/og/fonts`, erzeugt von `scripts/og-fonts.py`). Unveränderte Bilder werden übersprungen. `public/og/` liegt nicht im Repository und nicht in der Vorschau. Reihenfolge in `shareImage`: `seo.ogImage`, Karte, Bild des ersten Bildschirms, `og-standard`.
+- **Formulare:** `src/app/api/anfrage/route.ts` ist die einzige dynamische Route (alle Seiten bleiben statisch). Logik in `src/server/lead.ts`: Begrenzung je IP, gleiche Herkunft, JSON bis 32 KB, Prüfung mit zod, Honeypot und Zeitprüfung, Weitergabe an `LEAD_WEBHOOK_URL` (optional `LEAD_WEBHOOK_SECRET` als Bearer) und per Resend (`RESEND_API_KEY`, `LEAD_TO_EMAIL`, `LEAD_FROM_EMAIL`). Erfolg, sobald ein Weg annimmt. Ohne Variablen 503 `unconfigured`. Tests: `tests/lead-route.test.ts`, im Browser `scripts/qa-golive.py`.
+- **Vercel:** Root Directory `site`, Framework Next.js, `vercel.json` mit Sicherheits Kopfzeilen (CSP ohne `unsafe-eval`, auf `*.vercel.app` mit Vercel Toolbar), Cache für Bilder und Schriften, Weiterleitung ohne www auf www, Region `fra1`. Node `22.x` (`engines`). Der Build liest nur Dateien in `site/`. Checkliste: `GOLIVE.md` im Wurzelordner.
 - **llms.txt:** `public/llms.txt` entsteht in `npm run gen` aus den Inhalten (`scripts/gen-llms.ts`). Google nutzt die Datei nicht, sie schadet nicht.
 - **Querverweise (Hub und Spoke):** Leistungs, Branchen und Regionsseiten bekommen automatisch einen Block mit Links, Ratgeber zeigen unter ihrer Linkliste passende Leistungen und weitere Ratgeber (`relatedGroups` und `relatedTitle` in `src/content/page-index.ts`, Zuordnung `industries[...].services` und `services[...].articles` in `site.config.ts`). Die Überschrift nennt das Thema der Seite, nie nur „Passend dazu“. `npm run seo` verlangt mindestens 3 eingehende Links aus dem Inhalt anderer Seiten.
 - **Parameter:** `useRouteParams` nutzt `useSearchParams`. Komponenten, die es verwenden, stehen in `<Suspense>` (siehe `FunnelLazy.tsx`). Die Seite bleibt statisch, der Teil entsteht im Browser.
@@ -208,7 +212,7 @@ Beide Hüllen finden die Seite von selbst.
 | Neue Leistung | `site.config.ts`: `services` (Label, Icon, Preise, `calc`), Zuordnung in `industries`, Inhaltsdatei, Bildplatz |
 | Neues Icon | `src/content/icon-map.ts`, dann `npm run gen:icons` und `npm run docs` |
 | Neuer Bildplatz | `content/visuals.json`, dann `npm run docs` |
-| Livegang | `site.config.ts`: `LAUNCH = true`, vorher `FAKTEN_OFFEN.md` abarbeiten, `forms.endpoint` setzen |
+| Livegang | Checkliste `GOLIVE.md` im Wurzelordner: `LAUNCH_DEFAULT = true` in `site.config.ts`, Umgebungsvariablen für den Versand bei Vercel, vorher `FAKTEN_OFFEN.md` abarbeiten |
 
 ## 9. Für den UI Agenten
 
@@ -371,10 +375,10 @@ Die Browserprüfungen hängen an Merkmalen der Komponenten und nicht an Texten. 
 ## 15. Bekannte Lücken
 
 - Fotos fehlen in `public/images`. Die 22 Fotos liegen nur bei Higgsfield, die Arbeitsumgebung erreicht die Bildserver nicht. Einmal `node scripts/pull-images.mjs` auf einem Rechner mit Internet, danach `npm run gen` und `npm run docs`. Bis dahin zeigt jeder Bildplatz sein Marken Visual (SVG aus `VisualPlaceholder.tsx`), Alternativtext und Kennzeichnung „Symbolbild, mit KI erzeugt“ stehen schon in `content/visuals.json`.
-- Formulare haben kein Ziel (`forms.endpoint` ist `null`). Es wird nichts gesendet.
-- Tempo am Handy: Lighthouse Performance 76 bis 82 (SEO, Barrierefreiheit, Best Practices je 100, LCP bis 2,2 s, CLS 0). Grenze ist die Total Blocking Time durch Laden und Hydrieren von React und Next. Messung und nächste Schritte: `03_content/SEO_AUDIT.md`, Abschnitt 4.
+- Formulare: Die Route `/api/anfrage` steht, sendet aber erst, wenn bei Vercel `LEAD_WEBHOOK_URL` oder die drei Resend Variablen gesetzt sind (`GOLIVE.md`). Bis dahin sagt das Formular ehrlich, dass der Versand noch nicht eingerichtet ist.
+- Tempo: Lighthouse am 07.12.2026 abwechselnd gegen den Stand vorher gemessen (`03_content/SEO_AUDIT.md`, Abschnitt 7, Rohdaten `03_content/lighthouse-2026-12-07.json`): Handy 97 bis 100, Handy streng 90 bis 99, Desktop 100, SEO, Barrierefreiheit und Best Practices je 100, CLS 0. Die früheren 76 bis 82 entstanden unter Last durch einen parallelen Render Auftrag. Grenze bleibt die Total Blocking Time durch React und den App Router.
 - Kein ESLint eingerichtet. Typen prüft `tsc`, Regeln prüft `check:boundaries`.
-- Vorschaubild beim Teilen: heute `og-standard.png`. Sobald Fotos da sind, nimmt die Seite das Bild des ersten Bildschirms als WebP (siehe `FAKTEN_OFFEN.md` Nr. 32).
+- Vorschaubild beim Teilen: je indexierbarer Seite eine eigene Karte 1200 × 630 PNG aus `scripts/gen-og.ts` (Abschnitt 6). `og-standard.png` bleibt Ersatz für Seiten ohne Karte.
 - Die Karte des Einsatzgebiets (`einsatzgebiet-karte`) setzt die Orte nach gerundeten Koordinaten, ohne Kartengrundlage. Vor dem Livegang einmal gegen eine Karte prüfen.
 - Die Vorschau lädt die Schriften ohne Vorladen (`font-display: swap`, Ersatzschrift mit angepassten Maßen gegen Sprünge). Next lädt sie vor.
 - Next schreibt den Inhalt jeder Seite zweimal ins HTML (Markup und RSC Daten). Die Startseite hat rund 650 KB HTML, gezippt rund 110 KB. Gemessen am Handy (gedrosselt): LCP rund 1,1 s, CLS unter 0,01.

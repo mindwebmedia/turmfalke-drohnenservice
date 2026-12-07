@@ -100,12 +100,12 @@ for (const item of rawPages) {
   for (const name of collectVisuals(item.raw as PageData)) if (!order.includes(name)) order.push(name);
 }
 
-/* Übrige Dateien aus public/ (ohne images/) gehen immer in die Vorschau. */
+/* Übrige Dateien aus public/ (ohne images/ und og/) gehen immer in die Vorschau. og/ enthält nur Vorschaubilder für Netzwerke (Next). */
 function listOther(dir: string, base = ''): string[] {
   if (!fs.existsSync(dir)) return [];
   return fs.readdirSync(dir, { withFileTypes: true }).flatMap((entry) => {
     const rel = base ? `${base}/${entry.name}` : entry.name;
-    if (entry.isDirectory()) return rel === 'images' ? [] : listOther(path.join(dir, entry.name), rel);
+    if (entry.isDirectory()) return rel === 'images' || rel === 'og' ? [] : listOther(path.join(dir, entry.name), rel);
     return entry.name.startsWith('.') || /\.avif$/i.test(entry.name) ? [] : [rel];
   });
 }

@@ -63,3 +63,35 @@ Stand 11:10 Uhr: Die Datei DONE lag nach 90 Minuten nicht vor, übernommen ist d
 5. Stand und Autor bestätigen (`editorial.stand`, `editorial.author`).
 6. Erste echte Projekte, Fotos und Erwähnungen auf Fachseiten der Region (Verbände, Innungen, Kammern). Ohne Bewertungen und Links bleibt Platz 1 bei umkämpften Begriffen schwer, bei Leistung plus Ort ist er realistisch.
 7. Echte Messwerte der Nutzer (Core Web Vitals) nach dem Livegang in Search Console prüfen.
+
+## 7. Livegang Technik (07.12.2026, Branch golive-seo)
+
+### Befunde und Fixes
+
+| Befund | Fix |
+|---|---|
+| Vorschaubild beim Teilen war das Bild des ersten Bildschirms als WebP im Format 3 zu 2 (1800 × 1200), ohne Kennzeichnung „Symbolbild“. Netzwerke schneiden auf 1,91 zu 1 zu, LinkedIn und ältere Dienste lesen WebP nicht sicher | je indexierbarer Seite eine eigene Karte 1200 × 630 PNG (Marke, Zeile je Seitentyp, H1, Domain), erzeugt beim Build (`scripts/gen-og.ts`), Twitter Karte groß |
+| Sitemap ohne lastmod auf Hubs, Regionen, Branchen und Rechtsseiten | lastmod auf allen 53 Adressen (`pageLastModified`: meta.updatedAt, sonst Stand der Inhalte), WebPage.dateModified gleich |
+| Title ohne Hauptkeyword vorn: /einsatzgebiet („Einsatzgebiet im Überblick“), /projekte („Beispielbericht und Ergebnisse“) | „Einsatzgebiet Saarland und RLP“, „Beispiele: Bericht und Ergebnisse“ |
+| Article mit nur einem Bild | Bild des ersten Bildschirms (3 zu 2) und Vorschaubild (1,91 zu 1), wie von Google empfohlen |
+| WebSite ohne alternateName | alternateName „Turmfalke“ für den Namen der Website im Suchergebnis |
+| Jedes Foto war eine Client Komponente (next/image), auf der Startseite 12 Inseln | `ShellImage` rendert ein img mit Attributen aus `getImageProps`, Bild mit Vorrang weiter mit preload und fetchpriority high |
+| Formulare ohne Ziel | Route `/api/anfrage` mit Webhook und Resend, ehrlicher Hinweis ohne Variablen (siehe `GOLIVE.md`) |
+| Keine Sicherheits Kopfzeilen, keine Weiterleitung ohne www | `site/vercel.json`: HSTS, nosniff, Referrer Policy, Permissions Policy, CSP (im Browser mit 3D Viewer geprüft), Cache, 308 auf www |
+| `engines.node` „>=22.12.0“: Vercel hätte die neueste Hauptversion (26.x) genommen, ungetestet | `22.x` |
+
+Neue Regeln in `scripts/seo-audit.py`: Marke und Hauptkeyword vorn im Title, Vorschaubild 1200 × 630 als PNG oder JPEG mit echten Maßen, Twitter Karte, Favicons als SVG und ICO, apple-touch-icon, Manifest mit Icons in echten Maßen, Schrift und Bild mit Vorrang vorgeladen, Zoom nicht gesperrt, theme-color, interne Links ohne Schrägstrich am Ende, keine erfundene Anschrift (Straße, Postleitzahl, geo nur mit Bestätigung in `site.config.ts`), keine fremden Adressen in den Daten, eine WebSite und höchstens eine FAQPage je Seite, Währung EUR, dateModified nicht vor datePublished, lastmod auf jeder Adresse und nicht in der Zukunft, vercel.json (Kopfzeilen, CSP ohne unsafe-eval, Weiterleitung auf www), next.config ohne statischen Export, Node als Hauptversion.
+
+### Lighthouse vorher und nachher
+
+Gleicher Rechner, gleiche Bedingungen, abwechselnd gemessen: vorher = Commit e01d7af, nachher = Branch golive-seo, beide mit Schalter Livegang gebaut. Je Seite zwei Runden mit je zwei Läufen (Median), fünf Seiten (Startseite, PV Thermografie, Saarbrücken, Ratgeber PV Kosten, Preise). Modus „streng“: CPU Drosselung nach Rechenleistung des Rechners (4 × benchmarkIndex / 1500, hier 4,5 bis 7 fach), strenger als PageSpeed Insights.
+
+| Modus | Performance vorher | Performance nachher | TBT nachher | LCP nachher | CLS |
+|---|---|---|---|---|---|
+| Handy (Lighthouse Standard, 4 fach) | 97 bis 100 | 97 bis 100 | 60 bis 190 ms | 0,9 bis 2,0 s | 0 |
+| Handy streng | 88 bis 99 | 90 bis 99 | 110 bis 410 ms | 0,9 bis 1,6 s | 0 |
+| Desktop | 100 | 100 | 0 ms | 0,3 bis 0,5 s | 0 |
+
+Barrierefreiheit, Best Practices und SEO: je 100 auf allen Seiten und in allen Modi.
+
+Warum nicht mehr 76 bis 82 wie in Abschnitt 4: Jene Messung lief, während ein anderer Agent auf demselben Rechner Bilder renderte (benchmarkIndex 1037 bis 1532). Heute misst derselbe Code (e01d7af) ohne Last 97 bis 100. Die Werte schwanken auf diesem Rechner (zwei Kerne, andere Agenten bauen parallel) um bis zu 10 Punkte je Lauf, deshalb die abwechselnde Messung. Das Ziel 90 oder mehr am Handy ist im Standard und im strengen Modus erreicht (einzige Ausnahme: ein einzelner strenger Lauf der PV Seite vor der Änderung mit 88). Echte Werte der Nutzer erst nach dem Livegang in der Search Console.

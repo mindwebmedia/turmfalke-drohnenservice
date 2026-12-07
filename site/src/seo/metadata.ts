@@ -7,6 +7,7 @@ import { plainText } from '@/content/inline';
 import { isNoindex } from '@/content/page-index';
 import type { Page } from '@/content/types';
 import type { VisualManifest } from '@/shell/contract';
+import { OG_SIZE, ogImagePath } from './og';
 
 export interface SeoData {
   title: string;
@@ -18,7 +19,7 @@ export interface SeoData {
   /** true: nicht indexieren. Vor dem Livegang (launch false) gilt das für jede Seite. */
   noindex: boolean;
   type: 'website' | 'article';
-  image?: { url: string; width: number; height: number; alt: string };
+  image?: { url: string; width: number; height: number; alt: string; type?: string };
   publishedAt?: string;
   updatedAt?: string;
 }
@@ -27,9 +28,33 @@ export function absoluteUrl(path: string): string {
   return `${siteConfig.url}${path === '/' ? '/' : path}`;
 }
 
-/** Bild für die Vorschau beim Teilen: seo.ogImage, sonst hero.visual, sonst og-standard. Nur wenn die Datei existiert. */
+/**
+ * Vorschaubild der Seite in 1200 × 630 px (public/og, erzeugt von scripts/gen-og.ts in npm run gen). Nur indexierbare
+ * Seiten haben eines. Titel im Bild: H1 der Seite, auf der Startseite der Claim.
+ */
+export function ogCard(page: Page): SeoData['image'] {
+  if (isNoindex(page)) return undefined;
+  const text = page.type === 'home' ? siteConfig.brand.claim : plainText(page.hero.h1);
+  return {
+    url: absoluteUrl(`/${ogImagePath(page.slug)}`),
+    ...OG_SIZE,
+    alt: `Logo von ${siteConfig.brand.name} mit dem Titel „${text}“`,
+    type: 'image/png',
+  };
+}
+
+/**
+ * Bild für die Vorschau beim Teilen: seo.ogImage (eigener Bildplatz aus den Inhalten), sonst das erzeugte Vorschaubild
+ * der Seite, sonst hero.visual, sonst og-standard. Bildplätze nur, wenn die Datei existiert.
+ */
 export function shareImage(page: Page, visuals: VisualManifest): SeoData['image'] {
-  for (const name of [page.seo.ogImage, page.hero.visual, 'og-standard']) {
+  const own = page.seo.ogImage ? visuals[page.seo.ogImage] : undefined;
+  if (own?.src && own.width && own.height) {
+    return { url: absoluteUrl(`/${own.src}`), width: own.width, height: own.height, alt: own.alt ?? '' };
+  }
+  const card = ogCard(page);
+  if (card) return card;
+  for (const name of [page.hero.visual, 'og-standard']) {
     const entry = name ? visuals[name] : undefined;
     if (entry?.src && entry.width && entry.height) {
       return { url: absoluteUrl(`/${entry.src}`), width: entry.width, height: entry.height, alt: entry.alt ?? '' };
@@ -70,6 +95,14 @@ export function pageImages(page: Page, visuals: VisualManifest, listed: readonly
 /** Stand einer Seite: meta.updatedAt, sonst meta.publishedAt, bei Leistungsseiten sonst der Stand aus der Konfiguration. */
 export function pageStand(page: Page): string | undefined {
   return page.meta?.updatedAt ?? page.meta?.publishedAt ?? (page.type === 'service' ? siteConfig.editorial.stand : undefined);
+}
+
+/**
+ * Letzte Änderung einer Seite für Sitemap (lastmod) und WebPage.dateModified: Stand der Seite, sonst der Stand der
+ * Inhalte aus der Konfiguration (editorial.stand). Wer eine Seite inhaltlich ändert, setzt meta.updatedAt.
+ */
+export function pageLastModified(page: Page): string {
+  return pageStand(page) ?? siteConfig.editorial.stand;
 }
 
 export function buildSeo(page: Page, visuals: VisualManifest): SeoData {

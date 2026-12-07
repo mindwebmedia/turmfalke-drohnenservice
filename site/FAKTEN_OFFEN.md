@@ -19,7 +19,7 @@ Alle Seitentexte sind zurzeit Platzhalter (`"_placeholder": true`). Die Copy Age
 | 9 | 3D Modell nutzt denselben Preis wie Aufmaß (790 €), Online Viewer inklusive. Die Volumenberechnung ist im Paket enthalten, es gibt keinen Zuschlag (Korrektur vom 03.12.2026) | `services['3d-modell']`, `services['drohnenvermessung']`, `prices['aufmass-3d']` | Briefing 4 |
 | 10 | Umsatzsteuer 19 % für die Bruttoanzeige | `vatRate` | Briefing 4 |
 | 11 | Zuordnung Branche zu Leistungen für die automatischen Querverweise | `industries[...].services` | eigene Einschätzung nach Briefing 4 und 6 |
-| 12 | Formulare haben noch kein Ziel. Die Next Hülle sendet nichts und sagt das im Formular | `forms.endpoint = null` | Entscheidung offen (E-Mail Dienst, CRM) |
+| 12 | Formulare senden an `/api/anfrage`. Die Route leitet weiter, sobald bei Vercel `LEAD_WEBHOOK_URL` (zum Beispiel n8n) oder die Resend Variablen gesetzt sind. Ohne Variablen sagt das Formular ehrlich, dass der Versand fehlt | `forms.endpoint = '/api/anfrage'`, `GOLIVE.md` | Entscheidung offen: Webhook (n8n), E-Mail (Resend) oder beides |
 | 13 | Schalter `launch` steht auf false: noindex überall, robots.txt sperrt alles | `LAUNCH` | Auftrag |
 
 ## Beispieltexte (site/content/pages, alle als Platzhalter markiert)

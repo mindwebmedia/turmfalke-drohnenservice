@@ -3,7 +3,8 @@
 #
 # Baut eine Kopie der Website mit SITE_LAUNCH=1 (Schalter launch in site.config.ts) in einem eigenen Ordner und prüft dort:
 # Index frei auf allen indexierbaren Seiten, robots.txt erlaubt alles und nennt die Sitemap, keine X-Robots-Tag Kopfzeile.
-# Mit --lighthouse misst es danach Startseite, eine Leistung und eine Region am Handy (scripts/lighthouse.mjs).
+# Mit --lighthouse misst es danach fünf Seiten am Handy (Standard und streng) und am Desktop (scripts/lighthouse.mjs).
+# Port des Servers: LIGHTHOUSE_PORT (Standard 9001), Modi: LIGHTHOUSE_MODES (Standard „mobil streng desktop“).
 #
 #   bash scripts/seo-launch.sh [--lighthouse] [--keep]
 #
@@ -41,10 +42,10 @@ SITE_LAUNCH=1 python3 "$SITE/scripts/seo-audit.py" --app-dir "$COPY/.next/server
 
 if [ "$LIGHTHOUSE" = "1" ]; then
   STATUS=0
-  node "$SITE/scripts/lighthouse.mjs" --dir "$COPY" --out "${LIGHTHOUSE_OUT:-$SITE/.qa/lighthouse/summary.json}" --runs "${LIGHTHOUSE_RUNS:-3}" || STATUS=1
-  if [ "${LIGHTHOUSE_CALIBRATE:-1}" = "1" ]; then
-    node "$SITE/scripts/lighthouse.mjs" --dir "$COPY" --out "${LIGHTHOUSE_OUT_CAL:-$SITE/.qa/lighthouse/summary-geeicht.json}" --runs "${LIGHTHOUSE_RUNS:-3}" --calibrate --port 3125 || STATUS=1
-  fi
+  # Modi: mobil (Lighthouse Standard), streng (CPU Drosselung nach Rechenleistung dieses Rechners), desktop.
+  for MODE in ${LIGHTHOUSE_MODES:-mobil streng desktop}; do
+    node "$SITE/scripts/lighthouse.mjs" --dir "$COPY" --mode "$MODE" --out "$SITE/.qa/lighthouse/summary-$MODE.json" --runs "${LIGHTHOUSE_RUNS:-3}" --port "${LIGHTHOUSE_PORT:-9001}" || STATUS=1
+  done
 fi
 
 if [ "$KEEP" = "0" ]; then

@@ -10,7 +10,8 @@ Was geprüft wird:
   * robots.txt, sitemap.xml, Kopfzeile X-Robots-Tag solange launch false ist
   * Startseite, Leistungsseite und /preise in 390x844 und 1440x900: genau eine H1, kein Überlauf, keine Fehler
   * Navigation über echte Pfade, Parameter der Anfragestrecke als Query (?leistung=...)
-  * Formular ohne eingerichtetes Ziel: behauptet keinen Versand
+  * Formular ohne eingerichteten Versandweg (keine LEAD_* Variablen): Route /api/anfrage antwortet 503 „unconfigured“,
+    das Formular behauptet keinen Versand. Der erwartete 503 der Route zählt nicht als Fehler.
   * kein Zugriff auf fremde Hosts
   * Barrierefreiheit mit axe-core, Sprunglink als erstes Ziel der Tastatur
 
@@ -19,6 +20,7 @@ Screenshots landen in .qa/. Der Server wird am Ende immer beendet.
 """
 from __future__ import annotations
 
+import json
 import os
 import signal
 import socket
@@ -66,13 +68,21 @@ def axe_scan(page: Page, name: str) -> None:
 
 
 def free_port() -> int:
-    with socket.socket() as sock:
-        sock.bind(("127.0.0.1", 0))
-        return sock.getsockname()[1]
+    """Freier Port. QA_PORT_RANGE (zum Beispiel 9000-9099) begrenzt die Wahl, sonst wählt das System."""
+    low, _, high = os.environ.get("QA_PORT_RANGE", "").partition("-")
+    candidates = range(int(low), int(high) + 1) if low.isdigit() and high.isdigit() else [0]
+    for candidate in candidates:
+        with socket.socket() as sock:
+            try:
+                sock.bind(("127.0.0.1", candidate))
+            except OSError:
+                continue
+            return sock.getsockname()[1]
+    raise RuntimeError(f"kein freier Port in {os.environ.get('QA_PORT_RANGE')}")
 
 
-def fetch(url: str) -> tuple[int, dict[str, str], str]:
-    request = urllib.request.Request(url, headers={"User-Agent": "qa"})
+def fetch(url: str, data: bytes | None = None, headers: dict[str, str] | None = None) -> tuple[int, dict[str, str], str]:
+    request = urllib.request.Request(url, data=data, headers={"User-Agent": "qa", **(headers or {})}, method="POST" if data is not None else "GET")
     opener = urllib.request.build_opener(urllib.request.ProxyHandler({}))
     try:
         with opener.open(request, timeout=20) as response:
@@ -92,6 +102,12 @@ def wait_for_server(base: str, timeout: float = 40.0) -> None:
     raise RuntimeError("Next Server startet nicht")
 
 
+def expected_api_error(message) -> bool:
+    """Der Browser meldet den gewollten 503 der Route /api/anfrage (kein Versandweg im Test) als Fehler in der Konsole."""
+    location = getattr(message, "location", None) or {}
+    return "status of 503" in message.text and str(location.get("url", "")).endswith("/api/anfrage")
+
+
 def current_slug(page: Page) -> str:
     return page.evaluate("document.querySelector('[data-page-slug]')?.getAttribute('data-page-slug') ?? ''")
 
@@ -104,6 +120,10 @@ def main() -> int:
     port = free_port()
     base = f"http://127.0.0.1:{port}"
     env = {**os.environ, "NEXT_TELEMETRY_DISABLED": "1", "PORT": str(port), "HOSTNAME": "127.0.0.1"}
+    # Ohne Versandweg: Die Route soll ehrlich „unconfigured“ melden.
+    for key in ("LEAD_WEBHOOK_URL", "LEAD_WEBHOOK_SECRET", "RESEND_API_KEY", "LEAD_TO_EMAIL", "LEAD_FROM_EMAIL"):
+        env.pop(key, None)
+    env["LEAD_RATE_LIMIT"] = "50"
     server = subprocess.Popen(
         ["node", "scripts/next.mjs", "start", "-p", str(port), "-H", "127.0.0.1"],
         cwd=str(ROOT),
@@ -154,6 +174,14 @@ def http_checks(base: str) -> None:
     check(status == 200 and "Disallow: /" in body, "http/robots.txt", body.strip().replace("\n", " | ")[:80])
     status, _, body = fetch(base + "/sitemap.xml")
     check(status == 200 and body.count("<loc>") >= 40 and "/anfrage/danke" not in body, "http/sitemap.xml", f"{body.count('<loc>')} Adressen")
+    # Route der Formulare: GET gibt es nicht, POST ohne Versandweg meldet „unconfigured“, nie einen Versand.
+    status, _, _ = fetch(base + "/api/anfrage")
+    check(status == 405, "http/api-anfrage/get-405", str(status))
+    lead = json.dumps({"kind": "message", "fields": {"name": "Test Person", "email": "test@example.com", "nachricht": "Test"}, "meta": {"path": "/kontakt", "honeypot": "", "elapsedMs": 5000}}).encode()
+    status, headers, body = fetch(base + "/api/anfrage", lead, {"Content-Type": "application/json", "Origin": base})
+    check(status == 503 and '"unconfigured"' in body and headers.get("cache-control", "").startswith("no-store"), "http/api-anfrage/ohne-versandweg-503", f"{status} {body[:80]}")
+    status, _, body = fetch(base + "/api/anfrage", b"{}", {"Content-Type": "application/json", "Origin": base})
+    check(status == 400 and '"error"' in body, "http/api-anfrage/pruefung-400", f"{status} {body[:80]}")
 
 
 def run_viewport(browser, base: str, label: str, width: int, height: int) -> None:
@@ -166,10 +194,10 @@ def run_viewport(browser, base: str, label: str, width: int, height: int) -> Non
     desktop = width >= 1024
 
     def attach(page: Page) -> None:
-        page.on("console", lambda message: console_errors.append(f"{message.type}: {message.text}") if message.type in ("error", "warning") else None)
+        page.on("console", lambda message: console_errors.append(f"{message.type}: {message.text}") if message.type in ("error", "warning") and not expected_api_error(message) else None)
         page.on("pageerror", lambda error: console_errors.append(f"pageerror: {error}"))
         page.on("request", lambda request: external.append(request.url) if not request.url.startswith((base, "data:", "blob:")) else None)
-        page.on("response", lambda response: failed_requests.append(f"{response.url} ({response.status})") if response.status >= 400 else None)
+        page.on("response", lambda response: failed_requests.append(f"{response.url} ({response.status})") if response.status >= 400 and not (response.url.endswith("/api/anfrage") and response.status == 503) else None)
 
     for name, path, slug in PAGES:
         page = context.new_page()
@@ -253,7 +281,8 @@ def run_viewport(browser, base: str, label: str, width: int, height: int) -> Non
         form.locator("button[type='submit']").click()
         page.wait_for_selector("[data-lead-state]")
         state = page.locator("[data-lead-state]").get_attribute("data-lead-state")
-        check(state in ("unconfigured", "error"), f"{label}/formular/kein-versand-im-test", str(state))
+        check(state == "unconfigured", f"{label}/formular/ohne-versandweg-ehrlicher-hinweis", str(state))
+        check(page.locator("[data-lead-state] a[href^='tel:']").count() == 1, f"{label}/formular/telefon-als-ausweg", "")
         check(page.url.endswith("/kontakt"), f"{label}/formular/kein-seitenwechsel", page.url.replace(base, ""))
     else:
         skip(f"{label}/formular", "Kontaktseite zeigt kein Formular")
