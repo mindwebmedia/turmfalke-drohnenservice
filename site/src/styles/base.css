@@ -32,6 +32,7 @@
     font-family: var(--ds-font-display);
     font-weight: var(--ds-font-weight-heading);
     letter-spacing: var(--ds-tracking-heading);
+    line-height: var(--ds-leading-tight);
     text-wrap: balance;
     hyphens: manual;
   }
@@ -43,7 +44,8 @@
 
   h3,
   h4 {
-    letter-spacing: 0;
+    letter-spacing: -0.012em;
+    line-height: var(--ds-leading-snug);
   }
 
   p,
@@ -70,8 +72,19 @@
   }
 
   ::selection {
-    background-color: var(--ds-color-brand);
-    color: var(--ds-color-on-brand);
+    background-color: var(--ds-color-action);
+    color: var(--ds-color-on-action);
+  }
+
+  /* Dunkle Seite: Formularteile und Rollbalken des Browsers folgen. */
+  html {
+    color-scheme: dark;
+    background-color: var(--ds-color-ground);
+  }
+
+  [data-tone='muted'],
+  [data-tone='signal'] {
+    color-scheme: light;
   }
 
   /* Sprungmarken landen unter der festen Kopfzeile. */
@@ -98,17 +111,38 @@
 }
 
 @layer components {
-  /* Link im Fließtext: immer unterstrichen, nicht nur farbig (design-system.md 8.2). */
+  /* Link im Fließtext: immer unterstrichen, nicht nur farbig. Beim Zeigen zieht eine kräftige Linie in der Signalfarbe von
+     links nach (Flugmodus). Die feine Linie bleibt darunter stehen, der Link ist auch ohne Bewegung erkennbar. */
   .link {
     color: var(--ds-color-link);
     text-decoration-line: underline;
     text-decoration-thickness: 1px;
-    text-underline-offset: 0.2em;
+    text-underline-offset: 0.22em;
     font-weight: var(--ds-font-weight-medium);
+    background-image: linear-gradient(var(--ds-color-signal), var(--ds-color-signal));
+    background-repeat: no-repeat;
+    background-position: 0 100%;
+    background-size: 0 2px;
+    transition: background-size var(--ds-duration-slow) var(--ds-ease-out);
   }
 
   .link:hover {
-    text-decoration-thickness: 2px;
+    background-size: 100% 2px;
+  }
+
+  /* Link ohne Linie in Ruhe (Navigation, Fußzeile, Karten): die Linie wächst beim Zeigen von links. */
+  .tf-ul {
+    background-image: linear-gradient(currentColor, currentColor);
+    background-repeat: no-repeat;
+    background-position: 0 100%;
+    background-size: 0 1.5px;
+    transition: background-size var(--ds-duration-slow) var(--ds-ease-out);
+  }
+
+  .tf-ul:hover,
+  .group:hover .tf-ul,
+  .tf-ul[aria-current='page'] {
+    background-size: 100% 1.5px;
   }
 
   /* Nur für Screenreader sichtbar, bei Fokus sichtbar (Sprunglink). */
@@ -119,8 +153,8 @@
     z-index: 100;
     transform: translateY(-200%);
     opacity: 0;
-    background-color: var(--ds-color-brand);
-    color: var(--ds-color-on-brand);
+    background-color: var(--ds-color-action);
+    color: var(--ds-color-on-action);
     padding: 0.75rem 1rem;
     border-radius: var(--ds-radius-md);
     font-weight: var(--ds-font-weight-semibold);

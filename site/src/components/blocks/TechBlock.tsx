@@ -13,18 +13,18 @@ import { BlockCtas, BlockNote } from './shared';
 export function TechBlock({ block }: { block: BlockOf<'tech'> }) {
   return (
     <Section id={block.id} heading={block.title} tone={block.tone} block="tech" width={block.visual ? 'wide' : 'page'}>
-      <BlockHeader eyebrow={block.eyebrow} title={block.title} intro={block.intro} center />
+      <BlockHeader eyebrow={block.eyebrow} label="Technik" title={block.title} intro={block.intro} center />
       {block.visual ? (
-        <Visual name={block.visual} ratio="16 / 9" frame="plankopf" sizes="(min-width: 1360px) 85rem, 100vw" className="tf-stage mb-section-sm" />
+        <Visual name={block.visual} ratio="16 / 9" frame="plankopf" sizes="(min-width: 1360px) 85rem, 100vw" className="tf-stage tf-finder mb-section-sm" reveal />
       ) : null}
-      <div className="mx-auto flex max-w-page flex-col gap-12 lg:gap-16">
+      <div className="flex flex-col gap-12 lg:gap-16">
         {block.groups.map((group, index) => {
           const spans = bentoSpans(group.specs.length);
           const halves = mobileHalves(group.specs.map((spec) => spec.value), spans);
           return (
             <div key={index}>
               {group.title ? (
-                <h3 data-reveal className="mb-5 text-h3 text-ink lg:mb-6">
+                <h3 className="mb-5 text-h3 text-ink lg:mb-6">
                   <Inline text={group.title} hyphens />
                 </h3>
               ) : null}
@@ -45,8 +45,8 @@ export function TechBlock({ block }: { block: BlockOf<'tech'> }) {
           );
         })}
       </div>
-      <BlockNote text={block.note} center className="mt-8" />
-      <BlockCtas cta={block.cta} secondaryCta={block.secondaryCta} center className="mt-6! lg:mt-8!" />
+      <BlockNote text={block.note} className="mt-8" />
+      <BlockCtas cta={block.cta} secondaryCta={block.secondaryCta} className="mt-6! lg:mt-8!" />
     </Section>
   );
 }

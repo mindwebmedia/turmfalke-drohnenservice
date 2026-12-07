@@ -7,7 +7,7 @@ import { BlockCtas, BlockNote } from './shared';
 export function CompareBlock({ block }: { block: BlockOf<'compare'> }) {
   return (
     <Section id={block.id} heading={block.title} tone={block.tone} block="compare">
-      <BlockHeader eyebrow={block.eyebrow} title={block.title} intro={block.intro} />
+      <BlockHeader eyebrow={block.eyebrow} label="Vergleich" title={block.title} intro={block.intro} center />
       <SimpleTable
         caption={block.title}
         captionHidden

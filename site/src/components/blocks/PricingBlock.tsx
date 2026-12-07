@@ -36,7 +36,8 @@ function sharedCta(packages: BlockOf<'pricing'>['packages']): Cta | undefined {
 }
 
 /**
- * Preiskarten (design-system.md 8.5, ruhige Fassung): Name, Umfang, Preis, Inhalt. Karten als ruhige Flächen ohne Rand.
+ * Preiskarten (Fassung Flugmodus): Name, Umfang, großer Preis, Inhalt. Kräftige Karten in Nachtviolett (auf dem hellen
+ * Abschnitt), der Preis zählt beim Eintritt einmal hoch, beim Zeigen hebt sich die Karte.
  * Keine Hauptbuttons in den Karten: jede Karte hat einen dezenten Link, darunter steht EIN gemeinsamer Hauptbutton.
  * Keine hervorgehobene Karte und kein Band „beliebt“. Preise folgen dem Umschalter.
  */
@@ -44,15 +45,13 @@ export function PricingBlock({ block }: { block: BlockOf<'pricing'> }) {
   const main = block.cta ?? sharedCta(block.packages);
   return (
     <Section id={block.id} heading={block.title} tone={block.tone} block="pricing">
-      <div className="flex flex-col items-center gap-6">
-        <BlockHeader eyebrow={block.eyebrow} title={block.title} intro={block.intro} center className="mb-0!" />
-        <PriceModeToggle />
-      </div>
-      <ul className={cn('mt-head grid gap-4 lg:mx-auto lg:gap-5', block.packages.length > 1 && 'tf-cards-scroll', COLUMNS[block.packages.length] ?? 'md:grid-cols-2 lg:grid-cols-3')}>
+      <BlockHeader eyebrow={block.eyebrow} label="Preise" title={block.title} intro={block.intro} center className="mb-8! lg:mb-10!" />
+      <PriceModeToggle />
+      <ul data-reveal="stagger" className={cn('mt-8 grid gap-4 lg:mt-10 lg:gap-5', block.packages.length > 1 && 'tf-cards-scroll', COLUMNS[block.packages.length] ?? 'md:grid-cols-2 lg:grid-cols-3')}>
         {block.packages.map((item, index) => {
           const scope = item.priceId ? getPrice(item.priceId).scope : undefined;
           return (
-            <li key={index} data-highlight={item.highlight ? 'true' : undefined} className="tf-soft flex flex-col rounded-xl p-7 lg:p-8">
+            <li key={index} data-tone="contrast" data-highlight={item.highlight ? 'true' : undefined} className="tf-price p-7 lg:p-9">
               <h3 className="text-h3 text-ink">
                 <Inline text={item.name} hyphens />
               </h3>
@@ -63,19 +62,19 @@ export function PricingBlock({ block }: { block: BlockOf<'pricing'> }) {
               ) : scope ? (
                 <p className="mt-1.5 text-base text-ink-muted">{scope}</p>
               ) : null}
-              <div className="mt-6">
+              <div className="mt-8" data-count>
                 {item.priceId ? (
                   <PriceTag priceId={item.priceId} size="lg" />
                 ) : item.priceText ? (
-                  <p className="font-display text-[2rem] leading-none font-bold text-ink">
+                  <p className="font-display text-[2.5rem] leading-none font-heading text-ink">
                     <Inline text={item.priceText} />
                   </p>
                 ) : null}
               </div>
-              <ul className="mt-6 mb-6 flex flex-col gap-2">
+              <ul className="mt-7 mb-7 flex flex-col gap-2.5 border-t border-line pt-6">
                 {item.features.map((feature, featureIndex) => (
                   <li key={featureIndex} className="flex gap-2.5 text-base leading-snug text-ink">
-                    <Icon name="check" size={18} stroke={2.25} className="mt-0.5 shrink-0 text-brand" />
+                    <Icon name="check" size={18} stroke={2.5} className="mt-0.5 shrink-0 text-signal" />
                     <span>
                       <Inline text={feature} />
                     </span>
@@ -96,8 +95,8 @@ export function PricingBlock({ block }: { block: BlockOf<'pricing'> }) {
           );
         })}
       </ul>
-      <BlockNote text={block.note} center />
-      <BlockCtas cta={main} secondaryCta={block.secondaryCta} location="pricing" center />
+      <BlockNote text={block.note} />
+      <BlockCtas cta={main} secondaryCta={block.secondaryCta} location="pricing" />
     </Section>
   );
 }

@@ -1,0 +1,1712 @@
+/*
+ * Fassung „Flugmodus“ (07.12.2026, 02_design/redesign-flugmodus.md): dunkle Bühne, riesige Schrift, Sucher, Anzeige, Wärmebild.
+ * Diese Datei trägt alles, was über components.css hinausgeht: erster Bildschirm mit Scroll Szene, Kopfzeile, Fußzeile,
+ * Pillen, Etiketten, Karussell, Laufband, Riesenwörter, Einblendungen, Cursor Punkt.
+ *
+ * Bewegung hängt an zwei Dingen:
+ *   --p               Scrollfortschritt eines Elements mit data-fx (0 bis 1). view: vom Eintritt unten bis zum Austritt oben.
+ *                     pin: solange ein hohes Element den Bildschirm ganz bedeckt (angeheftete Szene).
+ *   data-rv           Zustand einer Einblendung (wait, in, done), gesetzt von components/layout/Motion.tsx.
+ * Bewegung gibt es nur ohne prefers-reduced-motion. Sonst steht alles an seinem Platz.
+ * Animiert werden nur transform, opacity und clip-path.
+ */
+
+@property --p {
+  syntax: '<number>';
+  inherits: true;
+  initial-value: 0;
+}
+
+@keyframes tf-p {
+  from {
+    --p: 0;
+  }
+  to {
+    --p: 1;
+  }
+}
+
+/* Scrollfortschritt ohne Skript, wo der Browser es kann. Sonst setzt Motion.tsx --p (html[data-fx='js']). */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    html:not([data-fx='js']) [data-fx] {
+      animation: tf-p linear both;
+      animation-timeline: view();
+    }
+
+    html:not([data-fx='js']) [data-fx='view'] {
+      animation-range: cover 0% cover 100%;
+    }
+
+    html:not([data-fx='js']) [data-fx='pin'] {
+      animation-range: contain 0% contain 100%;
+    }
+  }
+}
+
+@layer components {
+  /* =================================================================================================================
+   * Etikett, Kapitelkopf
+   * ================================================================================================================= */
+  .tf-label {
+    display: flex;
+    align-items: center;
+    gap: 0.625rem;
+    font-size: var(--ds-text-sm);
+    font-weight: var(--ds-font-weight-semibold);
+    line-height: 1.3;
+    color: var(--ds-color-ink);
+  }
+
+  .tf-label__dot {
+    flex: none;
+    width: 0.625rem;
+    height: 0.625rem;
+    border-radius: var(--ds-radius-pill);
+    background: var(--ds-color-signal);
+  }
+
+  .tf-h2-col {
+    font-size: clamp(2.125rem, 1.2rem + 3.6vw, 4.25rem);
+    line-height: var(--ds-leading-tight);
+  }
+
+  .tf-head--wide {
+    display: grid;
+    gap: 1.25rem;
+  }
+
+  .tf-head--wide h2 {
+    max-width: 16ch;
+  }
+
+  .tf-head__intro {
+    max-width: 34rem;
+  }
+
+  @media (min-width: 64rem) {
+    .tf-head--wide {
+      grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr);
+      align-items: end;
+      column-gap: clamp(2rem, 6vw, 6rem);
+    }
+
+    .tf-head--wide h2 {
+      max-width: 17ch;
+    }
+
+    .tf-head__intro {
+      padding-bottom: 0.5rem;
+    }
+  }
+
+  /* Chips: kurze Belege mit Punkt (erster Bildschirm, Vertrauensleiste) */
+  .tf-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 0.625rem;
+  }
+
+  .tf-chips > li {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.625rem;
+    min-height: 2.5rem;
+    padding: 0.375rem 1rem 0.375rem 0.875rem;
+    border: 1px solid var(--ds-color-line);
+    border-radius: var(--ds-radius-pill);
+    background: var(--ds-color-surface);
+    font-size: var(--ds-text-sm);
+    font-weight: var(--ds-font-weight-medium);
+    line-height: 1.25;
+    color: var(--ds-color-ink);
+  }
+
+  /* =================================================================================================================
+   * Pille mit Pfeil im Kreis
+   * ================================================================================================================= */
+  .tf-btn--arrow {
+    padding-right: 0.5rem;
+    gap: 1rem;
+  }
+
+  .tf-btn__disc {
+    position: relative;
+    display: grid;
+    flex: none;
+    place-items: center;
+    width: 2.5rem;
+    height: 2.5rem;
+    overflow: hidden;
+    border-radius: var(--ds-radius-pill);
+    background: var(--ds-color-on-action);
+    color: var(--ds-color-action);
+  }
+
+  .tf-btn.min-h-btn-lg .tf-btn__disc {
+    width: 2.875rem;
+    height: 2.875rem;
+  }
+
+  /* Pille mit feiner Linie: leiser Kreis, damit nur der Hauptbutton in der Signalfarbe steht */
+  .tf-btn[data-variant='secondary'] .tf-btn__disc {
+    background: var(--ds-color-accent-soft);
+    color: var(--ds-color-ink);
+  }
+
+  .tf-btn__disc > svg {
+    grid-area: 1 / 1;
+    transition: transform var(--ds-duration-slow) var(--ds-ease-out);
+  }
+
+  .tf-btn__disc > svg:last-child {
+    transform: translate(-150%, 150%);
+  }
+
+  .tf-btn:hover .tf-btn__disc > svg:first-child,
+  .tf-btn:focus-visible .tf-btn__disc > svg:first-child {
+    transform: translate(150%, -150%);
+  }
+
+  .tf-btn:hover .tf-btn__disc > svg:last-child,
+  .tf-btn:focus-visible .tf-btn__disc > svg:last-child {
+    transform: translate(0, 0);
+  }
+
+  /* =================================================================================================================
+   * Kopfzeile: durchsichtig über dem ersten Bildschirm, danach Nachtgrund mit Unschärfe. Fährt beim Runterscrollen weg.
+   * Die Fläche liegt auf ::before, damit das Vollbildmenü (position fixed) nicht in der Kopfzeile eingesperrt wird.
+   * ================================================================================================================= */
+  .tf-header {
+    transition: translate var(--ds-duration-slow) var(--ds-ease);
+  }
+
+  .tf-header::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: var(--ds-color-ground);
+    border-bottom: 1px solid var(--ds-color-line);
+    opacity: 0;
+    transition: opacity var(--ds-duration) var(--ds-ease);
+  }
+
+  @supports ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) {
+    .tf-header::before {
+      background: var(--ds-color-header);
+      -webkit-backdrop-filter: saturate(1.6) blur(18px);
+      backdrop-filter: saturate(1.6) blur(18px);
+    }
+  }
+
+  .tf-header[data-state='solid']::before {
+    opacity: 1;
+  }
+
+  .tf-header[data-hidden='true'] {
+    translate: 0 -105%;
+  }
+
+  .tf-navlink::after {
+    content: '';
+    position: absolute;
+    left: 0.875rem;
+    right: 0.875rem;
+    bottom: 0.5rem;
+    height: 2px;
+    background: var(--ds-color-signal);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform var(--ds-duration-slow) var(--ds-ease-out);
+  }
+
+  .tf-navlink:hover::after,
+  .tf-navlink--on::after {
+    transform: scaleX(1);
+  }
+
+  /* Vollbildmenü am Handy: Nachtgrund, riesige Punkte */
+  .tf-menu {
+    background: var(--ds-color-ground);
+  }
+
+  .tf-menu__item {
+    display: flex;
+    align-items: center;
+    min-height: 3.75rem;
+    padding-block: 0.25rem;
+    font-family: var(--ds-font-display);
+    font-size: clamp(2.75rem, 13vw, 4.5rem);
+    font-weight: var(--ds-font-weight-heading);
+    line-height: 0.95;
+    letter-spacing: var(--ds-tracking-display);
+    color: var(--ds-color-ink);
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .tf-menu:not([hidden]) .tf-menu__list > li {
+      animation: tf-menu-in 520ms var(--ds-ease-out) backwards;
+    }
+
+    .tf-menu:not([hidden]) .tf-menu__list > li:nth-child(2) {
+      animation-delay: 40ms;
+    }
+
+    .tf-menu:not([hidden]) .tf-menu__list > li:nth-child(3) {
+      animation-delay: 80ms;
+    }
+
+    .tf-menu:not([hidden]) .tf-menu__list > li:nth-child(4) {
+      animation-delay: 120ms;
+    }
+
+    .tf-menu:not([hidden]) .tf-menu__list > li:nth-child(5) {
+      animation-delay: 160ms;
+    }
+
+    .tf-menu:not([hidden]) .tf-menu__list > li:nth-child(6) {
+      animation-delay: 200ms;
+    }
+
+    .tf-menu:not([hidden]) .tf-menu__list > li:nth-child(n + 7) {
+      animation-delay: 240ms;
+    }
+  }
+
+  @keyframes tf-menu-in {
+    from {
+      opacity: 0;
+      translate: 0 1.5rem;
+    }
+  }
+
+  /* =================================================================================================================
+   * Erster Bildschirm
+   * ================================================================================================================= */
+  .tf-hero {
+    position: relative;
+    isolation: isolate;
+    /* Lage des Suchers am Desktop (Abstand vom Rand des ersten Bildschirms) */
+    --fl: 47vw;
+    --ft: calc(var(--ds-header-h) + 0.75rem);
+    --fr: var(--ds-space-gutter);
+    --fb: 2.25rem;
+    --fradius: var(--ds-radius-2xl);
+  }
+
+  .tf-hero__copy {
+    position: relative;
+    z-index: 2;
+    margin-inline: auto;
+    width: 100%;
+    max-width: var(--ds-container-wide);
+    padding: calc(var(--ds-header-h) + 2rem) var(--ds-space-gutter) 2.5rem;
+  }
+
+  .tf-hero__text {
+    min-width: 0;
+  }
+
+  .tf-hero[data-variant='compact'] .tf-hero__copy,
+  .tf-hero[data-variant='plain'] .tf-hero__copy {
+    max-width: var(--ds-container);
+    padding-top: calc(var(--ds-header-h) + 3rem);
+    padding-bottom: 1.5rem;
+  }
+
+  .tf-hero[data-variant='compact'] .tf-hero__text,
+  .tf-hero[data-variant='plain'] .tf-hero__text {
+    max-width: 56rem;
+  }
+
+  /* Glühen hinter dem Text: Verlauf der Wärmebild Skala, sehr leise */
+  .tf-hero::before {
+    content: '';
+    position: absolute;
+    z-index: -1;
+    inset: 0 0 auto 0;
+    height: min(100%, 60rem);
+    background:
+      radial-gradient(60rem 34rem at 12% -10%, color-mix(in oklab, var(--ds-color-ultra) 55%, transparent), transparent 70%),
+      radial-gradient(40rem 26rem at 96% 108%, color-mix(in oklab, var(--ds-color-thermal-3) 22%, transparent), transparent 70%);
+    pointer-events: none;
+  }
+
+  /* ---------- Sucher: Bühne mit Foto, Eckwinkeln und Anzeige ---------- */
+  .tf-hero__stage {
+    position: relative;
+    margin: 0;
+    overflow: hidden;
+  }
+
+  .tf-hero__window {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    border-radius: var(--fradius);
+    background: var(--ds-color-contrast);
+  }
+
+  .tf-hero__pan,
+  .tf-hero__photo,
+  .tf-hero__photo > .tf-frame__media {
+    position: absolute;
+    inset: 0;
+    height: 100%;
+    border-radius: 0;
+  }
+
+  .tf-hero__photo .tf-photo {
+    filter: saturate(0.9) contrast(1.04);
+  }
+
+  .tf-hero__shade {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, var(--ds-scrim-text), var(--ds-scrim-clear) 38%), linear-gradient(to bottom, var(--ds-scrim-soft), var(--ds-scrim-clear) 26%);
+    pointer-events: none;
+  }
+
+  .tf-hero__caption {
+    position: absolute;
+    z-index: 3;
+    left: 50%;
+    bottom: 1.125rem;
+    margin: 0;
+    translate: -50% 0;
+    padding: 0.1875rem 0.625rem;
+    border-radius: var(--ds-radius-pill);
+    background: var(--ds-glass);
+    color: var(--ds-on-photo);
+    font-size: 0.8125rem;
+    line-height: 1.35;
+    white-space: nowrap;
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+  }
+
+  /* Am Handy und Tablet: Text zuerst, darunter der Sucher als Bild */
+  .tf-hero__pin {
+    position: relative;
+    padding: 0 var(--ds-space-gutter) 2rem;
+  }
+
+  .tf-hero__stage {
+    aspect-ratio: 4 / 5;
+    border-radius: var(--fradius);
+  }
+
+  @media (min-width: 40rem) {
+    .tf-hero__stage {
+      aspect-ratio: 3 / 2;
+    }
+  }
+
+  @media (min-width: 64rem) {
+    .tf-hero[data-variant='stage'] {
+      min-height: min(100svh, 60rem);
+      display: flex;
+      align-items: center;
+    }
+
+    .tf-hero[data-variant='stage'] .tf-hero__copy {
+      padding-top: calc(var(--ds-header-h) + 3rem);
+      padding-bottom: 4rem;
+    }
+
+    .tf-hero[data-variant='stage'] .tf-hero__text {
+      max-width: min(54%, 46rem);
+    }
+
+    .tf-hero[data-variant='stage'] .tf-hero__pin {
+      position: absolute;
+      z-index: 1;
+      inset: var(--ft) var(--fr) var(--fb) var(--fl);
+      padding: 0;
+    }
+
+    .tf-hero[data-variant='stage'] .tf-hero__stage {
+      height: 100%;
+      aspect-ratio: auto;
+    }
+
+    /* Der Text darf über die linke Kante des Suchers laufen: dort liegt ein Schutzverlauf */
+    .tf-hero[data-variant='stage'] .tf-hero__shade {
+      background:
+        linear-gradient(to right, var(--ds-scrim-strong) 12%, var(--ds-scrim-text) 28%, var(--ds-scrim-soft) 50%, var(--ds-scrim-clear) 76%),
+        linear-gradient(to top, var(--ds-scrim-text), var(--ds-scrim-clear) 30%);
+    }
+  }
+
+  /* Ein Moment beim Laden: das Foto zieht leicht auf (nur transform, das Bild ist vom ersten Bild an sichtbar) */
+  @media (prefers-reduced-motion: no-preference) {
+    .tf-hero:not([data-variant='scene']) .tf-hero__pan {
+      animation: tf-hero-zoom 1600ms var(--ds-ease-out) backwards;
+    }
+  }
+
+  @keyframes tf-hero-zoom {
+    from {
+      scale: 1.1;
+    }
+  }
+
+  /* ---------- Anzeige im Sucher (Schmuck, aria-hidden) ---------- */
+  .tf-hud {
+    position: absolute;
+    z-index: 2;
+    inset: 0;
+    pointer-events: none;
+    font-family: var(--ds-font-display);
+    font-size: 0.8125rem;
+    font-weight: var(--ds-font-weight-semibold);
+    line-height: 1.2;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    font-variant-numeric: tabular-nums lining-nums;
+    color: var(--ds-on-photo);
+    text-shadow: 0 1px 2px var(--ds-scrim-text);
+  }
+
+  .tf-hud__corner {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    padding: 1rem 1.125rem;
+    --c: 1.5rem;
+  }
+
+  /* Eckwinkel: zwei Striche je Ecke */
+  .tf-hud__corner::before {
+    content: '';
+    position: absolute;
+    width: var(--c);
+    height: var(--c);
+    border: 0 solid var(--ds-on-photo);
+  }
+
+  .tf-hud__corner[data-corner='tl'] {
+    top: 0.875rem;
+    left: 0.875rem;
+  }
+
+  .tf-hud__corner[data-corner='tl']::before {
+    top: 0;
+    left: 0;
+    border-top-width: 2px;
+    border-left-width: 2px;
+  }
+
+  .tf-hud__corner[data-corner='tr'] {
+    top: 0.875rem;
+    right: 0.875rem;
+    align-items: flex-end;
+    text-align: right;
+  }
+
+  .tf-hud__corner[data-corner='tr']::before {
+    top: 0;
+    right: 0;
+    border-top-width: 2px;
+    border-right-width: 2px;
+  }
+
+  .tf-hud__corner[data-corner='bl'] {
+    bottom: 0.875rem;
+    left: 0.875rem;
+    justify-content: flex-end;
+  }
+
+  .tf-hud__corner[data-corner='bl']::before {
+    bottom: 0;
+    left: 0;
+    border-bottom-width: 2px;
+    border-left-width: 2px;
+  }
+
+  .tf-hud__corner[data-corner='br'] {
+    bottom: 0.875rem;
+    right: 0.875rem;
+    align-items: flex-end;
+    justify-content: flex-end;
+    text-align: right;
+  }
+
+  .tf-hud__corner[data-corner='br']::before {
+    bottom: 0;
+    right: 0;
+    border-bottom-width: 2px;
+    border-right-width: 2px;
+  }
+
+  .tf-hud__row {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4em;
+    white-space: nowrap;
+  }
+
+  .tf-hud__dim {
+    opacity: 0.78;
+  }
+
+  .tf-hud__rec {
+    width: 0.5625rem;
+    height: 0.5625rem;
+    border-radius: var(--ds-radius-pill);
+    background: var(--ds-color-thermal-3);
+    box-shadow: 0 0 0 3px color-mix(in oklab, var(--ds-color-thermal-3) 35%, transparent);
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .tf-hud__rec {
+      animation: tf-rec 1.4s steps(2, jump-none) infinite;
+    }
+  }
+
+  @keyframes tf-rec {
+    50% {
+      opacity: 0.25;
+    }
+  }
+
+  .tf-hud__mode {
+    display: inline-grid;
+    padding: 0.125rem 0.5rem;
+    border-radius: var(--ds-radius-sm);
+    background: var(--ds-on-photo);
+    color: var(--ds-color-contrast);
+    text-shadow: none;
+  }
+
+  .tf-hud__mode > span {
+    grid-area: 1 / 1;
+    text-align: center;
+  }
+
+  .tf-hud__mode > [data-mode='thermo'],
+  .tf-hud__hint {
+    opacity: 0;
+  }
+
+  /* Fadenkreuz in der Mitte des Suchers */
+  .tf-hud__cross {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 1.75rem;
+    height: 1.75rem;
+    translate: -50% -50%;
+    background:
+      linear-gradient(var(--ds-on-photo), var(--ds-on-photo)) center / 100% 1.5px no-repeat,
+      linear-gradient(var(--ds-on-photo), var(--ds-on-photo)) center / 1.5px 100% no-repeat;
+    opacity: 0.7;
+  }
+
+  /* Kleine Sucher: Lage und Akku fallen weg, die Bildzeile rückt nach links unten */
+  @media (max-width: 39.99rem) {
+    .tf-hero__caption {
+      left: 2.5rem;
+      translate: 0 0;
+    }
+
+    .tf-hud {
+      font-size: 0.75rem;
+    }
+
+    .tf-hud__corner {
+      padding: 0.75rem 0.875rem;
+      --c: 1.125rem;
+    }
+
+    .tf-hud__corner[data-corner='bl'] > .tf-hud__row,
+    .tf-hud__corner[data-corner='br'] > .tf-hud__dim {
+      display: none;
+    }
+  }
+
+  /* =================================================================================================================
+   * Scroll Szene der Startseite. Ohne Bewegung (kein Skript, reduzierte Bewegung) gilt das ruhige Bild von oben.
+   * ================================================================================================================= */
+  .tf-hero__thermal,
+  .tf-hero__scan,
+  .tf-hero__giant {
+    display: none;
+  }
+
+  @media (min-width: 64rem) {
+    /* Ruhige Fassung am Desktop: wie die anderen Seiten, Sucher rechts */
+    .tf-hero[data-variant='scene'] {
+      min-height: min(100svh, 62rem);
+      display: flex;
+      align-items: center;
+    }
+
+    .tf-hero[data-variant='scene'] .tf-hero__copy {
+      padding-top: calc(var(--ds-header-h) + 2rem);
+      padding-bottom: 3rem;
+    }
+
+    .tf-hero[data-variant='scene'] .tf-hero__text {
+      max-width: 60%;
+    }
+
+    .tf-hero[data-variant='scene'] .tf-hero__pin {
+      position: absolute;
+      z-index: 1;
+      inset: var(--ft) var(--fr) var(--fb) var(--fl);
+      padding: 0;
+    }
+
+    .tf-hero[data-variant='scene'] .tf-hero__stage {
+      height: 100%;
+      aspect-ratio: auto;
+    }
+
+    .tf-hero[data-variant='scene'] .tf-hero__shade {
+      background:
+        linear-gradient(to right, var(--ds-scrim-strong) 12%, var(--ds-scrim-text) 28%, var(--ds-scrim-soft) 50%, var(--ds-scrim-clear) 76%),
+        linear-gradient(to top, var(--ds-scrim-text), var(--ds-scrim-clear) 30%);
+    }
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  /* Mit Bewegung: die Bühne wird angeheftet und füllt den Bildschirm, der Sucher ist ein Fenster darin. */
+  /* Handy: der Sucher bleibt ein Querformat mit dunklen Balken oben und unten (--ot, --ob), das Bild schwenkt leicht */
+  .tf-hero[data-variant='scene'] {
+    display: block;
+    min-height: 0;
+    --fl: 5vw;
+    --ft: 21svh;
+    --fr: 5vw;
+    --fb: 21svh;
+    --ot: 13svh;
+    --ob: 13svh;
+    --pan: 0vw;
+  }
+
+  .tf-hero[data-variant='scene'] .tf-hero__pin {
+    position: relative;
+    inset: auto;
+    height: 230svh;
+    padding: 0;
+    /* Abschnitte der Szene aus dem Fortschritt: Öffnen, Wärmebild, Schriftzug */
+    --o: clamp(0, calc(var(--p) / 0.34), 1);
+    --w: clamp(0, calc((var(--p) - 0.4) / 0.36), 1);
+    --g: clamp(0, calc((var(--p) - 0.22) / 0.78), 1);
+    --m: clamp(0, calc((var(--p) - 0.56) * 24), 1);
+  }
+
+  .tf-hero[data-variant='scene'] .tf-hero__stage {
+    position: sticky;
+    top: 0;
+    height: 100svh;
+    aspect-ratio: auto;
+    border-radius: 0;
+  }
+
+  .tf-hero[data-variant='scene'] .tf-hero__window {
+    border-radius: 0;
+    background: none;
+    clip-path: inset(
+      calc(var(--ot) + (var(--ft) - var(--ot)) * (1 - var(--o))) calc(var(--fr) * (1 - var(--o))) calc(var(--ob) + (var(--fb) - var(--ob)) * (1 - var(--o)))
+        calc(var(--fl) * (1 - var(--o))) round calc(var(--fradius) * (1 - var(--o)))
+    );
+  }
+
+  .tf-hero[data-variant='scene'] .tf-hero__pan {
+    inset: var(--ot) -18vw var(--ob);
+    height: auto;
+    transform: translate3d(calc(var(--pan) * (1 - var(--o)) + (0.5 - var(--p)) * 30vw), 0, 0) scale(calc(1.12 - 0.12 * var(--o)));
+    will-change: transform;
+  }
+
+  /* Eckwinkel und Anzeige wandern mit dem Fenster nach außen */
+  .tf-hero[data-variant='scene'] .tf-hud {
+    --ty: calc(var(--ot) + (var(--ft) - var(--ot)) * (1 - var(--o)));
+    --by: calc((var(--ob) + (var(--fb) - var(--ob)) * (1 - var(--o))) * -1);
+  }
+
+  .tf-hero[data-variant='scene'] .tf-hud__corner[data-corner='tl'] {
+    transform: translate3d(calc(var(--fl) * (1 - var(--o))), var(--ty), 0);
+  }
+
+  .tf-hero[data-variant='scene'] .tf-hud__corner[data-corner='tr'] {
+    transform: translate3d(calc(var(--fr) * (var(--o) - 1)), var(--ty), 0);
+  }
+
+  .tf-hero[data-variant='scene'] .tf-hud__corner[data-corner='bl'] {
+    transform: translate3d(calc(var(--fl) * (1 - var(--o))), var(--by), 0);
+  }
+
+  .tf-hero[data-variant='scene'] .tf-hud__corner[data-corner='br'] {
+    transform: translate3d(calc(var(--fr) * (var(--o) - 1)), var(--by), 0);
+  }
+
+  .tf-hero[data-variant='scene'] .tf-hud__cross {
+    transform: translate3d(
+      calc((var(--fl) - var(--fr)) / 2 * (1 - var(--o))),
+      calc((var(--ot) - var(--ob)) / 2 + ((var(--ft) - var(--ot)) - (var(--fb) - var(--ob))) / 2 * (1 - var(--o))),
+      0
+    );
+  }
+
+  /* Wärmebild: dieselbe Ansicht als Farbkarte, wischt von links über das Foto */
+  .tf-hero[data-variant='scene'] .tf-hero__thermal[data-ready='true'] {
+    display: block;
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    clip-path: inset(0 calc((1 - var(--w)) * 100%) 0 0);
+  }
+
+  .tf-hero[data-variant='scene'] .tf-hero__scan {
+    display: block;
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: 3px;
+    margin-left: -1.5px;
+    background: var(--ds-color-action);
+    box-shadow: 0 0 2.5rem 0.375rem color-mix(in oklab, var(--ds-color-action) 60%, transparent);
+    transform: translate3d(calc(var(--w) * 100vw), 0, 0);
+    opacity: calc(min(var(--w) * 40, (1 - var(--w)) * 40, 1));
+  }
+
+  .tf-hero[data-variant='scene'] .tf-hud__mode > [data-mode='sicht'] {
+    opacity: calc(1 - var(--m));
+  }
+
+  .tf-hero[data-variant='scene'] .tf-hud__mode > [data-mode='thermo'],
+  .tf-hero[data-variant='scene'] .tf-hud__hint {
+    opacity: var(--m);
+  }
+
+  .tf-hero[data-variant='scene'] .tf-hud__mode {
+    background: color-mix(in oklab, var(--ds-color-action) calc(var(--m) * 100%), var(--ds-on-photo));
+  }
+
+  /* Schriftzug zieht von rechts nach links durch das Bild */
+  .tf-hero[data-variant='scene'] .tf-hero__giant {
+    display: block;
+    position: absolute;
+    z-index: 1;
+    left: 0;
+    bottom: calc(var(--ob) + 2svh);
+    margin: 0;
+    font-family: var(--ds-font-display);
+    font-size: clamp(8rem, 30vw, 34rem);
+    font-weight: var(--ds-font-weight-black);
+    line-height: 0.8;
+    letter-spacing: -0.03em;
+    text-transform: uppercase;
+    white-space: nowrap;
+    color: var(--ds-on-photo);
+    transform: translate3d(calc(100vw - var(--g) * (100vw + 100%)), 0, 0);
+    will-change: transform;
+    pointer-events: none;
+  }
+
+  /* Verlauf unter dem Text: verschwindet, sobald der Text weggescrollt ist */
+  .tf-hero[data-variant='scene'] .tf-hero__shade {
+    background:
+      linear-gradient(
+        to right,
+        var(--ds-scrim-strong) calc(var(--fl) + 6vw),
+        var(--ds-scrim-text) calc(var(--fl) + 17vw),
+        var(--ds-scrim-soft) calc(var(--fl) + 25vw),
+        var(--ds-scrim-clear) calc(var(--fl) + 36vw)
+      ),
+      linear-gradient(to top, var(--ds-scrim-text), var(--ds-scrim-clear) 30%);
+    opacity: calc(1 - clamp(0, calc((var(--p) - 0.3) / 0.25), 1) * 0.75);
+  }
+
+  /* Bildzeile sitzt unten in der Mitte des Fensters und wandert mit ihm */
+  .tf-hero[data-variant='scene'] .tf-hero__caption {
+    transform: translate3d(calc((var(--fl) - var(--fr)) / 2 * (1 - var(--o))), calc((var(--ob) + (var(--fb) - var(--ob)) * (1 - var(--o))) * -1), 0);
+  }
+
+  /* Der Text liegt über der Bühne, aber nicht in ihr: er scrollt normal weg (kein angehefteter CTA). */
+  .tf-hero[data-variant='scene'] .tf-hero__copy {
+    position: relative;
+    padding-bottom: 0;
+  }
+
+  /* Am Handy rückt die Bühne unter den Text: der Balken über dem Sucher ist der Abstand */
+  .tf-hero[data-variant='scene'] .tf-hero__pin {
+    margin-top: -9svh;
+  }
+
+  @media (min-width: 64rem) {
+    .tf-hero[data-variant='scene'] {
+      --fl: 46vw;
+      --ft: calc(var(--ds-header-h) + 0.75rem);
+      --fr: var(--ds-space-gutter);
+      --fb: 2.25rem;
+      --ot: 0px;
+      --ob: 0px;
+      --pan: 21vw;
+    }
+
+    .tf-hero[data-variant='scene'] .tf-hero__pan {
+      inset: 0;
+      height: 100%;
+      transform: translate3d(calc(var(--pan) * (1 - var(--o))), 0, 0) scale(calc(1.12 - 0.12 * var(--o)));
+    }
+
+    .tf-hero[data-variant='scene'] .tf-hero__pin {
+      height: 260svh;
+      margin-top: 0;
+    }
+
+    .tf-hero[data-variant='scene'] .tf-hero__copy {
+      position: absolute;
+      inset: 0 0 auto 0;
+      display: flex;
+      align-items: center;
+      height: 100svh;
+      max-width: none;
+      padding-inline: max(var(--ds-space-gutter), calc((100vw - var(--ds-container-wide)) / 2 + var(--ds-space-gutter)));
+      padding-top: calc(var(--ds-header-h) + 1rem);
+      padding-bottom: 2.5rem;
+      pointer-events: none;
+    }
+
+    .tf-hero[data-variant='scene'] .tf-hero__text {
+      max-width: min(64vw, 62rem);
+      pointer-events: auto;
+    }
+
+    .tf-hero[data-variant='scene'] .tf-hero__giant {
+      bottom: 7svh;
+    }
+  }
+}
+
+/* Ohne Skript und ohne Scroll Zeitleiste im Browser bliebe die Szene stehen: dann nur ein Bildschirm hoch. */
+@supports not (animation-timeline: view()) {
+  @media (scripting: none) {
+    .tf-hero[data-variant='scene'] .tf-hero__pin {
+      height: 100svh !important;
+    }
+  }
+}
+
+/* =====================================================================================================================
+ * Einblendungen (Zustand data-rv aus Motion.tsx). Ohne Skript und mit reduzierter Bewegung gibt es den Zustand nicht.
+ * Text wird nie durchsichtig: Überschriften kommen hinter einer Maske hervor, Flächen steigen auf.
+ * ===================================================================================================================== */
+.tf-w {
+  display: inline-block;
+  overflow: clip;
+  vertical-align: top;
+  /* Platz für Unterlängen und Umlaute, die über die enge Zeile ragen */
+  padding-block: 0.14em;
+  margin-block: -0.14em;
+}
+
+.tf-wi {
+  display: inline-block;
+}
+
+[data-reveal='lines'][data-rv='wait'] .tf-wi {
+  transform: translate3d(0, 118%, 0);
+}
+
+[data-reveal='lines'][data-rv='in'] .tf-wi {
+  transform: none;
+  transition: transform var(--ds-duration-reveal) var(--ds-ease-out);
+  transition-delay: calc(var(--l, 0) * 90ms);
+}
+
+/* Überschrift, die nicht zerlegt wurde, und alles ohne eigene Art: steigt auf */
+[data-reveal][data-rv='wait']:not([data-split]):not([data-reveal='img']):not([data-reveal='stagger']) {
+  transform: translate3d(0, 2.25rem, 0);
+  opacity: 0;
+}
+
+[data-reveal][data-rv='in']:not([data-split]):not([data-reveal='img']):not([data-reveal='stagger']) {
+  transform: none;
+  opacity: 1;
+  transition:
+    transform var(--ds-duration-reveal) var(--ds-ease-out),
+    opacity 500ms linear;
+}
+
+/* Bild: öffnet sich aus der Mitte, innen zieht es leicht auf */
+[data-reveal='img'][data-rv='wait'] {
+  clip-path: inset(9% 7% 9% 7% round var(--ds-radius-2xl));
+}
+
+[data-reveal='img'][data-rv='wait'] :is(img, svg) {
+  scale: 1.14;
+}
+
+[data-reveal='img'][data-rv='in'] {
+  clip-path: inset(0 0 0 0 round var(--ds-radius-xl));
+  transition: clip-path 1100ms var(--ds-ease-out);
+}
+
+[data-reveal='img'][data-rv='in'] :is(img, svg) {
+  scale: 1;
+  transition: scale 1400ms var(--ds-ease-out);
+}
+
+/* Karten nacheinander */
+[data-reveal='stagger'][data-rv='wait'] > * {
+  transform: translate3d(0, 2.5rem, 0);
+  opacity: 0;
+}
+
+[data-reveal='stagger'][data-rv='in'] > * {
+  transform: none;
+  opacity: 1;
+  transition:
+    transform var(--ds-duration-reveal) var(--ds-ease-out),
+    opacity 500ms linear;
+}
+
+[data-reveal='stagger'][data-rv='in'] > :nth-child(2) {
+  transition-delay: 70ms;
+}
+
+[data-reveal='stagger'][data-rv='in'] > :nth-child(3) {
+  transition-delay: 140ms;
+}
+
+[data-reveal='stagger'][data-rv='in'] > :nth-child(4) {
+  transition-delay: 210ms;
+}
+
+[data-reveal='stagger'][data-rv='in'] > :nth-child(5) {
+  transition-delay: 280ms;
+}
+
+[data-reveal='stagger'][data-rv='in'] > :nth-child(n + 6) {
+  transition-delay: 350ms;
+}
+
+/* Zahlen, die hochzählen: Tabellenziffern, damit nichts springt */
+[data-count] {
+  font-variant-numeric: tabular-nums lining-nums;
+}
+
+/* =====================================================================================================================
+ * Cursor Punkt (nur Maus, Motion.tsx). Liegt über allem, fängt keine Klicks.
+ * ===================================================================================================================== */
+.tf-cursor {
+  position: fixed;
+  z-index: 80;
+  left: 0;
+  top: 0;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity var(--ds-duration) linear;
+}
+
+.tf-cursor[data-on='true'] {
+  opacity: 1;
+}
+
+.tf-cursor::after {
+  content: '';
+  position: absolute;
+  left: -0.4375rem;
+  top: -0.4375rem;
+  width: 0.875rem;
+  height: 0.875rem;
+  border-radius: var(--ds-radius-pill);
+  background: var(--ds-color-action);
+  transition:
+    scale var(--ds-duration-slow) var(--ds-ease-out),
+    opacity var(--ds-duration) linear,
+    background-color var(--ds-duration) linear;
+}
+
+.tf-cursor[data-tone='signal']::after {
+  background: var(--ds-color-contrast);
+}
+
+.tf-cursor[data-tone='muted']::after {
+  background: var(--ds-color-ultra);
+}
+
+.tf-cursor[data-state='link']::after {
+  scale: 3.4;
+  opacity: 0.34;
+}
+
+.tf-cursor[data-state='card']::after {
+  scale: 6;
+  opacity: 0.3;
+}
+
+@media (hover: none), (pointer: coarse), (prefers-reduced-motion: reduce) {
+  .tf-cursor {
+    display: none;
+  }
+}
+
+@layer components {
+  /* =================================================================================================================
+   * Fußzeile: Schriftzug über die ganze Breite in den Farben der Wärmebild Skala
+   * ================================================================================================================= */
+  .tf-footer__giant {
+    margin: 0 0 -0.06em;
+    padding-inline: 0.02em;
+    font-family: var(--ds-font-display);
+    font-size: 22.8vw; /* neun Buchstaben, 4,24 em breit: füllt die Zeile */
+    font-weight: var(--ds-font-weight-black);
+    line-height: 0.78;
+    letter-spacing: -0.035em;
+    text-align: center;
+    text-transform: uppercase;
+    white-space: nowrap;
+    color: var(--ds-color-thermal-2);
+    background: linear-gradient(100deg, var(--ds-color-ultra), var(--ds-color-thermal-3) 48%, var(--ds-color-thermal-4) 78%, var(--ds-color-thermal-5));
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    user-select: none;
+  }
+
+  /* =================================================================================================================
+   * Karten auf Dunkel: feine Linie, Glühen beim Zeigen. Auf Hell: weiß mit weichem Schatten.
+   * ================================================================================================================= */
+  .tf-glow {
+    position: relative;
+    border: 1px solid var(--ds-color-line);
+    border-radius: var(--ds-radius-xl);
+    background: var(--ds-color-surface);
+    transition:
+      border-color var(--ds-duration) var(--ds-ease),
+      box-shadow var(--ds-duration-slow) var(--ds-ease),
+      translate var(--ds-duration-slow) var(--ds-ease-out);
+  }
+
+  .tf-glow:hover,
+  .tf-glow:focus-within {
+    border-color: color-mix(in oklab, var(--ds-color-glow) 80%, transparent);
+    box-shadow:
+      0 0 0 1px color-mix(in oklab, var(--ds-color-glow) 55%, transparent),
+      0 1.75rem 5rem -1.75rem color-mix(in oklab, var(--ds-color-glow) 85%, transparent);
+  }
+
+  [data-tone='muted'] .tf-glow {
+    border-color: transparent;
+    box-shadow: var(--ds-shadow-md);
+  }
+
+  [data-tone='muted'] .tf-glow:hover,
+  [data-tone='muted'] .tf-glow:focus-within {
+    translate: 0 -0.25rem;
+    box-shadow: var(--ds-shadow-lg);
+  }
+
+  /* Bühne: leises Glühen in Ultraviolett hinter dem Inhalt eines dunklen Kapitels */
+  [data-tone='contrast'].tf-section::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(70rem 36rem at 85% 0%, color-mix(in oklab, var(--ds-color-ultra) 42%, transparent), transparent 70%);
+    pointer-events: none;
+  }
+
+  [data-tone='contrast'] + [data-tone='contrast'].tf-section::before {
+    display: none;
+  }
+
+  /* Sucher um ein Bild: vier Eckwinkel über dem Bild (Schmuck) */
+  .tf-finder > .tf-frame__media::after {
+    content: '';
+    position: absolute;
+    inset: 0.875rem;
+    z-index: 1;
+    --k: var(--ds-on-photo);
+    --a: 1.375rem;
+    background:
+      linear-gradient(var(--k), var(--k)) left top / var(--a) 2px,
+      linear-gradient(var(--k), var(--k)) left top / 2px var(--a),
+      linear-gradient(var(--k), var(--k)) right top / var(--a) 2px,
+      linear-gradient(var(--k), var(--k)) right top / 2px var(--a),
+      linear-gradient(var(--k), var(--k)) left bottom / var(--a) 2px,
+      linear-gradient(var(--k), var(--k)) left bottom / 2px var(--a),
+      linear-gradient(var(--k), var(--k)) right bottom / var(--a) 2px,
+      linear-gradient(var(--k), var(--k)) right bottom / 2px var(--a);
+    background-repeat: no-repeat;
+    pointer-events: none;
+    opacity: 0.9;
+  }
+
+  /* Die Kennzeichnung rückt in die Ecke des Suchers hinein */
+  .tf-finder > .tf-frame__media > [data-visual-label] {
+    top: 1.5rem;
+    left: 1.5rem;
+  }
+
+  /* Bildband: breites Bild mit Sucher und leiser Parallaxe */
+  .tf-frame.tf-band > .tf-frame__media {
+    border-radius: 0;
+  }
+
+  @media (min-width: 64rem) {
+    .tf-frame.tf-band > .tf-frame__media {
+      border-radius: var(--ds-radius-2xl);
+    }
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    [data-band][data-fx] .tf-frame__media > :is(img, svg) {
+      scale: 1.16;
+      transform: translate3d(0, calc((var(--p) - 0.5) * -11%), 0);
+      will-change: transform;
+    }
+  }
+
+  /* =================================================================================================================
+   * Karussell (ui/Carousel.tsx): große Fotokarten, waagerecht, mit Zähler und Pfeilen
+   * ================================================================================================================= */
+  .tf-carousel {
+    --edge: max(var(--ds-space-gutter), calc((100vw - var(--ds-container-wide)) / 2 + var(--ds-space-gutter)));
+    margin-inline: calc(var(--edge) * -1);
+  }
+
+  .tf-carousel__track {
+    display: flex;
+    gap: 1rem;
+    margin: 0;
+    padding: 0 var(--edge) 0.25rem;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x mandatory;
+    scroll-padding-inline: var(--edge);
+    scrollbar-width: none;
+    cursor: grab;
+  }
+
+  .tf-carousel__track::-webkit-scrollbar {
+    display: none;
+  }
+
+  .tf-carousel__track[data-dragging='true'] {
+    scroll-snap-type: none;
+    cursor: grabbing;
+    user-select: none;
+  }
+
+  .tf-carousel__track[data-dragging='true'] a {
+    pointer-events: none;
+  }
+
+  .tf-carousel__track > .tf-ptile {
+    flex: 0 0 min(80vw, 24rem);
+    aspect-ratio: 4 / 5;
+    scroll-snap-align: start;
+  }
+
+  @media (min-width: 48rem) {
+    .tf-carousel__track {
+      gap: 1.5rem;
+    }
+
+    .tf-carousel__track > .tf-ptile {
+      flex-basis: clamp(26rem, 42vw, 44rem);
+      aspect-ratio: 16 / 11;
+    }
+  }
+
+  .tf-carousel__bar {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+    margin-top: 1.75rem;
+    padding-inline: var(--edge);
+  }
+
+  .tf-carousel__count {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 0.375rem;
+    font-family: var(--ds-font-display);
+    font-weight: var(--ds-font-weight-heading);
+    font-variant-numeric: tabular-nums lining-nums;
+    line-height: 1;
+    color: var(--ds-color-ink-subtle);
+    font-size: 1.25rem;
+  }
+
+  .tf-carousel__count > b {
+    font-size: clamp(2.25rem, 1.6rem + 2.4vw, 3.5rem);
+    font-weight: var(--ds-font-weight-black);
+    letter-spacing: var(--ds-tracking-display);
+    color: var(--ds-color-ink);
+  }
+
+  .tf-carousel__line {
+    position: relative;
+    flex: 1;
+    height: 2px;
+    overflow: hidden;
+    background: var(--ds-color-line);
+  }
+
+  .tf-carousel__line > span {
+    position: absolute;
+    inset: 0;
+    background: var(--ds-color-signal);
+    transform-origin: left;
+    transform: scaleX(var(--done, 0.1));
+    transition: transform var(--ds-duration-slow) var(--ds-ease-out);
+  }
+
+  .tf-carousel__arrow {
+    display: inline-grid;
+    flex: none;
+    place-items: center;
+    width: 3.5rem;
+    height: 3.5rem;
+    border-radius: var(--ds-radius-pill);
+    background: var(--ds-color-action);
+    color: var(--ds-color-on-action);
+    cursor: pointer;
+    transition:
+      background-color var(--ds-duration) var(--ds-ease),
+      scale var(--ds-duration) var(--ds-ease),
+      opacity var(--ds-duration) linear;
+  }
+
+  .tf-carousel__arrow:hover:not(:disabled) {
+    background: var(--ds-color-action-hover);
+    scale: 1.06;
+  }
+
+  .tf-carousel__arrow:disabled {
+    background: transparent;
+    color: var(--ds-color-ink-subtle);
+    box-shadow: inset 0 0 0 1.5px var(--ds-color-line);
+    cursor: default;
+  }
+
+  /* Fotokachel: Pfeil im Kreis oben rechts, dreht beim Zeigen ins Bild */
+  .tf-ptile__go {
+    position: absolute;
+    z-index: 2;
+    top: 0.875rem;
+    right: 0.875rem;
+    display: grid;
+    place-items: center;
+    width: 2.75rem;
+    height: 2.75rem;
+    border-radius: var(--ds-radius-pill);
+    background: var(--ds-color-action);
+    color: var(--ds-color-on-action);
+    scale: 0.6;
+    opacity: 0;
+    transition:
+      scale var(--ds-duration-slow) var(--ds-ease-out),
+      opacity var(--ds-duration) linear;
+  }
+
+  .tf-ptile:hover .tf-ptile__go,
+  .tf-ptile:focus-within .tf-ptile__go {
+    scale: 1;
+    opacity: 1;
+  }
+
+  @media (hover: none) {
+    .tf-ptile__go {
+      scale: 1;
+      opacity: 1;
+    }
+  }
+
+  .tf-ptile {
+    border-radius: var(--ds-radius-xl);
+    outline: 1px solid var(--ds-color-line);
+    outline-offset: -1px;
+  }
+
+  .tf-ptile__title {
+    font-weight: var(--ds-font-weight-heading);
+  }
+
+  /* =================================================================================================================
+   * Laufband (ui/Marquee.tsx): langsam, hält bei Zeigen und Fokus
+   * ================================================================================================================= */
+  .tf-marquee {
+    display: flex;
+    overflow: hidden;
+    border-block: 1px solid var(--ds-color-line);
+    background: var(--ds-color-bg);
+    color: var(--ds-color-ink);
+    user-select: none;
+  }
+
+  .tf-marquee:focus-visible {
+    outline-offset: -3px;
+  }
+
+  .tf-marquee__track {
+    display: flex;
+    flex: none;
+    align-items: center;
+    min-width: 100%;
+    margin: 0;
+    padding: 0;
+  }
+
+  .tf-marquee__track > li {
+    display: inline-flex;
+    align-items: center;
+    gap: clamp(1.5rem, 3vw, 3rem);
+    padding: clamp(1rem, 2.2vw, 1.75rem) 0 clamp(1rem, 2.2vw, 1.75rem) clamp(1.5rem, 3vw, 3rem);
+    font-family: var(--ds-font-display);
+    font-size: clamp(1.75rem, 1rem + 3vw, 3.5rem);
+    font-weight: var(--ds-font-weight-heading);
+    line-height: 1;
+    letter-spacing: var(--ds-tracking-heading);
+    white-space: nowrap;
+  }
+
+  .tf-marquee__track > li::after {
+    content: '';
+    width: 0.3em;
+    height: 0.3em;
+    border-radius: var(--ds-radius-pill);
+    background: var(--ds-color-signal);
+  }
+
+  .tf-marquee__track > li:nth-child(even) {
+    color: transparent;
+    -webkit-text-stroke: 1.25px var(--ds-color-ink);
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .tf-marquee__track {
+      animation: tf-marquee 70s linear infinite;
+    }
+
+    .tf-marquee:hover .tf-marquee__track,
+    .tf-marquee:focus .tf-marquee__track,
+    .tf-marquee:focus-within .tf-marquee__track {
+      animation-play-state: paused;
+    }
+  }
+
+  /* Ohne Bewegung: das Band steht und lässt sich schieben, die zweite Kopie fällt weg */
+  @media (prefers-reduced-motion: reduce) {
+    .tf-marquee {
+      overflow-x: auto;
+    }
+
+    .tf-marquee__track[aria-hidden='true'] {
+      display: none;
+    }
+  }
+
+  @keyframes tf-marquee {
+    to {
+      transform: translate3d(-100%, 0, 0);
+    }
+  }
+
+  /* =================================================================================================================
+   * Drei Riesenwörter auf Signalgelb (trust, layout words): Kontur füllt sich beim Scrollen
+   * ================================================================================================================= */
+  .tf-words__row {
+    display: grid;
+    gap: 0.75rem 3rem;
+    align-items: end;
+    padding-block: clamp(1.5rem, 3.4vw, 3rem);
+    border-top: 1.5px solid var(--ds-color-ink);
+  }
+
+  .tf-words__row:last-child {
+    border-bottom: 1.5px solid var(--ds-color-ink);
+  }
+
+  .tf-words__word {
+    position: relative;
+    width: fit-content;
+    max-width: 100%;
+    margin: 0 0 -0.04em;
+    font-family: var(--ds-font-display);
+    font-size: var(--ds-text-giant);
+    font-weight: var(--ds-font-weight-black);
+    line-height: 0.82;
+    letter-spacing: -0.035em;
+    color: var(--ds-color-ink);
+  }
+
+  /* Lange Wörter eine Stufe kleiner, damit sie am Handy in die Zeile passen */
+  .tf-words__word[data-long] {
+    font-size: clamp(3.5rem, 15.4vw, 15rem);
+  }
+
+  .tf-words__text {
+    max-width: 24rem;
+    padding-bottom: 0.25rem;
+  }
+
+  @media (min-width: 64rem) {
+    .tf-words__row {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 24rem);
+    }
+
+    .tf-words__text {
+      padding-bottom: 1.25rem;
+    }
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    @supports (-webkit-text-stroke: 1px black) {
+      .tf-words__row[data-fx] .tf-words__word {
+        -webkit-text-fill-color: transparent;
+        -webkit-text-stroke: clamp(1.5px, 0.22vw, 3px) currentColor;
+        paint-order: stroke fill;
+      }
+
+      .tf-words__row[data-fx] .tf-words__word::after {
+        content: attr(data-text);
+        position: absolute;
+        inset: 0;
+        -webkit-text-fill-color: currentColor;
+        --f: clamp(0, calc((var(--p) - 0.16) / 0.26), 1);
+        clip-path: inset(-12% calc((1 - var(--f)) * 100%) -12% 0);
+      }
+    }
+  }
+
+  /* Ohne Skript und ohne Scroll Zeitleiste: Wörter stehen gefüllt da */
+  @supports not (animation-timeline: view()) {
+    @media (scripting: none) {
+      .tf-words__row[data-fx] .tf-words__word::after {
+        clip-path: none;
+      }
+    }
+  }
+
+  /* =================================================================================================================
+   * Ablauf: Riesenziffern als Kontur über einer Linie
+   * ================================================================================================================= */
+  .tf-stepnum {
+    display: block;
+    font-family: var(--ds-font-display);
+    font-size: clamp(4.5rem, 3rem + 7vw, 9.5rem);
+    font-weight: var(--ds-font-weight-black);
+    line-height: 0.8;
+    letter-spacing: -0.04em;
+    font-variant-numeric: tabular-nums lining-nums;
+    color: var(--ds-color-signal);
+  }
+
+  @supports (-webkit-text-stroke: 1px black) {
+    .tf-stepnum {
+      -webkit-text-fill-color: transparent;
+      -webkit-text-stroke: 2px var(--ds-color-signal);
+    }
+
+    .tf-step:hover .tf-stepnum {
+      -webkit-text-fill-color: var(--ds-color-signal);
+    }
+  }
+
+  .tf-step {
+    position: relative;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--ds-color-line-strong);
+  }
+
+  .tf-step::before {
+    content: '';
+    position: absolute;
+    top: -0.3125rem;
+    left: 0;
+    width: 0.625rem;
+    height: 0.625rem;
+    border-radius: var(--ds-radius-pill);
+    background: var(--ds-color-signal);
+  }
+
+  /* =================================================================================================================
+   * Fragen: große Zeilen, Plus im Kreis
+   * ================================================================================================================= */
+  .tf-faq details {
+    border-top: 1px solid var(--ds-color-line-strong);
+  }
+
+  .tf-faq details:last-child {
+    border-bottom: 1px solid var(--ds-color-line-strong);
+  }
+
+  .tf-faq__q {
+    font-family: var(--ds-font-display);
+    font-size: clamp(1.5rem, 1.1rem + 1.7vw, 2.5rem);
+    font-weight: var(--ds-font-weight-heading);
+    line-height: 1.02;
+    letter-spacing: var(--ds-tracking-heading);
+  }
+
+  .tf-faq__toggle {
+    display: inline-grid;
+    flex: none;
+    place-items: center;
+    width: 3rem;
+    height: 3rem;
+    border-radius: var(--ds-radius-pill);
+    box-shadow: inset 0 0 0 1.5px var(--ds-color-line-strong);
+    color: var(--ds-color-ink);
+    transition:
+      background-color var(--ds-duration) var(--ds-ease),
+      color var(--ds-duration) var(--ds-ease),
+      rotate var(--ds-duration-slow) var(--ds-ease-out);
+  }
+
+  .tf-faq summary:hover .tf-faq__toggle,
+  .tf-faq details[open] .tf-faq__toggle {
+    background: var(--ds-color-action);
+    color: var(--ds-color-on-action);
+    box-shadow: none;
+  }
+
+  .tf-faq details[open] .tf-faq__toggle {
+    rotate: 180deg;
+  }
+
+  @media (min-width: 64rem) {
+    .tf-faq__toggle {
+      width: 3.5rem;
+      height: 3.5rem;
+    }
+  }
+
+  /* =================================================================================================================
+   * Kacheln mit großen Zahlen (Technik, Kennzahlen)
+   * ================================================================================================================= */
+  .tf-tile {
+    border: 1px solid var(--ds-color-line);
+    background: var(--ds-color-surface);
+    transition:
+      border-color var(--ds-duration) var(--ds-ease),
+      box-shadow var(--ds-duration-slow) var(--ds-ease);
+  }
+
+  .tf-tile:hover {
+    border-color: color-mix(in oklab, var(--ds-color-glow) 80%, transparent);
+    box-shadow: 0 1.5rem 4rem -1.75rem color-mix(in oklab, var(--ds-color-glow) 85%, transparent);
+  }
+
+  .tf-tile__label {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--ds-color-ink-muted);
+  }
+
+  .tf-tile__label::before {
+    content: '';
+    flex: none;
+    width: 0.5rem;
+    height: 0.5rem;
+    border-radius: var(--ds-radius-pill);
+    background: var(--ds-color-signal);
+  }
+
+  .tf-tile__value {
+    font-weight: var(--ds-font-weight-heading);
+    line-height: 0.95;
+  }
+
+  .tf-tile[data-label-below] .tf-tile__value {
+    color: var(--ds-color-ink);
+  }
+
+  .tf-tile[data-label-below] .tf-tile__label::before {
+    display: none;
+  }
+
+  /* =================================================================================================================
+   * Preiskarten: kräftig. Auf dem hellen Abschnitt stehen sie in Nachtviolett.
+   * ================================================================================================================= */
+  .tf-price {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    border-radius: var(--ds-radius-xl);
+    background: var(--ds-color-bg);
+    color: var(--ds-color-ink);
+    transition:
+      translate var(--ds-duration-slow) var(--ds-ease-out),
+      box-shadow var(--ds-duration-slow) var(--ds-ease);
+  }
+
+  .tf-price::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(28rem 16rem at 100% 0%, color-mix(in oklab, var(--ds-color-ultra) 70%, transparent), transparent 72%);
+    pointer-events: none;
+  }
+
+  .tf-price > * {
+    position: relative;
+  }
+
+  .tf-price:hover {
+    translate: 0 -0.375rem;
+    box-shadow: 0 2.25rem 4.5rem -2rem color-mix(in oklab, var(--ds-color-ultra) 80%, transparent);
+  }
+
+  /* =================================================================================================================
+   * Abschluss in Signalgelb, Zwischenruf als dunkle Karte
+   * ================================================================================================================= */
+  .tf-final__title {
+    font-size: clamp(2.875rem, 1.4rem + 6.6vw, 7.5rem);
+    line-height: 0.9;
+    letter-spacing: var(--ds-tracking-display);
+    max-width: 14ch;
+  }
+
+  .tf-callout {
+    position: relative;
+    overflow: hidden;
+    border: 1px solid var(--ds-color-line);
+    border-radius: var(--ds-radius-2xl);
+    background: var(--ds-color-contrast);
+  }
+
+  .tf-callout::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(36rem 20rem at 100% 0%, color-mix(in oklab, var(--ds-color-ultra) 85%, transparent), transparent 70%),
+      radial-gradient(26rem 16rem at 0% 110%, color-mix(in oklab, var(--ds-color-thermal-3) 30%, transparent), transparent 70%);
+    pointer-events: none;
+  }
+
+  .tf-callout > * {
+    position: relative;
+  }
+
+  /* Zeilen mit feiner Linie (Ausgangslage, Ergebnis): Titel groß, Text daneben */
+  .tf-rows > li {
+    padding-block: 1.375rem;
+    border-top: 1px solid var(--ds-color-line);
+  }
+
+  .tf-rows > li:last-child {
+    border-bottom: 1px solid var(--ds-color-line);
+  }
+
+  /* Felder und Auswahlkacheln folgen der Fläche: nichts weiter nötig, die Tokens tragen den Ton. */
+}

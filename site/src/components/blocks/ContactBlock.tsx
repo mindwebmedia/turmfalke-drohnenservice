@@ -15,12 +15,12 @@ export function ContactBlock({ block }: { block: BlockOf<'contact'> }) {
     <Section id={block.id} heading={block.title} tone={block.tone} block="contact">
       <div className="grid gap-10 lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)] lg:gap-16">
         <div>
-          <BlockHeader eyebrow={block.eyebrow} title={block.title} intro={block.intro} />
+          <BlockHeader eyebrow={block.eyebrow} label="Kontakt" title={block.title} intro={block.intro} />
           <dl className="tf-ledger flex flex-col text-ink">
             <div className="border-b border-line py-3">
               <dt className="text-sm text-ink-subtle">Telefon</dt>
               <dd>
-                <PhoneLink location="contact" className="text-xl" />
+                <PhoneLink location="contact" className="font-display text-[2rem] font-heading tracking-tight lg:text-[2.5rem]" />
               </dd>
             </div>
             <div className="border-b border-line py-3">
@@ -58,7 +58,7 @@ export function ContactBlock({ block }: { block: BlockOf<'contact'> }) {
           </dl>
         </div>
         {form === 'none' ? null : (
-          <div className="rounded-xl border border-line bg-surface p-5 sm:p-8">
+          <div className="tf-glow p-5 sm:p-8">
             {block.formTitle ? (
               <h3 className="mb-5 text-h3 text-ink">
                 <Inline text={block.formTitle} hyphens />

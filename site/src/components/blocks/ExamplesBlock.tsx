@@ -12,13 +12,13 @@ import { BlockCtas, BlockNote } from './shared';
 export function ExamplesBlock({ block }: { block: BlockOf<'examples'> }) {
   return (
     <Section id={block.id} heading={block.title} tone={block.tone} block="examples">
-      <BlockHeader eyebrow={block.eyebrow} title={block.title} intro={block.intro} />
-      <ul className={cn('grid gap-x-6 gap-y-10 sm:grid-cols-2', block.items.length % 3 === 0 || block.items.length > 4 ? 'lg:grid-cols-3' : 'lg:grid-cols-2')}>
+      <BlockHeader eyebrow={block.eyebrow} label="Beispiele" title={block.title} intro={block.intro} center />
+      <ul data-reveal="stagger" className={cn('grid gap-x-6 gap-y-10 sm:grid-cols-2', block.items.length % 3 === 0 || block.items.length > 4 ? 'lg:grid-cols-3' : 'lg:grid-cols-2')}>
         {block.items.map((item, index) => {
           const href = item.href ? resolveHref(item.href) : undefined;
           const badge = plainText(item.badge ?? 'Beispiel');
           return (
-            <li key={index} className={cn('tf-card group relative flex flex-col', !item.visual && 'tf-soft rounded-lg p-6')}>
+            <li key={index} className={cn('tf-card group relative flex flex-col', !item.visual && 'tf-glow p-6')}>
               {item.visual ? (
                 <Visual name={item.visual} ratio="3 / 2" tag={badge} className="mb-4" sizes="(min-width: 1024px) 24rem, (min-width: 640px) 50vw, 100vw" />
               ) : (
@@ -27,7 +27,7 @@ export function ExamplesBlock({ block }: { block: BlockOf<'examples'> }) {
               <div className="flex flex-1 flex-col gap-1.5">
                 <h3 className="text-h3 text-ink">
                   {href ? (
-                    <AppLink href={href} className="tf-cardlink decoration-2 underline-offset-[0.18em] group-hover:underline">
+                    <AppLink href={href} className="tf-cardlink">
                       <Inline text={item.title} hyphens />
                     </AppLink>
                   ) : (
@@ -53,8 +53,8 @@ export function ExamplesBlock({ block }: { block: BlockOf<'examples'> }) {
                 ) : null}
                 {href ? (
                   <p aria-hidden="true" className="mt-auto inline-flex items-center gap-1 pt-3 text-base font-medium text-link">
-                    <span className="decoration-[1.5px] underline-offset-[0.22em] group-hover:underline">{plainText(item.linkLabel ?? 'Zur Leistung')}</span>
-                    <Icon name="chevron-right" size={18} stroke={2.25} />
+                    <span className="tf-ul">{plainText(item.linkLabel ?? 'Zur Leistung')}</span>
+                    <Icon name="arrow-right" size={18} stroke={2.25} className="text-signal transition-transform duration-200 group-hover:translate-x-1" />
                   </p>
                 ) : null}
               </div>

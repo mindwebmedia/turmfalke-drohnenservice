@@ -17,9 +17,9 @@ export function ArticleBodyBlock({ block }: { block: BlockOf<'articleBody'> }) {
     <Section id={block.id} tone={block.tone} block="articleBody" compact label="Ratgeber">
       <div className="grid gap-10 lg:grid-cols-[minmax(0,40rem)_minmax(0,16rem)] lg:justify-between lg:gap-16">
         <article className="flex min-w-0 flex-col gap-10 lg:row-start-1">
-          <aside aria-label={plainText(block.summary.title ?? 'Kurz gesagt')} className="tf-soft rounded-xl p-6 sm:p-8">
-            <p className="mb-1.5 flex items-center gap-2.5 text-sm font-semibold text-brand">
-              <span aria-hidden="true" className="tf-dot" />
+          <aside aria-label={plainText(block.summary.title ?? 'Kurz gesagt')} className="tf-callout p-6 sm:p-9">
+            <p className="mb-2.5 flex items-center gap-2.5 text-sm font-semibold text-ink">
+              <span aria-hidden="true" className="tf-label__dot" />
               <Inline text={block.summary.title ?? 'Kurz gesagt'} />
             </p>
             <p className="text-lg text-ink lg:text-xl lg:leading-normal">
@@ -36,7 +36,7 @@ export function ArticleBodyBlock({ block }: { block: BlockOf<'articleBody'> }) {
 
           {sections.map((section) => (
             <section key={section.anchor} id={section.anchor} aria-labelledby={`${section.anchor}-titel`} className="flex flex-col gap-5">
-              <h2 id={`${section.anchor}-titel`} className="text-[clamp(1.875rem,1.35rem+1.9vw,2.75rem)] leading-[1.06] text-ink">
+              <h2 id={`${section.anchor}-titel`} className="text-[clamp(2rem,1.3rem+2.6vw,3.5rem)] leading-[0.96] text-ink">
                 <Inline text={section.title} hyphens />
               </h2>
               <ContentNodes nodes={section.content} className="text-lg" tableCaption={section.title} />
@@ -80,8 +80,8 @@ function TocList({ sections }: { sections: { anchor: string; title: string }[] }
     <ol className="tf-ledger flex flex-col">
       {sections.map((section, index) => (
         <li key={section.anchor} className="border-b border-line">
-          <AppLink href={`#${section.anchor}`} className="flex min-h-11 w-full items-baseline gap-3 py-2.5 text-left text-base leading-snug text-ink underline-offset-[0.2em] hover:text-link hover:underline">
-            <span aria-hidden="true" className="tf-num w-5 shrink-0 font-display font-bold text-brand">
+          <AppLink href={`#${section.anchor}`} className="group flex min-h-11 w-full items-baseline gap-3 py-2.5 text-left text-base leading-snug text-ink-muted hover:text-ink">
+            <span aria-hidden="true" className="tf-num w-5 shrink-0 font-display font-heading text-signal">
               {index + 1}
             </span>
             {plainText(section.title)}

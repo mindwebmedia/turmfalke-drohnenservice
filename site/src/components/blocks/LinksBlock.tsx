@@ -82,10 +82,10 @@ export function LinksBlock({ block, page, index }: { block: BlockOf<'links'>; pa
   })).filter((group) => group.items.length > 0);
 
   return (
-    <Section id={block.id} heading={title} tone={block.tone ?? (block.source === 'related' ? 'muted' : undefined)} block="links" compact width={cards.length > 0 ? 'wide' : 'page'}>
-      <BlockHeader eyebrow={block.eyebrow} title={title} intro={block.intro} />
+    <Section id={block.id} heading={title} tone={block.tone} block="links" compact width={cards.length > 0 ? 'wide' : 'page'}>
+      <BlockHeader eyebrow={block.eyebrow} label="Mehr dazu" title={title} intro={block.intro} center />
       {cards.length > 0 ? (
-        <ul className="tf-pstrip" data-count={Math.min(cards.length, 4)}>
+        <ul data-reveal="stagger" className="tf-pstrip" data-count={Math.min(cards.length, 4)}>
           {cards.map((card) => (
             <PhotoTile
               key={card.path}
@@ -104,7 +104,7 @@ export function LinksBlock({ block, page, index }: { block: BlockOf<'links'>; pa
           {textItems.map((item, itemIndex) => (
             <li key={itemIndex} className="border-b border-line">
               <AppLink href={item.href} className="group flex h-full min-h-tap flex-col gap-0.5 py-4">
-                <span className="font-semibold text-ink decoration-[1.5px] underline-offset-[0.2em] group-hover:text-link group-hover:underline">{item.label}</span>
+                <span className="tf-ul w-fit font-semibold text-ink">{item.label}</span>
                 {item.text ? (
                   <span className="text-sm text-ink-muted">
                     <Inline text={item.text} />
@@ -123,8 +123,8 @@ export function LinksBlock({ block, page, index }: { block: BlockOf<'links'>; pa
               <ul className={group.items.length > 6 ? 'grid grid-cols-2 gap-x-6' : 'flex flex-col'}>
                 {group.items.map((item) => (
                   <li key={item.path}>
-                    <AppLink href={item.path} className="flex min-h-11 items-center py-1.5 font-medium text-ink underline-offset-[0.2em] hover:text-link hover:underline">
-                      {item.label}
+                    <AppLink href={item.path} className="group flex min-h-11 items-center py-1.5 font-medium text-ink">
+                      <span className="tf-ul">{item.label}</span>
                     </AppLink>
                   </li>
                 ))}

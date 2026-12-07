@@ -21,8 +21,8 @@ interface CtaLinkProps {
 }
 
 /**
- * Art des Buttons zu einem CTA: Aktionsfarbe nur für die Hauptaktion „Preis berechnen“ (design-system.md 0.2, Go Live: Ultraviolett).
- * Eine Hauptaktion mit eigenem Wortlaut (Kitzrettung anfragen, kostenlos) wird Vollbutton in Ultraviolett.
+ * Art des Buttons zu einem CTA: Aktionsfarbe Signalgelb für die Hauptaktion „Preis berechnen“ (Flugmodus).
+ * Eine Hauptaktion mit eigenem Wortlaut (Kitzrettung anfragen, kostenlos) wird dieselbe Pille, zählt aber nicht als Hauptbutton.
  * Alles andere ist eine zweite Aktion: ruhiger Textlink mit Pfeil (Anruf als Rahmenbutton mit Telefon).
  */
 export function ctaVariant(cta: Cta): ButtonVariant {
@@ -32,8 +32,9 @@ export function ctaVariant(cta: Cta): ButtonVariant {
 }
 
 /**
- * Button für ein CTA Objekt aus den Inhalten. Meldet cta_click und bei Telefonlinks phone_click. Kein Pfeil am Hauptbutton.
- * In einem ruhigen Bereich (CtaEmphasisProvider „quiet“) wird die Hauptaktion zum Link mit Pfeil („Preis berechnen ›“).
+ * Button für ein CTA Objekt aus den Inhalten. Meldet cta_click und bei Telefonlinks phone_click.
+ * Pillen (Hauptaktion und zweite Aktion als Pille) tragen rechts einen Pfeil im Kreis, der sich beim Zeigen bewegt.
+ * In einem ruhigen Bereich (CtaEmphasisProvider „quiet“) wird die Hauptaktion zum Link mit Pfeil („Preis berechnen“).
  * Regel: Ein CTA steht nur im Inhalt, dort wo er passt. Nie dauerhaft sichtbar (keine feste Leiste, kein Button in der Kopfzeile).
  */
 export function CtaLink({ cta, location, variant, size, full, className }: CtaLinkProps) {
@@ -42,10 +43,11 @@ export function CtaLink({ cta, location, variant, size, full, className }: CtaLi
   const label = plainText(cta.label);
   const base: ButtonVariant = variant ?? ctaVariant(cta);
   const resolved: ButtonVariant = variant === undefined && emphasis === 'quiet' && (base === 'action' || base === 'primary') ? 'link' : base;
+  const pill = resolved === 'action' || resolved === 'primary' || (resolved === 'secondary' && cta.intent !== 'phone');
   return (
     <AppLink
       href={href}
-      className={cn(buttonClass({ variant: resolved, size, full: full && resolved !== 'link' }), className)}
+      className={cn(buttonClass({ variant: resolved, size, full: full && resolved !== 'link' }), pill && 'tf-btn--arrow', className)}
       data-intent={cta.intent}
       data-variant={resolved}
       onClick={() => {
@@ -54,17 +56,29 @@ export function CtaLink({ cta, location, variant, size, full, className }: CtaLi
       }}
     >
       {cta.intent === 'phone' ? <Icon name="phone" size={20} /> : null}
-      {label}
-      {resolved === 'link' ? <Icon name="chevron-right" size={18} stroke={2.25} className="shrink-0" /> : null}
+      <span>{label}</span>
+      {pill ? <ArrowDisc /> : null}
+      {resolved === 'link' ? <Icon name="arrow-right" size={18} stroke={2.25} className="shrink-0" /> : null}
     </AppLink>
   );
 }
 
+/** Pfeil im Kreis am rechten Rand einer Pille. Beim Zeigen fliegt der Pfeil nach oben rechts hinaus und von unten links neu herein. */
+export function ArrowDisc() {
+  return (
+    <span aria-hidden="true" className="tf-btn__disc">
+      <Icon name="arrow-up-right" size={18} stroke={2.25} />
+      <Icon name="arrow-up-right" size={18} stroke={2.25} />
+    </span>
+  );
+}
+
 /**
- * Zeile mit Hauptbutton und zweiter Aktion. Die zweite Aktion ist immer ein Link mit Pfeil, nie ein zweiter Button.
+ * Zeile mit Hauptbutton und zweiter Aktion. Die zweite Aktion ist ein Link mit Pfeil. pills: im ersten Bildschirm steht sie
+ * als Pille mit feiner Linie neben dem Hauptbutton (Flugmodus).
  * Ab 480 px nebeneinander. center: zentriert (erster Bildschirm, Abschluss, Blöcke mit zentriertem Kopf).
  */
-export function CtaRow({ primary, secondary, location, size, className, center = false }: { primary?: Cta; secondary?: Cta; location: TrackLocation; size?: ButtonSize; className?: string; center?: boolean }) {
+export function CtaRow({ primary, secondary, location, size, className, center = false, pills = false }: { primary?: Cta; secondary?: Cta; location: TrackLocation; size?: ButtonSize; className?: string; center?: boolean; pills?: boolean }) {
   if (!primary && !secondary) return null;
   return (
     <div
@@ -75,7 +89,7 @@ export function CtaRow({ primary, secondary, location, size, className, center =
       )}
     >
       {primary ? <CtaLink cta={primary} location={location} size={size} /> : null}
-      {secondary ? <CtaLink cta={secondary} location={location} size={size} variant={secondary.intent === 'phone' ? 'secondary' : 'link'} /> : null}
+      {secondary ? <CtaLink cta={secondary} location={location} size={size} variant={secondary.intent === 'phone' || pills ? 'secondary' : 'link'} /> : null}
     </div>
   );
 }

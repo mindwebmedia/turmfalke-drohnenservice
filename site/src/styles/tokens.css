@@ -1,248 +1,317 @@
 /*
  * Design Tokens. EINZIGE Stelle für Farben, Schrift, Radius, Schatten und Abstände.
  *
- * Werte: Design Agent (02_design/tokens.css, Begründungen in 02_design/design-system.md, Kontraste in contrast-report.md),
- * eingetragen vom UI Agenten am 04.12.2026. Die Namen des Architekten sind unverändert, Zeilen mit NEU kamen vom Design Agenten.
- * Komponenten greifen nur über diese Variablen auf Farben und Schriften zu,
- * in der Regel über die Tailwind Klassen aus theme.css (bg-brand, text-ink, rounded-lg ...).
+ * Fassung „Flugmodus“ (07.12.2026, 02_design/redesign-flugmodus.md): Die Seite ist dunkel. Der Grund ist Nachtgrund,
+ * Nachtviolett ist die Bühne, Signalgelb die eine laute Farbe, Silbergrau der helle Kontrast. Die Namen der Tokens
+ * sind unverändert (Architekt und Design Agent), nur die Werte und vier Töne haben sich geändert.
  *
- * Drei Farbwelten, die sich nie mischen:
- *   Oberfläche = Weiß, Papier und Ultraviolett (kühle Seite der Wärmebild Skala)
- *   Daten      = Wärmebild Skala thermal-1 bis thermal-5 (nur in Bildern und Diagrammen)
- *   Handlung   = Signalgelb (action). Gehört nur dem Hauptbutton „Preis berechnen“.
+ * Töne eines Blocks (data-tone), verteilt von PageView:
+ *   default   Nachtgrund #0B0919, weiße Schrift (Standard der Seite)
+ *   contrast  Nachtviolett #171234: Bühne für Technik, Demo, Fragen, Rechner
+ *   muted     Silbergrau #F5F5F7 mit dunkler Schrift: heller Kontrast, höchstens ein Drittel der Seite
+ *   signal    Signalgelb #FFD60F mit Schrift in Nachtviolett (12,6:1). Nie weiße Schrift auf Gelb
+ *
+ * Farbwelten: Oberfläche (Nacht, Ultraviolett), Daten (Wärmebild Skala thermal-1 bis -5, auch für Verläufe und Glühen),
+ * Handlung (Signalgelb: Hauptbutton, Punkt vor Etiketten, Markierungen, vollflächige Abschnitte).
  *
  * Schriften: @font-face in fonts.css (Vorschau). Die Next Hülle lädt dieselben Dateien über next/font/local
- * (src/app/layout.tsx, mit Vorladen und berechneter Ersatzschrift) und setzt --ds-font-sans-next und --ds-font-display-next.
+ * (src/app/layout.tsx) und setzt --ds-font-sans-next und --ds-font-display-next.
  *
  * Namen bleiben stabil. Neue Tokens: hier anlegen UND in theme.css abbilden.
  */
 
-:root {
-  /* ---------- Farben: Flächen ---------- */
-  --ds-color-bg: #ffffff; /* Seitenhintergrund: reines Weiß (Planpapier) */
-  --ds-color-surface: #ffffff; /* Karten, Kopfzeile */
-  --ds-color-surface-muted: #f5f5f7; /* Silbergrau (Go Live 07.12.2026, vorher Papierviolett #f4f3fb): ruhige Fläche im Wechsel mit Weiß, neutral, damit Fotos tragen */
-  --ds-color-surface-strong: #e8e8ed; /* betonte Fläche, Tabellenkopf, gesperrte Buttons. ink-subtle darauf 5,0:1 */
-  --ds-color-contrast: #171234; /* Nachtviolett: dunkle Fläche, Fußzeile. Gleich thermal-1 */
+:root,
+[data-tone='default'],
+[data-tone='contrast'] {
+  /* ---------- Farben: Flächen (Nachtgrund) ---------- */
+  --ds-color-bg: #0b0919; /* Grund der Seite */
+  --ds-color-surface: #15112e; /* Karten, Felder, Menüs auf dem Grund */
+  --ds-color-surface-muted: #15112e; /* ruhige Fläche (tf-soft) */
+  --ds-color-surface-strong: #241d4c; /* betonte Fläche, Tabellenkopf, gesperrte Buttons */
 
   /* ---------- Farben: Text ---------- */
-  --ds-color-ink: #171234; /* Nachtviolett: Fließtext, Überschriften. 17,91:1 auf Weiß */
-  --ds-color-ink-muted: #474363; /* Nebentext. 9,33:1 auf Weiß */
-  --ds-color-ink-subtle: #625f7e; /* Hinweise, Beschriftungen. 6,07:1 auf Weiß, 4,94:1 auf surface-strong */
-  --ds-color-on-contrast: #ffffff; /* Text auf dunkler Fläche. 17,91:1 */
-  --ds-color-on-contrast-muted: #cecae6; /* 11,27:1 auf Nachtviolett */
+  --ds-color-ink: #ffffff; /* 19,6:1 auf Nachtgrund */
+  --ds-color-ink-muted: #cecae6; /* 12,3:1 auf Nachtgrund, 11,3:1 auf Nachtviolett */
+  --ds-color-ink-subtle: #aba6c8; /* 8,4:1 auf Nachtgrund, 7,7:1 auf Nachtviolett, 6,2:1 auf surface-strong */
 
   /* ---------- Farben: Linien ---------- */
-  --ds-color-line: #dcdbe3; /* Trennlinien in Tabellen, Fragen, Formularen (Dekor, kein Pflichtkontrast) */
-  --ds-color-line-strong: #8582a0; /* Rand von Eingabefeldern und Kacheln. 3,69:1 auf Weiß (WCAG 1.4.11) */
+  --ds-color-line: rgb(255 255 255 / 0.14); /* feine Linien */
+  --ds-color-line-strong: rgb(255 255 255 / 0.5); /* Rand von Feldern und Kacheln, über 4,5:1 auf Dunkel */
 
-  /* ---------- Farben: Marke (Ultraviolett) ---------- */
-  --ds-color-brand: #502fb0; /* Primärfarbe: Links, Auswahl, Icons, Vollbutton in Formularen. 8,84:1 auf Weiß */
-  --ds-color-brand-hover: #3e1f8f; /* 11,68:1 auf Weiß */
-  --ds-color-brand-active: #2f1273; /* NEU gedrückt. 14,43:1 auf Weiß */
-  --ds-color-on-brand: #ffffff;
-  --ds-color-brand-soft: #f0eefe; /* helle Markenfläche: gewählte Kachel, Icon Hintergrund. brand darauf 7,73:1 */
-  --ds-color-link: #502fb0; /* Links im Text, immer unterstrichen */
+  /* ---------- Farben: Marke auf Dunkel (Flieder für Text und Icons) ---------- */
+  --ds-color-brand: #d4c9fb; /* 12,6:1 auf Nachtgrund */
+  --ds-color-brand-hover: #ffffff;
+  --ds-color-brand-active: #c1b3f2;
+  --ds-color-on-brand: #171234;
+  --ds-color-brand-soft: rgb(117 82 219 / 0.22); /* gewählte Kachel, Markierung */
+  --ds-color-link: #ffffff; /* Links im Text: weiß, immer unterstrichen */
 
-  /* ---------- Farben: Akzent (helles Ultraviolett) ---------- */
-  --ds-color-accent: #7552db; /* Grafik: Höhenlinien, Raster, Punktwolke, Fokusring. 5,27:1 auf Weiß */
-  --ds-color-on-accent: #ffffff; /* 5,27:1 */
-  --ds-color-accent-soft: #e9e4fe;
+  /* ---------- Farben: Akzent ---------- */
+  --ds-color-accent: #ad99fb; /* Grafik und Text auf Dunkel. 8,1:1 auf Nachtgrund */
+  --ds-color-on-accent: #171234;
+  --ds-color-accent-soft: rgb(255 255 255 / 0.1);
+  --ds-color-glow: #7552db; /* Glühen hinter Karten und Bildern (nur Fläche, kein Text) */
 
-  /* ---------- Farben: Aktion. Go Live (07.12.2026, Joel „mehr Apple like“): Pille in Ultraviolett statt Signalgelb ----------
-     Der Hauptbutton „Preis berechnen“ ist eine Pille in der Markenfarbe, wie jeder Vollbutton. Signalgelb ist aus der
-     Oberfläche genommen (Wert bleibt nur als Referenz in 02_design). Höchstens drei Hauptbuttons je Seite bleiben Regel. */
-  --ds-color-action: #502fb0; /* Ultraviolett. Weiß darauf 8,84:1 */
-  --ds-color-action-hover: #3e1f8f; /* 11,68:1 */
-  --ds-color-action-active: #2f1273; /* 14,43:1 */
-  --ds-color-on-action: #ffffff;
-  --ds-color-action-edge: transparent; /* keine Kontur: die Pille steht als Fläche */
+  /* ---------- Farben: Aktion (Signalgelb, Schrift Nachtviolett 12,6:1) ---------- */
+  --ds-color-action: #ffd60f;
+  --ds-color-action-hover: #ffe45c;
+  --ds-color-action-active: #f0c800;
+  --ds-color-on-action: #171234;
+  --ds-color-action-edge: transparent;
+  --ds-color-signal: #ffd60f; /* Punkt vor Etiketten, Markierungen, REC Punkt, Fokus auf Dunkel */
+  --ds-color-on-signal: #171234;
 
-  /* ---------- Farben: Zustände ---------- */
-  --ds-color-focus: #7552db; /* sichtbarer Tastaturfokus. 5,27:1 auf Weiß, 3,73:1 neben Signalgelb */
-  --ds-color-success: #036d3d; /* 6,44:1 auf Weiß, 5,74:1 auf success-soft */
-  --ds-color-success-soft: #dff8e6;
-  --ds-color-warning: #974c00; /* Hinweis mit Vorsicht. 6,27:1 auf Weiß, 5,48:1 auf warning-soft */
-  --ds-color-warning-soft: #ffedd9;
-  --ds-color-danger: #aa1e25; /* Fehler. 7,19:1 auf Weiß, 6,27:1 auf danger-soft */
-  --ds-color-danger-soft: #ffebea;
-  --ds-color-info: #502fb0; /* Info ist die Markenfarbe, kein eigener Blauton */
-  --ds-color-info-soft: #f0eefe;
+  /* ---------- Farben: Zustände auf Dunkel ---------- */
+  --ds-color-focus: #ffd60f; /* sichtbarer Tastaturfokus: Signalgelb auf Dunkel, 13,7:1 */
+  --ds-color-success: #7fe4a5;
+  --ds-color-success-soft: rgb(127 228 165 / 0.14);
+  --ds-color-warning: #ffb079;
+  --ds-color-warning-soft: rgb(255 176 121 / 0.14);
+  --ds-color-danger: #ff9f9f;
+  --ds-color-danger-soft: rgb(255 159 159 / 0.14);
+  --ds-color-info: #d4c9fb;
+  --ds-color-info-soft: rgb(255 255 255 / 0.08);
+}
 
-  /* ---------- Farben: Wärmebild Skala (Datenfarbe, nie für Oberfläche) ---------- */
-  --ds-color-thermal-1: #171234; /* kalt. OKLCH Helligkeit 0,21 */
-  --ds-color-thermal-2: #5a2391; /* 0,40 */
-  --ds-color-thermal-3: #d0357d; /* 0,59 */
-  --ds-color-thermal-4: #ff9340; /* 0,77 */
-  --ds-color-thermal-5: #ffebd3; /* heiß. 0,95. Bewusst Glutweiß und kein Gelb */
-  --ds-gradient-thermal: linear-gradient(90deg, #171234, #5a2391, #d0357d, #ff9340, #ffebd3); /* NEU Rückfall */
+:root {
+  --ds-color-ground: #0b0919; /* Nachtgrund, fest (Kopfzeile, Menü, Fußzeile) */
+  --ds-color-contrast: #171234; /* Nachtviolett: Bühne. Gleich thermal-1 */
+  --ds-color-on-contrast: #ffffff;
+  --ds-color-on-contrast-muted: #cecae6;
+  --ds-color-ultra: #502fb0; /* Ultraviolett, fest (Flächen, Verläufe) */
+
+  /* ---------- Farben: Wärmebild Skala (Daten, Verläufe, Wärmebild Effekt) ---------- */
+  --ds-color-thermal-1: #171234; /* kalt */
+  --ds-color-thermal-2: #5a2391;
+  --ds-color-thermal-3: #d0357d;
+  --ds-color-thermal-4: #ff9340;
+  --ds-color-thermal-5: #ffebd3; /* heiß */
+  --ds-gradient-thermal: linear-gradient(90deg, #171234, #5a2391, #d0357d, #ff9340, #ffebd3);
 
   /* ---------- Schrift ---------- */
   --ds-font-sans: var(--ds-font-sans-next, 'Sofia Sans Variable'), 'Sofia Sans Fallback', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
-  --ds-font-display: var(--ds-font-display-next, 'Sofia Sans Condensed Variable'), 'Sofia Sans Condensed Fallback', 'Arial Narrow', 'Roboto Condensed', ui-sans-serif, system-ui, sans-serif; /* Überschriften, Buttons, Preise */
-  --ds-font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; /* kein Gestaltungsmittel, nur für Dateinamen und Koordinaten */
+  --ds-font-display: var(--ds-font-display-next, 'Sofia Sans Condensed Variable'), 'Sofia Sans Condensed Fallback', 'Arial Narrow', 'Roboto Condensed', ui-sans-serif, system-ui, sans-serif; /* Überschriften, Preise, Anzeige */
+  --ds-font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; /* nur für Dateinamen */
 
   --ds-font-weight-normal: 400;
   --ds-font-weight-medium: 500;
   --ds-font-weight-semibold: 600;
   --ds-font-weight-bold: 700;
-  --ds-font-weight-heading: 700;
+  --ds-font-weight-heading: 800; /* Flugmodus: sehr fett */
+  --ds-font-weight-black: 900; /* Riesenwörter, Ziffern */
 
-  --ds-text-xs: 0.875rem; /* 14 px: kleinste Größe (Bildkennzeichnung, Rechtliches) */
-  --ds-text-sm: 1rem; /* 16 px: Hinweise, Beschriftungen, Tabellenkopf */
-  --ds-text-base: 1.125rem; /* 18 px: Fließtext und Eingabefelder, auf Handy und Desktop gleich */
-  --ds-text-lg: 1.25rem; /* 20 px: Einleitung, Unterzeile im ersten Bildschirm */
+  --ds-text-xs: 0.875rem; /* 14 px */
+  --ds-text-sm: 1rem; /* 16 px */
+  --ds-text-base: 1.125rem; /* 18 px: Fließtext */
+  --ds-text-lg: 1.25rem; /* 20 px */
   --ds-text-xl: 1.4375rem; /* 23 px */
-  /* Apple Fassung (04.12.2026): wenige, klar getrennte Stufen. Große Überschriften kurz, eng gesetzt, mit engerer Laufweite. */
-  --ds-text-lead: clamp(1.1875rem, 1.02rem + 0.75vw, 1.625rem); /* 19 bis 26 px: Unterzeile im ersten Bildschirm und unter großen H2 */
-  --ds-text-h3: clamp(1.375rem, 1.2rem + 0.8vw, 1.875rem); /* 22 bis 30 px */
-  --ds-text-h2: clamp(2.125rem, 1.25rem + 3.6vw, 4.25rem); /* 34 bis 68 px: Kapitelüberschrift (Go Live) */
-  --ds-text-h1: clamp(2.5rem, 1.05rem + 5.9vw, 5.5rem); /* 40 bis 88 px: erster Bildschirm, zentriert (Go Live) */
-  --ds-text-stat: clamp(2.25rem, 1.6rem + 2.8vw, 4rem); /* NEU große Zahl in einer Kachel: 36 bis 64 px */
-  --ds-text-tile: clamp(1.5rem, 1.2rem + 1.2vw, 2.25rem); /* Go Live: Titel auf einer Fotokachel, 24 bis 36 px */
-  --ds-text-tile-lg: clamp(1.875rem, 1.3rem + 2.2vw, 3.25rem); /* Go Live: Titel auf der großen Fotokachel, 30 bis 52 px */
-  --ds-text-price: clamp(2.5rem, 2rem + 2.4vw, 3.5rem); /* NEU Preiszahl: 40 bis 56 px */
+  --ds-text-lead: clamp(1.1875rem, 1.05rem + 0.6vw, 1.5rem); /* 19 bis 24 px: Satz unter großen Überschriften */
+  --ds-text-h3: clamp(1.5rem, 1.25rem + 1vw, 2.125rem); /* 24 bis 34 px */
+  --ds-text-h2: clamp(2.4rem, 6vw, 5.5rem); /* Kapitel: 38 bis 88 px */
+  --ds-text-h1: clamp(3.125rem, 13.6vw, 4.75rem); /* Startseite am Handy: 50 bis 76 px, ab 48rem siehe unten */
+  --ds-text-h1-lg: clamp(2.875rem, 7.4vw, 7rem); /* kurze H1 der anderen Seiten */
+  --ds-text-h1-md: clamp(2.625rem, 6vw, 5.75rem); /* mittlere H1 */
+  --ds-text-h1-sm: clamp(2.375rem, 4.9vw, 4.75rem); /* lange H1 (über 58 Zeichen) */
+  --ds-text-giant: clamp(4rem, 17vw, 15rem); /* Riesenwörter */
+  --ds-text-stat: clamp(2.5rem, 1.7rem + 3.4vw, 4.75rem); /* große Zahl in einer Kachel */
+  --ds-text-tile: clamp(1.625rem, 1.25rem + 1.5vw, 2.5rem); /* Titel auf einer Fotokachel */
+  --ds-text-tile-lg: clamp(2rem, 1.3rem + 2.8vw, 3.75rem); /* Titel auf der großen Fotokachel */
+  --ds-text-price: clamp(3rem, 2.2rem + 3.2vw, 4.5rem); /* Preiszahl */
 
-  --ds-leading-tight: 1.02; /* H1, H2: eng (Go Live) */
-  --ds-leading-snug: 1.15; /* H3, große Texte in der Überschriftenschrift */
+  --ds-leading-tight: 0.92; /* H1, H2, Riesenwörter */
+  --ds-leading-snug: 1.05; /* H3, große Texte in der Überschriftenschrift */
   --ds-leading-normal: 1.55; /* Fließtext */
-  --ds-tracking-display: -0.022em; /* H1 und große Zahlen: enge Laufweite in großen Größen (Go Live) */
-  --ds-tracking-heading: -0.018em; /* H2 (Go Live) */
-  --ds-tracking-button: 0em; /* NEU */
+  --ds-tracking-display: -0.028em; /* H1, Riesenwörter, große Zahlen */
+  --ds-tracking-heading: -0.024em; /* H2 */
+  --ds-tracking-button: 0em;
 
-  /* ---------- Radius (Apple Fassung): weich und groß, Buttons als Pillen ---------- */
-  --ds-radius-sm: 0.5rem; /* 8 px: Kennzeichnungen, Segmente, kleine Tasten */
-  --ds-radius-md: 0.75rem; /* 12 px: Eingabefelder, Auswahlkacheln */
-  --ds-radius-lg: 1.25rem; /* 20 px: Bilder, Karten */
-  --ds-radius-xl: 1.75rem; /* 28 px: Kacheln im Bento Raster, Fotokacheln, Rechner, Menüs */
-  --ds-radius-2xl: 2rem; /* 32 px: Bühnenbilder (erster Bildschirm, Technik, Bildbänder) */
-  --ds-radius-pill: 999px; /* Buttons, Umschalter, Punkte */
+  /* ---------- Radius: große runde Medienkarten, Buttons als Pillen ---------- */
+  --ds-radius-sm: 0.5rem;
+  --ds-radius-md: 0.875rem;
+  --ds-radius-lg: 1.25rem;
+  --ds-radius-xl: 1.75rem;
+  --ds-radius-2xl: 2.25rem;
+  --ds-radius-pill: 999px;
 
-  /* ---------- Schatten: in Nachtviolett getönt. Karten haben keinen Schatten ---------- */
-  --ds-shadow-sm: 0 1px 2px rgb(23 18 52 / 0.08); /* Kopfzeile nach dem Scrollen */
-  --ds-shadow-md: 0 8px 24px -6px rgb(23 18 52 / 0.16); /* Aufklappmenü */
-  --ds-shadow-lg: 0 24px 56px -12px rgb(23 18 52 / 0.26); /* Dialog, Menü auf dem Handy */
-  --ds-shadow-up: 0 -8px 24px -10px rgb(23 18 52 / 0.2); /* NEU Preiszeile im Rechner am Handy (nur innerhalb des Rechners) */
+  /* ---------- Schatten: weich, nur auf hellen Flächen sichtbar. Auf Dunkel trägt das Glühen (tf-glow) ---------- */
+  --ds-shadow-sm: 0 1px 2px rgb(23 18 52 / 0.1);
+  --ds-shadow-md: 0 14px 40px -12px rgb(23 18 52 / 0.28);
+  --ds-shadow-lg: 0 30px 70px -20px rgb(11 9 25 / 0.55);
+  --ds-shadow-up: 0 -8px 24px -10px rgb(11 9 25 / 0.5);
 
   /* ---------- Abstände und Maße ---------- */
-  --ds-space-gutter: clamp(1rem, 4vw, 2rem); /* Rand links und rechts: 16 bis 32 px */
-  --ds-space-section: clamp(5rem, 2.9rem + 8vw, 10rem); /* Abstand über und unter einem Block: 80 bis 160 px. Weißraum statt Linien (Go Live) */
-  --ds-space-section-sm: clamp(2.5rem, 1.75rem + 3vw, 4.5rem);
-  --ds-space-head: clamp(2rem, 1.5rem + 2vw, 3.5rem); /* Abstand zwischen Blockkopf und Inhalt */
-  --ds-container: 75rem; /* Inhaltsbreite: 1200 px */
-  --ds-container-wide: 85rem; /* Go Live: Bühnenbilder und Fotoraster, 1360 px */
-  --ds-container-narrow: 36rem; /* Lesebreite: rund 74 Zeichen je Zeile bei 18 px Sofia Sans */
-  --ds-header-h: 3.5rem; /* Kopfzeile: 56 px auf allen Breiten. Ruhig, ohne Button (kein dauerhaft sichtbarer CTA) */
-  --ds-tap: 3rem; /* kleinste Tippfläche: 48 px */
-  --ds-btn-h-md: 3rem; /* NEU Button normal: 48 px */
-  --ds-btn-h-lg: 3.25rem; /* NEU Button groß: 52 px, Pille */
-  --ds-input-h: 3.5rem; /* NEU Eingabefeld: 56 px */
-  --ds-focus-width: 3px; /* NEU */
-  --ds-focus-offset: 2px; /* NEU */
+  --ds-space-gutter: clamp(1.125rem, 4vw, 2.5rem);
+  --ds-space-section: clamp(5rem, 2.6rem + 9vw, 11rem);
+  --ds-space-section-sm: clamp(3rem, 2rem + 4vw, 5.5rem);
+  --ds-space-head: clamp(2.25rem, 1.5rem + 3vw, 4.5rem);
+  --ds-container: 90rem; /* Inhaltsbreite: 1440 px. Eine linke Kante für alle Abschnitte, Texte begrenzen sich selbst */
+  --ds-container-wide: 90rem; /* Bühnen und Fotoraster: gleiche Breite */
+  --ds-container-narrow: 36rem;
+  --ds-header-h: 4.25rem; /* Kopfzeile: 68 px */
+  --ds-tap: 3rem;
+  --ds-btn-h-md: 3.25rem; /* Pille mit Pfeilkreis: 52 px */
+  --ds-btn-h-lg: 3.75rem; /* 60 px */
+  --ds-input-h: 3.5rem;
+  --ds-focus-width: 3px;
+  --ds-focus-offset: 3px;
 
   /* ---------- Bewegung ---------- */
-  --ds-duration-fast: 120ms; /* Zeigen und Drücken */
-  --ds-duration: 200ms; /* Auf und Zuklappen, Auswahl */
-  --ds-duration-slow: 320ms; /* NEU Fortschritt, Leiste, Menü */
-  --ds-duration-draw: 900ms; /* NEU der eine Moment: Linien zeichnen sich um den ruhigen Punkt */
+  --ds-duration-fast: 140ms;
+  --ds-duration: 240ms;
+  --ds-duration-slow: 420ms;
+  --ds-duration-draw: 900ms;
+  --ds-duration-reveal: 900ms; /* Einblendungen beim Scrollen */
   --ds-ease: cubic-bezier(0.2, 0, 0, 1);
-  --ds-ease-out: cubic-bezier(0, 0, 0.2, 1); /* NEU für Elemente, die erscheinen */
-}
+  --ds-ease-out: cubic-bezier(0.16, 1, 0.3, 1); /* weich auslaufend */
 
-/* Kopfzeile: Weiß, leicht durchscheinend (Apple Fassung). Ohne backdrop-filter bleibt sie deckend weiß. */
-:root {
-  --ds-color-header: color-mix(in oklab, var(--ds-color-surface) 80%, transparent);
-}
+  /* Kopfzeile nach dem Scrollen: Nachtgrund, durchscheinend mit Unschärfe */
+  --ds-color-header: rgb(11 9 25 / 0.72);
 
-/*
- * Go Live (07.12.2026): Text auf Fotos. Weiße Schrift steht nur auf einem Schutzverlauf in Nachtviolett.
- * Unter dem Text ist der Verlauf mindestens 72 % deckend: Weiß hat dort auch über einem weißen Bild mindestens 7:1.
- * Die Werte wechseln nicht mit data-tone (Fotos sehen auf hellen und dunklen Flächen gleich aus).
- */
-:root {
-  --ds-scrim-strong: rgb(23 18 52 / 0.84);
-  --ds-scrim-text: rgb(23 18 52 / 0.72);
-  --ds-scrim-soft: rgb(23 18 52 / 0.36); /* Übergang oberhalb des Texts */
-  --ds-scrim-clear: rgb(23 18 52 / 0);
+  /* Text auf Fotos: Schutzverlauf in Nachtgrund. Unter dem Text mindestens 72 % deckend (Weiß darauf über Weiß 7:1) */
+  --ds-scrim-strong: rgb(11 9 25 / 0.88);
+  --ds-scrim-text: rgb(11 9 25 / 0.74);
+  --ds-scrim-soft: rgb(11 9 25 / 0.36);
+  --ds-scrim-clear: rgb(11 9 25 / 0);
   --ds-on-photo: #ffffff;
-  --ds-on-photo-muted: rgb(255 255 255 / 0.86); /* auf 72 % Nachtviolett über Weiß: 5,3:1 */
-  --ds-glass: rgb(23 18 52 / 0.62); /* Kennzeichnung auf Fotos (Glasschild). Weiß darauf über Weiß 5,0:1 */
+  --ds-on-photo-muted: rgb(255 255 255 / 0.86);
+  --ds-glass: rgb(11 9 25 / 0.62); /* Kennzeichnung und Anzeige auf Fotos */
+
+  /* Punktwolke (features/viewer/colors.ts liest an der Wurzel): feste helle Materialfarben, unabhängig vom Ton der Seite */
+  --ds-scene-gras: #036d3d;
+  --ds-scene-erde: #974c00;
+  --ds-scene-kies: #8582a0;
+  --ds-scene-asphalt: #625f7e;
+  --ds-scene-beton: #dcdbe3;
+  --ds-scene-ziegel: #aa1e25;
+  --ds-scene-blech: #e8e8ed;
+  --ds-scene-wand: #f5f5f7;
+  --ds-scene-fenster: #502fb0;
+  --ds-scene-pv: #502fb0;
+  --ds-scene-baum: #036d3d;
+  --ds-scene-moos: #036d3d;
+  --ds-scene-laub: #974c00;
+  --ds-scene-planung: #7552db;
+  --ds-scene-markierung: #ffffff;
+  --ds-scene-dunkel: #474363;
 }
 
-/* Verlauf der Wärmebild Skala in OKLab gemischt (gleichmäßige Helligkeit). Ältere Browser nutzen den Rückfall oben. */
+/* Große Schrift ab dem Tablet: Startseite 9vw bis 136 px. */
+@media (min-width: 48rem) {
+  :root {
+    --ds-text-h1: clamp(4.5rem, 9vw, 8.5rem);
+  }
+}
+
+/* Verlauf der Wärmebild Skala in OKLab gemischt. Ältere Browser nutzen den Rückfall oben. */
 @supports (background: linear-gradient(in oklab, red, blue)) {
   :root {
     --ds-gradient-thermal: linear-gradient(in oklab 90deg, #171234, #5a2391, #d0357d, #ff9340, #ffebd3);
   }
 }
 
-/*
- * Ton eines Blocks. Blöcke setzen data-tone, die Variablen wechseln im Block.
- */
-[data-tone='muted'] {
-  --ds-color-bg: var(--ds-color-surface-muted);
-  --ds-color-surface-strong: #e1e1e7; /* eine Stufe dunkler, damit Tabellenköpfe auf Silbergrau sichtbar bleiben. ink-subtle darauf 4,8:1 */
+/* Bühne: Nachtviolett. Etwas heller als der Grund, Karten darauf eine Stufe heller. */
+[data-tone='contrast'] {
+  --ds-color-bg: #171234;
+  --ds-color-surface: #221b4a;
+  --ds-color-surface-muted: #221b4a;
+  --ds-color-surface-strong: #322a63;
+  --ds-color-ink-subtle: #b3aed0; /* 8,3:1 auf Nachtviolett, 6,9:1 auf surface */
 }
 
-[data-tone='contrast'] {
-  --ds-color-bg: var(--ds-color-contrast);
-  --ds-color-surface: #241d47;
-  --ds-color-surface-muted: #241d47;
-  --ds-color-surface-strong: #332d5e;
-  --ds-color-ink: var(--ds-color-on-contrast);
-  --ds-color-ink-muted: var(--ds-color-on-contrast-muted);
-  --ds-color-ink-subtle: #aba6c8; /* 7,69:1 auf Nachtviolett, 6,72:1 auf surface */
-  --ds-color-line: rgb(255 255 255 / 0.16);
-  --ds-color-line-strong: rgb(255 255 255 / 0.5); /* ergibt 5,19:1 auf Nachtviolett */
-  --ds-color-brand: #d4c9fb; /* Flieder: Vollbutton und Icons auf Dunkel. 11,55:1 */
-  --ds-color-brand-hover: #ffffff;
-  --ds-color-brand-active: #c1b3f2; /* NEU */
-  --ds-color-on-brand: #171234;
-  --ds-color-brand-soft: rgb(255 255 255 / 0.08);
-  --ds-color-link: #ffffff;
-  --ds-color-accent: #ad99fb; /* NEU im dunklen Ton. 7,44:1 */
-  --ds-color-on-accent: #171234; /* NEU im dunklen Ton */
-  --ds-color-accent-soft: rgb(255 255 255 / 0.1); /* NEU im dunklen Ton */
-  --ds-color-focus: #d4c9fb;
-  --ds-color-success: #7fe4a5; /* NEU im dunklen Ton. 11,55:1 */
-  --ds-color-success-soft: rgb(127 228 165 / 0.14); /* NEU im dunklen Ton */
-  --ds-color-warning: #ffb079; /* NEU im dunklen Ton. 10,01:1. Bewusst Orange, damit es nicht an Signalgelb heranrückt */
-  --ds-color-warning-soft: rgb(255 176 121 / 0.14); /* NEU im dunklen Ton */
-  --ds-color-danger: #ff9f9f; /* NEU im dunklen Ton. 9,14:1 */
-  --ds-color-danger-soft: rgb(255 159 159 / 0.14); /* NEU im dunklen Ton */
-  --ds-color-info: #d4c9fb; /* NEU im dunklen Ton */
-  --ds-color-info-soft: rgb(255 255 255 / 0.08); /* NEU im dunklen Ton */
-  /* Hauptbutton auf der dunklen Bühne: helles Ultraviolett, Weiß darauf 5,27:1 (Zeigen 5,98:1, Gedrückt 7,1:1) */
-  --ds-color-action: #7552db;
-  --ds-color-action-hover: #6a48d6;
-  --ds-color-action-active: #5e3cc8;
+/* Heller Kontrastabschnitt: Silbergrau mit dunkler Schrift, Karten weiß mit weichem Schatten. */
+[data-tone='muted'] {
+  --ds-color-bg: #f5f5f7;
+  --ds-color-surface: #ffffff;
+  --ds-color-surface-muted: #ffffff;
+  --ds-color-surface-strong: #e1e1e7;
+  --ds-color-ink: #171234; /* 16,4:1 auf Silbergrau */
+  --ds-color-ink-muted: #474363; /* 8,6:1 */
+  --ds-color-ink-subtle: #5d5a79; /* 6,0:1 auf Silbergrau, 4,8:1 auf surface-strong */
+  --ds-color-line: #dcdbe3;
+  --ds-color-line-strong: #8582a0;
+  --ds-color-brand: #502fb0; /* 8,1:1 auf Silbergrau */
+  --ds-color-brand-hover: #3e1f8f;
+  --ds-color-brand-active: #2f1273;
+  --ds-color-on-brand: #ffffff;
+  --ds-color-brand-soft: #ebe7fd;
+  --ds-color-link: #502fb0;
+  --ds-color-accent: #6a47d6; /* 5,3:1 auf Silbergrau */
+  --ds-color-on-accent: #ffffff;
+  --ds-color-accent-soft: #e9e4fe;
+  --ds-color-focus: #502fb0;
+  --ds-color-success: #036d3d;
+  --ds-color-success-soft: #dff8e6;
+  --ds-color-warning: #8f4700;
+  --ds-color-warning-soft: #ffedd9;
+  --ds-color-danger: #aa1e25;
+  --ds-color-danger-soft: #ffebea;
+  --ds-color-info: #502fb0;
+  --ds-color-info-soft: #ebe7fd;
+  --ds-color-signal: #502fb0; /* Punkt vor Etiketten auf Hell: Ultraviolett (Gelb trägt auf Hell nicht) */
+  --ds-color-on-signal: #ffffff;
+  --ds-color-action: #ffd60f;
+  --ds-color-action-hover: #ffe45c;
+  --ds-color-action-active: #f0c800;
+  --ds-color-on-action: #171234;
+}
+
+/* Signal: vollflächig Signalgelb. Alles darauf in Nachtviolett, der Button kehrt sich um. */
+[data-tone='signal'] {
+  --ds-color-bg: #ffd60f;
+  --ds-color-surface: #ffe14d;
+  --ds-color-surface-muted: #ffe14d;
+  --ds-color-surface-strong: #f2c800;
+  --ds-color-ink: #171234; /* 12,6:1 auf Signalgelb */
+  --ds-color-ink-muted: #2c2551; /* 10,2:1 */
+  --ds-color-ink-subtle: #3d3663; /* 8,0:1 */
+  --ds-color-line: rgb(23 18 52 / 0.22);
+  --ds-color-line-strong: rgb(23 18 52 / 0.62);
+  --ds-color-brand: #171234;
+  --ds-color-brand-hover: #2c2551;
+  --ds-color-brand-active: #0b0919;
+  --ds-color-on-brand: #ffffff;
+  --ds-color-brand-soft: rgb(23 18 52 / 0.1);
+  --ds-color-link: #171234;
+  --ds-color-accent: #171234;
+  --ds-color-on-accent: #ffffff;
+  --ds-color-accent-soft: rgb(23 18 52 / 0.1);
+  --ds-color-action: #171234;
+  --ds-color-action-hover: #2c2551;
+  --ds-color-action-active: #0b0919;
   --ds-color-on-action: #ffffff;
+  --ds-color-signal: #171234;
+  --ds-color-on-signal: #ffd60f;
+  --ds-color-focus: #171234;
+  --ds-color-success: #0b4f2d;
+  --ds-color-warning: #6b3300;
+  --ds-color-danger: #8a1218;
+  --ds-color-info: #171234;
 }
 
 /*
  * Marken Visuals (src/components/ui/brand-visuals.ts). Feste Werte, die NICHT mit data-tone wechseln:
- * Ein Visual im Ton „hell“ bleibt auch in einem dunklen Block hell. Die Werte verweisen auf die Tokens oben und werden
- * an :root aufgelöst (Kinder erben den berechneten Wert). Dazu die Wärmebild Skala in 51 Stufen, in OKLab zwischen
+ * Ein Visual im Ton „hell“ bleibt auch in einem dunklen Block hell. Seit der Fassung Flugmodus stehen die Werte fest da
+ * (die Wurzel ist dunkel, die Visuals behalten ihr helles Papier). Dazu die Wärmebild Skala in 51 Stufen, in OKLab zwischen
  * thermal-1 bis thermal-5 gemischt (gleiche Rechnung wie makeThermal in 02_design/visuals/brand-visuals.js).
  */
 :root {
-  --ds-viz-night: var(--ds-color-contrast);
+  --ds-viz-night: #171234;
   --ds-viz-night-surface: #241d47;
   --ds-viz-night-strong: #332d5e;
-  --ds-viz-paper: var(--ds-color-surface);
-  --ds-viz-paper-muted: var(--ds-color-surface-muted);
-  --ds-viz-paper-strong: var(--ds-color-surface-strong);
-  --ds-viz-ink: var(--ds-color-ink);
-  --ds-viz-ink-subtle: var(--ds-color-ink-subtle);
-  --ds-viz-line: var(--ds-color-line);
-  --ds-viz-line-strong: var(--ds-color-line-strong);
-  --ds-viz-brand: var(--ds-color-brand);
-  --ds-viz-accent: var(--ds-color-accent);
+  --ds-viz-paper: #ffffff;
+  --ds-viz-paper-muted: #f5f5f7;
+  --ds-viz-paper-strong: #e8e8ed;
+  --ds-viz-ink: #171234;
+  --ds-viz-ink-subtle: #625f7e;
+  --ds-viz-line: #dcdbe3;
+  --ds-viz-line-strong: #8582a0;
+  --ds-viz-brand: #502fb0;
+  --ds-viz-accent: #7552db;
   --ds-viz-lilac: #d4c9fb;
   --ds-viz-white: #ffffff;
-  --ds-viz-danger: var(--ds-color-danger);
-  --ds-viz-warning: var(--ds-color-warning);
-  --ds-viz-success: var(--ds-color-success);
+  --ds-viz-danger: #aa1e25;
+  --ds-viz-warning: #974c00;
+  --ds-viz-success: #036d3d;
   --ds-viz-t00: #171234;
   --ds-viz-t01: #1c143b;
   --ds-viz-t02: #211542;

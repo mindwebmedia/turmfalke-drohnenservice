@@ -135,10 +135,11 @@
   .tf-dot {
     display: inline-block;
     flex: none;
-    width: 1.125rem;
-    height: 1.125rem;
+    width: 0.625rem;
+    height: 0.625rem;
+    margin-inline: 0.25rem;
     border-radius: var(--ds-radius-pill);
-    background: radial-gradient(circle, var(--ds-color-brand) 0 30%, transparent 34% 62%, var(--ds-color-brand) 66% 78%, transparent 82%);
+    background: var(--ds-color-signal);
   }
 
   /* ---------- Maßlinie (5.4, 8.5): Wert über einer Linie mit Endstrichen, wie eine Bemaßung im Plan ---------- */
@@ -188,9 +189,12 @@
   }
 
   .tf-segment button[aria-pressed='true'] {
-    background: var(--ds-color-surface);
-    color: var(--ds-color-ink);
-    box-shadow: var(--ds-shadow-sm);
+    background: var(--ds-color-ink);
+    color: var(--ds-color-bg);
+  }
+
+  .tf-segment button[aria-pressed='true'] small {
+    color: inherit;
   }
 
   .tf-segment button:hover:not([aria-pressed='true']) {
@@ -226,7 +230,7 @@
     width: var(--tf-progress, 12.5%);
     height: 4px;
     margin-top: -2px;
-    background: var(--ds-color-brand);
+    background: var(--ds-color-signal);
     transition: width var(--ds-duration-slow) var(--ds-ease);
   }
 
@@ -236,11 +240,11 @@
   }
 
   .tf-progress__bar > span:first-child {
-    border-left: 2px solid var(--ds-color-brand);
+    border-left: 2px solid var(--ds-color-signal);
   }
 
   .tf-progress__bar > span[data-done='true'] {
-    border-right-color: var(--ds-color-brand);
+    border-right-color: var(--ds-color-signal);
   }
 
   .tf-progress__dot {
@@ -252,7 +256,7 @@
     height: 1.25rem;
     margin: -0.625rem;
     border-radius: var(--ds-radius-pill);
-    background: radial-gradient(circle, var(--ds-color-brand) 0 34%, var(--ds-color-surface) 38% 58%, var(--ds-color-brand) 62% 70%, transparent 73%);
+    background: radial-gradient(circle, var(--ds-color-signal) 0 34%, var(--ds-color-surface) 38% 58%, var(--ds-color-signal) 62% 70%, transparent 73%);
     transition: left var(--ds-duration-slow) var(--ds-ease);
   }
 
@@ -398,18 +402,18 @@
   /* ---------- Vertrauensleiste (8.14): am Handy zwei Spalten mit Trennlinien, ab 64rem eine Zeile ---------- */
   /* Rhythmus (8.22): Folgen zwei Blöcke im selben Ton aufeinander, trägt nur der obere seinen Abstand nach unten.
      Sonst stünden 208 px Leerraum zwischen zwei weißen Blöcken. */
-  [data-tone='default'] + [data-tone='default'],
-  [data-tone='muted'] + [data-tone='muted'],
-  [data-tone='contrast'] + [data-tone='contrast'] {
+  :is(section, [data-band])[data-tone='default']:not([data-hero]) + :is(section, [data-band])[data-tone='default'],
+  :is(section, [data-band])[data-tone='muted'] + :is(section, [data-band])[data-tone='muted'],
+  :is(section, [data-band])[data-tone='contrast'] + :is(section, [data-band])[data-tone='contrast'] {
     padding-top: 0 !important;
   }
 
-  [data-hero] + [data-block='trust'] {
+  [data-hero] + [data-block='trust']:not([data-tone='signal']) {
     padding-top: 0 !important;
   }
 
   /* Bildband über einem Block: Abstand zum Kopf des Blocks wie zwischen Kopf und Inhalt. */
-  [data-band] + [data-tone] {
+  [data-band] + section[data-tone] {
     padding-top: 0 !important;
   }
 
@@ -546,24 +550,7 @@
  * Regel: Nichts mit position fixed oder sticky trägt einen Call to Action. Die Kopfzeile ist ruhig und ohne Button.
  * ===================================================================================================================== */
 @layer components {
-  /* Kopfzeile: Weiß, leicht durchscheinend mit Unschärfe. Ohne backdrop-filter deckend weiß.
-     Die Unschärfe liegt auf einer eigenen Ebene (::before): Ein Filter am Element selbst würde das Vollbildmenü
-     (position: fixed) in die 56 px der Kopfzeile einsperren. */
-  .tf-header::before {
-    content: '';
-    position: absolute;
-    inset: 0;
-    z-index: -1;
-    background: var(--ds-color-surface);
-  }
-
-  @supports ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) {
-    .tf-header::before {
-      background: var(--ds-color-header);
-      -webkit-backdrop-filter: saturate(1.8) blur(20px);
-      backdrop-filter: saturate(1.8) blur(20px);
-    }
-  }
+  /* Kopfzeile: siehe flug.css (durchsichtig, dann Nachtgrund mit Unschärfe, fährt beim Runterscrollen weg). */
 
   /* Vollbildmenü am Handy und Menü Leistungen: blendet ruhig ein (Antwort auf eine Handlung). */
   @media (prefers-reduced-motion: no-preference) {
@@ -773,61 +760,6 @@
     }
   }
 
-  /* ---------- Dezente Einblendung beim Scrollen ----------
-   * Nur Bewegung, keine Deckkraft: Text bleibt jederzeit voll lesbar (Kontrast, Screenshots, Vorleseprogramme).
-   * Läuft an der Scrollposition (animation-timeline), ohne Skript. Wer reduzierte Bewegung wünscht, sieht nichts davon.
-   * Vor dem Eintritt ins Bild gilt kein Wert der Animation (fill forwards): ganze Seiten bleiben vollständig.
-   */
-  @media (prefers-reduced-motion: no-preference) {
-    @supports (animation-timeline: view()) {
-      [data-reveal] {
-        animation: tf-rise linear forwards;
-        animation-timeline: view();
-        animation-range: entry 0% entry 70%;
-      }
-
-      .tf-stage > .tf-frame__media {
-        animation: tf-settle linear forwards;
-        animation-timeline: view();
-        animation-range: entry 0% cover 35%;
-      }
-
-      [data-hero] .tf-stage > .tf-frame__media {
-        animation: none;
-      }
-    }
-  }
-
-  @keyframes tf-rise {
-    from {
-      translate: 0 2rem;
-    }
-    to {
-      translate: 0 0;
-    }
-  }
-
-  @keyframes tf-settle {
-    from {
-      scale: 0.94;
-    }
-    to {
-      scale: 1;
-    }
-  }
-
-  /* Erster Bildschirm: der eine Moment beim Laden. Text und Bild steigen einmal ruhig auf. */
-  @media (prefers-reduced-motion: no-preference) {
-    [data-hero] .tf-stage {
-      animation: tf-hero-in 900ms var(--ds-ease-out) 120ms backwards;
-    }
-  }
-
-  @keyframes tf-hero-in {
-    from {
-      translate: 0 1.5rem;
-    }
-  }
 }
 
 /* =====================================================================================================================

@@ -193,10 +193,12 @@ const Trust = z
     type: z.literal('trust'),
     ...common,
     title: h2.optional(),
+    layout: z.enum(['strip', 'words']).meta({ description: 'strip (Standard): eine Zeile mit kurzen Belegen. words: vollflächiger Abschnitt in Signalgelb, je Beleg ein Riesenwort (Feld word), daneben Beleg und Ergänzung. Nur für die Startseite.' }).optional(),
     items: z
       .array(
         z.strictObject({
           icon: icon.optional(),
+          word: text('Schlagwort für layout words: ein Wort in Kleinbuchstaben mit Punkt, zum Beispiel „fest.“. Schmuck, keine neue Behauptung.', 14, 'bis 11 Zeichen', 11).optional(),
           label: text('Kurzer Beleg, zum Beispiel „Festpreis vor dem Flug“.', 80, 'bis 32 Zeichen', 32),
           text: text('Ergänzung in einem Halbsatz.', 200, 'bis 80 Zeichen', 80).optional(),
         }),
@@ -690,7 +692,7 @@ const PageList = z
     title: h2.optional(),
     intro: intro.optional(),
     source: z.enum(['services', 'industries', 'regions', 'articles']).meta({ description: 'Welche Seiten gelistet werden. Titel und Kurztext kommen aus label und teaser der Zielseiten.' }),
-    layout: z.enum(['cards', 'list']).meta({ description: 'cards oder list. Standard: cards.' }).optional(),
+    layout: z.enum(['cards', 'list', 'carousel']).meta({ description: 'cards (Fotoraster), list oder carousel (waagerechtes Karussell mit großen Fotokarten, Pfeilen und Zähler). Standard: cards.' }).optional(),
     showPrice: flag('„ab“ Preis der Leistung zeigen (nur bei source services). Standard: true.').optional(),
     ...blockCtas,
   })

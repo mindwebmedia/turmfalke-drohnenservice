@@ -16,17 +16,17 @@ export function DeliverablesBlock({ block }: { block: BlockOf<'deliverables'> })
     <Section id={block.id} heading={block.title} tone={block.tone} block="deliverables">
       <div className={cn('grid gap-10', block.visual && 'lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)] lg:items-start lg:gap-16')}>
         <div className={cn(block.visual && 'lg:order-2')}>
-          <BlockHeader eyebrow={block.eyebrow} title={block.title} intro={block.intro} />
-          <ul className="flex flex-col gap-6">
+          <BlockHeader eyebrow={block.eyebrow} label="Ergebnis" title={block.title} intro={block.intro} />
+          <ul data-reveal="stagger" className="tf-rows flex flex-col">
             {block.items.map((item, index) => (
-              <li key={index} className="flex flex-col gap-1">
+              <li key={index} className="flex flex-col gap-1.5">
                 {/* Das Format steht neben der Überschrift, nicht in ihr: die H3 nennt nur das Ergebnis. */}
                 <div className="flex flex-wrap items-baseline gap-x-2.5">
-                  <h3 className="text-[1.3125rem] leading-snug text-ink">
+                  <h3 className="text-[1.5rem] text-ink lg:text-[1.75rem]">
                     <Inline text={item.title} hyphens />
                   </h3>
                   {item.format ? (
-                    <span className="font-sans text-sm font-medium tracking-normal text-ink-subtle">
+                    <span className="rounded-pill border border-line-strong px-2.5 py-0.5 font-sans text-xs font-semibold tracking-normal text-ink-muted">
                       <Inline text={item.format} />
                     </span>
                   ) : null}
@@ -44,11 +44,11 @@ export function DeliverablesBlock({ block }: { block: BlockOf<'deliverables'> })
         {block.visual ? (
           block.note ? (
             <figure className="lg:order-1 lg:mt-3">
-              <Visual name={block.visual} ratio="4 / 3" frame="bare" sizes="(min-width: 1024px) 34rem, 100vw" className="tf-rounded" />
+              <Visual name={block.visual} ratio="4 / 3" frame="bare" sizes="(min-width: 1024px) 34rem, 100vw" className="tf-rounded" placeholderTone="nacht" reveal />
               <PlanHeadRow head={brandPlanHead(block.visual)} text={plainText(block.note)} />
             </figure>
           ) : (
-            <Visual name={block.visual} ratio="4 / 3" frame="plankopf" sizes="(min-width: 1024px) 34rem, 100vw" className="lg:order-1 lg:mt-3" />
+            <Visual name={block.visual} ratio="4 / 3" frame="plankopf" sizes="(min-width: 1024px) 34rem, 100vw" className="lg:order-1 lg:mt-3" placeholderTone="nacht" reveal />
           )
         ) : (
           <BlockNote text={block.note} />

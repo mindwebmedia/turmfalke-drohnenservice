@@ -29,10 +29,10 @@ export function UseCasesBlock({ block, index }: { block: BlockOf<'useCases'>; in
   const two = count === 2 || count === 4;
   return (
     <Section id={block.id} heading={block.title} tone={block.tone} block="useCases" width={pictures ? 'wide' : 'page'}>
-      <BlockHeader eyebrow={block.eyebrow} title={block.title} intro={block.intro} center={pictures} />
-      <ul className={cn('grid sm:grid-cols-2', pictures ? 'gap-x-5 gap-y-12 lg:gap-x-6' : 'gap-4 lg:gap-5', two ? '' : 'lg:grid-cols-3')}>
+      <BlockHeader eyebrow={block.eyebrow} label="Einsatz" title={block.title} intro={block.intro} center />
+      <ul data-reveal="stagger" className={cn('grid sm:grid-cols-2', pictures ? 'gap-x-5 gap-y-12 lg:gap-x-6' : 'gap-4 lg:gap-5', two ? '' : 'lg:grid-cols-3')}>
         {items.map((item, position) => (
-          <li key={position} className={cn('tf-card group relative flex flex-col', !item.picture && 'tf-soft rounded-xl p-6 lg:p-8')}>
+          <li key={position} className={cn('tf-card group relative flex flex-col', !item.picture && 'tf-glow p-6 lg:p-9')}>
             {item.picture ? (
               <Visual
                 name={item.picture}
@@ -44,7 +44,7 @@ export function UseCasesBlock({ block, index }: { block: BlockOf<'useCases'>; in
             <div className={cn('flex flex-1 flex-col gap-2', item.picture && 'px-1')}>
               <h3 className="text-h3 text-ink">
                 {item.href ? (
-                  <AppLink href={item.href} className="tf-cardlink decoration-2 underline-offset-[0.18em] group-hover:underline">
+                  <AppLink href={item.href} className="tf-cardlink">
                     <Inline text={item.title} hyphens />
                   </AppLink>
                 ) : (
@@ -56,15 +56,15 @@ export function UseCasesBlock({ block, index }: { block: BlockOf<'useCases'>; in
               </p>
               {item.href ? (
                 <p aria-hidden="true" className="mt-auto inline-flex items-center gap-1 pt-2 text-[1.1875rem] font-medium text-link">
-                  <span className="decoration-[1.5px] underline-offset-[0.22em] group-hover:underline">{plainText(item.linkLabel ?? 'Mehr erfahren')}</span>
-                  <Icon name="chevron-right" size={18} stroke={2.25} />
+                  <span className="tf-ul">{plainText(item.linkLabel ?? 'Mehr erfahren')}</span>
+                  <Icon name="arrow-right" size={18} stroke={2.25} className="text-signal transition-transform duration-200 group-hover:translate-x-1" />
                 </p>
               ) : null}
             </div>
           </li>
         ))}
       </ul>
-      <BlockCtas cta={block.cta} secondaryCta={block.secondaryCta} center={pictures} />
+      <BlockCtas cta={block.cta} secondaryCta={block.secondaryCta} />
     </Section>
   );
 }

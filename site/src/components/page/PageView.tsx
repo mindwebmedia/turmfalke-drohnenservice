@@ -1,9 +1,10 @@
 import { Fragment, Suspense } from 'react';
 import { IS_PREVIEW } from '@shell/env';
 import { breadcrumbs, hasAutoLinks } from '@/content/page-index';
-import type { Block, Crumb, Page, PageIndex, Tone } from '@/content/types';
+import type { Block, Crumb, Page, PageIndex } from '@/content/types';
 import { PREVIEW_NOTICE } from '@/lib/lead';
 import { Breadcrumbs } from '@/components/layout/Breadcrumbs';
+import type { Surface } from '@/components/layout/Section';
 import { CtaEmphasisProvider } from '@/components/ui/cta-emphasis';
 import { VisualBand } from '@/components/ui/VisualBand';
 import { BlockRenderer } from './BlockRenderer';
@@ -48,29 +49,43 @@ function middleAction(sections: readonly Block[], finalIndex: number): number {
   return candidates.reduce((best, index) => (Math.abs(index - middle) < Math.abs(best - middle) ? index : best));
 }
 
-/** Blöcke, die Technik zeigen. Nur sie stehen auf einer tiefdunklen Fläche (Apple Fassung). */
-const DARK_BLOCKS: ReadonlySet<Block['type']> = new Set(['tech', 'stats', 'viewer']);
+/** Helle Abschnitte (Silbergrau): dort, wo verglichen und entschieden wird. Höchstens ein Drittel der Seite. */
+const LIGHT_BLOCKS: ReadonlySet<Block['type']> = new Set(['pricing', 'priceTable', 'deliverables', 'promise', 'compare', 'team']);
+/** Bühne (Nachtviolett): Technik, Demo, Kennzahlen, Fragen, Rechner, Strecke, Kontakt. */
+const STAGE_BLOCKS: ReadonlySet<Block['type']> = new Set(['tech', 'viewer', 'stats', 'faq', 'calculator', 'funnel', 'contact']);
 
 /**
- * Flächen (Apple Fassung): Weiß und Papierviolett im Wechsel, dazu einzelne tiefdunkle Abschnitte in Nachtviolett für Technik.
- * Der Block tech steht immer dunkel, stats und viewer nur, wenn die Inhalte contrast setzen. Nie zwei dunkle Abschnitte
- * hintereinander: der zweite wird Papierviolett. Alle anderen Blöcke mit contrast werden Papierviolett,
- * auch der Abschlussblock (hell, zentriert).
+ * Flächen (Fassung Flugmodus, 02_design/redesign-flugmodus.md): Die Seite ist dunkel (Nachtgrund). Der Wechsel dunkel,
+ * Signalgelb, hell gibt den Rhythmus. Die Töne der Inhalte sind dafür nur noch ein Hinweis, verteilt wird hier:
+ *
+ *   signal    der Abschlussblock und die drei Riesenwörter der Startseite (trust mit layout words)
+ *   muted     hell: Preise, Ergebnis, Vergleich, Zusagen, Team. Nie zwei helle hintereinander, nie direkt nach Gelb,
+ *             zusammen höchstens ein Drittel der Abschnitte
+ *   contrast  Bühne in Nachtviolett: Technik, Demo, Kennzahlen, Fragen, Rechner, Strecke, Kontakt
+ *   default   alles andere auf Nachtgrund
  */
-function toneFor(block: Block, previous: Tone | undefined, previousBlock?: Block): Tone | undefined {
-  const dark = block.type === 'tech' || (block.tone === 'contrast' && DARK_BLOCKS.has(block.type));
-  // Go Live: Technik und direkt danach eine dunkle Demo (Wärmebild) bilden ein gemeinsames dunkles Kapitel.
-  if (dark && previous === 'contrast' && previousBlock?.type === 'tech' && block.type === 'viewer') return 'contrast';
-  if (dark) return previous === 'contrast' ? 'muted' : 'contrast';
-  if (block.tone === 'contrast') return 'muted';
-  return block.tone;
+function surfaces(sections: readonly Block[], finalIndex: number): Surface[] {
+  const maxLight = Math.max(1, Math.floor((sections.length + 1) / 3));
+  let light = 0;
+  const tones: Surface[] = [];
+  sections.forEach((block, position) => {
+    const previous = tones[position - 1];
+    let tone: Surface = 'default';
+    if (position === finalIndex || (block.type === 'trust' && block.layout === 'words')) tone = 'signal';
+    else if (LIGHT_BLOCKS.has(block.type) && previous !== 'muted' && previous !== 'signal' && light < maxLight) {
+      tone = 'muted';
+      light += 1;
+    } else if (STAGE_BLOCKS.has(block.type)) tone = 'contrast';
+    tones.push(tone);
+  });
+  return tones;
 }
 
 /**
  * Eine Seite aus den Inhalten: erster Bildschirm und Blöcke. Wird von beiden Hüllen verwendet. Keine Importe aus next/*.
  *
- * Ruhige Regeln, die hier für alle Seiten gelten: Gewicht der Hauptaktion je Block (CtaEmphasisProvider),
- * Töne, Bildbänder (Feld band) und ein Rechner direkt nach einem Preisblock steht zugeklappt (nur einer bleibt groß).
+ * Regeln, die hier für alle Seiten gelten: Gewicht der Hauptaktion je Block (CtaEmphasisProvider),
+ * Töne (surfaces), Bildbänder (Feld band) und ein Rechner direkt nach einem Preisblock steht zugeklappt (nur einer bleibt groß).
  * Es gibt keine feste Leiste und keinen anderen dauerhaft sichtbaren Button: Hauptaktionen stehen nur im Inhalt.
  */
 export function PageView({ page, index }: { page: Page; index: PageIndex }) {
@@ -78,12 +93,7 @@ export function PageView({ page, index }: { page: Page; index: PageIndex }) {
   const sections = withAutoLinks(page);
   const finalIndex = sections[sections.length - 1]?.type === 'cta' ? sections.length - 1 : -1;
   const middle = middleAction(sections, finalIndex);
-  const tones: (Tone | undefined)[] = [];
-  sections.forEach((block, position) => {
-    const previous = sections[position - 1];
-    // Ein Rechner direkt nach dem Preisblock teilt dessen Fläche.
-    tones.push(block.type === 'calculator' && previous?.type === 'pricing' ? tones[position - 1] : toneFor(block, tones[position - 1], previous));
-  });
+  const tones = surfaces(sections, finalIndex);
   return (
     <div data-page-type={page.type} data-page-slug={page.slug === '' ? 'index' : page.slug}>
       <Hero page={page} crumbs={crumbs} />
@@ -98,13 +108,14 @@ export function PageView({ page, index }: { page: Page; index: PageIndex }) {
         const last = position === sections.length - 1;
         const previous = sections[position - 1];
         const afterPricing = raw.type === 'calculator' && previous?.type === 'pricing';
-        const block = { ...raw, tone: tones[position] } as Block;
+        // Der Ton kommt aus der Verteilung oben, auch Signalgelb (kein Wert der Inhalte, deshalb die Umwandlung).
+        const block = { ...raw, tone: tones[position] } as unknown as Block;
         const emphasis = position === middle || position === finalIndex ? 'action' : 'quiet';
         return (
           <Fragment key={position}>
             {/* Am Handy stehen die Brotkrumen am Ende der Seite, vor dem Abschlussblock (design-system.md 8.17). */}
             {crumbs.length > 1 && (last ? block.type === 'cta' : false) ? <MobileCrumbs crumbs={crumbs} /> : null}
-            {block.band ? <VisualBand name={block.band} tone={block.tone ?? 'default'} /> : null}
+            {block.band ? <VisualBand name={block.band} tone={tones[position] ?? 'default'} /> : null}
             {/*
               Jeder Block ist eine eigene Suspense Grenze. Das HTML steht vollständig da (nichts wartet), aber React hydriert
               die Blöcke einzeln in kurzen Schritten statt in einem langen Task. Das senkt am Handy die Total Blocking Time.

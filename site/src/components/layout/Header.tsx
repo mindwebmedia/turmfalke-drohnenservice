@@ -14,21 +14,24 @@ import { Icon } from '@/components/ui/Icon';
 import { headerNav, isActive, mobileMainNav, mobileMoreNav, type NavItem } from './nav-data';
 
 /**
- * Kopfzeile (design-system.md 8.10, Apple Fassung). Ruhig: Logo, wenige Navigationspunkte, Telefonsymbol. Kein Button.
+ * Kopfzeile (Fassung Flugmodus, 02_design/redesign-flugmodus.md). Logo, wenige Navigationspunkte, Telefonsymbol. Kein Button.
  *
- * Regel: Kein Call to Action ist dauerhaft sichtbar. Die Kopfzeile bleibt oben stehen, trägt deshalb keinen
- * „Preis berechnen“ Button und keinen anderen auffälligen CTA. Hauptaktionen stehen nur im Inhalt, dort wo sie passen.
+ * Regel: Kein Call to Action ist dauerhaft sichtbar. Die Kopfzeile trägt keinen „Preis berechnen“ Button und keinen anderen
+ * auffälligen CTA. Hauptaktionen stehen nur im Inhalt, dort wo sie passen.
  *
- *   Desktop (ab 64rem, 56 px)  Logo, Leistungen (Menü auf Klick), Technik, Preise, Projekte, Über uns, Telefonsymbol.
- *   Handy (56 px)              Logo, Telefonsymbol (Name „Anrufen: …“), Menü. Das Menü ist ein ruhiges Vollbildmenü mit großen
- *                              Punkten, darunter kleine Punkte und die Telefonnummer. Fokus bleibt in der Kopfzeile, Esc schließt.
- * Fläche: Weiß, leicht durchscheinend mit Unschärfe dahinter. Nach dem Scrollen eine feine Linie unten.
+ *   Desktop (ab 64rem, 68 px)  Logo, Leistungen (Menü auf Klick), Technik, Preise, Projekte, Über uns, Telefonsymbol.
+ *   Handy                      Logo, Telefonsymbol (Name „Anrufen: …“), Menü. Das Menü ist ein Vollbild mit riesigen Punkten,
+ *                              darunter kleine Punkte und die Telefonnummer. Fokus bleibt in der Kopfzeile, Esc schließt.
+ * Verhalten: über dem ersten Bildschirm durchsichtig, nach dem Scrollen Nachtgrund mit Unschärfe und feiner Linie.
+ * Beim Runterscrollen fährt sie nach oben weg, beim Hochscrollen kommt sie zurück. Mit Fokus in der Kopfzeile oder offenem
+ * Menü bleibt sie immer da.
  */
 export function Header() {
   const pathname = usePathname();
   const [openMenu, setOpenMenu] = useState<string | null>(null);
   const [mobileOpen, setMobileOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
+  const [hidden, setHidden] = useState(false);
   const headerRef = useRef<HTMLElement>(null);
   const lastTrigger = useRef<HTMLButtonElement | null>(null);
 
@@ -47,7 +50,16 @@ export function Header() {
     const onPointer = (event: PointerEvent) => {
       if (headerRef.current && event.target instanceof Node && !headerRef.current.contains(event.target)) setOpenMenu(null);
     };
-    const onScroll = () => setScrolled(window.scrollY > 4);
+    let last = window.scrollY;
+    const onScroll = () => {
+      const y = window.scrollY;
+      setScrolled(y > 24);
+      // Richtung mit kleiner Schwelle: runter blendet aus, hoch blendet ein. Nahe am Seitenanfang immer da.
+      if (y < 160) setHidden(false);
+      else if (y > last + 6) setHidden(true);
+      else if (y < last - 6) setHidden(false);
+      last = y;
+    };
     onScroll();
     document.addEventListener('keydown', onKey);
     document.addEventListener('pointerdown', onPointer);
@@ -93,7 +105,7 @@ export function Header() {
       className={iconButtonClass()}
       onClick={() => track('phone_click', { location: 'header' })}
     >
-      <Icon name="phone" size={20} className="text-ink-muted" />
+      <Icon name="phone" size={20} className="text-ink" />
     </a>
   );
 
@@ -102,16 +114,19 @@ export function Header() {
       ref={headerRef}
       data-site-header
       onKeyDown={trapFocus}
-      className={cn('tf-header sticky top-0 z-40 transition-shadow duration-200 ease-ds', (scrolled || mobileOpen) && 'shadow-[inset_0_-1px_0_var(--ds-color-line)]')}
+      onFocus={() => setHidden(false)}
+      data-state={scrolled || mobileOpen || openMenu !== null ? 'solid' : 'top'}
+      data-hidden={hidden && !mobileOpen && openMenu === null ? 'true' : 'false'}
+      className="tf-header fixed inset-x-0 top-0 z-40 text-ink"
     >
       {/* Sprunglink: erstes Ziel der Tastatur, sichtbar erst bei Fokus. */}
       <AppLink href="#inhalt" className="skip-link">
         Zum Inhalt springen
       </AppLink>
 
-      <div className="mx-auto flex h-header max-w-page items-center gap-2 px-gutter">
+      <div className="mx-auto flex h-header max-w-wide items-center gap-2 px-gutter">
         <AppLink href="/" className="-ml-1 inline-flex min-h-tap shrink-0 items-center rounded-md px-1">
-          <Logo className="h-8! lg:h-9!" />
+          <Logo className="h-9! lg:h-10!" />
           <span className="sr-only">, zur Startseite</span>
         </AppLink>
 
@@ -150,16 +165,16 @@ export function Header() {
         </div>
       </div>
 
-      <div id="mobile-nav" hidden={!mobileOpen} className="tf-sheet fixed inset-x-0 top-header bottom-0 z-40 flex flex-col overflow-hidden bg-surface lg:hidden">
+      <div id="mobile-nav" hidden={!mobileOpen} className="tf-sheet tf-menu fixed inset-x-0 top-header bottom-0 z-40 flex flex-col overflow-hidden lg:hidden">
         <nav aria-label="Hauptnavigation mobil" className="min-h-0 flex-1 overflow-y-auto overscroll-contain">
-          <ul className="mx-auto flex max-w-page flex-col px-gutter pt-4 pb-2">
+          <ul className="tf-menu__list mx-auto flex max-w-page flex-col px-gutter pt-6 pb-2">
             {mobileMainNav.map((item) => (
               <li key={item.href}>
                 {item.children ? (
                   <details className="group">
-                    <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between gap-3 font-display text-[1.75rem] leading-tight font-bold text-ink [&::-webkit-details-marker]:hidden">
+                    <summary className="tf-menu__item cursor-pointer list-none justify-between gap-3 [&::-webkit-details-marker]:hidden">
                       {item.label}
-                      <Icon name="chevron-down" size={22} className="text-ink-subtle transition-transform duration-200 group-open:rotate-180" />
+                      <Icon name="chevron-down" size={28} stroke={2.25} className="text-signal transition-transform duration-200 group-open:rotate-180" />
                     </summary>
                     <ul className="flex flex-col pt-1 pb-4">
                       {item.menu === 'services'
@@ -187,26 +202,22 @@ export function Header() {
                             </li>
                           ))}
                       <li>
-                        <AppLink href={item.href} className="inline-flex min-h-12 items-center gap-1 text-lg font-medium text-link">
+                        <AppLink href={item.href} className="inline-flex min-h-12 items-center gap-1.5 text-lg font-semibold text-ink">
                           {item.overviewLabel ?? item.label}
-                          <Icon name="chevron-right" size={18} stroke={2.25} />
+                          <Icon name="arrow-right" size={18} stroke={2.25} className="text-signal" />
                         </AppLink>
                       </li>
                     </ul>
                   </details>
                 ) : (
-                  <AppLink
-                    href={item.href}
-                    aria-current={isActive(pathname, item.href) ? 'page' : undefined}
-                    className="flex min-h-14 items-center font-display text-[1.75rem] leading-tight font-bold text-ink aria-[current=page]:text-brand"
-                  >
+                  <AppLink href={item.href} aria-current={isActive(pathname, item.href) ? 'page' : undefined} className="tf-menu__item aria-[current=page]:text-signal">
                     {item.label}
                   </AppLink>
                 )}
               </li>
             ))}
           </ul>
-          <ul className="mx-auto flex max-w-page flex-col px-gutter pt-4 pb-6">
+          <ul className="mx-auto flex max-w-page flex-col border-t border-line px-gutter pt-5 pb-8">
             {mobileMoreNav.map((item) => (
               <li key={item.href}>
                 <AppLink href={item.href} aria-current={isActive(pathname, item.href) ? 'page' : undefined} className="flex min-h-12 items-center text-lg text-ink-muted aria-[current=page]:text-ink">
@@ -220,7 +231,7 @@ export function Header() {
                 className="inline-flex min-h-12 items-center gap-2 text-lg font-semibold text-ink"
                 onClick={() => track('phone_click', { location: 'mobile-nav' })}
               >
-                <Icon name="phone" size={20} className="text-brand" />
+                <Icon name="phone" size={20} className="text-signal" />
                 {siteConfig.contact.phone}
               </a>
             </li>
@@ -246,8 +257,8 @@ function FromPrice({ priceId, className }: { priceId: Parameters<typeof getPrice
 function DesktopItem({ item, pathname, open, onToggle }: { item: NavItem; pathname: string; open: boolean; onToggle: (button: HTMLButtonElement) => void }) {
   const active = isActive(pathname, item.href);
   const base =
-    'relative inline-flex min-h-tap items-center gap-1 rounded-pill px-3 text-base whitespace-nowrap text-ink-muted transition-colors duration-120 ease-ds hover:text-ink';
-  const current = 'text-ink font-semibold';
+    'tf-navlink relative inline-flex min-h-tap items-center gap-1 rounded-pill px-3.5 text-base font-medium whitespace-nowrap text-ink transition-colors duration-200 ease-ds';
+  const current = 'tf-navlink--on';
   if (!item.children) {
     return (
       <li>
@@ -264,14 +275,14 @@ function DesktopItem({ item, pathname, open, onToggle }: { item: NavItem; pathna
         {item.label}
         <Icon name="chevron-down" size={16} stroke={2} className={cn('transition-transform duration-200', open && 'rotate-180')} />
       </button>
-      <div id={panelId} hidden={!open} className="tf-sheet absolute top-[calc(100%+0.75rem)] left-1/2 z-50 w-[46rem] -translate-x-1/2 rounded-xl bg-surface p-4 shadow-md">
+      <div id={panelId} hidden={!open} className="tf-sheet absolute top-[calc(100%+0.75rem)] left-1/2 z-50 w-[46rem] -translate-x-1/2 rounded-xl border border-line bg-surface p-4 shadow-lg">
         <ul className="grid grid-cols-2 gap-x-2">
           {SERVICE_IDS.map((id) => (
             <li key={id}>
               <AppLink
                 href={servicePath(id)}
                 aria-current={pathname === servicePath(id) ? 'page' : undefined}
-                className="group flex min-h-12 items-center gap-3 rounded-md px-3 py-2 text-ink hover:bg-muted aria-[current=page]:bg-brand-soft"
+                className="group flex min-h-12 items-center gap-3 rounded-md px-3 py-2 text-ink hover:bg-strong aria-[current=page]:bg-brand-soft"
               >
                 <span className="min-w-0 flex-1 font-medium">{siteConfig.services[id].label}</span>
                 <FromPrice priceId={siteConfig.services[id].priceFrom} className="text-sm text-ink-muted" />

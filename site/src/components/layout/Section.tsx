@@ -4,11 +4,14 @@ import { cn } from '@/lib/cn';
 import { headingId } from '@/lib/heading-id';
 import { Inline } from '@/components/ui/Inline';
 
+/** Ton einer Fläche: die drei Töne der Inhalte, dazu Signalgelb (vergibt nur die Gestaltung, nie die Inhalte). */
+export type Surface = Tone | 'signal';
+
 interface SectionProps {
   id?: string;
   /** Hintergrund des Blocks. Setzt data-tone, die Farben wechseln über tokens.css. */
-  tone?: Tone;
-  /** page = volle Inhaltsbreite, narrow = Lesebreite, wide = Fotoraster und Bühnen bis 1360 px (Go Live). */
+  tone?: Surface;
+  /** page = volle Inhaltsbreite, narrow = Lesebreite, wide = Fotoraster und Bühnen bis 1440 px. */
   width?: 'page' | 'narrow' | 'wide';
   /** Weniger Abstand oben und unten. */
   compact?: boolean;
@@ -25,7 +28,7 @@ interface SectionProps {
   children: ReactNode;
 }
 
-/** Rahmen jedes Blocks: Abstand, Breite, Ton. Viel Weißraum, keine Linien zwischen den Blöcken (Apple Fassung). */
+/** Rahmen jedes Blocks: Abstand, Breite, Ton (Flugmodus: dunkel, dazu einzelne Abschnitte hell oder in Signalgelb). */
 export function Section({ id, tone = 'default', width = 'page', compact = false, block, label, heading, className, children }: SectionProps) {
   const labelledBy = heading ? headingId(heading) : undefined;
   return (
@@ -35,43 +38,56 @@ export function Section({ id, tone = 'default', width = 'page', compact = false,
       data-block={block}
       aria-labelledby={labelledBy}
       aria-label={labelledBy ? undefined : label}
-      className={cn('bg-bg text-ink', compact ? 'py-section-sm' : 'py-section', className)}
+      className={cn('tf-section relative bg-bg text-ink', compact ? 'py-section-sm' : 'py-section', className)}
     >
-      <div className={cn('mx-auto w-full px-gutter', width === 'narrow' ? 'max-w-narrow' : width === 'wide' ? 'max-w-wide' : 'max-w-page')}>{children}</div>
+      <div className={cn('relative mx-auto w-full px-gutter', width === 'narrow' ? 'max-w-narrow' : width === 'wide' ? 'max-w-wide' : 'max-w-page')}>{children}</div>
     </section>
+  );
+}
+
+/** Etikett: ein Punkt in der Signalfarbe, dahinter ein kurzes Wort. Steht über Kapiteln und im ersten Bildschirm. */
+export function Label({ text, className }: { text: string; className?: string }) {
+  return (
+    <p className={cn('tf-label', className)}>
+      <span aria-hidden="true" className="tf-label__dot" />
+      <span>
+        <Inline text={text} />
+      </span>
+    </p>
   );
 }
 
 interface BlockHeaderProps {
   eyebrow?: string;
+  /** Etikett der Gestaltung, wenn die Inhalte kein eigenes nennen (ein Wort, zum Beispiel „Ablauf“). */
+  label?: string;
   title?: string;
   intro?: string;
-  /** Zentriert (Apple Fassung): für Blöcke, die etwas zeigen (Technik, Kacheln, Preise, Ablauf, Abschluss). */
+  /** Breiter Kapitelkopf über die ganze Zeile: H2 links, Satz rechts daneben. Für Blöcke, die etwas zeigen. */
   center?: boolean;
   className?: string;
 }
 
 /**
- * Kopf eines Blocks (design-system.md 8.22, Apple Fassung): kleine Zeile in Ultraviolett, große kurze H2, ein Satz darunter.
- * Links für Blöcke mit Lesetext (Fragen, Text, Formulare), zentriert für Blöcke, die etwas zeigen.
- * Blendet sich beim Scrollen dezent ein (data-reveal, nur ohne reduzierte Bewegung).
+ * Kopf eines Blocks (Flugmodus): kleines Etikett mit Punkt, große H2 linksbündig, ein Satz. Breite Kapitel (center) setzen
+ * den Satz am Desktop rechts neben die H2, schmale Spalten stapeln. Die H2 steigt beim Scrollen zeilenweise hinter einer
+ * Maske hervor (data-reveal="lines", nur mit Skript und ohne reduzierte Bewegung, sonst steht sie einfach da).
  */
-export function BlockHeader({ eyebrow, title, intro, center = false, className }: BlockHeaderProps) {
+export function BlockHeader({ eyebrow, label, title, intro, center = false, className }: BlockHeaderProps) {
   if (!eyebrow && !title && !intro) return null;
+  const tag = eyebrow ?? label;
   return (
-    <header data-reveal className={cn('mb-head', center ? 'tf-chapter' : 'max-w-[44rem]', className)}>
-      {eyebrow ? (
-        <p className="mb-3 text-base font-semibold text-brand">
-          <Inline text={eyebrow} />
-        </p>
-      ) : null}
-      {title ? (
-        <h2 id={headingId(title)} className="text-h2 text-ink">
-          <Inline text={title} hyphens />
-        </h2>
-      ) : null}
+    <header className={cn('tf-head mb-head', center ? 'tf-head--wide' : 'max-w-[46rem]', className)}>
+      <div className="min-w-0">
+        {tag ? <Label text={tag} className="mb-4 lg:mb-6" /> : null}
+        {title ? (
+          <h2 id={headingId(title)} data-reveal="lines" className={cn('text-ink', center ? 'text-h2' : 'tf-h2-col')}>
+            <Inline text={title} hyphens />
+          </h2>
+        ) : null}
+      </div>
       {intro ? (
-        <p className={cn('mt-4 text-lead text-ink-muted lg:mt-6', center && 'mx-auto max-w-[42rem]')}>
+        <p data-reveal className={cn('text-lead text-ink-muted', center ? 'tf-head__intro' : 'mt-5 lg:mt-6')}>
           <Inline text={intro} />
         </p>
       ) : null}

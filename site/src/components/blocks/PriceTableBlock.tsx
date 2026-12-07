@@ -69,7 +69,7 @@ export function PriceTableBlock({ block }: { block: BlockOf<'priceTable'> }) {
   return (
     <Section id={block.id} heading={block.title} tone={block.tone} block="priceTable">
       <div className="flex flex-wrap items-end justify-between gap-x-8 gap-y-4">
-        <BlockHeader eyebrow={block.eyebrow} title={block.title} intro={block.intro} className="mb-0!" />
+        <BlockHeader eyebrow={block.eyebrow} label="Preise" title={block.title} intro={block.intro} className="mb-0!" />
         <div className="flex flex-col items-start gap-1.5 sm:items-end">
           <PriceModeToggle />
           <VatNote className="text-sm text-ink-subtle" />

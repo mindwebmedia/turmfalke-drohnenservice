@@ -46,7 +46,7 @@ function valueSize(value: string, span: number): 'xl' | 'lg' | 'md' {
 
 export function Bento({ children, className }: { children: ReactNode; className?: string }) {
   return (
-    <dl data-reveal className={cn('tf-bento', className)}>
+    <dl data-reveal="stagger" className={cn('tf-bento', className)}>
       {children}
     </dl>
   );
@@ -70,7 +70,9 @@ export function BentoTile({ span, half = false, label, labelBelow = false, value
   return (
     <div className="tf-tile" data-span={span} data-size={size} data-mobile={half ? 'half' : 'full'} data-label-below={labelBelow || undefined}>
       <dt className="tf-tile__label">{label}</dt>
-      <dd className="tf-tile__value">{renderValue}</dd>
+      <dd className="tf-tile__value" data-count>
+        {renderValue}
+      </dd>
       {note ? <dd className="tf-tile__note">{note}</dd> : null}
       {foot ? <dd className="tf-tile__foot">{foot}</dd> : null}
     </div>

@@ -4,13 +4,13 @@ import { Inline } from '@/components/ui/Inline';
 import { Bento, BentoTile, bentoSpans, mobileHalves } from './Bento';
 import { BlockNote } from './shared';
 
-/** Kennzahlen mit Quelle als Kacheln im Bento Raster: große Zahl, Beschriftung darunter, Quelle klein. Kein Hochzählen. */
+/** Kennzahlen mit Quelle als Kacheln im Bento Raster: große Zahl (zählt beim Eintritt einmal hoch), Beschriftung darunter, Quelle klein. */
 export function StatsBlock({ block }: { block: BlockOf<'stats'> }) {
   const spans = bentoSpans(block.items.length);
   const halves = mobileHalves(block.items.map((item) => item.value), spans);
   return (
     <Section id={block.id} heading={block.title} tone={block.tone} block="stats">
-      <BlockHeader eyebrow={block.eyebrow} title={block.title} intro={block.intro} center />
+      <BlockHeader eyebrow={block.eyebrow} label="Kennzahlen" title={block.title} intro={block.intro} center />
       <Bento>
         {block.items.map((item, index) => (
           <BentoTile
@@ -36,7 +36,7 @@ export function StatsBlock({ block }: { block: BlockOf<'stats'> }) {
           />
         ))}
       </Bento>
-      <BlockNote text={block.note} center className="mt-8" />
+      <BlockNote text={block.note} className="mt-8" />
     </Section>
   );
 }

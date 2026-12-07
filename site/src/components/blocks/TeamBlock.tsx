@@ -11,7 +11,7 @@ import { Visual } from '@/components/ui/Visual';
 export function TeamBlock({ block }: { block: BlockOf<'team'> }) {
   return (
     <Section id={block.id} heading={block.title} tone={block.tone} block="team">
-      <BlockHeader eyebrow={block.eyebrow} title={block.title} intro={block.intro} />
+      <BlockHeader eyebrow={block.eyebrow} label="Ansprechpartner" title={block.title} intro={block.intro} center />
       <ul className="grid gap-x-12 gap-y-8 sm:grid-cols-2 lg:max-w-[60rem]">
         {block.members.map((member, index) => (
           <li key={index} className="grid grid-cols-[5.5rem_minmax(0,1fr)] items-start gap-5 sm:grid-cols-[6.5rem_minmax(0,1fr)]">

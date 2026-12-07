@@ -5,7 +5,7 @@ import { Icon } from '@/components/ui/Icon';
 import { MailLink, PhoneLink } from '@/components/ui/PhoneLink';
 import { industryLinks, regionLinks, serviceLinks, type NavLink } from './nav-data';
 
-const linkClass = 'inline-flex min-h-11 items-center text-ink-muted underline-offset-[0.2em] hover:text-ink hover:underline lg:min-h-9';
+const linkClass = 'group inline-flex min-h-11 items-center text-ink-muted transition-colors duration-200 hover:text-ink lg:min-h-9';
 
 function Links({ links }: { links: readonly NavLink[] }) {
   return (
@@ -13,7 +13,7 @@ function Links({ links }: { links: readonly NavLink[] }) {
       {links.map((link) => (
         <li key={link.href}>
           <AppLink href={link.href} className={linkClass}>
-            {link.label}
+            <span className="tf-ul">{link.label}</span>
           </AppLink>
         </li>
       ))}
@@ -21,18 +21,18 @@ function Links({ links }: { links: readonly NavLink[] }) {
   );
 }
 
-/** Spalte: am Desktop offen, am Handy als aufklappbare Zeile (spart Höhe). */
+/** Spalte: am Desktop offen unter einer feinen Linie, am Handy als aufklappbare Zeile (spart Höhe). */
 function Column({ title, links }: { title: string; links: readonly NavLink[] }) {
   return (
-    <div className="border-b border-line lg:border-0">
+    <div className="border-b border-line lg:border-t lg:border-b-0 lg:pt-5">
       <div className="hidden lg:block">
-        <h2 className="mb-3 font-sans text-sm font-semibold tracking-normal text-ink">{title}</h2>
+        <h2 className="mb-4 font-sans text-sm font-semibold tracking-normal text-ink-subtle">{title}</h2>
         <Links links={links} />
       </div>
       <details className="group lg:hidden">
-        <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between font-semibold text-ink [&::-webkit-details-marker]:hidden">
+        <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between font-display text-xl font-heading text-ink [&::-webkit-details-marker]:hidden">
           {title}
-          <Icon name="chevron-down" size={22} className="text-ink-muted transition-transform duration-200 group-open:rotate-180" />
+          <Icon name="chevron-down" size={22} className="text-signal transition-transform duration-200 group-open:rotate-180" />
         </summary>
         <div className="pb-4">
           <Links links={links} />
@@ -46,23 +46,24 @@ function Column({ title, links }: { title: string; links: readonly NavLink[] }) 
 const areaLinks: NavLink[] = [{ label: 'Übersicht', href: '/einsatzgebiet' }, ...regionLinks.filter((link) => /saarland|rheinland-pfalz/.test(link.href))];
 
 /**
- * Fußzeile (design-system.md 8.20, Apple Fassung): hell auf Papierviolett, klein und ruhig. Logo mit Kontakt, vier kurze
- * Linkspalten, darunter Rechtliches. 16 px, keine doppelten Hinweise, kein Button. Am Handy klappen die Spalten auf.
+ * Fußzeile (Fassung Flugmodus): Nachtgrund, groß. Oben Logo mit Kontakt und vier Linkspalten unter feinen Linien, darunter
+ * der Schriftzug über die ganze Breite in den Farben der Wärmebild Skala (Schmuck, aria-hidden), zuletzt Rechtliches.
+ * Kein Button. Am Handy klappen die Spalten auf.
  */
 export function Footer() {
   const { brand, address } = siteConfig;
   const place = [address.street, [address.postalCode, address.city].filter(Boolean).join(' ')].filter(Boolean).join(', ');
   return (
-    <footer data-tone="muted" className="bg-bg text-sm text-ink">
-      <div className="mx-auto grid max-w-page gap-x-10 gap-y-8 px-gutter pt-14 pb-8 lg:grid-cols-[1.5fr_1fr_1.2fr_0.8fr_0.8fr] lg:pt-20 lg:pb-12">
-        <div className="flex flex-col gap-5">
+    <footer data-tone="default" className="tf-footer relative overflow-hidden bg-bg text-sm text-ink">
+      <div className="mx-auto grid max-w-wide gap-x-10 gap-y-8 px-gutter pt-16 pb-10 lg:grid-cols-[1.5fr_1fr_1.2fr_0.8fr_0.8fr] lg:pt-24 lg:pb-16">
+        <div className="flex flex-col gap-6">
           <AppLink href="/" className="inline-flex w-fit rounded-md">
-            <Logo className="lg:h-10" />
+            <Logo className="lg:h-12" />
             <span className="sr-only">, zur Startseite</span>
           </AppLink>
           <div className="flex flex-col">
             <h2 className="sr-only">Kontakt</h2>
-            <PhoneLink location="footer" icon={false} className="min-h-10 text-base text-ink" />
+            <PhoneLink location="footer" icon={false} className="min-h-11 font-display text-[1.75rem] font-heading tracking-tight text-ink lg:text-[2rem]" />
             <MailLink icon={false} className="min-h-10 text-base font-medium! text-ink-muted" />
           </div>
           <p className="text-ink-subtle">
@@ -76,7 +77,10 @@ export function Footer() {
           <Column title="Unternehmen" links={siteConfig.nav.company} />
         </div>
       </div>
-      <div className="mx-auto flex max-w-page flex-col gap-2 px-gutter pt-2 pb-8 text-ink-subtle sm:flex-row sm:items-center sm:justify-between lg:pb-10">
+      <p aria-hidden="true" className="tf-footer__giant">
+        {brand.shortName}
+      </p>
+      <div className="relative mx-auto flex max-w-wide flex-col gap-2 border-t border-line px-gutter pt-5 pb-8 text-ink-subtle sm:flex-row sm:items-center sm:justify-between lg:pb-10">
         <p>
           © {new Date().getFullYear()} {brand.name}. {brand.legalNote}.
         </p>

@@ -63,6 +63,11 @@ export function PhotoTile({ visual, href, title, kicker, meta, more, cols = 1, r
           {shortTag(tag)}
         </span>
       ) : null}
+      {href ? (
+        <span aria-hidden="true" className="tf-ptile__go">
+          <Icon name="arrow-up-right" size={20} stroke={2.25} />
+        </span>
+      ) : null}
       <div className="tf-ptile__body">
         {kicker ? <p className="tf-ptile__kicker">{kicker}</p> : null}
         <h3 className={cn('tf-ptile__title', large ? 'text-tile-lg' : 'text-tile')}>
@@ -78,7 +83,7 @@ export function PhotoTile({ visual, href, title, kicker, meta, more, cols = 1, r
         {more && href ? (
           <p aria-hidden="true" className="tf-ptile__more">
             <span>{more}</span>
-            <Icon name="chevron-right" size={18} stroke={2.25} />
+            <Icon name="arrow-right" size={18} stroke={2.25} />
           </p>
         ) : null}
       </div>

@@ -38,19 +38,23 @@
   "sections": [
     {
       "type": "trust",
+      "layout": "words",
       "items": [
         {
           "icon": "price",
+          "word": "fest.",
           "label": "Festpreis vor dem Flug",
           "text": "Sie kennen den Preis, bevor wir starten."
         },
         {
           "icon": "report",
+          "word": "klar.",
           "label": "Bericht statt Bilderflut",
           "text": "Jeder Befund mit Bild, Lage und Priorität."
         },
         {
           "icon": "shield",
+          "word": "versichert.",
           "label": "EU Fernpilotenzeugnis A2",
           "text": "Geflogen wird mit Zeugnis und Haftpflichtversicherung."
         }
@@ -63,7 +67,7 @@
       "intro": "Jede Leistung hat eine eigene Seite mit Ablauf, Ergebnis, Grenzen und Preis.",
       "source": "services",
       "showPrice": true,
-      "layout": "cards"
+      "layout": "carousel"
     },
     {
       "type": "tech",

@@ -33,6 +33,8 @@ interface VisualProps {
   tag?: string;
   /** Ton des Marken Visuals, solange die Datei fehlt (Fotokacheln: nacht, damit weiße Schrift auf dunklem Grund steht). */
   placeholderTone?: 'hell' | 'nacht';
+  /** true: das Bild öffnet sich beim Scrollen (data-reveal img, nur mit Skript und ohne reduzierte Bewegung). */
+  reveal?: boolean;
 }
 
 /** Kurzer Satz, was ein Bild ist. Beispielwerte und Grafiken bekommen ein Wort, Fotos ihre Kennzeichnung aus visuals.json. */
@@ -90,7 +92,7 @@ export function hasVisualFile(name: string): boolean {
  * Sonst erscheint das Marken Visual aus Code. Es gibt nie eine Anfrage nach einer fehlenden Datei.
  * Fotos tragen ihre Kennzeichnung aus content/visuals.json (label, zum Beispiel „Symbolbild, mit KI erzeugt“).
  */
-export function Visual({ name, ratio, sizes = '(min-width: 1024px) 50vw, 100vw', priority = false, className, alt, frame = 'tag', tag, placeholderTone }: VisualProps) {
+export function Visual({ name, ratio, sizes = '(min-width: 1024px) 50vw, 100vw', priority = false, className, alt, frame = 'tag', tag, placeholderTone, reveal = false }: VisualProps) {
   const entry = visualManifest[name];
   const hasFile = entry?.src !== undefined && entry.width !== undefined && entry.height !== undefined;
   const slot = VISUAL_SLOTS[name];
@@ -104,7 +106,7 @@ export function Visual({ name, ratio, sizes = '(min-width: 1024px) 50vw, 100vw',
   const Frame = frame === 'plankopf' && !initials ? 'figure' : 'div';
   return (
     <Frame className={cn('tf-frame', frame === 'bare' && 'tf-frame--bare', className)} data-visual={name} data-file={hasFile ? 'true' : 'false'}>
-      <div className="tf-frame__media" style={{ aspectRatio: ratio ?? entry?.ratio ?? '3 / 2' }}>
+      <div className="tf-frame__media" data-reveal={reveal ? 'img' : undefined} style={{ aspectRatio: ratio ?? entry?.ratio ?? '3 / 2' }}>
         {hasFile ? (
           <ShellImage
             src={entry.src!}

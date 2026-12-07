@@ -15,8 +15,8 @@ const COLUMNS: Record<number, string> = {
 export function PromiseBlock({ block }: { block: BlockOf<'promise'> }) {
   return (
     <Section id={block.id} heading={block.title} tone={block.tone} block="promise">
-      <BlockHeader eyebrow={block.eyebrow} title={block.title} intro={block.intro} center />
-      <ul data-reveal className={cn('mx-auto grid gap-4 lg:gap-5', COLUMNS[block.items.length], block.items.length === 1 && 'mx-auto')}>
+      <BlockHeader eyebrow={block.eyebrow} label="Zusagen" title={block.title} intro={block.intro} center />
+      <ul data-reveal="stagger" className={cn('grid gap-4 lg:gap-5', COLUMNS[block.items.length], block.items.length === 1 && 'mx-auto')}>
         {block.items.map((item, index) => (
           <li key={index} className={cn(cardClass, 'flex flex-col gap-2')}>
             <h3 className="text-h3 text-ink">
@@ -33,8 +33,8 @@ export function PromiseBlock({ block }: { block: BlockOf<'promise'> }) {
           </li>
         ))}
       </ul>
-      <BlockNote text={block.note} center />
-      <BlockCtas cta={block.cta} secondaryCta={block.secondaryCta} center />
+      <BlockNote text={block.note} />
+      <BlockCtas cta={block.cta} secondaryCta={block.secondaryCta} />
     </Section>
   );
 }

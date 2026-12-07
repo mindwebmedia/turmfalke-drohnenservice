@@ -14,7 +14,7 @@ export function CalculatorBlock({ block, collapsed = false }: { block: BlockOf<'
   if (collapsed) {
     return (
       <Section id={block.id} heading={block.title} tone={block.tone} block="calculator">
-        <details className="tf-disclosure group border-y border-line">
+        <details className="tf-disclosure group border-y border-line-strong">
           <summary className="flex min-h-16 cursor-pointer list-none items-center justify-between gap-4 py-4 [&::-webkit-details-marker]:hidden">
             <span className="flex min-w-0 flex-col gap-1">
               <h2 id={headingId(block.title)} className="text-h3 text-ink">
@@ -26,8 +26,8 @@ export function CalculatorBlock({ block, collapsed = false }: { block: BlockOf<'
                 </span>
               ) : null}
             </span>
-            <span className="inline-flex size-10 shrink-0 items-center justify-center text-brand">
-              <Icon name="chevron-down" size={26} className="transition-transform duration-200 group-open:rotate-180" />
+            <span className="tf-faq__toggle group-open:rotate-180 group-open:bg-action group-open:text-on-action">
+              <Icon name="chevron-down" size={26} />
             </span>
           </summary>
           <div className="pt-4 pb-8">
@@ -39,7 +39,7 @@ export function CalculatorBlock({ block, collapsed = false }: { block: BlockOf<'
   }
   return (
     <Section id={block.id} heading={block.title} tone={block.tone} block="calculator">
-      <BlockHeader eyebrow={block.eyebrow} title={block.title} intro={block.intro} />
+      <BlockHeader eyebrow={block.eyebrow} label="Rechner" title={block.title} intro={block.intro} center />
       <Calculator block={block} />
     </Section>
   );

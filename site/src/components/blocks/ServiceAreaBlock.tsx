@@ -42,7 +42,7 @@ export function ServiceAreaBlock({
               <th scope="row" className="py-3 pr-4 font-normal text-ink-muted">
                 {zone.label}
               </th>
-              <td className="tf-num py-3 text-right font-semibold whitespace-nowrap text-ink">
+              <td className="tf-num py-3 text-right font-semibold whitespace-nowrap text-ink" data-count>
                 {zone.price ? (
                   <>plus {<Price priceId={zone.price} />}</>
                 ) : (
@@ -56,18 +56,28 @@ export function ServiceAreaBlock({
     );
   return (
     <Section id={block.id} heading={block.title} tone={block.tone} block="serviceArea">
-      <BlockHeader eyebrow={block.eyebrow} title={block.title} intro={block.intro} center />
+      <BlockHeader eyebrow={block.eyebrow} label="Einsatzgebiet" title={block.title} intro={block.intro} center />
       <div className="grid gap-10 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:items-start lg:gap-16">
         <div className="flex flex-col gap-6">
           {block.visual ? (
-            <Visual name={block.visual} ratio="3 / 2" frame="plankopf" sizes="(min-width: 1024px) 42rem, 100vw" className="max-sm:hidden" />
+            <Visual name={block.visual} ratio="3 / 2" frame="plankopf" sizes="(min-width: 1024px) 42rem, 100vw" className="tf-finder max-sm:hidden" placeholderTone="nacht" reveal />
           ) : (
             travel
           )}
         </div>
         <div className="lg:pt-2">
+          {/* Große Zahl aus site.config.ts (Anfahrt): zählt beim Eintritt einmal hoch. */}
+          {area.travel[0] ? (
+            <div className="mb-8 border-b border-line pb-8">
+              <p className="font-display text-[clamp(4rem,2.4rem+7vw,8.5rem)] leading-[0.82] font-black tracking-[-0.04em] text-ink">
+                <span data-count>{area.travel[0].toKm}</span>
+                <span className="ml-2 text-[0.42em] tracking-[-0.02em] text-signal">km</span>
+              </p>
+              <p className="mt-3 text-lg text-ink-muted">Anfahrt {area.travel[0].label} inklusive</p>
+            </div>
+          ) : null}
           <p className="flex max-w-[36rem] items-start gap-3 text-lg text-ink">
-            <span aria-hidden="true" className="tf-dot mt-[0.3rem]" />
+            <span aria-hidden="true" className="tf-dot mt-[0.55rem]" />
             <span>
               <span className="font-semibold">Basis {area.base}</span> ({address.district}). Einsatzgebiet: {area.summary}.
             </span>
@@ -76,7 +86,7 @@ export function ServiceAreaBlock({
             <ul className="mt-4 flex flex-col gap-2 text-ink-muted">
               {block.hints.map((hint, hintIndex) => (
                 <li key={hintIndex} className="flex items-start gap-3">
-                  <span aria-hidden="true" className="tf-dot mt-[0.2rem]" />
+                  <span aria-hidden="true" className="tf-dot mt-[0.5rem]" />
                   <span>
                     <Inline text={hint} />
                   </span>
@@ -92,8 +102,8 @@ export function ServiceAreaBlock({
               <ul className="grid grid-cols-2 gap-x-6 sm:grid-cols-3">
                 {regions.map((region) => (
                   <li key={region.path}>
-                    <AppLink href={region.path} className="flex min-h-11 items-center font-medium text-ink underline-offset-[0.2em] hover:text-link hover:underline">
-                      {region.label}
+                    <AppLink href={region.path} className="group flex min-h-11 items-center font-medium text-ink">
+                      <span className="tf-ul">{region.label}</span>
                     </AppLink>
                   </li>
                 ))}

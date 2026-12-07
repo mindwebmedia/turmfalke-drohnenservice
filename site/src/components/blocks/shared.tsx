@@ -21,7 +21,7 @@ export function BlockCtas({ cta, secondaryCta, location = 'block', className, ce
 
 /** Icon frei stehend in Ultraviolett, ohne getönte Kachel (design-system.md 6). */
 export function IconBadge({ name, className, size = 30 }: { name: IconName; className?: string; size?: number }) {
-  return <Icon name={name} size={size} className={cn('shrink-0 text-brand', className)} />;
+  return <Icon name={name} size={size} className={cn('shrink-0 text-signal', className)} />;
 }
 
 /** Kleiner Hinweis unter einem Block. */
@@ -34,8 +34,8 @@ export function BlockNote({ text, className, center = false }: { text?: string; 
   );
 }
 
-/** Karte als ruhige Fläche ohne Rand und ohne Schatten, große weiche Ecken (design-system.md 8.3, Apple Fassung). */
-export const cardClass = 'tf-soft rounded-xl p-6 lg:p-8';
+/** Karte (Flugmodus): Fläche mit feiner Linie und großen Ecken, beim Zeigen Glühen in Ultraviolett (flug.css tf-glow). */
+export const cardClass = 'tf-glow p-6 lg:p-9';
 
 /** Datum JJJJ-MM-TT als TT.MM.JJJJ. */
 export function formatDate(iso: string): string {

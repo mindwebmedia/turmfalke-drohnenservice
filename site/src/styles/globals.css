@@ -1,6 +1,6 @@
 /*
  * Einstieg für beide Hüllen (Next: src/app/layout.tsx, Vorschau: preview/main.tsx).
- * Reihenfolge: Tailwind, Schriften, Tokens, Theme, Grundregeln, Bausteine (tf-*).
+ * Reihenfolge: Tailwind, Schriften, Tokens, Theme, Grundregeln, Bausteine (tf-*), Fassung Flugmodus (flug.css).
  *
  * source(".."): Tailwind sucht Klassen nur in src/. Klassen in Inhalten (content/) gibt es nicht.
  */
@@ -10,3 +10,4 @@
 @import './theme.css';
 @import './base.css';
 @import './components.css';
+@import './flug.css';

@@ -10,11 +10,11 @@ import { BlockCtas } from './shared';
 export function ViewerBlock({ block }: { block: BlockOf<'viewer'> }) {
   return (
     <Section id={block.id} heading={block.title} tone={block.tone} block="viewer">
-      <BlockHeader eyebrow={block.eyebrow} title={block.title} intro={block.intro} center />
-      <div className="mx-auto max-w-[64rem]">
+      <BlockHeader eyebrow={block.eyebrow} label="Beispiel" title={block.title} intro={block.intro} center />
+      <div data-reveal className="mx-auto max-w-[68rem]">
         <Viewer block={block} />
       </div>
-      <BlockCtas cta={block.cta} secondaryCta={block.secondaryCta} center />
+      <BlockCtas cta={block.cta} secondaryCta={block.secondaryCta} />
     </Section>
   );
 }
