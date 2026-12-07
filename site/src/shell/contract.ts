@@ -8,7 +8,7 @@
  *   @shell/link         AppLink als a Element (ohne next/link)  AppLink als Hash Link (#leistungen--pv-thermografie)
  *   @shell/navigation   Parameter als Query (?leistung=...)    Parameter als App State, kein pushState
  *   @shell/assets       assetUrl("images/x.webp") = /images/x  assetUrl(...) = ./images/x (relativ)
- *   @shell/image        ShellImage über next/image             ShellImage als <img>
+ *   @shell/image        ShellImage als <img> aus getImageProps  ShellImage als <img>
  *   @shell/visuals      Liste aller Bilder                     Liste der Bilder innerhalb der Dateigrenze
  *   @shell/lead         submitLead sendet an forms.endpoint    submitLead sendet nie, Ergebnis „preview“
  *   @shell/env          SHELL = "next"                         SHELL = "preview"

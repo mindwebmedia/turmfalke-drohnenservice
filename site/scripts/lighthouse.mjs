@@ -17,6 +17,7 @@
  *         desktop  Lighthouse Desktop Voreinstellung (1350 x 940, kaum Drosselung).
  *         Alter Schalter --calibrate: wie streng, aber höchstens 4 fach (für schwache Rechner).
  * --port  Port des Next Servers (Standard 9001, eigene Agenten nutzen 9000 bis 9099).
+ * --pages Kommagetrennte Pfade statt der fünf Standardseiten, zum Beispiel --pages /,/preise
  * Chrome: /usr/bin/google-chrome (oder CHROME_PATH), --headless --no-sandbox.
  */
 import { spawn } from 'node:child_process';
@@ -38,13 +39,16 @@ const RUNS = Number(option('runs', '1'));
 const PORT = Number(option('port', process.env.LIGHTHOUSE_PORT ?? '9001'));
 const MODE = args.includes('--calibrate') ? 'geeicht' : option('mode', 'mobil');
 if (!['mobil', 'streng', 'desktop', 'geeicht'].includes(MODE)) throw new Error(`Unbekannter Modus: ${MODE}`);
-const PAGES = [
+const ALL_PAGES = [
   { name: 'Startseite', path: '/' },
   { name: 'Leistung PV Thermografie', path: '/leistungen/pv-thermografie' },
   { name: 'Region Saarbrücken', path: '/drohnenservice-saarbruecken' },
   { name: 'Ratgeber PV Kosten', path: '/ratgeber/pv-thermografie-kosten' },
   { name: 'Preise', path: '/preise' },
 ];
+/** --pages /,/preise misst nur diese Pfade. */
+const ONLY = option('pages', '').split(',').filter(Boolean);
+const PAGES = ONLY.length > 0 ? ONLY.map((p) => ALL_PAGES.find((page) => page.path === p) ?? { name: p, path: p }) : ALL_PAGES;
 const CHROME = process.env.CHROME_PATH || '/usr/bin/google-chrome';
 const MOBILE_NET = { rttMs: 150, throughputKbps: 1638.4, requestLatencyMs: 562.5, downloadThroughputKbps: 1474.56, uploadThroughputKbps: 675 };
 const DEVICE = {
