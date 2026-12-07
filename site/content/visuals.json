@@ -27,9 +27,9 @@
       "ratio": "3:2",
       "group": "Allgemein",
       "idea": "Gewerbedach mit PV Anlage von schräg oben im Morgenlicht. Die rechte Bildhälfte geht fließend in ein Wärmebild derselben Fläche über.",
-      "alt": "Gewerbehalle mit Solaranlage auf dem Flachdach in einer Hügellandschaft im Morgenlicht, daneben eine zweite Halle und ein Bürogebäude",
+      "alt": "Gewerbehalle mit großer Solaranlage auf dem Flachdach im Morgenlicht aus der Luft, daneben eine kleinere Halle, Hof und Bäume",
       "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo.",
-      "label": "Symbolbild, 3D Rendering"
+      "label": "Symbolbild, mit KI erzeugt"
     },
     "og-standard": {
       "ratio": "1200x630",
@@ -65,17 +65,18 @@
       "ratio": "3:2",
       "group": "Allgemein",
       "idea": "Pilot von hinten mit Fernsteuerung vor einer Gewerbehalle, Blick nach oben zum Dach. Warnweste, ruhige Szene.",
-      "alt": "Kleine, vereinfachte Drohne mit Ringrahmen fliegt vor einer Gewerbehalle mit Solaranlage auf dem Dach",
+      "alt": "Pilot von hinten mit Fernsteuerung vor einer Gewerbehalle, vor der Fassade fliegt klein die eigene, vereinfachte Drohne",
       "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo. Echtes Foto von Joel. Kein KI Bild.",
       "use": "/partner, Bildband über dem Ablauf",
-      "label": "Symbolbild, 3D Rendering"
+      "label": "Symbolbild, mit KI erzeugt"
     },
     "auswertung-arbeitsplatz": {
       "ratio": "3:2",
       "group": "Allgemein",
       "idea": "Arbeitsplatz mit zwei Bildschirmen: Wärmebild Karte und 3D Modell in der Auswertung.",
-      "alt": "Ein Hallendach in drei Darstellungen der Auswertung: Zoomaufnahme, Wärmebild und 3D Aufmaß",
-      "use": "Seite Technik, Seite Über uns"
+      "alt": "Arbeitsplatz am Fenster mit aufgeklapptem Laptop von hinten, Transportkoffer, Speicherkarten und Kaffeetasse",
+      "use": "Seite Technik, Seite Über uns",
+      "label": "Symbolbild, mit KI erzeugt"
     },
     "drei-sichten": {
       "ratio": "3:2",
@@ -125,81 +126,81 @@
       "ratio": "3:2",
       "group": "Leistung",
       "idea": "PV Anlage auf einem Hallendach aus der Luft. Ein Teil des Modulfelds ist als Wärmebild überblendet, zwei Zellen leuchten heller.",
-      "alt": "Flachdach einer Gewerbehalle mit langen Reihen aufgeständerter Solarmodule senkrecht von oben im Vormittagslicht",
+      "alt": "Flachdach einer Gewerbehalle mit Reihen von Solarmodulen senkrecht von oben im Vormittagslicht",
       "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo.",
-      "label": "Symbolbild, 3D Rendering"
+      "label": "Symbolbild, mit KI erzeugt"
     },
     "hero-dachinspektion": {
       "ratio": "3:2",
       "group": "Leistung",
       "idea": "Ziegeldach mit First, Kamin und Dachfenster aus nächster Nähe von schräg oben. Ein verschobener Ziegel ist klar zu erkennen.",
-      "alt": "Ziegeldach eines Wohnhauses mit Kamin, Dachrinnen und Solarmodulen aus der Luft",
+      "alt": "Ziegeldach eines Wohnhauses mit Kamin und Dachfenster aus der Luft, nahe der Mitte ist ein Ziegel verrutscht",
       "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo.",
-      "label": "Symbolbild, 3D Rendering"
+      "label": "Symbolbild, mit KI erzeugt"
     },
     "hero-gebaeudethermografie": {
       "ratio": "3:2",
       "group": "Leistung",
       "idea": "Wohnhaus in der kalten Morgendämmerung. Die Fassade ist als Wärmebild überblendet, Fenster und Sockel erscheinen wärmer.",
-      "alt": "Wohnstraße an einem frostigen Morgen aus der Luft: Raureif liegt auf den meisten Dächern, auf einigen ist er getaut",
+      "alt": "Wohnhaus mit Satteldach an einem frostigen Wintermorgen aus der Luft, Raureif auf Dach und Garten, hinter zwei Fenstern brennt Licht",
       "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo.",
-      "label": "Symbolbild, 3D Rendering"
+      "label": "Symbolbild, mit KI erzeugt"
     },
     "hero-drohnenvermessung": {
       "ratio": "3:2",
       "group": "Leistung",
       "idea": "Grundstück mit Gebäude senkrecht von oben. Darüber liegen feine Maßlinien, Höhenlinien und Flächenangaben.",
-      "alt": "Baugrube mit Bagger, Erdhaufen und Fahrspuren auf einer Baustelle aus der Luft",
+      "alt": "Kieswerk senkrecht von oben mit drei Halden aus Sand und Schotter, einem Radlader und Fahrspuren",
       "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo.",
-      "label": "Symbolbild, 3D Rendering"
+      "label": "Symbolbild, mit KI erzeugt"
     },
     "hero-3d-modell": {
       "ratio": "3:2",
       "group": "Leistung",
       "idea": "Gebäude als 3D Modell: eine Hälfte texturiert, die andere als Punktwolke.",
-      "alt": "Altes Fabrikgebäude aus Backstein mit Sheddach und Schornstein, daneben eine neue Halle, aus der Luft",
+      "alt": "Altes Fabrikgebäude aus Backstein mit Sheddach und angebauter Halle aus Blech aus der Luft",
       "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo.",
-      "label": "Symbolbild, 3D Rendering"
+      "label": "Symbolbild, mit KI erzeugt"
     },
     "hero-baudokumentation": {
       "ratio": "3:2",
       "group": "Leistung",
       "idea": "Baustelle senkrecht von oben. Das Bild ist in der Mitte geteilt und zeigt zwei Bauzustände aus demselben Blickwinkel.",
-      "alt": "Baustelle senkrecht von oben mit Rohbau, Turmdrehkran, Baugrube, Lagerflächen und Containern",
+      "alt": "Baustelle eines Mehrfamilienhauses im Rohbau senkrecht von oben, mit Bodenplatte, Wandanschlüssen, Kran und Lagerflächen",
       "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo.",
-      "label": "Symbolbild, 3D Rendering"
+      "label": "Symbolbild, mit KI erzeugt"
     },
     "hero-3d-visualisierung": {
       "ratio": "3:2",
       "group": "Leistung",
       "idea": "Geplantes Gebäude als Rendering, eingesetzt in ein echtes Luftbild der Umgebung.",
-      "alt": "Wohnstraße aus der Luft, auf einem freien Grundstück steht ein geplantes Haus als weißes Massenmodell",
+      "alt": "Wohnstraße im Dorf aus der Luft, auf einem freien Grundstück steht ein geplantes Haus als weißes Massenmodell",
       "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo.",
-      "label": "Symbolbild, 3D Rendering"
+      "label": "Symbolbild, mit KI erzeugt"
     },
     "hero-luftaufnahmen": {
       "ratio": "3:2",
       "group": "Leistung",
       "idea": "Firmengelände im warmen Abendlicht, schräg von oben, mit Hof und Zufahrt.",
-      "alt": "Firmengelände mit Halle, Solardach, Bürogebäude, Hof und Parkplatz im warmen Abendlicht aus der Luft",
+      "alt": "Firmengelände eines Handwerksbetriebs im Abendlicht aus der Luft, mit Halle, Bürotrakt, Hof und Parkplätzen",
       "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo.",
-      "label": "Symbolbild, 3D Rendering"
+      "label": "Symbolbild, mit KI erzeugt"
     },
     "hero-industrieinspektion": {
       "ratio": "3:2",
       "group": "Leistung",
       "idea": "Industriehalle mit Dachaufbauten und Rohrleitungen aus der Luft. Ein eingeblendeter Ausschnitt zeigt ein Detail in starker Vergrößerung.",
-      "alt": "Dach einer Industriehalle aus der Luft mit Lüftungsgeräten, Rohrleitungen, Kabeltrasse, Lichtkuppeln und Wartungssteg",
+      "alt": "Dach einer Industriehalle aus der Luft mit Lüftungsgeräten, Rohrleitungen, Kabeltrassen, Lichtkuppeln und Wartungssteg",
       "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo.",
-      "label": "Symbolbild, 3D Rendering"
+      "label": "Symbolbild, mit KI erzeugt"
     },
     "hero-wild-und-landwirtschaft": {
       "ratio": "3:2",
       "group": "Leistung",
       "idea": "Wiese im Morgennebel von oben. Ein Ausschnitt als Wärmebild zeigt einen kleinen hellen Punkt im hohen Gras.",
-      "alt": "Hohe Wiese mit Fahrspuren und Waldrand im Morgendunst senkrecht von oben",
+      "alt": "Hohe Wiese mit Fahrspuren und Morgennebel senkrecht von oben, an einer Seite ein Waldrand",
       "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo. Alt Text und Kennzeichnung am 06.12.2026 vom Render Agent übernommen, weil die Datei jetzt ein 3D Rendering ist.",
-      "label": "Symbolbild, 3D Rendering"
+      "label": "Symbolbild, mit KI erzeugt"
     },
     "detail-pv-zelle": {
       "ratio": "4:3",
@@ -213,10 +214,10 @@
       "ratio": "4:3",
       "group": "Leistung",
       "idea": "Zoomaufnahme eines Dachdetails: gerissene Abdichtung am Kaminanschluss.",
-      "alt": "Kamin und Ziegelreihen eines Satteldachs in der Draufsicht",
+      "alt": "Kaminanschluss an einem Ziegeldach in Nahaufnahme, die Blechverwahrung hat einen Riss und steht an einer Ecke ab",
       "note": "Wird auf der Seite als Beispiel gekennzeichnet. Keine echten Firmennamen, Adressen oder Kennzeichen im Bild.",
       "use": "Leistungsseite Dachinspektion",
-      "label": "Symbolbild, 3D Rendering"
+      "label": "Symbolbild, mit KI erzeugt"
     },
     "detail-aufmass-plan": {
       "ratio": "4:3",
@@ -230,186 +231,186 @@
       "ratio": "4:3",
       "group": "Leistung",
       "idea": "Zwei Orthofotos derselben Baustelle im Abstand von vier Wochen, nebeneinander.",
-      "alt": "Rohbau mit Erdgeschosswänden und halb geschalter Decke senkrecht von oben",
+      "alt": "Zwei Luftbilder derselben Baustelle im Abstand von vier Wochen nebeneinander: links die Bodenplatte, rechts die Wände des Erdgeschosses",
       "note": "Wird auf der Seite als Beispiel gekennzeichnet. Keine echten Firmennamen, Adressen oder Kennzeichen im Bild.",
       "use": "Leistungsseite Baudokumentation",
-      "label": "Symbolbild, 3D Rendering"
+      "label": "Symbolbild, mit KI erzeugt"
     },
     "hero-branche-solar": {
       "ratio": "3:2",
       "group": "Branche",
       "idea": "Solarteur auf einem Hallendach neben Modulreihen, im Hintergrund weitere Dächer mit PV.",
-      "alt": "Reihen von Solarmodulen auf dem Flachdach einer Gewerbehalle schräg von oben im Vormittagslicht",
+      "alt": "Flachdach einer Halle mit Reihen von Solarmodulen aus der Luft, zwei Monteure mit Helm stehen klein zwischen den Reihen",
       "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo. Menschen nur von hinten oder aus der Ferne. Alt Text und Kennzeichnung am 06.12.2026 vom Render Agent übernommen, weil die Datei jetzt ein 3D Rendering ist.",
-      "label": "Symbolbild, 3D Rendering"
+      "label": "Symbolbild, mit KI erzeugt"
     },
     "hero-branche-dachdecker": {
       "ratio": "3:2",
       "group": "Branche",
       "idea": "Dachdecker bei der Arbeit auf einem Steildach, von schräg oben gesehen.",
-      "alt": "Wohnhaus mit rotem Ziegeldach, Kamin und Solarmodulen schräg von oben",
+      "alt": "Zwei Dachdecker von hinten auf einem Steildach, eine Hälfte mit Lattung, die andere mit neuen Tonziegeln, Gerüst an der Traufe",
       "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo. Menschen nur von hinten oder aus der Ferne.",
-      "label": "Symbolbild, 3D Rendering"
+      "label": "Symbolbild, mit KI erzeugt"
     },
     "hero-branche-bauunternehmen": {
       "ratio": "3:2",
       "group": "Branche",
       "idea": "Rohbau mit Kran und Baugrube senkrecht von oben.",
-      "alt": "Baustelle eines Mehrfamilienhauses senkrecht von oben mit Kran, Baugrube und Baucontainern",
+      "alt": "Große Baustelle senkrecht von oben mit zwei Kränen, Baugrube und einer Reihe Baucontainer",
       "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo. Menschen nur von hinten oder aus der Ferne.",
-      "label": "Symbolbild, 3D Rendering"
+      "label": "Symbolbild, mit KI erzeugt"
     },
     "hero-branche-architekten": {
       "ratio": "3:2",
       "group": "Branche",
       "idea": "Schreibtisch mit Plan und Bildschirm, darauf das 3D Modell eines Bestandsgebäudes.",
-      "alt": "Geplantes Wohnhaus als weißes Massenmodell zwischen bestehenden Häusern aus der Luft",
+      "alt": "Schreibtisch von oben mit einem Lageplan aus Papier, Maßstab, Bleistift und Laptop, auf dem Bildschirm ein weißes Gebäudemodell",
       "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo. Menschen nur von hinten oder aus der Ferne.",
-      "label": "Symbolbild, 3D Rendering"
+      "label": "Symbolbild, mit KI erzeugt"
     },
     "hero-branche-hausverwaltung": {
       "ratio": "3:2",
       "group": "Branche",
       "idea": "Wohnanlage mit mehreren Dächern aus der Luft.",
-      "alt": "Wohnhäuser mit Satteldächern, Gärten und Straßen aus der Luft",
+      "alt": "Wohnanlage aus vier Mehrfamilienhäusern mit Satteldach aus der Luft, mit Innenhof, Stellplätzen und Bäumen",
       "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo. Menschen nur von hinten oder aus der Ferne.",
-      "label": "Symbolbild, 3D Rendering"
+      "label": "Symbolbild, mit KI erzeugt"
     },
     "hero-branche-industrie": {
       "ratio": "3:2",
       "group": "Branche",
       "idea": "Gewerbegebiet mit großen Hallendächern aus der Luft.",
-      "alt": "Gewerbegebiet aus der Luft mit mehreren großen Hallendächern, eines mit Solarmodulen",
+      "alt": "Gewerbegebiet aus der Luft mit mehreren großen Hallendächern, einige mit Solarmodulen",
       "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo. Menschen nur von hinten oder aus der Ferne.",
-      "label": "Symbolbild, 3D Rendering"
+      "label": "Symbolbild, mit KI erzeugt"
     },
     "hero-branche-landwirtschaft-jagd": {
       "ratio": "3:2",
       "group": "Branche",
       "idea": "Feldrand mit Hochsitz und Wiese im ersten Licht, von schräg oben.",
-      "alt": "Feldrand im Morgendunst aus der Luft mit hoher Wiese, Fahrspuren, Hochsitz am Waldrand und Maisfeld",
+      "alt": "Feldrand im ersten Morgenlicht mit Wiese, Hochsitz am Waldrand und Maisfeld",
       "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo. Menschen nur von hinten oder aus der Ferne. Alt Text und Kennzeichnung am 06.12.2026 vom Render Agent übernommen, weil die Datei jetzt ein 3D Rendering ist.",
-      "label": "Symbolbild, 3D Rendering"
+      "label": "Symbolbild, mit KI erzeugt"
     },
     "hero-branche-kommunen": {
       "ratio": "3:2",
       "group": "Branche",
       "idea": "Ortskern mit Rathaus, Schule und Sporthalle aus der Luft.",
-      "alt": "Ortskern einer Kleinstadt aus der Luft mit Kirche, Marktplatz, Schule und Wohnstraßen, kein bestimmter Ort",
+      "alt": "Ortskern einer Kleinstadt aus der Luft mit Rathaus, Schule mit Schulhof, Sporthalle und Parkplatz",
       "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo. Menschen nur von hinten oder aus der Ferne.",
-      "label": "Symbolbild, 3D Rendering"
+      "label": "Symbolbild, mit KI erzeugt"
     },
     "hero-branche-versicherungen": {
       "ratio": "3:2",
       "group": "Branche",
       "idea": "Dach mit Sturmschaden aus der Luft: fehlende Ziegel, Plane.",
-      "alt": "Ziegeldach eines Wohnhauses nach einem Sturm aus der Luft, fehlende Ziegel, freiliegende Lattung und graue Plane",
+      "alt": "Ziegeldach nach einem Sturm aus der Luft, fehlende und gebrochene Ziegel, ein Teil mit grauer Plane abgedeckt",
       "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo. Menschen nur von hinten oder aus der Ferne. Alt Text und Kennzeichnung am 06.12.2026 vom Render Agent übernommen, weil die Datei jetzt ein 3D Rendering ist.",
-      "label": "Symbolbild, 3D Rendering"
+      "label": "Symbolbild, mit KI erzeugt"
     },
     "hero-branche-energieberater": {
       "ratio": "3:2",
       "group": "Branche",
       "idea": "Mehrfamilienhaus im Wärmebild mit sichtbaren Wärmebrücken an Balkonen und Fensterstürzen.",
-      "alt": "Wohnhäuser an einem frostigen Morgen aus der Luft, auf einigen Dächern ist der Raureif getaut",
+      "alt": "Mehrfamilienhaus aus den Sechzigern mit Balkonen und Satteldach an einem frostigen Morgen aus der Luft",
       "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo. Menschen nur von hinten oder aus der Ferne.",
-      "label": "Symbolbild, 3D Rendering"
+      "label": "Symbolbild, mit KI erzeugt"
     },
     "hero-region-saarland": {
       "ratio": "3:2",
       "group": "Region",
       "idea": "Landschaft im Saarland aus der Luft, zum Beispiel Saarschleife oder Hügelland mit Ortschaft.",
-      "alt": "Hügelland mit Mischwald, Feldern und einem Dorf am Hang aus der Luft, kein bestimmter Ort",
+      "alt": "Hügelland mit Dorf, Wiesen, Hecken und Mischwald im Morgenlicht aus der Luft, typisch für das Saarland, kein bestimmter Ort",
       "note": "Echtes Luftbild oder Foto aus der Region (Joel fotografiert selbst). Kein KI Bild eines erfundenen Stadtbilds. Bis dahin zeigt die Seite das Marken Visual. Alt Text und Kennzeichnung am 06.12.2026 vom Render Agent übernommen, weil die Datei jetzt ein 3D Rendering ist.",
-      "label": "Symbolbild, 3D Rendering"
+      "label": "Symbolbild, mit KI erzeugt"
     },
     "hero-region-rheinland-pfalz": {
       "ratio": "3:2",
       "group": "Region",
       "idea": "Landschaft in Rheinland-Pfalz aus der Luft, zum Beispiel Weinberge oder Flusstal.",
-      "alt": "Weinberge an einem steilen Hang über einem Fluss mit Winzerdorf aus der Luft, kein bestimmter Ort",
+      "alt": "Weinberge am Hang über einem kleinen Winzerdorf, Mauern aus rotem Sandstein und Mischwald, typisch für Rheinland-Pfalz, kein bestimmter Ort",
       "note": "Echtes Luftbild oder Foto aus der Region (Joel fotografiert selbst). Kein KI Bild eines erfundenen Stadtbilds. Bis dahin zeigt die Seite das Marken Visual.",
-      "label": "Symbolbild, 3D Rendering"
+      "label": "Symbolbild, mit KI erzeugt"
     },
     "hero-region-saarbruecken": {
       "ratio": "3:2",
       "group": "Region",
       "idea": "Saarbrücken aus der Luft mit Saar und Innenstadt.",
-      "alt": "Wohnviertel einer Stadt mit dicht stehenden Häusern und Gärten aus der Luft, kein bestimmter Ort",
+      "alt": "Altbauviertel einer Stadt aus der Luft mit Mehrfamilienhäusern um 1900, Innenhöfen und Bäumen, kein bestimmter Ort",
       "note": "Echtes Luftbild oder Foto aus der Region (Joel fotografiert selbst). Kein KI Bild eines erfundenen Stadtbilds. Bis dahin zeigt die Seite das Marken Visual.",
-      "label": "Symbolbild, 3D Rendering"
+      "label": "Symbolbild, mit KI erzeugt"
     },
     "hero-region-neunkirchen": {
       "ratio": "3:2",
       "group": "Region",
       "idea": "Neunkirchen aus der Luft mit Innenstadt und Hüttenareal.",
-      "alt": "Backsteinhalle mit Sheddach und Schornstein zwischen neuen Hallen aus der Luft, kein bestimmter Ort",
+      "alt": "Bergmannssiedlung mit kleinen Doppelhäusern und langen Gärten, am Rand eine Gewerbehalle, aus der Luft, kein bestimmter Ort",
       "note": "Echtes Luftbild oder Foto aus der Region (Joel fotografiert selbst). Kein KI Bild eines erfundenen Stadtbilds. Bis dahin zeigt die Seite das Marken Visual.",
-      "label": "Symbolbild, 3D Rendering"
+      "label": "Symbolbild, mit KI erzeugt"
     },
     "hero-region-homburg": {
       "ratio": "3:2",
       "group": "Region",
       "idea": "Homburg aus der Luft mit Stadtkern.",
-      "alt": "Gewerbegebiet mit großen Hallen am Waldrand aus der Luft, kein bestimmter Ort",
+      "alt": "Industriegebiet mit großen Produktionshallen am Waldrand aus der Luft, kein bestimmter Ort",
       "note": "Echtes Luftbild oder Foto aus der Region (Joel fotografiert selbst). Kein KI Bild eines erfundenen Stadtbilds. Bis dahin zeigt die Seite das Marken Visual.",
-      "label": "Symbolbild, 3D Rendering"
+      "label": "Symbolbild, mit KI erzeugt"
     },
     "hero-region-saarlouis": {
       "ratio": "3:2",
       "group": "Region",
       "idea": "Saarlouis aus der Luft mit dem Grundriss der Altstadt.",
-      "alt": "Dachlandschaft einer Kleinstadt am Rand von Feldern und Wald aus der Luft, kein bestimmter Ort",
+      "alt": "Fluss mit Uferwiesen und Pappelreihe am Rand einer Kleinstadt im Morgenlicht aus der Luft, kein bestimmter Ort",
       "note": "Echtes Luftbild oder Foto aus der Region (Joel fotografiert selbst). Kein KI Bild eines erfundenen Stadtbilds. Bis dahin zeigt die Seite das Marken Visual.",
-      "label": "Symbolbild, 3D Rendering"
+      "label": "Symbolbild, mit KI erzeugt"
     },
     "hero-region-st-wendel": {
       "ratio": "3:2",
       "group": "Region",
       "idea": "St. Wendel aus der Luft mit Altstadt und Dom.",
-      "alt": "Waldrand mit Hochsitz über einer hohen Wiese im Morgendunst aus der Luft, kein bestimmter Ort",
+      "alt": "Weidelandschaft mit Hecken, Bauernhof und kleinen Wäldern im Morgenlicht aus der Luft, kein bestimmter Ort",
       "note": "Echtes Luftbild oder Foto aus der Region (Joel fotografiert selbst). Kein KI Bild eines erfundenen Stadtbilds. Bis dahin zeigt die Seite das Marken Visual. Alt Text und Kennzeichnung am 06.12.2026 vom Render Agent übernommen, weil die Datei jetzt ein 3D Rendering ist.",
-      "label": "Symbolbild, 3D Rendering"
+      "label": "Symbolbild, mit KI erzeugt"
     },
     "hero-region-kaiserslautern": {
       "ratio": "3:2",
       "group": "Region",
       "idea": "Kaiserslautern aus der Luft mit Innenstadt.",
-      "alt": "Mischwald, Felder und Wiesen mit einer Landstraße im Hügelland aus der Luft, kein bestimmter Ort",
+      "alt": "Mischwald mit Felsen aus rotem Sandstein und Wohngebiet am Waldrand aus der Luft, kein bestimmter Ort",
       "note": "Echtes Luftbild oder Foto aus der Region (Joel fotografiert selbst). Kein KI Bild eines erfundenen Stadtbilds. Bis dahin zeigt die Seite das Marken Visual. Alt Text und Kennzeichnung am 06.12.2026 vom Render Agent übernommen, weil die Datei jetzt ein 3D Rendering ist.",
-      "label": "Symbolbild, 3D Rendering"
+      "label": "Symbolbild, mit KI erzeugt"
     },
     "hero-region-trier": {
       "ratio": "3:2",
       "group": "Region",
       "idea": "Trier aus der Luft mit Mosel und Altstadt.",
-      "alt": "Winzerdorf mit Schieferdächern am Fluss unter steilen Weinbergen aus der Luft, kein bestimmter Ort",
+      "alt": "Steile Weinberge auf Schieferboden über einem Fluss mit Winzerdorf und Schieferdächern aus der Luft, kein bestimmter Ort",
       "note": "Echtes Luftbild oder Foto aus der Region (Joel fotografiert selbst). Kein KI Bild eines erfundenen Stadtbilds. Bis dahin zeigt die Seite das Marken Visual.",
-      "label": "Symbolbild, 3D Rendering"
+      "label": "Symbolbild, mit KI erzeugt"
     },
     "hero-region-mainz": {
       "ratio": "3:2",
       "group": "Region",
       "idea": "Mainz aus der Luft mit Rhein und Altstadt.",
-      "alt": "Weinberge in langen Reihen an einem Hang mit Wald auf der Höhe aus der Luft, kein bestimmter Ort",
+      "alt": "Sanfte Hügel mit Weinbergen in langen Reihen, Feldwegen und einem Winzerdorf aus der Luft, kein bestimmter Ort",
       "note": "Echtes Luftbild oder Foto aus der Region (Joel fotografiert selbst). Kein KI Bild eines erfundenen Stadtbilds. Bis dahin zeigt die Seite das Marken Visual.",
-      "label": "Symbolbild, 3D Rendering"
+      "label": "Symbolbild, mit KI erzeugt"
     },
     "hero-leistungen": {
       "ratio": "3:2",
       "group": "Seite",
       "idea": "Collage aus vier Ergebnissen: Wärmebild, Zoomdetail, Orthofoto, 3D Modell.",
-      "alt": "Gewerbehalle mit Solarmodulen auf dem Dach, Hof mit Aufliegern und Parkplatz aus der Luft",
+      "alt": "Dorfrand aus der Luft mit Hof, Scheune mit Solarmodulen, Wohnhäusern mit Ziegeldach und einer kleinen Halle",
       "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo.",
-      "label": "Symbolbild, 3D Rendering"
+      "label": "Symbolbild, mit KI erzeugt"
     },
     "hero-branchen": {
       "ratio": "3:2",
       "group": "Seite",
       "idea": "Mischgebiet aus der Luft: Wohnhäuser, Gewerbehallen, Baustelle und Felder in einem Bild.",
-      "alt": "Ortsrand aus der Luft mit Wohnhäusern, Kirche, Feldern und Wald",
+      "alt": "Ortsrand aus der Luft mit Wohnhäusern, zwei Hallen, einer kleinen Baustelle und Feldern",
       "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo.",
-      "label": "Symbolbild, 3D Rendering"
+      "label": "Symbolbild, mit KI erzeugt"
     },
     "hero-einsatzgebiet": {
       "ratio": "3:2",
@@ -417,110 +418,111 @@
       "idea": "Weite Landschaft zwischen Saarland und Pfalz aus großer Höhe.",
       "alt": "Hügellandschaft mit Wald, Feldern, einem kleinen Dorf und einer Landstraße im Morgenlicht aus großer Höhe",
       "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo. Alt Text und Kennzeichnung am 06.12.2026 vom Render Agent übernommen, weil die Datei jetzt ein 3D Rendering ist.",
-      "label": "Symbolbild, 3D Rendering"
+      "label": "Symbolbild, mit KI erzeugt"
     },
     "hero-preise": {
       "ratio": "3:2",
       "group": "Seite",
       "idea": "Ruhiges Detail: Tablet mit Preisübersicht neben einem ausgedruckten Befundbericht.",
-      "alt": "Einfamilienhaus mit Ziegeldach und Solaranlage in einer Wohnstraße aus der Luft, daneben Garage und Garten",
+      "alt": "Einfamilienhaus mit Ziegeldach und kleiner Solaranlage aus der Luft, daneben Garage und Garten",
       "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo.",
-      "label": "Symbolbild, 3D Rendering"
+      "label": "Symbolbild, mit KI erzeugt"
     },
     "hero-projekte": {
       "ratio": "3:2",
       "group": "Seite",
       "idea": "Mehrere Ergebnisse als Kacheln: Wärmebild Karte, Orthofoto, 3D Modell, Berichtsseite.",
-      "alt": "Baustelle eines Mehrfamilienhauses aus der Luft mit Rohbau, Turmdrehkran, Baugrube mit Bagger und Erdhaufen",
+      "alt": "Baustelle einer neuen Gewerbehalle senkrecht von oben mit Stahlgerüst, Mobilkran und gestapelten Wandpaneelen",
       "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo.",
-      "label": "Symbolbild, 3D Rendering"
+      "label": "Symbolbild, mit KI erzeugt"
     },
     "hero-technik": {
       "ratio": "3:2",
       "group": "Seite",
       "idea": "Sensorkopf einer Drohne als abstrahierte, neutrale Nahaufnahme oder Grafik: drei Linsen und Wärmebildsensor.",
-      "alt": "Eigene, vereinfachte Drohne mit Ringrahmen schwebt leicht geneigt vor hellem Grund, unter dem Körper die Kameragondel mit drei Linsen",
+      "alt": "Eigene, vereinfachte Drohne mit Ringrahmen auf einer Startmatte in einer gemähten Wiese, daneben ein Transportkoffer",
       "note": "Kein Nachbau des Produktdesigns der DJI Matrice 5T, keine Herstellerlogos. Lieber abstrakte Grafik.",
-      "label": "Symbolbild, 3D Rendering"
+      "label": "Symbolbild, mit KI erzeugt"
     },
     "hero-ratgeber": {
       "ratio": "3:2",
       "group": "Seite",
       "idea": "Aufgeschlagener Befundbericht mit Notizen und Kaffeetasse, ruhige Draufsicht.",
-      "alt": "Schreibtisch von oben mit aufgeklapptem Laptop, Notizbuch mit leeren Seiten, Stift, Kaffeetasse und Akku",
+      "alt": "Schreibtisch von oben mit zugeklapptem Laptop, Kaffeetasse, gefaltetem Lageplan, Dachziegel und Messmarke",
       "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo.",
-      "label": "Symbolbild, 3D Rendering"
+      "label": "Symbolbild, mit KI erzeugt"
     },
     "hero-ueber-uns": {
       "ratio": "3:2",
       "group": "Seite",
       "idea": "Team bei der Vorbereitung eines Flugs am Fahrzeug, Koffer mit Ausrüstung.",
-      "alt": "Startplatz am Feldweg aus der Luft: Transporter mit offenen Hecktüren, Ausrüstungskoffer und Drohne auf Startmatte",
+      "alt": "Büro in einem Bruchsteinhaus mit Schreibtisch am Fenster, zugeklapptem Laptop und Transportkoffer für die Ausrüstung",
       "note": "Echtes Foto von Joel. Kein KI Bild. Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo. Alt Text und Kennzeichnung am 06.12.2026 vom Render Agent übernommen, weil die Datei jetzt ein 3D Rendering ist.",
-      "label": "Symbolbild, 3D Rendering"
+      "label": "Symbolbild, mit KI erzeugt"
     },
     "hero-partner": {
       "ratio": "3:2",
       "group": "Seite",
       "idea": "Handschlag oder gemeinsamer Blick auf ein Tablet auf einer Baustelle, Handwerker und Pilot.",
-      "alt": "Handwerker und Pilot schauen auf einer Baustelle gemeinsam auf ein Tablet",
-      "note": "Echtes Foto von Joel. Kein KI Bild. Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo."
+      "alt": "Zwei Personen von hinten vor einem eingerüsteten Wohnhaus, eine mit Schutzhelm zeigt auf das Dach, die andere hält ein Tablet",
+      "note": "Echtes Foto von Joel. Kein KI Bild. Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo.",
+      "label": "Symbolbild, mit KI erzeugt"
     },
     "hero-kontakt": {
       "ratio": "3:2",
       "group": "Seite",
       "idea": "Ottweiler aus der Luft mit Altstadt.",
-      "alt": "Dächer einer Kleinstadt aus Ziegel und Schiefer aus der Luft, kein bestimmter Ort",
+      "alt": "Ortskern eines Dorfs mit verputzten Häusern und Bruchsteinhäusern um einen kleinen Platz aus der Luft, kein bestimmter Ort",
       "note": "Echtes Foto von Joel. Kein KI Bild. Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo.",
-      "label": "Symbolbild, 3D Rendering"
+      "label": "Symbolbild, mit KI erzeugt"
     },
     "hero-ratgeber-pv-thermografie-kosten": {
       "ratio": "3:2",
       "group": "Ratgeber",
       "idea": "PV Dachanlage aus der Luft, daneben eine schlichte Preisstaffel als Grafik.",
-      "alt": "Solaranlage in langen Modulreihen auf dem Flachdach einer Gewerbehalle senkrecht von oben",
+      "alt": "Bauernhof mit Solarmodulen auf dem langen Scheunendach aus der Luft, daneben Wohnhaus, Hof und Felder",
       "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo.",
-      "label": "Symbolbild, 3D Rendering"
+      "label": "Symbolbild, mit KI erzeugt"
     },
     "hero-ratgeber-dachinspektion-drohne-kosten": {
       "ratio": "3:2",
       "group": "Ratgeber",
       "idea": "Steildach aus der Luft mit markierten Prüfpunkten an First, Kamin und Rinne.",
-      "alt": "Satteldach eines Wohnhauses senkrecht von oben mit Ziegeln, Kamin, Dachrinnen und Solarmodulen",
+      "alt": "Wohnhaus mit Schieferdach, zwei Gauben und Kamin aus der Luft im Morgenlicht",
       "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo.",
-      "label": "Symbolbild, 3D Rendering"
+      "label": "Symbolbild, mit KI erzeugt"
     },
     "hero-ratgeber-drohnenvermessung-genauigkeit-kosten": {
       "ratio": "3:2",
       "group": "Ratgeber",
       "idea": "Passpunkt (Messmarke) am Boden in Nahaufnahme, dahinter unscharf ein Baugrundstück.",
-      "alt": "Messmarke mit schwarz weißem Schachmuster auf Schotter, dahinter unscharf ein Baufeld mit Bagger und Erdhaufen",
+      "alt": "Messmarke mit schwarz weißem Schachmuster auf Schotter, dahinter unscharf ein Baugrundstück mit Holzpflöcken",
       "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo.",
-      "label": "Symbolbild, 3D Rendering"
+      "label": "Symbolbild, mit KI erzeugt"
     },
     "hero-ratgeber-waermebildkamera-leihen-oder-beauftragen": {
       "ratio": "3:2",
       "group": "Ratgeber",
       "idea": "Hand mit Wärmebildkamera vor einer Hausfassade.",
-      "alt": "Wohnhäuser an einer Straße in der kalten Morgendämmerung aus der Luft, Gärten und Wiesen mit Raureif",
+      "alt": "Hand hält eine Wärmebildkamera vor die Fassade eines Wohnhauses an einem frostigen Morgen",
       "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo. Alt Text und Kennzeichnung am 06.12.2026 vom Render Agent übernommen, weil die Datei jetzt ein 3D Rendering ist.",
-      "label": "Symbolbild, 3D Rendering"
+      "label": "Symbolbild, mit KI erzeugt"
     },
     "hero-ratgeber-drohnenflug-regeln-saarland-rheinland-pfalz": {
       "ratio": "3:2",
       "group": "Ratgeber",
       "idea": "Karte mit Luftraum Zonen als abstrahierte Grafik über einer Landschaft.",
-      "alt": "Vereinfachte Drohne auf einer runden Startmatte am Rand eines Feldwegs senkrecht von oben",
+      "alt": "Gemähte Wiese am Ortsrand senkrecht von oben, auf dem Feldweg klein ein Pilot mit Koffer und Startmatte, mit Abstand zu den Häusern",
       "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo.",
-      "label": "Symbolbild, 3D Rendering"
+      "label": "Symbolbild, mit KI erzeugt"
     },
     "hero-ratgeber-kitzrettung-drohne-ablauf": {
       "ratio": "3:2",
       "group": "Ratgeber",
       "idea": "Hohe Wiese im ersten Morgenlicht, im Hintergrund ein Mähwerk am Feldrand.",
-      "alt": "Hohe Wiese im ersten Morgenlicht aus der Luft, am Feldweg steht ein Traktor mit Mähwerk",
+      "alt": "Hohe Wiese im Morgenlicht aus der Luft, am Feldrand steht ein Traktor mit Mähwerk",
       "note": "Drohne höchstens klein und neutral im Bild. Kein erkennbares Produktdesign, kein Logo. Alt Text und Kennzeichnung am 06.12.2026 vom Render Agent übernommen, weil die Datei jetzt ein 3D Rendering ist.",
-      "label": "Symbolbild, 3D Rendering"
+      "label": "Symbolbild, mit KI erzeugt"
     },
     "beispiel-pv-befund": {
       "ratio": "3:2",
@@ -624,127 +626,127 @@
       "ratio": "3:2",
       "group": "Zwischenbild",
       "idea": "Wohnhaus mit Gerüst an der Traufe und Dachleiter auf dem Ziegeldach aus der Luft",
-      "alt": "Wohnstraße mit Einfamilienhäusern und Ziegeldächern aus der Luft",
+      "alt": "Wohnhaus mit Gerüst an der Traufe und Dachleiter auf dem Ziegeldach aus der Luft",
       "note": "Symbolbild als 3D Rendering. Keine echten Firmennamen, Adressen oder Kennzeichen im Bild.",
       "use": "/ratgeber/dachinspektion-drohne-kosten, im articleBody nach dem Abschnitt Ablauf",
-      "label": "Symbolbild, 3D Rendering"
+      "label": "Symbolbild, mit KI erzeugt"
     },
     "zwischen-drohnenvermessung": {
       "ratio": "3:2",
       "group": "Zwischenbild",
       "idea": "Neubaugebiet mit frischen Straßen und leeren Grundstücken senkrecht von oben, zwei Messmarken am Boden",
-      "alt": "Baugrube mit Bagger und Erdhaufen senkrecht von oben",
+      "alt": "Neubaugebiet mit frischen Straßen und leeren Grundstücken senkrecht von oben, zwei Messmarken am Boden",
       "note": "Symbolbild als 3D Rendering. Keine echten Firmennamen, Adressen oder Kennzeichen im Bild.",
       "use": "/leistungen/drohnenvermessung, Bildband über dem Vergleich",
-      "label": "Symbolbild, 3D Rendering"
+      "label": "Symbolbild, mit KI erzeugt"
     },
     "zwischen-gebaeudethermografie": {
       "ratio": "3:2",
       "group": "Zwischenbild",
       "idea": "Reihenhäuser an einem frostigen Morgen aus der Luft, auf zwei Dächern ist der Raureif stellenweise getaut",
-      "alt": "Wohnhäuser an einem frostigen Morgen aus der Luft, auf zwei Dächern ist der Raureif getaut",
+      "alt": "Reihenhäuser an einem frostigen Morgen aus der Luft, auf zwei Dächern ist der Raureif stellenweise getaut",
       "note": "Symbolbild als 3D Rendering. Keine echten Firmennamen, Adressen oder Kennzeichen im Bild.",
       "use": "/leistungen/gebaeudethermografie, Bildband über dem Vergleich",
-      "label": "Symbolbild, 3D Rendering"
+      "label": "Symbolbild, mit KI erzeugt"
     },
     "zwischen-ratgeber-waermebildkamera-leihen-oder-beauftragen": {
       "ratio": "3:2",
       "group": "Zwischenbild",
       "idea": "Verputzte Hausfassade mit Fenstern und Rollladenkästen an einem frostigen Morgen in der Dämmerung",
-      "alt": "Wohnhaus mit bereiftem Dach in der kalten Morgendämmerung aus der Luft",
+      "alt": "Verputzte Hausfassade mit Fenstern und Rollladenkästen an einem frostigen Morgen in der Dämmerung",
       "note": "Symbolbild als 3D Rendering. Keine echten Firmennamen, Adressen oder Kennzeichen im Bild.",
       "use": "/ratgeber/waermebildkamera-leihen-oder-beauftragen, im articleBody nach dem Abschnitt Voraussetzungen",
-      "label": "Symbolbild, 3D Rendering"
+      "label": "Symbolbild, mit KI erzeugt"
     },
     "zwischen-3d-visualisierung": {
       "ratio": "3:2",
       "group": "Zwischenbild",
       "idea": "Baulücke in einer Dorfstraße aus der Luft, freies Grundstück mit Wiese und Obstbäumen zwischen zwei Häusern",
-      "alt": "Freies Grundstück mit Wiese und Obstbäumen zwischen Wohnhäusern in einer Dorfstraße aus der Luft",
+      "alt": "Baulücke in einer Dorfstraße aus der Luft, freies Grundstück mit Wiese und Obstbäumen zwischen zwei Häusern",
       "note": "Symbolbild als 3D Rendering. Keine echten Firmennamen, Adressen oder Kennzeichen im Bild.",
       "use": "/leistungen/3d-visualisierung, Bildband über dem Vergleich",
-      "label": "Symbolbild, 3D Rendering"
+      "label": "Symbolbild, mit KI erzeugt"
     },
     "zwischen-dachinspektion": {
       "ratio": "3:2",
       "group": "Zwischenbild",
       "idea": "Dachrinne an einem Ziegeldach mit Laub und Moos in Nahaufnahme von oben",
-      "alt": "Traufe eines Ziegeldachs mit Dachrinne und Solarmodulen aus der Nähe",
+      "alt": "Dachrinne an einem Ziegeldach mit Laub und Moos in Nahaufnahme von oben",
       "note": "Symbolbild als 3D Rendering. Keine echten Firmennamen, Adressen oder Kennzeichen im Bild.",
       "use": "/leistungen/dachinspektion, Bildband über dem Vergleich",
-      "label": "Symbolbild, 3D Rendering"
+      "label": "Symbolbild, mit KI erzeugt"
     },
     "zwischen-region-rheinland-pfalz": {
       "ratio": "3:2",
       "group": "Zwischenbild",
       "idea": "Dorf mit Schieferdächern auf einer Hochfläche mit Feldern, Hecken und Windrädern aus der Luft, kein bestimmter Ort",
-      "alt": "Dorf mit Schieferdächern am Fuß eines Weinbergs aus der Luft, kein bestimmter Ort",
+      "alt": "Dorf mit Schieferdächern auf einer Hochfläche mit Feldern, Hecken und Windrädern aus der Luft, kein bestimmter Ort",
       "note": "Symbolbild als 3D Rendering. Keine echten Firmennamen, Adressen oder Kennzeichen im Bild.",
       "use": "/drohnenservice-rheinland-pfalz, Bildband über dem ersten Textblock nach useCases",
-      "label": "Symbolbild, 3D Rendering"
+      "label": "Symbolbild, mit KI erzeugt"
     },
     "zwischen-region-saarland": {
       "ratio": "3:2",
       "group": "Zwischenbild",
       "idea": "Gewerbegebiet auf einem ehemaligen Industriegelände mit alten Backsteinhallen und neuen Hallen aus der Luft, kein bestimmter Ort",
-      "alt": "Gewerbegebiet mit altem Backsteinbau, Schornstein und neuen Hallen aus der Luft, kein bestimmter Ort",
+      "alt": "Gewerbegebiet auf einem ehemaligen Industriegelände mit alten Backsteinhallen und neuen Hallen aus der Luft, kein bestimmter Ort",
       "note": "Symbolbild als 3D Rendering. Keine echten Firmennamen, Adressen oder Kennzeichen im Bild.",
       "use": "/drohnenservice-saarland, Bildband über dem ersten Textblock nach useCases",
-      "label": "Symbolbild, 3D Rendering"
+      "label": "Symbolbild, mit KI erzeugt"
     },
     "ablauf-vorbereitung": {
       "ratio": "3:2",
       "group": "Ablauf",
       "idea": "Startplatz vor dem Flug von oben: Drohne auf Startmatte, Koffer mit Akkus",
-      "alt": "Startplatz am Feldweg von oben: Drohne auf runder Startmatte, daneben offener Koffer mit Akkus",
+      "alt": "Vorbereitung am Feldweg von oben: offener Transportkoffer mit Akkus und Fernsteuerung, daneben Startmatte und Pilot",
       "note": "Symbolbild als 3D Rendering (Render Agent Runde 2). Eigene vereinfachte Drohne, kein Nachbau der DJI Matrice 5T.",
       "use": "Ablauf, Schritt Flug vor Ort",
-      "label": "Symbolbild, 3D Rendering"
+      "label": "Symbolbild, mit KI erzeugt"
     },
     "ablauf-auswertung": {
       "ratio": "3:2",
       "group": "Ablauf",
       "idea": "Arbeitsplatz der Auswertung mit Laptop und Drohne",
-      "alt": "Arbeitsplatz zur Auswertung: Laptop mit abgewandtem Bildschirm, dahinter vereinfachte Drohne, Akku und Tasse",
+      "alt": "Person von hinten am Schreibtisch bei der Auswertung am Laptop, der Bildschirm ist abgewandt",
       "note": "Symbolbild als 3D Rendering (Render Agent Runde 2). Eigene vereinfachte Drohne, kein Nachbau der DJI Matrice 5T.",
       "use": "Ablauf, Schritt Flugbefund",
-      "label": "Symbolbild, 3D Rendering"
+      "label": "Symbolbild, mit KI erzeugt"
     },
     "zwischen-industrieinspektion": {
       "ratio": "3:2",
       "group": "Zwischenbild",
       "idea": "Flachdach einer Halle in Nahaufnahme mit typischen Schäden",
-      "alt": "Flachdach in Nahaufnahme mit Blasen in der Dachbahn, Pfütze und offener Naht an einer Lichtkuppel",
+      "alt": "Flachdach mit Blasen in der Dachbahn, Pfütze und offener Naht an einer Lichtkuppel in Nahaufnahme",
       "note": "Symbolbild als 3D Rendering (Render Agent Runde 2). Eigene vereinfachte Drohne, kein Nachbau der DJI Matrice 5T.",
       "use": "/leistungen/industrieinspektion, Bildband über dem Vergleich",
-      "label": "Symbolbild, 3D Rendering"
+      "label": "Symbolbild, mit KI erzeugt"
     },
     "ueber-uns-ausruestung": {
       "ratio": "3:2",
       "group": "Allgemein",
       "idea": "Ausrüstung im Koffer am Startplatz von oben",
-      "alt": "Offener Transportkoffer mit Akkus, Fernsteuerung und Ersatzpropellern von oben am Feldweg",
+      "alt": "Ausrüstung von oben auf einer Werkbank: offener Koffer, Akkus, Fernsteuerung, Messmarken und Startmatte",
       "note": "Symbolbild als 3D Rendering (Render Agent Runde 2). Eigene vereinfachte Drohne, kein Nachbau der DJI Matrice 5T. Alt Text und Kennzeichnung am 06.12.2026 vom Render Agent übernommen, weil die Datei jetzt ein 3D Rendering ist.",
       "use": "/ueber-uns, Bildband über dem Block benefits",
-      "label": "Symbolbild, 3D Rendering"
+      "label": "Symbolbild, mit KI erzeugt"
     },
     "zwischen-pv-thermografie": {
       "ratio": "3:2",
       "group": "Zwischenbild",
       "idea": "Solarmodule in Nahaufnahme mit Verschmutzung",
-      "alt": "Solarmodule in Nahaufnahme mit Staub am Rahmen, Vogelkot und einem feinen Sprung im Glas",
+      "alt": "Solarmodule in Nahaufnahme mit Staub, Vogelkot und einem Sprung im Glas über einer Zelle",
       "note": "Symbolbild als 3D Rendering (Render Agent Runde 2). Alt Text angepasst: ein Sprung im Glas ist im Bild nicht zu erkennen. Alt Text und Kennzeichnung am 06.12.2026 vom Render Agent übernommen, weil die Datei jetzt ein 3D Rendering ist.",
       "use": "/leistungen/pv-thermografie, Bildband über dem Vergleich",
-      "label": "Symbolbild, 3D Rendering"
+      "label": "Symbolbild, mit KI erzeugt"
     },
     "zwischen-ratgeber-drohnenvermessung-genauigkeit-kosten": {
       "ratio": "3:2",
       "group": "Zwischenbild",
       "idea": "Vermessungspflock auf der Baustelle",
-      "alt": "Holzpflock mit rot weißer Markierung auf Schotter, dahinter unscharf ein Bagger und Erdhaufen",
+      "alt": "Holzpflock mit rot weißer Markierung auf einem Baugrundstück, dahinter unscharf ein Bagger",
       "note": "Symbolbild als 3D Rendering (Render Agent Runde 2).",
       "use": "/ratgeber/drohnenvermessung-genauigkeit-kosten, im articleBody nach dem Abschnitt Einfluss",
-      "label": "Symbolbild, 3D Rendering"
+      "label": "Symbolbild, mit KI erzeugt"
     },
     "hero-ratgeber-pv-anlage-pruefen-wann-wie-oft": {
       "ratio": "3:2",
@@ -777,64 +779,64 @@
       "ratio": "3:2",
       "group": "Zwischenbild",
       "idea": "Modulreihen einer Solaranlage auf einem Hallendach, dahinter eine zweite Halle, schräg von oben",
-      "alt": "Modulreihen einer Solaranlage auf einem Hallendach, dahinter eine zweite Halle, schräg von oben",
+      "alt": "Solarpark mit langen Modulreihen und gemähtem Gras senkrecht von oben",
       "note": "Symbolbild als 3D Rendering (Render Agent, übernommen am 06.12.2026). Eigene vereinfachte Drohne, kein Nachbau der DJI Matrice 5T.",
       "use": "/ratgeber/pv-thermografie-kosten, im articleBody, etwa in der Mitte",
-      "label": "Symbolbild, 3D Rendering"
+      "label": "Symbolbild, mit KI erzeugt"
     },
     "zwischen-wild-und-landwirtschaft": {
       "ratio": "3:2",
       "group": "Zwischenbild",
       "idea": "Maisfeld senkrecht von oben mit einer großen Fläche niedergedrückter Pflanzen nach Wildschaden",
-      "alt": "Maisfeld senkrecht von oben mit einer großen Fläche niedergedrückter Pflanzen nach Wildschaden",
+      "alt": "Maisfeld senkrecht von oben mit einer Fläche niedergedrückter Pflanzen nach Wildschaden",
       "note": "Symbolbild als 3D Rendering (Render Agent, übernommen am 06.12.2026). Eigene vereinfachte Drohne, kein Nachbau der DJI Matrice 5T.",
       "use": "/leistungen/wild-und-landwirtschaft, nach problem",
-      "label": "Symbolbild, 3D Rendering"
+      "label": "Symbolbild, mit KI erzeugt"
     },
     "zwischen-ratgeber-kitzrettung-drohne-ablauf": {
       "ratio": "3:2",
       "group": "Zwischenbild",
       "idea": "Hohe Wiese mit Fahrspuren im Morgendunst aus der Luft, am Rand ein Waldsaum",
-      "alt": "Hohe Wiese mit Fahrspuren im Morgendunst aus der Luft, am Rand ein Waldsaum",
+      "alt": "Rehkitz liegt eingerollt im hohen Gras, von oben",
       "note": "Symbolbild als 3D Rendering (Render Agent, übernommen am 06.12.2026). Eigene vereinfachte Drohne, kein Nachbau der DJI Matrice 5T.",
       "use": "/ratgeber/kitzrettung-drohne-ablauf, im articleBody, etwa in der Mitte",
-      "label": "Symbolbild, 3D Rendering"
+      "label": "Symbolbild, mit KI erzeugt"
     },
     "zwischen-luftaufnahmen": {
       "ratio": "3:2",
       "group": "Zwischenbild",
       "idea": "Weingut mit Innenhof, Wohnhaus aus Sandstein und Nebengebäuden unter Weinbergen im Abendlicht aus der Luft",
-      "alt": "Weingut mit Innenhof, Wohnhaus aus Sandstein und Nebengebäuden unter Weinbergen im Abendlicht aus der Luft",
+      "alt": "Weingut mit Innenhof, Wohnhaus aus Sandstein und Weinbergen im Abendlicht aus der Luft",
       "note": "Symbolbild als 3D Rendering (Render Agent, übernommen am 06.12.2026). Eigene vereinfachte Drohne, kein Nachbau der DJI Matrice 5T.",
       "use": "/leistungen/luftaufnahmen, nach process",
-      "label": "Symbolbild, 3D Rendering"
+      "label": "Symbolbild, mit KI erzeugt"
     },
     "zwischen-3d-modell": {
       "ratio": "3:2",
       "group": "Zwischenbild",
       "idea": "Hof mit Wohnhaus und zwei Nebengebäuden unter langen Schieferdächern aus der Luft",
-      "alt": "Hof mit Wohnhaus und zwei Nebengebäuden unter langen Schieferdächern aus der Luft",
+      "alt": "Altes Bauernhaus mit angebauter Scheune unter einem langen Ziegeldach aus der Luft, Mauern aus Bruchstein",
       "note": "Symbolbild als 3D Rendering (Render Agent, übernommen am 06.12.2026). Eigene vereinfachte Drohne, kein Nachbau der DJI Matrice 5T.",
       "use": "/leistungen/3d-modell, nach process",
-      "label": "Symbolbild, 3D Rendering"
+      "label": "Symbolbild, mit KI erzeugt"
     },
     "zwischen-baudokumentation": {
       "ratio": "3:2",
       "group": "Zwischenbild",
       "idea": "Bewehrung, Leerrohre und Schalung einer Betondecke im Rohbau senkrecht von oben",
-      "alt": "Bewehrung, Leerrohre und Schalung einer Betondecke im Rohbau senkrecht von oben",
+      "alt": "Bewehrung und Schalung einer Betondecke in Nahaufnahme von oben",
       "note": "Symbolbild als 3D Rendering (Render Agent, übernommen am 06.12.2026). Eigene vereinfachte Drohne, kein Nachbau der DJI Matrice 5T.",
       "use": "/leistungen/baudokumentation, nach process",
-      "label": "Symbolbild, 3D Rendering"
+      "label": "Symbolbild, mit KI erzeugt"
     },
     "einsatzgebiet-anfahrt": {
       "ratio": "3:2",
       "group": "Seite",
       "idea": "Landstraße zwischen Feldern und Hecken aus der Luft, darauf klein ein weißer Transporter",
-      "alt": "Landstraße zwischen Feldern und Hecken aus der Luft, darauf klein ein weißer Transporter",
+      "alt": "Landstraße durch Hügelland mit Feldern, Hecken und Wald, darauf klein ein Transporter, aus der Luft",
       "note": "Symbolbild als 3D Rendering (Render Agent, übernommen am 06.12.2026). Eigene vereinfachte Drohne, kein Nachbau der DJI Matrice 5T.",
       "use": "/einsatzgebiet, nach serviceArea",
-      "label": "Symbolbild, 3D Rendering"
+      "label": "Symbolbild, mit KI erzeugt"
     },
     "problem-pv-thermografie": {
       "ratio": "4:5",

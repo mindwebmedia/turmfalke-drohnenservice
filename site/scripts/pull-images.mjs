@@ -13,6 +13,8 @@
  *   node scripts/pull-images.mjs --trocken       nur anzeigen, nichts laden
  *   node scripts/pull-images.mjs --qualitaet 70  andere WebP Qualität (Standard 80)
  *   node scripts/pull-images.mjs --ungesichtet   auch Einträge mit "sichtung": "ungesichtet" laden
+ *   node scripts/pull-images.mjs --lokal ORDNER  nicht aus dem Netz laden, sondern ORDNER/<Name>.png (oder .jpg, .webp) lesen.
+ *                                                Für Bilder, die schon heruntergeladen wurden (Skript turmfalke-bilder-laden.sh).
  *
  * Sichtung: Einträge mit "sichtung": "ungesichtet" (zweite Runde, noch nicht angesehen) und "verworfen"
  * werden ohne Schalter übersprungen, damit kein ungeprüftes KI Bild auf die Website kommt. Nach der Sichtung
@@ -55,6 +57,17 @@ const alle = flag('--alle');
 const neu = flag('--neu');
 const trocken = flag('--trocken');
 const ungesichtet = flag('--ungesichtet');
+const lokalIndex = args.indexOf('--lokal');
+const LOKAL = lokalIndex >= 0 && args[lokalIndex + 1] ? path.resolve(args[lokalIndex + 1]) : null;
+
+/** Liest ein schon heruntergeladenes Bild aus dem Ordner von --lokal. */
+function lokalLesen(name) {
+  for (const ext of ['png', 'jpg', 'jpeg', 'webp']) {
+    const datei = path.join(LOKAL, `${name}.${ext}`);
+    if (fs.existsSync(datei)) return fs.readFileSync(datei);
+  }
+  throw new Error(`nicht im Ordner ${LOKAL} gefunden`);
+}
 
 let sharp;
 try {
@@ -122,7 +135,7 @@ for (const e of eintraege) {
   if (offen.length === 0) { zeilen.push(`DA\t${ziele.map((z) => z.datei).join(', ')}`); continue; }
   if (trocken) { zeilen.push(`LADEN\t${offen.map((z) => z.datei).join(', ')}\t${e.url}`); continue; }
   try {
-    const roh = await laden(e.url);
+    const roh = LOKAL ? lokalLesen(e.name) : await laden(e.url);
     for (const z of offen) {
       const { data, info } = z.ratio ? await alsSlot(roh, z.ratio) : await frei(roh);
       fs.writeFileSync(path.join(OUT_DIR, `${z.datei}.webp`), data);

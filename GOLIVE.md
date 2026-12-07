@@ -19,16 +19,16 @@ Status: **erledigt** (fertig und geprüft), **Joel** (Entscheidung oder Handgrif
 |---|---|---|
 | Technik für den Livegang (Route `/api/anfrage`, `site/vercel.json`, Vorschaubilder, Prüfungen) | erledigt | in `main`, lokal committet, nicht gepusht |
 | Branches `golive-seo`, `golive-design` und `golive-fakten` zusammenführen, danach in `site/`: `npm run check` und `npm run qa` | erledigt | am 07.12.2026 in `main` zusammengeführt, ohne Konflikte. `validate`, `check` (88 Tests), `qa` (155, 81 und 37 Prüfungen), `qa:interaktiv` (122) und `seo:launch` ohne Fehler |
-| GitHub Repository anlegen (privat, Organisation oder Konto von MindWebMedia) | Joel | Wurzel des Repositorys ist dieser Ordner, die Website liegt in `site/` |
-| `main` pushen | Joel | `.env*`, `node_modules`, `.next`, `public/og` sind ausgeschlossen (`.gitignore`) |
+| GitHub Repository anlegen (privat, Organisation oder Konto von MindWebMedia) | erledigt (07.12.2026, `mindwebmedia/turmfalke-drohnenservice`) | Wurzel des Repositorys ist dieser Ordner, die Website liegt in `site/` |
+| `main` pushen | erledigt (07.12.2026) | `.env*`, `node_modules`, `.next`, `public/og` sind ausgeschlossen (`.gitignore`) |
 
 ## 3. Vercel Projekt
 
 | Einstellung | Wert | Status |
 |---|---|---|
-| Team | MINDWEBMEDIA | Joel |
-| Projekt anlegen | Add New, Project, GitHub Repository importieren | Joel |
-| Root Directory | `site` | Joel (einziger Wert, der im Dashboard gesetzt werden muss) |
+| Team | MINDWEBMEDIA | erledigt |
+| Projekt anlegen | Projekt `turmfalke-drohnenservice`, mit dem GitHub Repository verbunden. Erster Build am 07.12.2026 ohne Fehler (rund 50 Sekunden) | erledigt |
+| Root Directory | `site` | erledigt |
 | Framework Preset | Next.js (steht auch in `site/vercel.json`) | erledigt |
 | Install Command | `npm ci` (aus `vercel.json`) | erledigt |
 | Build Command | `npm run build` (aus `vercel.json`: erzeugt Bildlisten, `llms.txt`, Vorschaubilder, dann `next build`) | erledigt |
@@ -36,7 +36,7 @@ Status: **erledigt** (fertig und geprüft), **Joel** (Entscheidung oder Handgrif
 | Node.js Version | 22.x (aus `engines` in `site/package.json`, Vercel nimmt diesen Wert vor der Einstellung im Dashboard) | erledigt |
 | Region der Funktion | `fra1` Frankfurt (aus `vercel.json`, nur die Route `/api/anfrage` läuft als Funktion) | erledigt |
 | Dateien außerhalb von `site/` | werden beim Build nicht gelesen (sauberer Build einer Kopie nur von `site/` mit `npm ci` geprüft am 07.12.2026) | erledigt |
-| Production Branch | `main` | Joel |
+| Production Branch | `main` | erledigt |
 | Deployment Protection | Standard lassen: Vorschauen nur nach Anmeldung bei Vercel | Joel |
 
 Gut zu wissen:

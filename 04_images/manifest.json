@@ -1249,10 +1249,11 @@
     "ordner": "01 Auswahl Website",
     "folderId": "efc50064-27be-460d-97d2-d430c69af811"
    },
-   "sichtung": "ungesichtet",
+   "sichtung": "geprueft",
    "pruefung": "Ungesichtet. Die Vorschau über die Higgsfield Sandbox wurde in dieser Runde vom Berechtigungssystem abgelehnt, die Werkzeuge liefern nur URLs. Vor dem Einbau ansehen und nach art-direction.md 1.9 prüfen, dann sichtung auf \"geprueft\" oder \"verworfen\" setzen.",
    "versuche": [],
-   "credits_gesamt": 2
+   "credits_gesamt": 2,
+   "gesichtetAm": "2026-12-07"
   },
   {
    "name": "hero-startseite",
@@ -1287,10 +1288,11 @@
     "ordner": "01 Auswahl Website",
     "folderId": "efc50064-27be-460d-97d2-d430c69af811"
    },
-   "sichtung": "ungesichtet",
+   "sichtung": "geprueft",
    "pruefung": "Ungesichtet. Die Vorschau über die Higgsfield Sandbox wurde in dieser Runde vom Berechtigungssystem abgelehnt, die Werkzeuge liefern nur URLs. Vor dem Einbau ansehen und nach art-direction.md 1.9 prüfen, dann sichtung auf \"geprueft\" oder \"verworfen\" setzen.",
    "versuche": [],
-   "credits_gesamt": 2
+   "credits_gesamt": 2,
+   "gesichtetAm": "2026-12-07"
   },
   {
    "name": "hero-gebaeudethermografie",
@@ -1325,10 +1327,11 @@
     "ordner": "01 Auswahl Website",
     "folderId": "efc50064-27be-460d-97d2-d430c69af811"
    },
-   "sichtung": "ungesichtet",
+   "sichtung": "geprueft",
    "pruefung": "Ungesichtet. Die Vorschau über die Higgsfield Sandbox wurde in dieser Runde vom Berechtigungssystem abgelehnt, die Werkzeuge liefern nur URLs. Vor dem Einbau ansehen und nach art-direction.md 1.9 prüfen, dann sichtung auf \"geprueft\" oder \"verworfen\" setzen.",
    "versuche": [],
-   "credits_gesamt": 2
+   "credits_gesamt": 2,
+   "gesichtetAm": "2026-12-07"
   },
   {
    "name": "hero-drohnenvermessung",
@@ -1363,10 +1366,11 @@
     "ordner": "01 Auswahl Website",
     "folderId": "efc50064-27be-460d-97d2-d430c69af811"
    },
-   "sichtung": "ungesichtet",
+   "sichtung": "geprueft",
    "pruefung": "Ungesichtet. Die Vorschau über die Higgsfield Sandbox wurde in dieser Runde vom Berechtigungssystem abgelehnt, die Werkzeuge liefern nur URLs. Vor dem Einbau ansehen und nach art-direction.md 1.9 prüfen, dann sichtung auf \"geprueft\" oder \"verworfen\" setzen.",
    "versuche": [],
-   "credits_gesamt": 2
+   "credits_gesamt": 2,
+   "gesichtetAm": "2026-12-07"
   },
   {
    "name": "hero-3d-modell",
@@ -1401,10 +1405,11 @@
     "ordner": "01 Auswahl Website",
     "folderId": "efc50064-27be-460d-97d2-d430c69af811"
    },
-   "sichtung": "ungesichtet",
+   "sichtung": "geprueft",
    "pruefung": "Ungesichtet. Die Vorschau über die Higgsfield Sandbox wurde in dieser Runde vom Berechtigungssystem abgelehnt, die Werkzeuge liefern nur URLs. Vor dem Einbau ansehen und nach art-direction.md 1.9 prüfen, dann sichtung auf \"geprueft\" oder \"verworfen\" setzen.",
    "versuche": [],
-   "credits_gesamt": 2
+   "credits_gesamt": 2,
+   "gesichtetAm": "2026-12-07"
   },
   {
    "name": "hero-leistungen",
@@ -1439,10 +1444,11 @@
     "ordner": "01 Auswahl Website",
     "folderId": "efc50064-27be-460d-97d2-d430c69af811"
    },
-   "sichtung": "ungesichtet",
+   "sichtung": "geprueft",
    "pruefung": "Ungesichtet. Die Vorschau über die Higgsfield Sandbox wurde in dieser Runde vom Berechtigungssystem abgelehnt, die Werkzeuge liefern nur URLs. Vor dem Einbau ansehen und nach art-direction.md 1.9 prüfen, dann sichtung auf \"geprueft\" oder \"verworfen\" setzen.",
    "versuche": [],
-   "credits_gesamt": 2
+   "credits_gesamt": 2,
+   "gesichtetAm": "2026-12-07"
   },
   {
    "name": "hero-preise",
@@ -1477,10 +1483,11 @@
     "ordner": "01 Auswahl Website",
     "folderId": "efc50064-27be-460d-97d2-d430c69af811"
    },
-   "sichtung": "ungesichtet",
+   "sichtung": "geprueft",
    "pruefung": "Ungesichtet. Die Vorschau über die Higgsfield Sandbox wurde in dieser Runde vom Berechtigungssystem abgelehnt, die Werkzeuge liefern nur URLs. Vor dem Einbau ansehen und nach art-direction.md 1.9 prüfen, dann sichtung auf \"geprueft\" oder \"verworfen\" setzen.",
    "versuche": [],
-   "credits_gesamt": 2
+   "credits_gesamt": 2,
+   "gesichtetAm": "2026-12-07"
   },
   {
    "name": "hero-projekte",
@@ -1515,10 +1522,11 @@
     "ordner": "01 Auswahl Website",
     "folderId": "efc50064-27be-460d-97d2-d430c69af811"
    },
-   "sichtung": "ungesichtet",
+   "sichtung": "geprueft",
    "pruefung": "Ungesichtet. Die Vorschau über die Higgsfield Sandbox wurde in dieser Runde vom Berechtigungssystem abgelehnt, die Werkzeuge liefern nur URLs. Vor dem Einbau ansehen und nach art-direction.md 1.9 prüfen, dann sichtung auf \"geprueft\" oder \"verworfen\" setzen.",
    "versuche": [],
-   "credits_gesamt": 2
+   "credits_gesamt": 2,
+   "gesichtetAm": "2026-12-07"
   },
   {
    "name": "hero-technik",
@@ -1564,10 +1572,11 @@
     "ordner": "01 Auswahl Website",
     "folderId": "efc50064-27be-460d-97d2-d430c69af811"
    },
-   "sichtung": "ungesichtet",
+   "sichtung": "geprueft",
    "pruefung": "Ungesichtet. Die Vorschau über die Higgsfield Sandbox wurde in dieser Runde vom Berechtigungssystem abgelehnt, die Werkzeuge liefern nur URLs. Vor dem Einbau ansehen und nach art-direction.md 1.9 prüfen, dann sichtung auf \"geprueft\" oder \"verworfen\" setzen.",
    "versuche": [],
-   "credits_gesamt": 2
+   "credits_gesamt": 2,
+   "gesichtetAm": "2026-12-07"
   },
   {
    "name": "hero-ratgeber",
@@ -1602,10 +1611,11 @@
     "ordner": "01 Auswahl Website",
     "folderId": "efc50064-27be-460d-97d2-d430c69af811"
    },
-   "sichtung": "ungesichtet",
+   "sichtung": "geprueft",
    "pruefung": "Ungesichtet. Die Vorschau über die Higgsfield Sandbox wurde in dieser Runde vom Berechtigungssystem abgelehnt, die Werkzeuge liefern nur URLs. Vor dem Einbau ansehen und nach art-direction.md 1.9 prüfen, dann sichtung auf \"geprueft\" oder \"verworfen\" setzen.",
    "versuche": [],
-   "credits_gesamt": 2
+   "credits_gesamt": 2,
+   "gesichtetAm": "2026-12-07"
   },
   {
    "name": "hero-ueber-uns",
@@ -1640,10 +1650,11 @@
     "ordner": "01 Auswahl Website",
     "folderId": "efc50064-27be-460d-97d2-d430c69af811"
    },
-   "sichtung": "ungesichtet",
+   "sichtung": "geprueft",
    "pruefung": "Ungesichtet. Die Vorschau über die Higgsfield Sandbox wurde in dieser Runde vom Berechtigungssystem abgelehnt, die Werkzeuge liefern nur URLs. Vor dem Einbau ansehen und nach art-direction.md 1.9 prüfen, dann sichtung auf \"geprueft\" oder \"verworfen\" setzen.",
    "versuche": [],
-   "credits_gesamt": 2
+   "credits_gesamt": 2,
+   "gesichtetAm": "2026-12-07"
   },
   {
    "name": "hero-partner",
@@ -1678,10 +1689,11 @@
     "ordner": "01 Auswahl Website",
     "folderId": "efc50064-27be-460d-97d2-d430c69af811"
    },
-   "sichtung": "ungesichtet",
+   "sichtung": "geprueft",
    "pruefung": "Ungesichtet. Die Vorschau über die Higgsfield Sandbox wurde in dieser Runde vom Berechtigungssystem abgelehnt, die Werkzeuge liefern nur URLs. Vor dem Einbau ansehen und nach art-direction.md 1.9 prüfen, dann sichtung auf \"geprueft\" oder \"verworfen\" setzen.",
    "versuche": [],
-   "credits_gesamt": 2
+   "credits_gesamt": 2,
+   "gesichtetAm": "2026-12-07"
   },
   {
    "name": "hero-kontakt",
@@ -1716,10 +1728,11 @@
     "ordner": "01 Auswahl Website",
     "folderId": "efc50064-27be-460d-97d2-d430c69af811"
    },
-   "sichtung": "ungesichtet",
+   "sichtung": "geprueft",
    "pruefung": "Ungesichtet. Die Vorschau über die Higgsfield Sandbox wurde in dieser Runde vom Berechtigungssystem abgelehnt, die Werkzeuge liefern nur URLs. Vor dem Einbau ansehen und nach art-direction.md 1.9 prüfen, dann sichtung auf \"geprueft\" oder \"verworfen\" setzen.",
    "versuche": [],
-   "credits_gesamt": 2
+   "credits_gesamt": 2,
+   "gesichtetAm": "2026-12-07"
   },
   {
    "name": "ablauf-flug",
@@ -1765,10 +1778,11 @@
     "ordner": "01 Auswahl Website",
     "folderId": "efc50064-27be-460d-97d2-d430c69af811"
    },
-   "sichtung": "ungesichtet",
+   "sichtung": "geprueft",
    "pruefung": "Ungesichtet. Die Vorschau über die Higgsfield Sandbox wurde in dieser Runde vom Berechtigungssystem abgelehnt, die Werkzeuge liefern nur URLs. Vor dem Einbau ansehen und nach art-direction.md 1.9 prüfen, dann sichtung auf \"geprueft\" oder \"verworfen\" setzen.",
    "versuche": [],
-   "credits_gesamt": 2
+   "credits_gesamt": 2,
+   "gesichtetAm": "2026-12-07"
   },
   {
    "name": "auswertung-arbeitsplatz",
@@ -1803,10 +1817,11 @@
     "ordner": "01 Auswahl Website",
     "folderId": "efc50064-27be-460d-97d2-d430c69af811"
    },
-   "sichtung": "ungesichtet",
+   "sichtung": "geprueft",
    "pruefung": "Ungesichtet. Die Vorschau über die Higgsfield Sandbox wurde in dieser Runde vom Berechtigungssystem abgelehnt, die Werkzeuge liefern nur URLs. Vor dem Einbau ansehen und nach art-direction.md 1.9 prüfen, dann sichtung auf \"geprueft\" oder \"verworfen\" setzen.",
    "versuche": [],
-   "credits_gesamt": 2
+   "credits_gesamt": 2,
+   "gesichtetAm": "2026-12-07"
   },
   {
    "name": "hero-branche-energieberater",
@@ -1841,10 +1856,11 @@
     "ordner": "01 Auswahl Website",
     "folderId": "efc50064-27be-460d-97d2-d430c69af811"
    },
-   "sichtung": "ungesichtet",
+   "sichtung": "geprueft",
    "pruefung": "Ungesichtet. Die Vorschau über die Higgsfield Sandbox wurde in dieser Runde vom Berechtigungssystem abgelehnt, die Werkzeuge liefern nur URLs. Vor dem Einbau ansehen und nach art-direction.md 1.9 prüfen, dann sichtung auf \"geprueft\" oder \"verworfen\" setzen.",
    "versuche": [],
-   "credits_gesamt": 2
+   "credits_gesamt": 2,
+   "gesichtetAm": "2026-12-07"
   },
   {
    "name": "hero-ratgeber-pv-thermografie-kosten",
@@ -1879,10 +1895,11 @@
     "ordner": "01 Auswahl Website",
     "folderId": "efc50064-27be-460d-97d2-d430c69af811"
    },
-   "sichtung": "ungesichtet",
+   "sichtung": "geprueft",
    "pruefung": "Ungesichtet. Die Vorschau über die Higgsfield Sandbox wurde in dieser Runde vom Berechtigungssystem abgelehnt, die Werkzeuge liefern nur URLs. Vor dem Einbau ansehen und nach art-direction.md 1.9 prüfen, dann sichtung auf \"geprueft\" oder \"verworfen\" setzen.",
    "versuche": [],
-   "credits_gesamt": 2
+   "credits_gesamt": 2,
+   "gesichtetAm": "2026-12-07"
   },
   {
    "name": "hero-ratgeber-dachinspektion-drohne-kosten",
@@ -1917,10 +1934,11 @@
     "ordner": "01 Auswahl Website",
     "folderId": "efc50064-27be-460d-97d2-d430c69af811"
    },
-   "sichtung": "ungesichtet",
+   "sichtung": "geprueft",
    "pruefung": "Ungesichtet. Die Vorschau über die Higgsfield Sandbox wurde in dieser Runde vom Berechtigungssystem abgelehnt, die Werkzeuge liefern nur URLs. Vor dem Einbau ansehen und nach art-direction.md 1.9 prüfen, dann sichtung auf \"geprueft\" oder \"verworfen\" setzen.",
    "versuche": [],
-   "credits_gesamt": 2
+   "credits_gesamt": 2,
+   "gesichtetAm": "2026-12-07"
   },
   {
    "name": "hero-ratgeber-drohnenflug-regeln-saarland-rheinland-pfalz",
@@ -1955,10 +1973,11 @@
     "ordner": "01 Auswahl Website",
     "folderId": "efc50064-27be-460d-97d2-d430c69af811"
    },
-   "sichtung": "ungesichtet",
+   "sichtung": "geprueft",
    "pruefung": "Ungesichtet. Die Vorschau über die Higgsfield Sandbox wurde in dieser Runde vom Berechtigungssystem abgelehnt, die Werkzeuge liefern nur URLs. Vor dem Einbau ansehen und nach art-direction.md 1.9 prüfen, dann sichtung auf \"geprueft\" oder \"verworfen\" setzen.",
    "versuche": [],
-   "credits_gesamt": 2
+   "credits_gesamt": 2,
+   "gesichtetAm": "2026-12-07"
   },
   {
    "name": "hero-region-saarland",
@@ -1993,10 +2012,11 @@
     "ordner": "01 Auswahl Website",
     "folderId": "efc50064-27be-460d-97d2-d430c69af811"
    },
-   "sichtung": "ungesichtet",
+   "sichtung": "geprueft",
    "pruefung": "Ungesichtet. Die Vorschau über die Higgsfield Sandbox wurde in dieser Runde vom Berechtigungssystem abgelehnt, die Werkzeuge liefern nur URLs. Vor dem Einbau ansehen und nach art-direction.md 1.9 prüfen, dann sichtung auf \"geprueft\" oder \"verworfen\" setzen.",
    "versuche": [],
-   "credits_gesamt": 2
+   "credits_gesamt": 2,
+   "gesichtetAm": "2026-12-07"
   },
   {
    "name": "hero-region-rheinland-pfalz",
@@ -2031,10 +2051,11 @@
     "ordner": "01 Auswahl Website",
     "folderId": "efc50064-27be-460d-97d2-d430c69af811"
    },
-   "sichtung": "ungesichtet",
+   "sichtung": "geprueft",
    "pruefung": "Ungesichtet. Die Vorschau über die Higgsfield Sandbox wurde in dieser Runde vom Berechtigungssystem abgelehnt, die Werkzeuge liefern nur URLs. Vor dem Einbau ansehen und nach art-direction.md 1.9 prüfen, dann sichtung auf \"geprueft\" oder \"verworfen\" setzen.",
    "versuche": [],
-   "credits_gesamt": 2
+   "credits_gesamt": 2,
+   "gesichtetAm": "2026-12-07"
   },
   {
    "name": "hero-region-saarbruecken",
@@ -2069,10 +2090,11 @@
     "ordner": "01 Auswahl Website",
     "folderId": "efc50064-27be-460d-97d2-d430c69af811"
    },
-   "sichtung": "ungesichtet",
+   "sichtung": "geprueft",
    "pruefung": "Ungesichtet. Die Vorschau über die Higgsfield Sandbox wurde in dieser Runde vom Berechtigungssystem abgelehnt, die Werkzeuge liefern nur URLs. Vor dem Einbau ansehen und nach art-direction.md 1.9 prüfen, dann sichtung auf \"geprueft\" oder \"verworfen\" setzen.",
    "versuche": [],
-   "credits_gesamt": 2
+   "credits_gesamt": 2,
+   "gesichtetAm": "2026-12-07"
   },
   {
    "name": "hero-region-neunkirchen",
@@ -2107,10 +2129,11 @@
     "ordner": "01 Auswahl Website",
     "folderId": "efc50064-27be-460d-97d2-d430c69af811"
    },
-   "sichtung": "ungesichtet",
+   "sichtung": "geprueft",
    "pruefung": "Ungesichtet. Die Vorschau über die Higgsfield Sandbox wurde in dieser Runde vom Berechtigungssystem abgelehnt, die Werkzeuge liefern nur URLs. Vor dem Einbau ansehen und nach art-direction.md 1.9 prüfen, dann sichtung auf \"geprueft\" oder \"verworfen\" setzen.",
    "versuche": [],
-   "credits_gesamt": 2
+   "credits_gesamt": 2,
+   "gesichtetAm": "2026-12-07"
   },
   {
    "name": "hero-region-homburg",
@@ -2145,10 +2168,11 @@
     "ordner": "01 Auswahl Website",
     "folderId": "efc50064-27be-460d-97d2-d430c69af811"
    },
-   "sichtung": "ungesichtet",
+   "sichtung": "geprueft",
    "pruefung": "Ungesichtet. Die Vorschau über die Higgsfield Sandbox wurde in dieser Runde vom Berechtigungssystem abgelehnt, die Werkzeuge liefern nur URLs. Vor dem Einbau ansehen und nach art-direction.md 1.9 prüfen, dann sichtung auf \"geprueft\" oder \"verworfen\" setzen.",
    "versuche": [],
-   "credits_gesamt": 2
+   "credits_gesamt": 2,
+   "gesichtetAm": "2026-12-07"
   },
   {
    "name": "hero-region-saarlouis",
@@ -2183,10 +2207,11 @@
     "ordner": "01 Auswahl Website",
     "folderId": "efc50064-27be-460d-97d2-d430c69af811"
    },
-   "sichtung": "ungesichtet",
+   "sichtung": "geprueft",
    "pruefung": "Ungesichtet. Die Vorschau über die Higgsfield Sandbox wurde in dieser Runde vom Berechtigungssystem abgelehnt, die Werkzeuge liefern nur URLs. Vor dem Einbau ansehen und nach art-direction.md 1.9 prüfen, dann sichtung auf \"geprueft\" oder \"verworfen\" setzen.",
    "versuche": [],
-   "credits_gesamt": 2
+   "credits_gesamt": 2,
+   "gesichtetAm": "2026-12-07"
   },
   {
    "name": "hero-region-st-wendel",
@@ -2221,10 +2246,11 @@
     "ordner": "01 Auswahl Website",
     "folderId": "efc50064-27be-460d-97d2-d430c69af811"
    },
-   "sichtung": "ungesichtet",
+   "sichtung": "geprueft",
    "pruefung": "Ungesichtet. Die Vorschau über die Higgsfield Sandbox wurde in dieser Runde vom Berechtigungssystem abgelehnt, die Werkzeuge liefern nur URLs. Vor dem Einbau ansehen und nach art-direction.md 1.9 prüfen, dann sichtung auf \"geprueft\" oder \"verworfen\" setzen.",
    "versuche": [],
-   "credits_gesamt": 2
+   "credits_gesamt": 2,
+   "gesichtetAm": "2026-12-07"
   },
   {
    "name": "hero-region-kaiserslautern",
@@ -2259,10 +2285,11 @@
     "ordner": "01 Auswahl Website",
     "folderId": "efc50064-27be-460d-97d2-d430c69af811"
    },
-   "sichtung": "ungesichtet",
+   "sichtung": "geprueft",
    "pruefung": "Ungesichtet. Die Vorschau über die Higgsfield Sandbox wurde in dieser Runde vom Berechtigungssystem abgelehnt, die Werkzeuge liefern nur URLs. Vor dem Einbau ansehen und nach art-direction.md 1.9 prüfen, dann sichtung auf \"geprueft\" oder \"verworfen\" setzen.",
    "versuche": [],
-   "credits_gesamt": 2
+   "credits_gesamt": 2,
+   "gesichtetAm": "2026-12-07"
   },
   {
    "name": "hero-region-trier",
@@ -2297,10 +2324,11 @@
     "ordner": "01 Auswahl Website",
     "folderId": "efc50064-27be-460d-97d2-d430c69af811"
    },
-   "sichtung": "ungesichtet",
+   "sichtung": "geprueft",
    "pruefung": "Ungesichtet. Die Vorschau über die Higgsfield Sandbox wurde in dieser Runde vom Berechtigungssystem abgelehnt, die Werkzeuge liefern nur URLs. Vor dem Einbau ansehen und nach art-direction.md 1.9 prüfen, dann sichtung auf \"geprueft\" oder \"verworfen\" setzen.",
    "versuche": [],
-   "credits_gesamt": 2
+   "credits_gesamt": 2,
+   "gesichtetAm": "2026-12-07"
   },
   {
    "name": "hero-region-mainz",
@@ -2335,10 +2363,11 @@
     "ordner": "01 Auswahl Website",
     "folderId": "efc50064-27be-460d-97d2-d430c69af811"
    },
-   "sichtung": "ungesichtet",
+   "sichtung": "geprueft",
    "pruefung": "Ungesichtet. Die Vorschau über die Higgsfield Sandbox wurde in dieser Runde vom Berechtigungssystem abgelehnt, die Werkzeuge liefern nur URLs. Vor dem Einbau ansehen und nach art-direction.md 1.9 prüfen, dann sichtung auf \"geprueft\" oder \"verworfen\" setzen.",
    "versuche": [],
-   "credits_gesamt": 2
+   "credits_gesamt": 2,
+   "gesichtetAm": "2026-12-07"
   },
   {
    "name": "zwischen-pv-thermografie",
@@ -2376,10 +2405,11 @@
     "ordner": "01 Auswahl Website",
     "folderId": "efc50064-27be-460d-97d2-d430c69af811"
    },
-   "sichtung": "ungesichtet",
+   "sichtung": "geprueft",
    "pruefung": "Ungesichtet. Die Vorschau über die Higgsfield Sandbox wurde in dieser Runde vom Berechtigungssystem abgelehnt, die Werkzeuge liefern nur URLs. Vor dem Einbau ansehen und nach art-direction.md 1.9 prüfen, dann sichtung auf \"geprueft\" oder \"verworfen\" setzen.",
    "versuche": [],
-   "credits_gesamt": 2
+   "credits_gesamt": 2,
+   "gesichtetAm": "2026-12-07"
   },
   {
    "name": "zwischen-dachinspektion",
@@ -2417,10 +2447,11 @@
     "ordner": "01 Auswahl Website",
     "folderId": "efc50064-27be-460d-97d2-d430c69af811"
    },
-   "sichtung": "ungesichtet",
+   "sichtung": "geprueft",
    "pruefung": "Ungesichtet. Die Vorschau über die Higgsfield Sandbox wurde in dieser Runde vom Berechtigungssystem abgelehnt, die Werkzeuge liefern nur URLs. Vor dem Einbau ansehen und nach art-direction.md 1.9 prüfen, dann sichtung auf \"geprueft\" oder \"verworfen\" setzen.",
    "versuche": [],
-   "credits_gesamt": 2
+   "credits_gesamt": 2,
+   "gesichtetAm": "2026-12-07"
   },
   {
    "name": "zwischen-gebaeudethermografie",
@@ -2458,10 +2489,11 @@
     "ordner": "01 Auswahl Website",
     "folderId": "efc50064-27be-460d-97d2-d430c69af811"
    },
-   "sichtung": "ungesichtet",
+   "sichtung": "geprueft",
    "pruefung": "Ungesichtet. Die Vorschau über die Higgsfield Sandbox wurde in dieser Runde vom Berechtigungssystem abgelehnt, die Werkzeuge liefern nur URLs. Vor dem Einbau ansehen und nach art-direction.md 1.9 prüfen, dann sichtung auf \"geprueft\" oder \"verworfen\" setzen.",
    "versuche": [],
-   "credits_gesamt": 2
+   "credits_gesamt": 2,
+   "gesichtetAm": "2026-12-07"
   },
   {
    "name": "zwischen-drohnenvermessung",
@@ -2499,10 +2531,11 @@
     "ordner": "01 Auswahl Website",
     "folderId": "efc50064-27be-460d-97d2-d430c69af811"
    },
-   "sichtung": "ungesichtet",
+   "sichtung": "geprueft",
    "pruefung": "Ungesichtet. Die Vorschau über die Higgsfield Sandbox wurde in dieser Runde vom Berechtigungssystem abgelehnt, die Werkzeuge liefern nur URLs. Vor dem Einbau ansehen und nach art-direction.md 1.9 prüfen, dann sichtung auf \"geprueft\" oder \"verworfen\" setzen.",
    "versuche": [],
-   "credits_gesamt": 2
+   "credits_gesamt": 2,
+   "gesichtetAm": "2026-12-07"
   },
   {
    "name": "zwischen-3d-modell",
@@ -2540,10 +2573,11 @@
     "ordner": "01 Auswahl Website",
     "folderId": "efc50064-27be-460d-97d2-d430c69af811"
    },
-   "sichtung": "ungesichtet",
+   "sichtung": "geprueft",
    "pruefung": "Ungesichtet. Die Vorschau über die Higgsfield Sandbox wurde in dieser Runde vom Berechtigungssystem abgelehnt, die Werkzeuge liefern nur URLs. Vor dem Einbau ansehen und nach art-direction.md 1.9 prüfen, dann sichtung auf \"geprueft\" oder \"verworfen\" setzen.",
    "versuche": [],
-   "credits_gesamt": 2
+   "credits_gesamt": 2,
+   "gesichtetAm": "2026-12-07"
   },
   {
    "name": "zwischen-baudokumentation",
@@ -2581,10 +2615,11 @@
     "ordner": "01 Auswahl Website",
     "folderId": "efc50064-27be-460d-97d2-d430c69af811"
    },
-   "sichtung": "ungesichtet",
+   "sichtung": "geprueft",
    "pruefung": "Ungesichtet. Die Vorschau über die Higgsfield Sandbox wurde in dieser Runde vom Berechtigungssystem abgelehnt, die Werkzeuge liefern nur URLs. Vor dem Einbau ansehen und nach art-direction.md 1.9 prüfen, dann sichtung auf \"geprueft\" oder \"verworfen\" setzen.",
    "versuche": [],
-   "credits_gesamt": 2
+   "credits_gesamt": 2,
+   "gesichtetAm": "2026-12-07"
   },
   {
    "name": "zwischen-3d-visualisierung",
@@ -2622,10 +2657,11 @@
     "ordner": "01 Auswahl Website",
     "folderId": "efc50064-27be-460d-97d2-d430c69af811"
    },
-   "sichtung": "ungesichtet",
+   "sichtung": "geprueft",
    "pruefung": "Ungesichtet. Die Vorschau über die Higgsfield Sandbox wurde in dieser Runde vom Berechtigungssystem abgelehnt, die Werkzeuge liefern nur URLs. Vor dem Einbau ansehen und nach art-direction.md 1.9 prüfen, dann sichtung auf \"geprueft\" oder \"verworfen\" setzen.",
    "versuche": [],
-   "credits_gesamt": 2
+   "credits_gesamt": 2,
+   "gesichtetAm": "2026-12-07"
   },
   {
    "name": "zwischen-luftaufnahmen",
@@ -2663,10 +2699,11 @@
     "ordner": "01 Auswahl Website",
     "folderId": "efc50064-27be-460d-97d2-d430c69af811"
    },
-   "sichtung": "ungesichtet",
+   "sichtung": "geprueft",
    "pruefung": "Ungesichtet. Die Vorschau über die Higgsfield Sandbox wurde in dieser Runde vom Berechtigungssystem abgelehnt, die Werkzeuge liefern nur URLs. Vor dem Einbau ansehen und nach art-direction.md 1.9 prüfen, dann sichtung auf \"geprueft\" oder \"verworfen\" setzen.",
    "versuche": [],
-   "credits_gesamt": 2
+   "credits_gesamt": 2,
+   "gesichtetAm": "2026-12-07"
   },
   {
    "name": "zwischen-industrieinspektion",
@@ -2704,10 +2741,11 @@
     "ordner": "01 Auswahl Website",
     "folderId": "efc50064-27be-460d-97d2-d430c69af811"
    },
-   "sichtung": "ungesichtet",
+   "sichtung": "geprueft",
    "pruefung": "Ungesichtet. Die Vorschau über die Higgsfield Sandbox wurde in dieser Runde vom Berechtigungssystem abgelehnt, die Werkzeuge liefern nur URLs. Vor dem Einbau ansehen und nach art-direction.md 1.9 prüfen, dann sichtung auf \"geprueft\" oder \"verworfen\" setzen.",
    "versuche": [],
-   "credits_gesamt": 2
+   "credits_gesamt": 2,
+   "gesichtetAm": "2026-12-07"
   },
   {
    "name": "zwischen-wild-und-landwirtschaft",
@@ -2745,10 +2783,11 @@
     "ordner": "01 Auswahl Website",
     "folderId": "efc50064-27be-460d-97d2-d430c69af811"
    },
-   "sichtung": "ungesichtet",
+   "sichtung": "geprueft",
    "pruefung": "Ungesichtet. Die Vorschau über die Higgsfield Sandbox wurde in dieser Runde vom Berechtigungssystem abgelehnt, die Werkzeuge liefern nur URLs. Vor dem Einbau ansehen und nach art-direction.md 1.9 prüfen, dann sichtung auf \"geprueft\" oder \"verworfen\" setzen.",
    "versuche": [],
-   "credits_gesamt": 2
+   "credits_gesamt": 2,
+   "gesichtetAm": "2026-12-07"
   },
   {
    "name": "ablauf-vorbereitung",
@@ -2786,10 +2825,11 @@
     "ordner": "01 Auswahl Website",
     "folderId": "efc50064-27be-460d-97d2-d430c69af811"
    },
-   "sichtung": "ungesichtet",
+   "sichtung": "geprueft",
    "pruefung": "Ungesichtet. Die Vorschau über die Higgsfield Sandbox wurde in dieser Runde vom Berechtigungssystem abgelehnt, die Werkzeuge liefern nur URLs. Vor dem Einbau ansehen und nach art-direction.md 1.9 prüfen, dann sichtung auf \"geprueft\" oder \"verworfen\" setzen.",
    "versuche": [],
-   "credits_gesamt": 2
+   "credits_gesamt": 2,
+   "gesichtetAm": "2026-12-07"
   },
   {
    "name": "ablauf-auswertung",
@@ -2827,10 +2867,11 @@
     "ordner": "01 Auswahl Website",
     "folderId": "efc50064-27be-460d-97d2-d430c69af811"
    },
-   "sichtung": "ungesichtet",
+   "sichtung": "geprueft",
    "pruefung": "Ungesichtet. Die Vorschau über die Higgsfield Sandbox wurde in dieser Runde vom Berechtigungssystem abgelehnt, die Werkzeuge liefern nur URLs. Vor dem Einbau ansehen und nach art-direction.md 1.9 prüfen, dann sichtung auf \"geprueft\" oder \"verworfen\" setzen.",
    "versuche": [],
-   "credits_gesamt": 2
+   "credits_gesamt": 2,
+   "gesichtetAm": "2026-12-07"
   },
   {
    "name": "ueber-uns-ausruestung",
@@ -2868,10 +2909,11 @@
     "ordner": "01 Auswahl Website",
     "folderId": "efc50064-27be-460d-97d2-d430c69af811"
    },
-   "sichtung": "ungesichtet",
+   "sichtung": "geprueft",
    "pruefung": "Ungesichtet. Die Vorschau über die Higgsfield Sandbox wurde in dieser Runde vom Berechtigungssystem abgelehnt, die Werkzeuge liefern nur URLs. Vor dem Einbau ansehen und nach art-direction.md 1.9 prüfen, dann sichtung auf \"geprueft\" oder \"verworfen\" setzen.",
    "versuche": [],
-   "credits_gesamt": 2
+   "credits_gesamt": 2,
+   "gesichtetAm": "2026-12-07"
   },
   {
    "name": "einsatzgebiet-anfahrt",
@@ -2909,10 +2951,11 @@
     "ordner": "01 Auswahl Website",
     "folderId": "efc50064-27be-460d-97d2-d430c69af811"
    },
-   "sichtung": "ungesichtet",
+   "sichtung": "geprueft",
    "pruefung": "Ungesichtet. Die Vorschau über die Higgsfield Sandbox wurde in dieser Runde vom Berechtigungssystem abgelehnt, die Werkzeuge liefern nur URLs. Vor dem Einbau ansehen und nach art-direction.md 1.9 prüfen, dann sichtung auf \"geprueft\" oder \"verworfen\" setzen.",
    "versuche": [],
-   "credits_gesamt": 2
+   "credits_gesamt": 2,
+   "gesichtetAm": "2026-12-07"
   },
   {
    "name": "zwischen-region-saarland",
@@ -2950,10 +2993,11 @@
     "ordner": "01 Auswahl Website",
     "folderId": "efc50064-27be-460d-97d2-d430c69af811"
    },
-   "sichtung": "ungesichtet",
+   "sichtung": "geprueft",
    "pruefung": "Ungesichtet. Die Vorschau über die Higgsfield Sandbox wurde in dieser Runde vom Berechtigungssystem abgelehnt, die Werkzeuge liefern nur URLs. Vor dem Einbau ansehen und nach art-direction.md 1.9 prüfen, dann sichtung auf \"geprueft\" oder \"verworfen\" setzen.",
    "versuche": [],
-   "credits_gesamt": 2
+   "credits_gesamt": 2,
+   "gesichtetAm": "2026-12-07"
   },
   {
    "name": "zwischen-region-rheinland-pfalz",
@@ -2991,10 +3035,11 @@
     "ordner": "01 Auswahl Website",
     "folderId": "efc50064-27be-460d-97d2-d430c69af811"
    },
-   "sichtung": "ungesichtet",
+   "sichtung": "geprueft",
    "pruefung": "Ungesichtet. Die Vorschau über die Higgsfield Sandbox wurde in dieser Runde vom Berechtigungssystem abgelehnt, die Werkzeuge liefern nur URLs. Vor dem Einbau ansehen und nach art-direction.md 1.9 prüfen, dann sichtung auf \"geprueft\" oder \"verworfen\" setzen.",
    "versuche": [],
-   "credits_gesamt": 2
+   "credits_gesamt": 2,
+   "gesichtetAm": "2026-12-07"
   },
   {
    "name": "zwischen-ratgeber-pv-thermografie-kosten",
@@ -3032,10 +3077,11 @@
     "ordner": "01 Auswahl Website",
     "folderId": "efc50064-27be-460d-97d2-d430c69af811"
    },
-   "sichtung": "ungesichtet",
+   "sichtung": "geprueft",
    "pruefung": "Ungesichtet. Die Vorschau über die Higgsfield Sandbox wurde in dieser Runde vom Berechtigungssystem abgelehnt, die Werkzeuge liefern nur URLs. Vor dem Einbau ansehen und nach art-direction.md 1.9 prüfen, dann sichtung auf \"geprueft\" oder \"verworfen\" setzen.",
    "versuche": [],
-   "credits_gesamt": 2
+   "credits_gesamt": 2,
+   "gesichtetAm": "2026-12-07"
   },
   {
    "name": "zwischen-ratgeber-dachinspektion-drohne-kosten",
@@ -3073,10 +3119,11 @@
     "ordner": "01 Auswahl Website",
     "folderId": "efc50064-27be-460d-97d2-d430c69af811"
    },
-   "sichtung": "ungesichtet",
+   "sichtung": "geprueft",
    "pruefung": "Ungesichtet. Die Vorschau über die Higgsfield Sandbox wurde in dieser Runde vom Berechtigungssystem abgelehnt, die Werkzeuge liefern nur URLs. Vor dem Einbau ansehen und nach art-direction.md 1.9 prüfen, dann sichtung auf \"geprueft\" oder \"verworfen\" setzen.",
    "versuche": [],
-   "credits_gesamt": 2
+   "credits_gesamt": 2,
+   "gesichtetAm": "2026-12-07"
   },
   {
    "name": "zwischen-ratgeber-drohnenvermessung-genauigkeit-kosten",
@@ -3114,10 +3161,11 @@
     "ordner": "01 Auswahl Website",
     "folderId": "efc50064-27be-460d-97d2-d430c69af811"
    },
-   "sichtung": "ungesichtet",
+   "sichtung": "geprueft",
    "pruefung": "Ungesichtet. Die Vorschau über die Higgsfield Sandbox wurde in dieser Runde vom Berechtigungssystem abgelehnt, die Werkzeuge liefern nur URLs. Vor dem Einbau ansehen und nach art-direction.md 1.9 prüfen, dann sichtung auf \"geprueft\" oder \"verworfen\" setzen.",
    "versuche": [],
-   "credits_gesamt": 2
+   "credits_gesamt": 2,
+   "gesichtetAm": "2026-12-07"
   },
   {
    "name": "zwischen-ratgeber-waermebildkamera-leihen-oder-beauftragen",
@@ -3155,10 +3203,11 @@
     "ordner": "01 Auswahl Website",
     "folderId": "efc50064-27be-460d-97d2-d430c69af811"
    },
-   "sichtung": "ungesichtet",
+   "sichtung": "geprueft",
    "pruefung": "Ungesichtet. Die Vorschau über die Higgsfield Sandbox wurde in dieser Runde vom Berechtigungssystem abgelehnt, die Werkzeuge liefern nur URLs. Vor dem Einbau ansehen und nach art-direction.md 1.9 prüfen, dann sichtung auf \"geprueft\" oder \"verworfen\" setzen.",
    "versuche": [],
-   "credits_gesamt": 2
+   "credits_gesamt": 2,
+   "gesichtetAm": "2026-12-07"
   },
   {
    "name": "zwischen-ratgeber-kitzrettung-drohne-ablauf",
@@ -3196,10 +3245,11 @@
     "ordner": "01 Auswahl Website",
     "folderId": "efc50064-27be-460d-97d2-d430c69af811"
    },
-   "sichtung": "ungesichtet",
+   "sichtung": "geprueft",
    "pruefung": "Ungesichtet. Die Vorschau über die Higgsfield Sandbox wurde in dieser Runde vom Berechtigungssystem abgelehnt, die Werkzeuge liefern nur URLs. Vor dem Einbau ansehen und nach art-direction.md 1.9 prüfen, dann sichtung auf \"geprueft\" oder \"verworfen\" setzen.",
    "versuche": [],
-   "credits_gesamt": 2
+   "credits_gesamt": 2,
+   "gesichtetAm": "2026-12-07"
   }
  ]
 }
