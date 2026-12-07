@@ -17,8 +17,8 @@ Status: **erledigt** (fertig und geprüft), **Joel** (Entscheidung oder Handgrif
 
 | Schritt | Status | Hinweis |
 |---|---|---|
-| Technik für den Livegang im Branch `golive-seo` (Route `/api/anfrage`, `site/vercel.json`, Vorschaubilder, Prüfungen) | erledigt | lokal committet, nicht gepusht |
-| Branches `golive-seo`, `golive-design` und `golive-fakten` zusammenführen, danach in `site/`: `npm run check` und `npm run qa` | offen | Prüfungen laufen auf dem gemeinsamen Stand noch einmal |
+| Technik für den Livegang (Route `/api/anfrage`, `site/vercel.json`, Vorschaubilder, Prüfungen) | erledigt | in `main`, lokal committet, nicht gepusht |
+| Branches `golive-seo`, `golive-design` und `golive-fakten` zusammenführen, danach in `site/`: `npm run check` und `npm run qa` | erledigt | am 07.12.2026 in `main` zusammengeführt, ohne Konflikte. `validate`, `check` (88 Tests), `qa` (155, 81 und 37 Prüfungen), `qa:interaktiv` (122) und `seo:launch` ohne Fehler |
 | GitHub Repository anlegen (privat, Organisation oder Konto von MindWebMedia) | Joel | Wurzel des Repositorys ist dieser Ordner, die Website liegt in `site/` |
 | `main` pushen | Joel | `.env*`, `node_modules`, `.next`, `public/og` sind ausgeschlossen (`.gitignore`) |
 
@@ -122,7 +122,7 @@ Beispiel für den Webhook (Felder je nach Formular):
 |---|---|---|
 | Impressum vervollständigen (Rechtsträger, Anschrift, USt IdNr., Verantwortlicher nach § 18 Abs. 2 MStV), anwaltlich prüfen, danach den Hinweiskasten entfernen | Joel | OFFENE_PUNKTE 1.3 |
 | Datenschutzerklärung ergänzen: Hosting bei Vercel (Vertrag zur Auftragsverarbeitung, Übermittlung in die USA), Formularversand über die eigene Route an n8n (Standort des Servers) oder Resend (Anbieter in den USA, Vertrag zur Auftragsverarbeitung), je nach Wahl, Speicherdauer der Anfragen, lokaler Speicher im Browser (Entwurf der Anfrage 7 Tage, Preisanzeige netto oder brutto), keine Cookies und kein Tracking | Joel | OFFENE_PUNKTE 1.4. Technisch: Die Seite lädt nichts von fremden Servern (geprüft) |
-| Preisangaben für Privatkunden klären (netto mit Umschalter oder brutto). Dazu SEO: Der Title der PV Seite zeigt heute „ab 335,29 € netto“, für Hausbesitzer wären „399 €“ (brutto) verständlicher. Dafür fehlt ein Platzhalter für Bruttopreise in Title und Description | Joel | OFFENE_PUNKTE 1.7 |
+| Preisangaben für Privatkunden klären (netto mit Umschalter oder brutto). Erledigt am 07.12.2026: Title und Description der PV Seite zeigen „ab 399 €“ (brutto) über den neuen Platzhalter `{brutto:<Preis ID>}`. Offen bleibt die rechtliche Frage für die übrigen Seiten | Joel | OFFENE_PUNKTE 1.7 |
 
 ## 9. Nachweise und Entscheidungen vor dem Livegang (OFFENE_PUNKTE Abschnitt 1)
 

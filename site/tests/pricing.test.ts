@@ -123,3 +123,13 @@ test('Unbekannte Eingaben werden ignoriert, Mengen begrenzt', () => {
   assert.equal(estimate({ service: 'dachinspektion', quantity: -5 }).net, 590);
   assert.equal(estimate({ service: 'dachinspektion', quantity: Number.NaN }).net, 590);
 });
+
+test('Platzhalter {brutto:…} zeigt den Preis inklusive Umsatzsteuer als reinen Text', async () => {
+  const { expandTokens, findTokens, plainText } = await import('@/content/inline');
+  // formatEuro setzt ein geschütztes Leerzeichen vor das Eurozeichen.
+  const plain = (text: string) => text.replace(/[\u00a0\u202f]/g, ' ');
+  assert.equal(plain(expandTokens('ab {brutto:pv-check-privat}')), 'ab 399 €');
+  assert.equal(plain(plainText('ab {brutto:pv-check-sammeltermin} je Haus')), 'ab 249 € je Haus');
+  assert.equal(findTokens('{brutto:pv-check-privat}')[0]?.known, true);
+  assert.equal(findTokens('{brutto:gibt-es-nicht}')[0]?.known, false);
+});

@@ -3,8 +3,8 @@
   "type": "service",
   "teaser": "Wärmebild Ihrer PV Anlage aus der Luft. Sie erhalten eine Liste der auffälligen Module mit Lage und Priorität.",
   "seo": {
-    "title": "PV Thermografie ab {preis:pv-check-privat} netto | {marke}",
-    "description": "PV Thermografie im Saarland und in Rheinland-Pfalz: Wärmebild mit Liste auffälliger Module. Bis 30 kWp {preis:pv-check-privat} netto, bis 100 kWp {preis:pv-check-gewerbe} netto.",
+    "title": "PV Thermografie ab {brutto:pv-check-privat} | {marke}",
+    "description": "PV Thermografie im Saarland und in Rheinland-Pfalz: Wärmebild mit Liste auffälliger Module. Bis 30 kWp {brutto:pv-check-privat} inkl. USt., bis 100 kWp {preis:pv-check-gewerbe} netto.",
     "primaryKeyword": "pv thermografie",
     "secondaryKeywords": ["photovoltaik thermografie", "thermografie drohne", "pv anlage prüfen", "pv inspektion", "pv anlage mit drohne prüfen", "pv thermografie kosten", "pv anlage wartung"]
   },

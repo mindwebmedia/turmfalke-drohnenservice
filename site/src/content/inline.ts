@@ -6,11 +6,13 @@
  *   [Linktext](/slug)            auch /slug#anker, /anfrage?leistung=..., tel:{telefon}, mailto:{email}, https://...
  *   {marke} {kurzmarke} {firma} {telefon} {email} {domain} {ort} {gebiet}
  *   {preis:<Preis ID>}           Betrag aus site.config.ts, zum Beispiel {preis:pv-check-gewerbe} wird „690 €“
+ *   {brutto:<Preis ID>}          derselbe Betrag inklusive Umsatzsteuer als reiner Text, zum Beispiel {brutto:pv-check-privat} wird „399 €“.
+ *                                Für Titel und Beschreibungen von Angeboten an Privatkunden. Folgt nicht dem Umschalter netto/brutto.
  *
  * Rein funktional, ohne React. Der Renderer steht in src/components/ui/Inline.tsx.
  */
 import { siteConfig, type PriceId } from '@config';
-import { getPrice, isPriceId, priceText } from '@/lib/pricing';
+import { formatEuro, getPrice, isPriceId, priceText, toGross } from '@/lib/pricing';
 
 export const TEXT_TOKENS = ['marke', 'kurzmarke', 'firma', 'telefon', 'email', 'domain', 'ort', 'gebiet'] as const;
 export type TextToken = (typeof TEXT_TOKENS)[number];
@@ -50,13 +52,18 @@ export function tokenValue(name: TextToken, context: 'text' | 'href' = 'text'): 
   }
 }
 
+/** Betrag inklusive Umsatzsteuer als Text, zum Beispiel „399 €“. */
+function grossText(id: PriceId): string {
+  return formatEuro(toGross(getPrice(id).amount));
+}
+
 /** Liste aller Platzhalter in einem Text, auch unbekannte. Für den Validator. */
 export function findTokens(text: string): { raw: string; name: string; arg?: string; known: boolean }[] {
   const found: { raw: string; name: string; arg?: string; known: boolean }[] = [];
   for (const match of text.matchAll(TOKEN_RE)) {
     const name = match[1] ?? '';
     const arg = match[2];
-    const known = name === 'preis' ? arg !== undefined && isPriceId(arg) : arg === undefined && isTextToken(name);
+    const known = name === 'preis' || name === 'brutto' ? arg !== undefined && isPriceId(arg) : arg === undefined && isTextToken(name);
     found.push(arg === undefined ? { raw: match[0], name, known } : { raw: match[0], name, arg, known });
   }
   return found;
@@ -66,6 +73,7 @@ export function findTokens(text: string): { raw: string; name: string; arg?: str
 export function expandTokens(text: string, context: 'text' | 'href' = 'text'): string {
   return text.replace(TOKEN_RE, (raw, name: string, arg?: string) => {
     if (name === 'preis') return arg && isPriceId(arg) ? priceText(arg) : raw;
+    if (name === 'brutto') return arg && isPriceId(arg) ? grossText(arg) : raw;
     return arg === undefined && isTextToken(name) ? tokenValue(name, context) : raw;
   });
 }
@@ -120,6 +128,8 @@ export function parseInline(text: string): InlineNode[] {
         if (name === 'preis' && arg && isPriceId(arg)) {
           flush();
           nodes.push({ kind: 'price', priceId: arg });
+        } else if (name === 'brutto' && arg && isPriceId(arg)) {
+          buffer += grossText(arg);
         } else if (arg === undefined && isTextToken(name)) {
           buffer += tokenValue(name);
         } else {
