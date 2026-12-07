@@ -131,7 +131,7 @@ export function Hero({ page, crumbs }: { page: Page; crumbs: readonly Crumb[] })
                   priority
                   frame="bare"
                   ratio="auto"
-                  sizes={scene ? '(min-width: 64rem) 100vw, 220vw' : '(min-width: 64rem) 54vw, 100vw'}
+                  sizes={scene ? '(min-width: 64rem) 100vw, 150vw' : '(min-width: 64rem) 54vw, 100vw'}
                   className="tf-hero__photo"
                   placeholderTone="nacht"
                 />

@@ -56,7 +56,7 @@ export const metadata: Metadata = {
 export const viewport: Viewport = {
   width: 'device-width',
   initialScale: 1,
-  themeColor: '#ffffff',
+  themeColor: '#0b0919', // Nachtgrund (Fassung Flugmodus): Leiste des Browsers am Handy folgt der dunklen Seite
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {

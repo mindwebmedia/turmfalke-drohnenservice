@@ -1,6 +1,6 @@
 # Architektur der Website (Turmfalke Drohnenservice)
 
-Stand: 04.12.2026 (Apple Fassung, kein dauerhaft sichtbarer CTA). Ordner: `/home/claude/company/site`. Dieses Dokument beschreibt Aufbau, Regeln, Befehle und Schnittstellen. Inhalte beschreibt `/home/claude/company/03_content/SCHEMA.md`, Bildplätze `/home/claude/company/04_images/SLOTS.md`, offene Annahmen `FAKTEN_OFFEN.md`.
+Stand: 07.12.2026 (Fassung Flugmodus, kein dauerhaft sichtbarer CTA). Ordner: `/home/claude/company/site`. Dieses Dokument beschreibt Aufbau, Regeln, Befehle und Schnittstellen. Inhalte beschreibt `/home/claude/company/03_content/SCHEMA.md`, Bildplätze `/home/claude/company/04_images/SLOTS.md`, offene Annahmen `FAKTEN_OFFEN.md`.
 
 ## 1. Überblick
 
@@ -227,6 +227,7 @@ Beide Hüllen finden die Seite von selbst.
 | Linien | `border-line`, `border-line-strong` | `--ds-color-line` ... |
 | Marke | `bg-brand`, `hover:bg-brand-hover`, `text-on-brand`, `bg-brand-soft`, `text-link` | `--ds-color-brand` ... |
 | Akzent und Zustände | `bg-accent`, `text-success`, `bg-warning-soft`, `border-info`, `outline-focus` | `--ds-color-accent`, `-success`, `-warning`, `-danger`, `-info`, `-focus` |
+| Signal und Glühen (Flugmodus) | `bg-signal`, `text-signal`, `text-on-signal`, `bg-ground`, `bg-ultra` | `--ds-color-signal`, `-on-signal`, `-ground`, `-ultra`, `-glow` |
 | Wärmebild Verlauf | `from-thermal-1` ... `to-thermal-5` | `--ds-color-thermal-1` bis `-5` |
 | Schrift | `font-sans`, `font-display`, `font-mono`, `font-heading`, `text-h1`, `text-h2`, `text-h3`, `text-lg` ... | `--ds-font-*`, `--ds-text-*` |
 | Form | `rounded-sm` bis `rounded-xl`, `rounded-pill`, `shadow-sm` bis `shadow-lg` | `--ds-radius-*`, `--ds-shadow-*` |
@@ -239,6 +240,19 @@ Beide Hüllen finden die Seite von selbst.
 **Dateien des UI Agenten:** alles unter `src/styles/`, `src/components/**` (Aussehen, nicht die Props), besonders `src/components/ui/button.ts` (alle Buttons an einer Stelle), `src/components/brand/Logo.tsx` (Logo aus `05_logo/final`, der Name kommt weiter aus `site.config.ts`), `src/components/ui/VisualPlaceholder.tsx` mit `brand-visuals.ts` und `visual-slots.ts` (Marken Visual für fehlende Bilder), `src/styles/components.css` (Muster mit Präfix `tf-`), Icons und Favicons in `public/`.
 
 **Schrift wechseln:** Paket `@fontsource-variable/<name>` installieren, in `src/styles/fonts.css` die `@font-face` Regeln anpassen (nur latin und latin-ext, damit die Vorschau wenige Dateien hat), die beiden `localFont` Aufrufe in `src/app/layout.tsx` umstellen, `--ds-font-sans` und `--ds-font-display` in `tokens.css` setzen.
+
+**Fassung Flugmodus (07.12.2026, Joel: „mehr Animationen, geile Designs, große Schrift und moderner“). Geht den Fassungen Apple und Go Live vor, wo sie widersprechen.** Konzept auf einer Seite: `02_design/redesign-flugmodus.md`. Stile: `src/styles/flug.css`.
+
+| Thema | Umsetzung |
+| --- | --- |
+| Töne | Die Seite ist dunkel. `data-tone`: `default` Nachtgrund `#0B0919`, `contrast` Bühne in Nachtviolett, `muted` heller Kontrast in Silbergrau (höchstens ein Drittel), `signal` vollflächig Signalgelb mit Schrift in Nachtviolett. `PageView` verteilt die Töne je Seite (`surfaces`): Abschluss und die drei Riesenwörter gelb, Preise, Ergebnis, Vergleich, Zusagen und Team hell, Technik, Demo, Kennzahlen, Fragen, Rechner, Strecke und Kontakt auf der Bühne, alles andere auf dem Grund. Der Ton der Inhalte (`tone`) ist nur noch ein Hinweis |
+| Schrift | Überschriften Sofia Sans Condensed 800, Zeilenhöhe 0,92, Laufweite −0,028 em. `text-h1` (Startseite, bis 136 px), `text-h1-lg`, `-md`, `-sm` nach Länge der H1 (`Hero.tsx`), `text-h2` bis 88 px, `text-giant` für Riesenwörter |
+| Erster Bildschirm | `page/Hero.tsx`: Text links (Etikett, H1, Satz, Preis, Pillen), Foto im Sucher mit Eckwinkeln und Anzeige (`page/Hud.tsx`, `aria-hidden`). Startseite als angeheftete Scroll Szene (`data-variant="scene"`): Bühne `position: sticky` in einem 260 svh hohen Bereich. **Text und Buttons liegen nicht in der angehefteten Ebene**, sie scrollen weg (Regel kein dauerhaft sichtbarer CTA, `qa:preview` prüft das). Das Wärmebild entsteht im Browser aus dem Foto (`ThermalLayer`, Canvas mit den Tokens `thermal-1` bis `-5`, kein zweites Bild) |
+| Bewegung | `layout/Motion.tsx`, eine kleine Insel für alle Seiten: `data-reveal` (leer, `lines`, `img`, `stagger`) setzt beim Eintritt `data-rv`, `data-fx="view"` oder `"pin"` liefert den Scrollfortschritt `--p` (mit `animation-timeline` ohne Skript, sonst per Skript), `data-count` zählt Zahlen einmal hoch, dazu der Cursor Punkt. Mit `prefers-reduced-motion` und ohne Skript steht alles an seinem Platz. Animiert werden nur `transform`, `opacity` und `clip-path` |
+| Buttons | Pillen, Hauptbutton in Signalgelb mit Pfeil im Kreis (`CtaLink`, `ArrowDisc`), auf Gelb umgekehrt. Zweite Aktion im ersten Bildschirm als Pille mit feiner Linie (`CtaRow pills`), sonst Link mit Pfeil und wachsender Linie (`tf-ul`) |
+| Kopfzeile | `position: fixed`, über dem ersten Bildschirm durchsichtig, danach Nachtgrund mit Unschärfe, fährt beim Runterscrollen weg (`data-hidden`) und beim Hochscrollen zurück. Menü am Handy als Vollbild mit riesigen Punkten. Weiter ohne Button |
+| Neue Bausteine | `ui/Carousel.tsx` (Karussell, `pageList` mit `layout: "carousel"`), `ui/Marquee.tsx` (Laufband), `trust` mit `layout: "words"` (drei Riesenwörter auf Gelb, Feld `word`), `Label` und `Surface` in `layout/Section.tsx`, Klassen `tf-glow`, `tf-callout`, `tf-finder`, `tf-price`, `tf-step` |
+| Bilder | Marken Visuals stehen im Ton Nacht (Standard in `Visual`), Bildbänder mit Eckwinkeln und leiser Parallaxe |
 
 **Apple Fassung (04.12.2026, Joels Rückmeldung „ein bisschen im Apple Style, weil es zur Drohne passt“):** sehr ruhig und präzise. Erster Bildschirm zentriert: kleine Zeile, große kurze H1 (`text-h1`, 38 bis 80 px, Laufweite `--ds-tracking-display`), ein Satz darunter (`text-lead`), Hauptbutton als gelbe Pille mit Link „Beispielbericht ansehen ›“ daneben, darunter das große Bild (`tf-stage`, am Handy randlos). Blöcke, die etwas zeigen (Technik, Kennzahlen, Preise, Ablauf, Demo, Karten, Abschluss), haben einen zentrierten Kopf (`BlockHeader center`). Lesetext (Fragen, Text, Formulare) bleibt linksbündig. Flächen: Weiß und Papierviolett im Wechsel, dazu einzelne tiefdunkle Abschnitte in Nachtviolett nur für Technik. Kacheln im Bento Raster (`blocks/Bento.tsx`, Klassen `tf-bento`, `tf-tile`) mit großen Zahlen, Radius 28 px, ohne Linien. Weiche große Radien (Tokens `--ds-radius-*`: 8, 12, 20, 28 px, Pille). Buttons sind Pillen, zweite Aktionen Links mit Pfeil („Mehr erfahren ›“, Icon `chevron-right`, ohne Unterstreichung, beim Zeigen unterstrichen). Links im Fließtext bleiben unterstrichen. Dezente Einblendung beim Scrollen über `data-reveal` und `tf-stage` (CSS `animation-timeline: view()`, nur Bewegung, keine Deckkraft, ohne Skript, aus bei `prefers-reduced-motion`).
 

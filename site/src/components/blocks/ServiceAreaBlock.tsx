@@ -60,14 +60,14 @@ export function ServiceAreaBlock({
       <div className="grid gap-10 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:items-start lg:gap-16">
         <div className="flex flex-col gap-6">
           {block.visual ? (
-            <Visual name={block.visual} ratio="3 / 2" frame="plankopf" sizes="(min-width: 1024px) 42rem, 100vw" className="tf-finder max-sm:hidden" placeholderTone="nacht" reveal />
+            <Visual name={block.visual} ratio="3 / 2" frame="plankopf" sizes="(min-width: 1024px) 42rem, 100vw" className="max-sm:hidden" placeholderTone="nacht" reveal />
           ) : (
             travel
           )}
         </div>
         <div className="lg:pt-2">
-          {/* Große Zahl aus site.config.ts (Anfahrt): zählt beim Eintritt einmal hoch. */}
-          {area.travel[0] ? (
+          {/* Große Zahl aus site.config.ts (Anfahrt), wo die Tabelle der Anfahrt nicht steht: zählt beim Eintritt einmal hoch. */}
+          {area.travel[0] && block.showTravelCosts === false ? (
             <div className="mb-8 border-b border-line pb-8">
               <p className="font-display text-[clamp(4rem,2.4rem+7vw,8.5rem)] leading-[0.82] font-black tracking-[-0.04em] text-ink">
                 <span data-count>{area.travel[0].toKm}</span>

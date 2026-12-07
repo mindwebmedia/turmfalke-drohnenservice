@@ -1,6 +1,6 @@
 import { siteConfig, SERVICE_IDS } from '@config';
 import type { BlockOf } from '@/content/types';
-import { Section } from '@/components/layout/Section';
+import { Label, Section } from '@/components/layout/Section';
 import { headingId } from '@/lib/heading-id';
 import { plainText } from '@/content/inline';
 import { Inline } from '@/components/ui/Inline';
@@ -47,7 +47,9 @@ function TrustWords({ block }: { block: BlockOf<'trust'> }) {
           <h2 id={headingId(block.title)} className="mb-head text-h2 text-ink">
             <Inline text={block.title} hyphens />
           </h2>
-        ) : null}
+        ) : (
+          <Label text="Auf einen Blick" className="mb-8 lg:mb-10" />
+        )}
         <ul>
           {items.map((item, index) => {
             const word = item.word ? plainText(item.word) : undefined;

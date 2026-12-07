@@ -111,7 +111,7 @@ function PageCarousel({ block, items }: { block: BlockOf<'pageList'>; items: Pag
               title={plainText(item.label)}
               large
               sizes="(min-width: 768px) 44vw, 80vw"
-              meta={price ? <PriceTag priceId={price} size="md" showVat={false} from inline /> : <span className="line-clamp-2 max-w-[30rem]">{item.teaser}</span>}
+              meta={price ? <PriceTag priceId={price} size="hero" showVat={false} from inline /> : <span className="line-clamp-2 max-w-[30rem]">{item.teaser}</span>}
             />
           );
         })}

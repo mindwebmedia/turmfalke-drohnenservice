@@ -24,6 +24,8 @@ Rangfolge bei Widersprüchen: Briefing, dann Leitfaden für Texte (Wortlaute), d
 
 ---
 
+> **Hinweis (07.12.2026):** Für Aussehen und Bewegung gilt die Fassung „Flugmodus“ (`redesign-flugmodus.md`): dunkle Seite, Signalgelb als laute Farbe, riesige Schrift, Scroll Szene. Sie geht diesem Dokument vor, wo sie widerspricht. Unverändert gelten hier: Schriften, Logo, Kennzeichnung der Bilder, Kontraste, die Regel „nie ein dauerhaft sichtbarer CTA“.
+
 ## 0. Kurzfassung
 
 **Leitidee: der ruhige Punkt.** Ein ruhiger Punkt über dem Objekt. Darunter wird die Fläche zum Messbild. Der Turmfalke steht im Rüttelflug an einer Stelle in der Luft. Von dort wird lesbar, was unten liegt: als Höhenlinie, Raster, Wärmebild, Punktwolke.

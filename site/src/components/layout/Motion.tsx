@@ -31,7 +31,7 @@ function hydrated(element: Element): boolean {
 /** Zerlegt eine Überschrift in Wörter mit eigener Maske und merkt je Wort die Zeile (--l), damit Zeilen nacheinander kommen. */
 function splitLines(element: HTMLElement): void {
   if (element.dataset.split || !hydrated(element)) return;
-  const label = (element.textContent ?? '').replace(/­/g, '').trim();
+  const label = (element.textContent ?? '').replace(/\u00ad/g, '').trim();
   const walker = document.createTreeWalker(element, NodeFilter.SHOW_TEXT);
   const texts: Text[] = [];
   while (walker.nextNode()) {
@@ -58,25 +58,59 @@ function splitLines(element: HTMLElement): void {
     }
     node.replaceWith(fragment);
   }
+  const tops = words.map((word) => word.parentElement?.offsetTop ?? 0);
   let line = -1;
   let top = Number.NEGATIVE_INFINITY;
-  for (const word of words) {
-    const offset = word.parentElement?.offsetTop ?? 0;
+  words.forEach((word, position) => {
+    const offset = tops[position] ?? 0;
     if (Math.abs(offset - top) > 6) {
       line += 1;
       top = offset;
     }
     word.style.setProperty('--l', String(Math.min(line, 6)));
-  }
+  });
   element.dataset.split = 'true';
   // Für Vorleseprogramme bleibt die Überschrift ein Stück Text.
   if (label && !element.hasAttribute('aria-label')) element.setAttribute('aria-label', label);
 }
 
+type Idle = (callback: (deadline?: { timeRemaining: () => number; didTimeout: boolean }) => void) => void;
+
+/** Arbeit in kleinen Stücken, wenn der Browser Luft hat. So entsteht beim Laden keine lange Aufgabe. */
+const whenIdle: Idle = (callback) => {
+  if (typeof window.requestIdleCallback === 'function') window.requestIdleCallback(callback, { timeout: 1200 });
+  else window.setTimeout(() => callback(), 60);
+};
+
 function reveals(): Cleanup {
   const items = Array.from(document.querySelectorAll<HTMLElement>('[data-reveal]:not([data-rv])'));
   if (items.length === 0) return noop;
   const seen = new WeakSet<Element>();
+  // Elemente unterhalb des Bildschirms warten hier, bis sie verborgen werden (in kleinen Stücken, siehe whenIdle).
+  const queue: HTMLElement[] = [];
+  let stopped = false;
+  let pumping = false;
+  const pump = (deadline?: { timeRemaining: () => number; didTimeout: boolean }) => {
+    pumping = false;
+    if (stopped) return;
+    let budget = 3;
+    while (queue.length > 0 && budget > 0 && (!deadline || deadline.didTimeout || deadline.timeRemaining() > 8)) {
+      const element = queue.shift();
+      if (!element || element.dataset.rv) continue;
+      // Schon im Bild angekommen, bevor wir so weit waren: bleibt einfach stehen.
+      if (element.getBoundingClientRect().top < window.innerHeight) {
+        element.dataset.rv = 'done';
+        continue;
+      }
+      if (element.dataset.reveal === 'lines') splitLines(element);
+      element.dataset.rv = 'wait';
+      budget -= 1;
+    }
+    if (queue.length > 0 && !pumping) {
+      pumping = true;
+      whenIdle(pump);
+    }
+  };
   const observer = new IntersectionObserver(
     (entries) => {
       for (const entry of entries) {
@@ -89,25 +123,32 @@ function reveals(): Cleanup {
           element.dataset.rv = 'done';
           observer.unobserve(element);
         } else if (first) {
-          if (element.dataset.reveal === 'lines') splitLines(element);
-          element.dataset.rv = 'wait';
+          queue.push(element);
         } else if (entry.isIntersecting || top < 0) {
-          element.dataset.rv = 'in';
+          // Nur was vorher verborgen wurde, blendet ein. Alles andere gilt als gezeigt.
+          element.dataset.rv = element.dataset.rv === 'wait' ? 'in' : 'done';
           observer.unobserve(element);
         }
+      }
+      if (queue.length > 0 && !pumping) {
+        pumping = true;
+        whenIdle(pump);
       }
     },
     { rootMargin: '0px 0px -8% 0px' },
   );
   items.forEach((element) => observer.observe(element));
-  return () => observer.disconnect();
+  return () => {
+    stopped = true;
+    observer.disconnect();
+  };
 }
 
 function progress(): Cleanup {
   const root = document.documentElement;
+  // html[data-fx='js'] erzwingt den Weg per Skript (nur zum Prüfen). Sonst entscheidet der Browser.
   const native = typeof CSS !== 'undefined' && CSS.supports('animation-timeline: view()') && root.dataset.fx !== 'js';
   if (native) return noop;
-  root.dataset.fx = 'js';
   const items = Array.from(document.querySelectorAll<HTMLElement>('[data-fx]'));
   if (items.length === 0) return noop;
   const active = new Set<HTMLElement>();
@@ -277,7 +318,6 @@ export function Motion() {
   // Einblendungen, Fortschritt und Zahlen: je Seite neu, kurz nach dem Hydrieren (die Blöcke hydrieren einzeln).
   useEffect(() => {
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || typeof IntersectionObserver === 'undefined') return;
-    document.documentElement.dataset.motion = 'on';
     const cleanups: Cleanup[] = [progress()];
     const timer = window.setTimeout(() => {
       cleanups.push(reveals(), counters());

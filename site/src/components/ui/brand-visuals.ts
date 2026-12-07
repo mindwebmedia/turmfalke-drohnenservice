@@ -1042,7 +1042,8 @@ export function bericht(opts: VisualOptions = {}): string {
   s += plan(x + 14, y0 + 94, 122, 56, true);
   s += bar(x + 14, y0 + 160, 110, p.lineStrong) + bar(x + 14, y0 + 169, 96) + bar(x + 14, y0 + 178, 70);
   s += `<rect x="${x + 14}" y="${y0 + 189}" width="74" height="15" fill="${p.danger}"/>` + txt(x + 51, y0 + 200, 'Zuerst prüfen', { size: 11, weight: 700, fill: p.white, anchor: 'middle' });
-  return wrap(s, t, opts, 'Beispiel: drei Seiten eines Flugbefunds mit Deckblatt, Prioritätenliste und Befund');
+  // Die Seiten bleiben helles Papier. Im Ton Nacht liegen sie auf Nachtviolett (Fassung Flugmodus), sonst auf hellem Grund.
+  return wrap(s, opts.tone === 'nacht' ? { ...t, bg: p.night } : t, opts, 'Beispiel: drei Seiten eines Flugbefunds mit Deckblatt, Prioritätenliste und Befund');
 }
 
 export const VISUAL_FUNCTIONS = { hoehenlinien, modulraster, punktwolke, dachaufsicht, flugraster, gelaendeschnitt, einsatzgebiet, dreiSichten, drohne, bericht } as const;

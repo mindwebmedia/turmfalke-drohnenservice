@@ -131,8 +131,8 @@ export function Hud({ scene = false }: { scene?: boolean }) {
 const mix = (a: number, b: number, t: number) => a + (b - a) * t;
 
 /**
- * Wärmebild Ebene der Scroll Szene: ein kleines Canvas über dem Foto. Sobald das Foto geladen ist und der Browser Luft hat,
- * wird es einmal verkleinert gezeichnet und Bildpunkt für Bildpunkt über seine Helligkeit auf die Wärmebild Skala gelegt
+ * Wärmebild Ebene der Scroll Szene: ein kleines Canvas über dem Foto. Beim ersten Scrollen (nicht schon beim Laden)
+ * wird das Foto einmal verkleinert gezeichnet und Bildpunkt für Bildpunkt über seine Helligkeit auf die Wärmebild Skala gelegt
  * (Tokens --ds-color-thermal-1 bis -5). Dunkle Flächen wie Solarmodule erscheinen warm, helle kühl: ein Farbeffekt, keine
  * Messung. Die kleine Auflösung macht das Bild weich wie ein Wärmebild. Ohne Skript oder mit reduzierter Bewegung bleibt
  * die Ebene leer und unsichtbar.
@@ -145,16 +145,14 @@ export function ThermalLayer() {
     const photo = target?.parentElement?.querySelector('img');
     if (!target || !photo || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     let cancelled = false;
-    const draw = () => {
-      if (cancelled || !photo.naturalWidth) return;
-      const width = 420;
-      const height = Math.round((width * photo.naturalHeight) / photo.naturalWidth);
+    const paint = (source: CanvasImageSource, width: number, height: number) => {
+      if (cancelled) return;
       target.width = width;
       target.height = height;
       const context = target.getContext('2d', { willReadFrequently: true });
       if (!context) return;
       try {
-        context.drawImage(photo, 0, 0, width, height);
+        context.drawImage(source, 0, 0, width, height);
         const image = context.getImageData(0, 0, width, height);
         const style = getComputedStyle(document.documentElement);
         // Stützfarben aus den Tokens lesen: über eine 1×1 Fläche wird jedes Farbformat zu Zahlen.
@@ -178,12 +176,15 @@ export function ThermalLayer() {
           table[index * 3 + 1] = mix(from[1], to[1], t);
           table[index * 3 + 2] = mix(from[2], to[2], t);
         }
+        // Helligkeit (0 bis 255) zu Stelle in der Farbtabelle. Umgekehrt und gestreckt: dunkle Flächen warm, helle kühl.
+        const slots = new Uint16Array(256);
+        for (let light = 0; light < 256; light += 1) {
+          const heat = Math.min(1, Math.max(0, (1 - light / 255) * 1.2 - 0.08));
+          slots[light] = Math.round(Math.pow(heat, 1.15) * 255) * 3;
+        }
         const pixels = image.data;
         for (let index = 0; index < pixels.length; index += 4) {
-          const light = (0.2126 * pixels[index]! + 0.7152 * pixels[index + 1]! + 0.0722 * pixels[index + 2]!) / 255;
-          // Umgekehrt und gestreckt: dunkle Flächen warm, helle kühl, Mitteltöne mit mehr Zeichnung.
-          const heat = Math.min(1, Math.max(0, (1 - light) * 1.5 - 0.14));
-          const slot = Math.round(Math.pow(heat, 0.85) * 255) * 3;
+          const slot = slots[(54 * pixels[index]! + 183 * pixels[index + 1]! + 19 * pixels[index + 2]!) >> 8]!;
           pixels[index] = table[slot]!;
           pixels[index + 1] = table[slot + 1]!;
           pixels[index + 2] = table[slot + 2]!;
@@ -194,15 +195,34 @@ export function ThermalLayer() {
         // Ohne Zugriff auf die Bildpunkte bleibt die Ebene leer. Die Szene läuft ohne Wärmebild weiter.
       }
     };
-    const schedule = () => {
-      if (typeof window.requestIdleCallback === 'function') window.requestIdleCallback(draw, { timeout: 2500 });
-      else window.setTimeout(draw, 600);
+    const draw = () => {
+      if (cancelled || !photo.naturalWidth || target.dataset.ready) return;
+      const width = 384;
+      const height = Math.round((width * photo.naturalHeight) / photo.naturalWidth);
+      // Verkleinern möglichst abseits des Hauptfadens (createImageBitmap), sonst direkt zeichnen.
+      if (typeof window.createImageBitmap === 'function') {
+        window
+          .createImageBitmap(photo, { resizeWidth: width, resizeHeight: height, resizeQuality: 'medium' })
+          .then((bitmap) => paint(bitmap, width, height))
+          .catch(() => paint(photo, width, height));
+      } else {
+        paint(photo, width, height);
+      }
     };
-    if (photo.complete && photo.naturalWidth) schedule();
-    else photo.addEventListener('load', schedule, { once: true });
+    // Erst beim ersten Scrollen, Tippen oder Tastendruck: beim Laden der Seite kostet das Wärmebild nichts.
+    const events = ['scroll', 'pointerdown', 'keydown', 'touchstart'] as const;
+    const start = () => {
+      events.forEach((name) => window.removeEventListener(name, start));
+      if (photo.complete && photo.naturalWidth) draw();
+      else photo.addEventListener('load', draw, { once: true });
+    };
+    events.forEach((name) => window.addEventListener(name, start, { passive: true, once: true }));
+    // Seite wurde schon gescrollt geladen (Zurück im Browser): sofort vorbereiten.
+    if (window.scrollY > 0) start();
     return () => {
       cancelled = true;
-      photo.removeEventListener('load', schedule);
+      events.forEach((name) => window.removeEventListener(name, start));
+      photo.removeEventListener('load', draw);
     };
   }, []);
 
