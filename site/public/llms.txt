@@ -1,6 +1,6 @@
 # Turmfalke Drohnenservice
 
-> Aus einem Flug wird eine Entscheidung. Drohnenservice für Unternehmen und Hausbesitzer im Saarland und in Rheinland-Pfalz: Wärmebild, Zoom und 3D Vermessung in einem Einsatz, Bericht mit Prioritäten, Festpreis vor dem Flug.
+> Schäden finden, Flächen vermessen, Baustellen dokumentieren. Drohnenservice für Unternehmen und Hausbesitzer im Saarland und in Rheinland-Pfalz: Wärmebild, Detailaufnahmen und 3D Vermessung in einem Einsatz, Bericht mit Prioritäten, Festpreis vor dem Flug.
 
 - Basis: Ottweiler (Landkreis Neunkirchen, Saarland)
 - Einsatzgebiet: Saarland und Rheinland-Pfalz. Anfahrt bis 50 km ab Ottweiler im Festpreis enthalten.
@@ -26,14 +26,14 @@
 
 - [Alle Drohnen Dienstleistungen](https://www.turmfalke-drohnenservice.de/leistungen): Zehn Drohnen Dienstleistungen im Saarland und in Rheinland-Pfalz: Thermografie, Inspektion, Vermessung, 3D Modell und Luftaufnahmen. Jede mit Preis.
 - [PV Thermografie ab 399 €](https://www.turmfalke-drohnenservice.de/leistungen/pv-thermografie): PV Thermografie im Saarland und in Rheinland-Pfalz: Wärmebild mit Liste auffälliger Module. Bis 30 kWp 399 € inkl. USt., bis 100 kWp 690 € netto.
-- [Dachinspektion Drohne im Saarland](https://www.turmfalke-drohnenservice.de/leistungen/dachinspektion): Dachinspektion mit Drohne im Saarland und in Rheinland-Pfalz: Zoomaufnahmen von Dach und Fassade, Bericht mit Prioritäten. Festpreis vor dem Flug.
+- [Dachinspektion Drohne im Saarland](https://www.turmfalke-drohnenservice.de/leistungen/dachinspektion): Dachinspektion mit Drohne im Saarland und in Rheinland-Pfalz: Detailaufnahmen von Dach und Fassade, Bericht mit Prioritäten. Festpreis vor dem Flug.
 - [Gebäudethermografie im Saarland](https://www.turmfalke-drohnenservice.de/leistungen/gebaeudethermografie): Gebäudethermografie im Saarland und in Rheinland-Pfalz: Wärmebilder von Dach und Fassade in der Heizperiode. Bericht mit Hinweisen, Festpreis vor dem Flug.
 - [Drohnenvermessung ab 790 € netto](https://www.turmfalke-drohnenservice.de/leistungen/drohnenvermessung): Drohnenvermessung im Saarland und in Rheinland-Pfalz: Aufmaß, Orthofoto, Punktwolke und Volumen. Paket Aufmaß und 3D Modell für 790 € netto.
 - [3D Modell Gebäude ab 790 € netto](https://www.turmfalke-drohnenservice.de/leistungen/3d-modell): 3D Modell vom Gebäude im Saarland und in Rheinland-Pfalz: Bestand zum Messen im Online Viewer, Grundlage für den digitalen Zwilling. Ab 790 € netto.
 - [Baudokumentation mit Drohne](https://www.turmfalke-drohnenservice.de/leistungen/baudokumentation): Baudokumentation mit Drohne im Saarland und in Rheinland-Pfalz: Orthofoto, Vergleich zum Vormonat, Film. Baustellen Abo für 490 € netto im Monat.
 - [3D Visualisierung und Animation](https://www.turmfalke-drohnenservice.de/leistungen/3d-visualisierung): 3D Visualisierung im Saarland und in Rheinland-Pfalz: Ihr Bauvorhaben im 3D Scan der echten Umgebung, fünf Ansichten nach Ihren Plänen. Ab 1.900 € netto.
 - [Luftaufnahmen mit Drohne und Film](https://www.turmfalke-drohnenservice.de/leistungen/luftaufnahmen): Luftaufnahmen mit Drohne im Saarland und in Rheinland-Pfalz: Fotos und Film für Website, Vertrieb und Stellenanzeigen. Fotopaket ab 390 € netto.
-- [Drohneninspektion ab 890 € netto](https://www.turmfalke-drohnenservice.de/leistungen/industrieinspektion): Drohneninspektion im Saarland und in Rheinland-Pfalz: Hallendach, Fassade, Schornstein und Rohrbrücke mit Zoom und Wärmebild. Je Einsatz ab 890 € netto.
+- [Drohneninspektion ab 890 € netto](https://www.turmfalke-drohnenservice.de/leistungen/industrieinspektion): Drohneninspektion im Saarland und in Rheinland-Pfalz: Hallendach, Fassade, Schornstein und Rohrbrücke in Bild und Wärmebild. Je Einsatz ab 890 € netto.
 - [Kitzrettung mit Drohne](https://www.turmfalke-drohnenservice.de/leistungen/wild-und-landwirtschaft): Kitzrettung mit Drohne im Saarland und in Rheinland-Pfalz: im Ehrenamt, kostenlos, nach Verfügbarkeit. Wildschaden Doku bis 5 Hektar für 390 € netto.
 
 ## Branchen
@@ -79,11 +79,11 @@
 
 ## Unternehmen und Preise
 
-- [Turmfalke Drohnenservice: Saarland und Rheinland-Pfalz](https://www.turmfalke-drohnenservice.de/): Drohnenservice im Saarland und in Rheinland-Pfalz: Wärmebild, Zoom und 3D Vermessung in einem Einsatz. Bericht mit Prioritäten, Festpreis vor dem Flug.
+- [Turmfalke Drohnenservice: Saarland und Rheinland-Pfalz](https://www.turmfalke-drohnenservice.de/): Drohnenservice im Saarland und in Rheinland-Pfalz: Schäden an Dach und Solaranlage finden, Gebäude vermessen. Bericht mit Prioritäten und Festpreis.
 - [Drohnenservice Preise und Rechner](https://www.turmfalke-drohnenservice.de/preise): Was ein Drohneneinsatz kostet: alle Festpreise, Rechner für den Richtpreis und Kosten der Anfahrt. Preise netto zzgl. USt, für Privatkunden inklusive.
 - [Beispiele: Bericht und Ergebnisse](https://www.turmfalke-drohnenservice.de/projekte): So sehen die Ergebnisse aus: Beispielbericht, Wärmebild und 3D Modell zum Ansehen. Alle Abbildungen sind als Beispiel gekennzeichnet, keine Kundenprojekte.
-- [Thermografie Drohne: Technik](https://www.turmfalke-drohnenservice.de/technik): Womit wir fliegen und messen: Wärmebild mit 1280 × 1024 Pixeln, drei Kameras mit 50 Megapixeln, RTK Positionierung. Herstellerangaben, kurz erklärt.
-- [Über uns: Drohnenpilot Saarland](https://www.turmfalke-drohnenservice.de/ueber-uns): Wer hinter dem Drohnenservice aus Ottweiler steht: zwei Ansprechpartner, eine Agentur im Rücken und eine neue Sparte, die Befunde statt Bilderflut liefert.
+- [Thermografie Drohne: Technik](https://www.turmfalke-drohnenservice.de/technik): Was unsere Thermografie Drohne kann: Wärmebilder von PV Anlage und Gebäude, Detailaufnahmen ohne Gerüst, Aufmaß und 3D Modell. Mit technischen Daten.
+- [Über uns: Drohnenpilot Saarland](https://www.turmfalke-drohnenservice.de/ueber-uns): Wer hinter dem Drohnenservice aus Ottweiler steht: zwei Ansprechpartner und eine Agentur für Marketing, Film und Web. Festpreis und Bericht je Flug.
 - [Drohnenservice Partner Abo](https://www.turmfalke-drohnenservice.de/partner): Drohnenservice im Abo für Dachdecker, Solarteure und Hausverwaltungen: 2 oder 4 Einsätze im Monat mit Bericht. Ab 890 € netto im Monat.
 - [Kontakt und Rückruf](https://www.turmfalke-drohnenservice.de/kontakt): So erreichen Sie den Drohnenservice in Ottweiler: Telefon, E-Mail oder Rückruf zur Wunschzeit. Antwort am selben Werktag bei Anfragen bis 15 Uhr.
 - [Preis berechnen und anfragen](https://www.turmfalke-drohnenservice.de/anfrage): In vier Schritten zum Richtpreis für Ihren Drohneneinsatz im Saarland und in Rheinland-Pfalz. Kontaktdaten erst am Ende, Festpreis vor dem Flug.

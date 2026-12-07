@@ -71,7 +71,7 @@
           "type": "ul",
           "items": [
             "Prüfung von Standort und Luftraum vor dem Flug",
-            "Flug mit der Technik, die das Paket braucht: Wärmebild, Zoom oder Vermessung",
+            "Flug mit der Technik, die das Paket braucht: Wärmebild, Detailaufnahmen oder Vermessung",
             "Auswertung der Aufnahmen",
             "Flugbefund als PDF bei allen Paketen mit Bericht",
             "Zugang zum Online Viewer",
@@ -132,7 +132,7 @@
     },
     {
       "type": "cta",
-      "title": "Ihr Objekt, Ihr Preis: in vier Schritten zum Festpreis",
+      "title": "In vier Schritten zum Festpreis",
       "text": "Leistung wählen, Objekt beschreiben, Ort und Zeitraum nennen. Dann sehen Sie den Richtpreis und fordern den Festpreis an.",
       "bullets": ["Unverbindlich und kostenlos", "Antwort am selben Werktag"],
       "primary": { "label": "Preis berechnen", "href": "/anfrage", "intent": "calculator" },

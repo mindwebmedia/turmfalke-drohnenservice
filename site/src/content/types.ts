@@ -30,6 +30,8 @@ export interface PageSummary {
   label: string;
   /** Kurztext für Karten. */
   teaser: string;
+  /** Ergebnis für den Kunden in einer kurzen Zeile (nur Leistungen, aus site.config.ts). */
+  benefit?: string;
   visual?: string;
   priceFrom?: string;
   icon?: string;

@@ -33,7 +33,7 @@
       "title": "Drohnenservice in Trier: Dach, Aufmaß und Luftaufnahmen",
       "intro": "Alte Bausubstanz, Hanglagen und Weinbau prägen die Aufgaben in Trier.",
       "items": [
-        { "icon": "roof", "title": "Dachinspektion", "text": "Für Altbauten, an denen ein Gerüst aufwendig ist: Dach und Fassade in Zoomaufnahmen. Ab {preis:dach-check} für Gebäude bis 500 m² Dachfläche.", "href": "/leistungen/dachinspektion", "linkLabel": "Zur Dachinspektion" },
+        { "icon": "roof", "title": "Dachinspektion", "text": "Für Altbauten, an denen ein Gerüst aufwendig ist: Dach und Fassade in Detailaufnahmen. Ab {preis:dach-check} für Gebäude bis 500 m² Dachfläche.", "href": "/leistungen/dachinspektion", "linkLabel": "Zur Dachinspektion" },
         { "icon": "ruler", "title": "Drohnenvermessung", "text": "Bestand und Gelände am Hang als 3D Modell mit Orthofoto, dem maßhaltigen Luftbild. Ab {preis:aufmass-3d} für ein Gebäude oder bis 1 Hektar.", "href": "/leistungen/drohnenvermessung", "linkLabel": "Zur Drohnenvermessung" },
         { "icon": "camera", "title": "Luftaufnahmen", "text": "Fotos und Film für Weingüter, Hotels und Betriebe, in Absprache mit dem Eigentümer. Ab {preis:luftaufnahmen-foto} für das Fotopaket.", "href": "/leistungen/luftaufnahmen", "linkLabel": "Zu den Luftaufnahmen" }
       ],

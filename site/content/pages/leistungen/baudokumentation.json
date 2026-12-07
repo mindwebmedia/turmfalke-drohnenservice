@@ -285,35 +285,35 @@
     {
       "type": "tech",
       "tone": "muted",
-      "title": "Technik für die Baudokumentation in Kürze",
-      "intro": "Geflogen wird mit der DJI Matrice 5T.",
+      "title": "Was die Drohne für die Baudokumentation kann",
+      "intro": "Jeder Flug folgt derselben Route. So lassen sich die Stände Monat für Monat vergleichen.",
       "groups": [
         {
           "specs": [
             {
-              "label": "RTK Positionierung",
-              "value": "1 cm + 1 ppm in der Lage",
-              "note": "Die Drohne trifft bei jedem Termin dieselbe Route. Das macht die Stände vergleichbar."
+              "label": "Gleiche Route",
+              "value": "Jeder Monat aus demselben Blickwinkel",
+              "note": "Die Drohne fliegt die gespeicherte Route mit RTK Positionierung nach."
             },
             {
-              "label": "Weitwinkelkamera",
-              "value": "50 Megapixel, 23,5 mm",
-              "note": "Scharfe Übersicht als Grundlage für das Orthofoto."
+              "label": "Übersicht",
+              "value": "Scharfes Luftbild der ganzen Baustelle",
+              "note": "Grundlage für das maßhaltige Orthofoto."
             },
             {
               "label": "Video",
-              "value": "4K mit 30 Bildern je Sekunde",
-              "note": "Material für den kurzen Film je Flug."
+              "value": "Kurzer Film von jedem Flug in 4K",
+              "note": "Für Bauherren, Vertrieb und die eigene Dokumentation."
             },
             {
-              "label": "Hinderniserkennung",
-              "value": "rotierendes LiDAR und Millimeterwellenradar",
-              "note": "Sicherheit im Flug neben Kran und Gerüst. Es ist kein Vermessungs LiDAR."
+              "label": "Sicherheit im Flug",
+              "value": "Die Drohne erkennt Kran und Gerüst",
+              "note": "Hinderniserkennung mit LiDAR und Radar. Es ist kein Vermessungs LiDAR."
             }
           ]
         }
       ],
-      "note": "Herstellerangaben, abgerufen am 03.12.2026. Alle Werte stehen auf der Seite [Technik](/technik)."
+      "note": "Technische Daten der Kameras stehen auf der Seite [Technik](/technik)."
     },
     {
       "type": "useCases",

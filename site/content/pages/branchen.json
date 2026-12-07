@@ -2,7 +2,7 @@
   "_note": "Übersicht der Branchen (Copy Agent Branchen). Die Karten kommen automatisch aus den zehn Branchenseiten (Kurzname aus site.config.ts, Kurztext aus dem Feld teaser der jeweiligen Seite). Die Tabelle nennt je Branche eine typische Aufgabe und ein passendes Paket mit Preis aus site.config.ts. Sie behauptet nicht, dass ein Paket häufig gebucht wird (die Sparte ist neu). Recherche zu allen Branchen: 03_content/research-branchen.md.",
   "type": "hub",
   "label": "Branchen",
-  "teaser": "Zehn Branchen, zehn Einstiege: typische Einsätze, Rechenbeispiel und häufige Fragen für Ihren Betrieb.",
+  "teaser": "Für jede Branche: typische Einsätze, ein Rechenbeispiel und die häufigsten Fragen.",
   "seo": {
     "title": "Drohnenservice nach Branchen | {marke}",
     "description": "Drohnenservice nach Branchen im Saarland und in Rheinland-Pfalz: typische Einsätze, Rechenbeispiele und Festpreise für zehn Branchen.",
@@ -11,9 +11,9 @@
   },
   "hero": {
     "eyebrow": "Branchen",
-    "h1": "Drohnenservice nach Branchen: zehn Einstiege für Ihren Betrieb",
-    "sub": "Jede Branche stellt eine andere Frage an denselben Flug. Der Drohnenservice nach Branchen zeigt, welche Einsätze zu Ihren Aufgaben passen und was sie kosten.",
-    "bullets": ["Zehn Branchen mit Rechenbeispiel", "Festpreis vor dem Flug", "Saarland und Rheinland-Pfalz"],
+    "h1": "Drohnenservice nach Branchen: Einsätze für Ihren Betrieb",
+    "sub": "Wählen Sie Ihre Branche. Der Drohnenservice nach Branchen zeigt, welche Einsätze zu Ihren Aufgaben passen und was sie kosten.",
+    "bullets": ["Rechenbeispiel für jede Branche", "Festpreis vor dem Flug", "Saarland und Rheinland-Pfalz"],
     "primaryCta": { "label": "Preis berechnen", "href": "/anfrage", "intent": "calculator" },
     "secondaryCta": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" },
     "visual": "hero-branchen",
@@ -23,7 +23,7 @@
     {
       "type": "pageList",
       "id": "alle-branchen",
-      "title": "Drohnenservice für zehn Branchen: Wählen Sie Ihren Einstieg",
+      "title": "Branchen",
       "intro": "Jede Seite nennt die Aufgaben der Branche, typische Einsätze, ein Rechenbeispiel und die häufigsten Fragen.",
       "source": "industries",
       "layout": "cards"
@@ -56,11 +56,11 @@
     },
     {
       "type": "benefits",
-      "title": "Was jede Branche von einem Flug hat",
+      "title": "Das bekommen Sie in jeder Branche",
       "items": [
         { "icon": "report", "title": "Unterlagen zum Weitergeben", "text": "Der Flugbefund ist ein Bericht mit Bild, Lage und Priorität je Befund. Sie geben ihn an Kunden, Eigentümer, Rat oder Versicherung weiter." },
         { "icon": "briefcase", "title": "Das Fachurteil bleibt bei Ihnen", "text": "Wir liefern Bilder, Maße und Befunde. Die fachliche Bewertung treffen Sie oder Ihr Fachbetrieb, denn der Bericht ist kein Sachverständigengutachten." },
-        { "icon": "layers", "title": "Ein Flug, drei Sichten", "text": "Wärmebild, Zoom und 3D Vermessung lassen sich in einem Einsatz verbinden. Das spart einen zweiten Termin." },
+        { "icon": "layers", "title": "Mehrere Ergebnisse aus einem Flug", "text": "Wärmebild, Detailaufnahmen und 3D Vermessung lassen sich in einem Einsatz verbinden. Das spart einen zweiten Termin." },
         { "icon": "price", "title": "Festpreis vor dem Flug", "text": "Sie erhalten den Festpreis schriftlich, bevor wir fliegen. Er gilt für den vereinbarten Umfang." }
       ],
       "cta": { "label": "Preis berechnen", "href": "/anfrage", "intent": "calculator" }

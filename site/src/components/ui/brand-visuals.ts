@@ -906,7 +906,7 @@ export function einsatzgebiet(opts: VisualOptions = {}): string {
   return wrap(s, t, opts, 'Grafik: Lage von Ottweiler und der Kernorte im Saarland und in Rheinland-Pfalz, mit Gradnetz');
 }
 
-/* ================= 8. Drei Sichten: ein Dach als Zoom, Wärmebild und 3D Aufmaß ================= */
+/* ================= 8. Drei Sichten: ein Dach als Detailaufnahme, Wärmebild und 3D Aufmaß ================= */
 export function dreiSichten(opts: VisualOptions = {}): string {
   const hell = tone({ ...opts, tone: 'hell' });
   const nacht = tone({ ...opts, tone: 'nacht' });
@@ -927,7 +927,7 @@ export function dreiSichten(opts: VisualOptions = {}): string {
     s += mass(418, 376, 560, 376, '14,2 m', hell);
     (
       [
-        ['Zoom', 14, hell],
+        ['Detail', 14, hell],
         ['Wärmebild', 214, nacht],
         ['3D Aufmaß', 414, hell],
       ] as const
@@ -936,7 +936,7 @@ export function dreiSichten(opts: VisualOptions = {}): string {
       s += `<rect class="tf-l" x="${x}" y="12" width="${f(w)}" height="24" fill="${tt.night ? nacht.p.white : hell.p.ink}"/>` + txt(x + 9, 29, label, { size: 14, weight: 700, fill: tt.night ? nacht.p.night : hell.p.white });
     });
   }
-  return wrap(s, hell, opts, 'Beispiel: dasselbe Hallendach als Zoomaufnahme, als Wärmebild und als 3D Aufmaß');
+  return wrap(s, hell, opts, 'Beispiel: dasselbe Hallendach als Detailaufnahme, als Wärmebild und als 3D Aufmaß');
 }
 
 /* ================= 9. Eigene Drohne (Ringrahmen): Draufsicht und Seitenansicht ================= */

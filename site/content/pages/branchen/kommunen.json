@@ -36,7 +36,7 @@
       "id": "einsaetze",
       "title": "Typische Einsätze der Drohne für Liegenschaften und Bauamt",
       "items": [
-        { "icon": "roof", "title": "Dächer öffentlicher Gebäude", "text": "Zoomaufnahmen von Deckung, Abdichtung, Entwässerung und Fassade. Der Bericht nennt, was zuerst zu prüfen ist.", "href": "/leistungen/dachinspektion", "linkLabel": "Zur Dachinspektion" },
+        { "icon": "roof", "title": "Dächer öffentlicher Gebäude", "text": "Detailaufnahmen von Deckung, Abdichtung, Entwässerung und Fassade. Der Bericht nennt, was zuerst zu prüfen ist.", "href": "/leistungen/dachinspektion", "linkLabel": "Zur Dachinspektion" },
         { "icon": "ruler", "title": "Flächen und Haufwerke", "text": "Sportplatz, Friedhof, Bauhof oder Erdlager als Orthofoto und 3D Modell mit Volumen.", "href": "/leistungen/drohnenvermessung", "linkLabel": "Zur Drohnenvermessung" },
         { "icon": "thermal", "title": "Wärmebild von Schule und Rathaus", "text": "In der Heizperiode zeigen Wärmebilder, wo die Gebäudehülle auffällig ist. Eine Energieberatung ersetzen sie nicht.", "href": "/leistungen/gebaeudethermografie", "linkLabel": "Zur Gebäudethermografie" },
         { "icon": "construction", "title": "Kommunale Baustellen", "text": "Ein Flug im Monat hält den Bautenstand von Kita, Halle oder Feuerwehrhaus für Bauamt und Rat fest.", "href": "/leistungen/baudokumentation", "linkLabel": "Zur Baudokumentation" },

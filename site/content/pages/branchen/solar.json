@@ -37,7 +37,7 @@
       "title": "Typische Einsätze, wenn Sie eine PV Anlage prüfen lassen",
       "items": [
         { "icon": "thermal", "title": "Wärmebild der laufenden Anlage", "text": "Thermografie bei Sonne im laufenden Betrieb. Auffällige Module, Zellstränge und Zellen stehen mit Bild und Lage im Bericht.", "href": "/leistungen/pv-thermografie", "linkLabel": "Zur PV Thermografie" },
-        { "icon": "zoom", "title": "Sichtkontrolle nach Sturm", "text": "Der Leitfaden VdS 3145 nennt nach Sturm oder Gewitter eine Sichtkontrolle. Zoomaufnahmen zeigen Module, Halterungen und Dach.", "href": "/leistungen/dachinspektion", "linkLabel": "Zur Dachinspektion" },
+        { "icon": "zoom", "title": "Sichtkontrolle nach Sturm", "text": "Der Leitfaden VdS 3145 nennt nach Sturm oder Gewitter eine Sichtkontrolle. Detailaufnahmen zeigen Module, Halterungen und Dach.", "href": "/leistungen/dachinspektion", "linkLabel": "Zur Dachinspektion" },
         { "icon": "ruler", "title": "Dachaufmaß vor der Planung", "text": "Dachflächen und Dachaufbauten messen Sie im 3D Modell nach, bevor Sie Belegung und Angebot planen.", "href": "/leistungen/drohnenvermessung", "linkLabel": "Zur Drohnenvermessung" },
         { "icon": "camera", "title": "Bilder der fertigen Anlage", "text": "Luftaufnahmen der fertigen Anlage für die Übergabe, Ihre Website und das nächste Angebot.", "href": "/leistungen/luftaufnahmen", "linkLabel": "Zu den Luftaufnahmen" }
       ],

@@ -75,7 +75,9 @@ interface BlockHeaderProps {
  */
 export function BlockHeader({ eyebrow, label, title, intro, center = false, className }: BlockHeaderProps) {
   if (!eyebrow && !title && !intro) return null;
-  const tag = eyebrow ?? label;
+  // Sagt die Überschrift schon dasselbe wie die Überzeile (zum Beispiel „Leistungen“), entfällt die Überzeile.
+  const base = eyebrow ?? label;
+  const tag = base && title && base.trim().toLowerCase() === title.trim().toLowerCase() ? undefined : base;
   return (
     <header className={cn('tf-head mb-head', center ? 'tf-head--wide' : 'max-w-[46rem]', className)}>
       <div className="min-w-0">

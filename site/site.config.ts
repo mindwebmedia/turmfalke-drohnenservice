@@ -167,6 +167,8 @@ export type ArticleId = (typeof articles)[number];
 interface ServiceDef {
   /** Kurzname für Navigation, Karten und Brotkrumen. */
   label: string;
+  /** Ergebnis für den Kunden in einer kurzen Zeile, steht auf den Karten unter dem Namen. Bis 44 Zeichen. */
+  benefit: string;
   /** Icon Name aus src/content/icons.ts. */
   icon: string;
   /** „ab“ Preis der Leistung. */
@@ -181,6 +183,7 @@ interface ServiceDef {
 const services = {
   'pv-thermografie': {
     label: 'PV Thermografie',
+    benefit: 'Auffällige Solarmodule finden',
     articles: ['pv-thermografie-kosten', 'pv-anlage-pruefen-wann-wie-oft', 'drohne-wohngebiet-datenschutz', 'drohnenflug-regeln-saarland-rheinland-pfalz'],
     icon: 'solar',
     priceFrom: 'pv-check-privat',
@@ -203,6 +206,7 @@ const services = {
   },
   'dachinspektion': {
     label: 'Dachinspektion',
+    benefit: 'Schäden am Dach sehen, ohne Gerüst',
     articles: ['dachinspektion-drohne-kosten', 'drohne-wohngebiet-datenschutz', 'waermebildkamera-leihen-oder-beauftragen', 'drohnenflug-regeln-saarland-rheinland-pfalz'],
     icon: 'roof',
     priceFrom: 'dach-check',
@@ -223,6 +227,7 @@ const services = {
   },
   'gebaeudethermografie': {
     label: 'Gebäudethermografie',
+    benefit: 'Wärmeverluste am Gebäude sichtbar machen',
     articles: ['gebaeudethermografie-innen-oder-aussen', 'waermebildkamera-leihen-oder-beauftragen', 'dachinspektion-drohne-kosten'],
     icon: 'thermal',
     priceFrom: 'waerme-check',
@@ -231,6 +236,7 @@ const services = {
   },
   'drohnenvermessung': {
     label: 'Drohnenvermessung',
+    benefit: 'Dach, Grundstück und Baustelle aufmessen',
     articles: ['drohnenvermessung-genauigkeit-kosten', 'drohnenflug-regeln-saarland-rheinland-pfalz'],
     icon: 'ruler',
     priceFrom: 'aufmass-3d',
@@ -251,6 +257,7 @@ const services = {
   },
   '3d-modell': {
     label: '3D Modell',
+    benefit: 'Ihr Gebäude als 3D Modell im Browser',
     articles: ['drohnenvermessung-genauigkeit-kosten', 'drohnenflug-regeln-saarland-rheinland-pfalz'],
     icon: 'cube',
     priceFrom: 'aufmass-3d',
@@ -271,6 +278,7 @@ const services = {
   },
   'baudokumentation': {
     label: 'Baudokumentation',
+    benefit: 'Baufortschritt jeden Monat belegen',
     articles: ['drohnenvermessung-genauigkeit-kosten', 'drohne-wohngebiet-datenschutz', 'drohnenflug-regeln-saarland-rheinland-pfalz'],
     icon: 'construction',
     priceFrom: 'baustellen-abo-monatlich',
@@ -286,6 +294,7 @@ const services = {
   },
   '3d-visualisierung': {
     label: '3D Visualisierung',
+    benefit: 'Ihr Bauvorhaben zeigen, bevor gebaut wird',
     articles: ['drohnenvermessung-genauigkeit-kosten'],
     icon: 'layers',
     priceFrom: 'visualisierung',
@@ -294,6 +303,7 @@ const services = {
   },
   'luftaufnahmen': {
     label: 'Luftaufnahmen',
+    benefit: 'Fotos und Film von Ihrem Standort',
     articles: ['drohne-wohngebiet-datenschutz', 'drohnenflug-regeln-saarland-rheinland-pfalz'],
     icon: 'camera',
     priceFrom: 'luftaufnahmen-foto',
@@ -308,6 +318,7 @@ const services = {
   },
   'industrieinspektion': {
     label: 'Industrieinspektion',
+    benefit: 'Halle und Anlage prüfen, ohne Hubsteiger',
     articles: ['drohnenflug-regeln-saarland-rheinland-pfalz', 'pv-thermografie-kosten'],
     icon: 'factory',
     priceFrom: 'industrie-einsatz',
@@ -322,6 +333,7 @@ const services = {
   },
   'wild-und-landwirtschaft': {
     label: 'Wild und Landwirtschaft',
+    benefit: 'Wildschaden belegen, Rehkitze finden',
     articles: ['kitzrettung-drohne-ablauf', 'drohnenflug-regeln-saarland-rheinland-pfalz'],
     icon: 'leaf',
     priceFrom: 'wildschaden-doku',
@@ -400,7 +412,7 @@ export const siteConfig = {
     shortName: BRAND_SHORT,
     /** true, solange BRAND_NAME ein Arbeitstitel ist. Markenrecherche und Zustimmung von Joel: siehe FAKTEN_OFFEN.md. */
     workingTitle: false,
-    claim: 'Aus einem Flug wird eine Entscheidung.',
+    claim: 'Schäden finden, Flächen vermessen, Baustellen dokumentieren.',
     /** Rechtsträger. Die Sparte startet als Marke der MindWebMedia GbR. */
     legalName: 'MindWebMedia GbR',
     legalNote: 'Eine Marke der MindWebMedia GbR',

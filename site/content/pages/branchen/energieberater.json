@@ -36,9 +36,9 @@
       "id": "einsaetze",
       "title": "Typische Einsätze: Gebäudethermografie, Dachflächen und PV",
       "items": [
-        { "icon": "thermal", "title": "Wärmebild der Gebäudehülle", "text": "Wärmebilder von Dach und Außenhülle. Die Kamera löst laut Hersteller 1280 × 1024 Pixel auf, viermal so viele Bildpunkte wie übliche 640 × 512.", "href": "/leistungen/gebaeudethermografie", "linkLabel": "Zur Gebäudethermografie" },
+        { "icon": "thermal", "title": "Wärmebild der Gebäudehülle", "text": "Wärmebilder von Dach und Außenhülle, auch von Flächen, die vom Boden aus nicht zu sehen sind.", "href": "/leistungen/gebaeudethermografie", "linkLabel": "Zur Gebäudethermografie" },
         { "icon": "cube", "title": "Dachflächen aus dem 3D Modell", "text": "Dachflächen und Gebäudehöhen messen Sie im Online Viewer nach, als Grundlage für Ihre Flächenermittlung.", "href": "/leistungen/3d-modell", "linkLabel": "Zum 3D Modell" },
-        { "icon": "roof", "title": "Zustand des Dachs", "text": "Zoomaufnahmen zeigen Deckung, Anschlüsse und Durchdringungen, bevor über Dämmung oder PV entschieden wird.", "href": "/leistungen/dachinspektion", "linkLabel": "Zur Dachinspektion" },
+        { "icon": "roof", "title": "Zustand des Dachs", "text": "Detailaufnahmen zeigen Deckung, Anschlüsse und Durchdringungen, bevor über Dämmung oder PV entschieden wird.", "href": "/leistungen/dachinspektion", "linkLabel": "Zur Dachinspektion" },
         { "icon": "solar", "title": "PV Anlage des Kunden", "text": "Wärmebild der laufenden Anlage bei Sonne: auffällige Module mit Bild und Lage.", "href": "/leistungen/pv-thermografie", "linkLabel": "Zur PV Thermografie" }
       ],
       "cta": { "label": "Preis berechnen", "href": "/anfrage?leistung=gebaeudethermografie", "intent": "calculator" }

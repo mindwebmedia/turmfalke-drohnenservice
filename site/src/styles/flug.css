@@ -1455,7 +1455,8 @@
     font-size: var(--ds-text-giant);
     font-weight: var(--ds-font-weight-black);
     line-height: 0.82;
-    letter-spacing: -0.035em;
+    /* Etwas Luft zwischen den Buchstaben: gefüllt bleiben auch längere Wörter wie „festpreis.“ lesbar. */
+    letter-spacing: 0.012em;
     color: var(--ds-color-ink);
   }
 
@@ -1477,6 +1478,15 @@
     .tf-words__text {
       padding-bottom: 1.25rem;
     }
+
+    /* Zwei Spalten: die Größe folgt der Breite der Wortspalte, damit kein Wort umbricht. */
+    .tf-words__word {
+      font-size: clamp(4rem, calc(26vw - 9rem), 15rem);
+    }
+
+    .tf-words__word[data-long] {
+      font-size: clamp(3.5rem, calc(22vw - 7.5rem), 13rem);
+    }
   }
 
   @media (prefers-reduced-motion: no-preference) {
@@ -1484,14 +1494,16 @@
       /* Kontur: Strich zuerst, darüber die Füllung in der Farbe der Fläche. So bleiben Überschneidungen der Buchstabenformen verdeckt. */
       .tf-words__row[data-fx] .tf-words__word {
         -webkit-text-fill-color: var(--ds-color-bg);
-        -webkit-text-stroke: clamp(3px, 0.44vw, 6px) currentColor;
+        -webkit-text-stroke: clamp(2px, 0.26vw, 3.5px) currentColor;
         paint-order: stroke fill;
       }
 
+      /* Die Füllung liegt ohne eigenen Strich darüber, sonst laufen die Buchstaben ineinander. */
       .tf-words__row[data-fx] .tf-words__word::after {
         content: attr(data-text);
         position: absolute;
         inset: 0;
+        -webkit-text-stroke: 0;
         -webkit-text-fill-color: currentColor;
         --f: clamp(0, calc((var(--p) - 0.16) / 0.26), 1);
         clip-path: inset(-12% calc((1 - var(--f)) * 100%) -12% 0);

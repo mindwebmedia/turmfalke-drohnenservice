@@ -83,8 +83,9 @@ GENERIC_ANCHORS = {
     "hier", "hier klicken", "klicken", "klick", "mehr", "mehr erfahren", "mehr lesen", "weiter", "weiterlesen", "link",
     "details", "lesen", "jetzt", "zum artikel", "zur seite", "read more", "click here", "learn more", "more",
 }
+# „Leistungen“ steht bewusst nicht in der Liste: Joel will über der Leistungsübersicht den direkten Begriff (07.12.2026).
 GENERIC_HEADINGS = {
-    "fragen", "häufige fragen", "faq", "ablauf", "passend dazu", "leistungen", "kontakt", "preise", "vorteile", "mehr",
+    "fragen", "häufige fragen", "faq", "ablauf", "passend dazu", "kontakt", "preise", "vorteile", "mehr",
     "übersicht", "weitere leistungen", "details", "informationen", "info", "einleitung", "fazit", "unser angebot",
     "warum wir", "über uns", "so geht's", "so gehts", "service", "angebot", "galerie", "bilder",
 }

@@ -4,7 +4,7 @@
   "teaser": "Hallendach, Fassade, Schornstein und Rohrbrücke aus der Luft geprüft. Der Flugbefund nennt jeden Befund mit Bild, Lage und Priorität.",
   "seo": {
     "title": "Drohneninspektion ab {preis:industrie-einsatz} netto | {marke}",
-    "description": "Drohneninspektion im Saarland und in Rheinland-Pfalz: Hallendach, Fassade, Schornstein und Rohrbrücke mit Zoom und Wärmebild. Je Einsatz ab {preis:industrie-einsatz} netto.",
+    "description": "Drohneninspektion im Saarland und in Rheinland-Pfalz: Hallendach, Fassade, Schornstein und Rohrbrücke in Bild und Wärmebild. Je Einsatz ab {preis:industrie-einsatz} netto.",
     "primaryKeyword": "drohneninspektion",
     "secondaryKeywords": [
       "inspektion drohne"
@@ -16,7 +16,7 @@
     "sub": "Hallendach, Fassade, Schornstein und Rohrbrücke prüfen wir aus der Luft, ohne Gerüst und Hubsteiger. Nach der Drohneninspektion wissen Sie, was zuerst zu tun ist.",
     "bullets": [
       "Bericht mit Prioritätenliste",
-      "Wärmebild und Zoom in einem Einsatz",
+      "Wärmebild und Details in einem Einsatz",
       "Festpreis vor dem Flug"
     ],
     "primaryCta": {
@@ -43,11 +43,11 @@
         },
         {
           "icon": "report",
-          "label": "Bericht statt Bilderflut"
+          "label": "Bericht mit Prioritäten"
         },
         {
           "icon": "thermal",
-          "label": "Wärmebild mit 1280 × 1024 Pixeln"
+          "label": "Kein Gerüst, kein Hubsteiger"
         },
         {
           "icon": "shield",
@@ -102,7 +102,7 @@
         },
         {
           "icon": "zoom",
-          "title": "Zoomaufnahmen der Bauteile",
+          "title": "Detailaufnahmen der Bauteile",
           "text": "Details wie lose Bleche, Risse, Rost oder beschädigte Dämmung, aufgenommen aus sicherem Abstand."
         },
         {
@@ -148,7 +148,7 @@
         },
         {
           "title": "Flug vor Ort",
-          "text": "Nach der Einweisung im Werk fliegen wir die vereinbarten Bauteile ab: erst die Übersicht, dann die Details mit Zoom und Wärmebild. Start und Landeplatz sperren wir ab."
+          "text": "Nach der Einweisung im Werk fliegen wir die vereinbarten Bauteile ab: erst die Übersicht, dann die Details aus der Nähe und im Wärmebild. Start und Landeplatz sperren wir ab."
         },
         {
           "title": "Flugbefund erhalten",
@@ -170,7 +170,7 @@
           "priceId": "industrie-einsatz",
           "description": "Für ein einzelnes Objekt, zum Beispiel ein Hallendach oder einen Schornstein von außen.",
           "features": [
-            "Zoomaufnahmen der vereinbarten Bauteile",
+            "Detailaufnahmen der vereinbarten Bauteile",
             "Wärmebild, wo es etwas aussagt",
             "Flugbefund mit Prioritätenliste",
             "Befunde im Online Viewer",
@@ -275,35 +275,35 @@
     {
       "type": "tech",
       "tone": "muted",
-      "title": "Technik für die Drohneninspektion in Kürze",
-      "intro": "Geflogen wird mit der DJI Matrice 5T.",
+      "title": "Was die Drohne bei der Inspektion kann",
+      "intro": "Die Drohne kommt an Bauteile, für die sonst Gerüst oder Hubsteiger nötig wären.",
       "groups": [
         {
           "specs": [
             {
-              "label": "Zoom",
-              "value": "Tele 252 mm, bis 176 fach Hybridzoom",
-              "note": "Details aus sicherem Abstand zu Bauteil und Anlage."
+              "label": "Detailaufnahmen",
+              "value": "Bauteile aus sicherem Abstand im Detail",
+              "note": "Die Telekamera zeigt Einzelheiten, ohne dass die Drohne nah an die Anlage fliegt."
             },
             {
-              "label": "Wärmebildkamera",
-              "value": "1280 × 1024 Pixel",
-              "note": "Viermal so viele Bildpunkte wie bei üblichen 640 × 512 Pixeln."
+              "label": "Wärmebild",
+              "value": "Auffällig warme Stellen an Dach und Anlage",
+              "note": "Die Kamera hat viermal so viele Bildpunkte wie übliche Wärmebildkameras mit 640 × 512 Pixeln."
             },
             {
-              "label": "Thermische Empfindlichkeit",
-              "value": "bis 50 mK",
-              "note": "Kleine Temperaturunterschiede werden sichtbar."
+              "label": "Empfindlichkeit",
+              "value": "Auch kleine Temperaturunterschiede werden sichtbar",
+              "note": "Laut Hersteller bis 50 mK."
             },
             {
               "label": "Messgenauigkeit",
-              "value": "±2 °C oder ±2 %",
-              "note": "Der größere Wert gilt. Absolute Temperaturen sind Richtwerte, für den Befund zählt der Unterschied."
+              "value": "Für den Befund zählt der Unterschied",
+              "note": "Absolute Temperaturen sind Richtwerte, laut Hersteller ±2 °C oder ±2 %."
             }
           ]
         }
       ],
-      "note": "Herstellerangaben, abgerufen am 03.12.2026. Alle Werte stehen auf der Seite [Technik](/technik)."
+      "note": "Technische Daten laut Hersteller. Alle Werte stehen auf der Seite [Technik](/technik)."
     },
     {
       "type": "useCases",

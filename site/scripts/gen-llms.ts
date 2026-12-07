@@ -41,7 +41,7 @@ const prices = SERVICE_IDS.map((id) => {
 const text = [
   `# ${siteConfig.brand.name}`,
   '',
-  `> ${siteConfig.brand.claim} Drohnenservice für Unternehmen und Hausbesitzer im Saarland und in Rheinland-Pfalz: Wärmebild, Zoom und 3D Vermessung in einem Einsatz, Bericht mit Prioritäten, Festpreis vor dem Flug.`,
+  `> ${siteConfig.brand.claim} Drohnenservice für Unternehmen und Hausbesitzer im Saarland und in Rheinland-Pfalz: Wärmebild, Detailaufnahmen und 3D Vermessung in einem Einsatz, Bericht mit Prioritäten, Festpreis vor dem Flug.`,
   '',
   `- Basis: ${siteConfig.area.base} (${siteConfig.address.district}, ${siteConfig.address.state})`,
   `- Einsatzgebiet: ${siteConfig.area.summary}. Anfahrt bis 50 km ab ${siteConfig.area.base} im Festpreis enthalten.`,

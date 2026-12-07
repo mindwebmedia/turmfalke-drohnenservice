@@ -23,7 +23,7 @@
     {
       "type": "pageList",
       "id": "alle-ratgeber",
-      "title": "Neun Drohnen Ratgeber im Überblick",
+      "title": "Alle Ratgeber",
       "intro": "Jeder Artikel beantwortet eine Frage, die Auftraggeber vor einem Drohneneinsatz stellen. Er beginnt mit der Kurzantwort und endet mit der Quellenliste.",
       "source": "articles",
       "layout": "cards"
@@ -64,7 +64,7 @@
     },
     {
       "type": "benefits",
-      "title": "Was alle Ratgeber gemeinsam haben",
+      "title": "So sind die Ratgeber aufgebaut",
       "items": [
         { "icon": "target", "title": "Antwort zuerst", "text": "Jeder Artikel beginnt mit einer Kurzantwort in zwei bis drei Sätzen und einer konkreten Zahl. Die Abschnitte tragen Fragen als Überschrift." },
         { "icon": "receipt", "title": "Preise mit Quelle", "text": "Marktpreise stehen als Spanne mit Quelle. Unsere eigenen Preise stehen getrennt davon und erst nach der neutralen Antwort." },

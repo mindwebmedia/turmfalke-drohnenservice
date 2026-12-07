@@ -36,7 +36,7 @@
       "intro": "Der Flugbefund ist der Bericht, den Sie nach dem Flug erhalten. Er hat bei jeder Inspektion denselben Aufbau.",
       "items": [
         { "icon": "checklist", "title": "Prioritätenliste auf Seite 1", "text": "Drei Stufen: Zuerst prüfen, Beobachten, Unauffällig. Sie sehen auf einen Blick, womit Sie anfangen." },
-        { "icon": "image", "title": "Jeder Befund mit Bild und Lage", "text": "Wärmebild oder Zoomaufnahme, Foto und Position im Lageplan stehen nebeneinander." },
+        { "icon": "image", "title": "Jeder Befund mit Bild und Lage", "text": "Wärmebild oder Detailaufnahme, Foto und Position im Lageplan stehen nebeneinander." },
         { "icon": "info", "title": "Einschätzung in klarer Sprache", "text": "Was zu sehen ist, was die mögliche Ursache ist und wer es prüfen sollte." },
         { "icon": "monitor", "title": "Dieselben Befunde im Online Viewer", "text": "Sie öffnen den Link im Browser und geben ihn an Fachbetrieb, Eigentümer oder Versicherung weiter.", "format": "Link" }
       ],
@@ -62,7 +62,7 @@
         },
         {
           "title": "Steildach eines Wohnhauses",
-          "text": "Zoomaufnahmen von First, Kamin und Anschlüssen mit einer Einschätzung je Befund.",
+          "text": "Detailaufnahmen von First, Kamin und Anschlüssen mit einer Einschätzung je Befund.",
           "visual": "beispiel-dach-befund",
           "badge": "Beispiel",
           "service": "dachinspektion",

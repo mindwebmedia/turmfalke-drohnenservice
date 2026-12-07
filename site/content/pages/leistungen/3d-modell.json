@@ -143,21 +143,37 @@
       "type": "tech",
       "id": "technik",
       "tone": "muted",
-      "title": "Photogrammetrie und Technik hinter dem 3D Modell in Kürze",
-      "intro": "Geflogen wird mit der DJI Matrice 5T, gerechnet mit der Software DJI Terra.",
+      "title": "So entsteht das 3D Modell: Photogrammetrie in Kürze",
+      "intro": "Aus vielen überlappenden Fotos berechnet die Software ein Modell, das sich drehen und messen lässt.",
       "groups": [
         {
           "title": "Verfahren",
           "specs": [
-            { "label": "Photogrammetrie", "value": "Maße aus überlappenden Bildern", "note": "Die Software findet dieselben Punkte in vielen Bildern und berechnet daraus Lage und Höhe." },
-            { "label": "Grenzen", "value": "Glas, Kanten, Bäume", "note": "Laut Pix4D örtlich ungenauer: spiegelnde Flächen, scharfe Kanten und Bäume." },
-            { "label": "3D Gaussian Splatting", "value": "fotorealistische Szene aus Fotos", "note": "Zum Zeigen, nicht zum Messen. Ob es zu Ihrem Projekt passt, klären wir vor dem Festpreis." }
+            {
+              "label": "Photogrammetrie",
+              "value": "Maße aus überlappenden Bildern",
+              "note": "Die Software findet dieselben Punkte in vielen Bildern und berechnet daraus Lage und Höhe."
+            },
+            {
+              "label": "Grenzen",
+              "value": "Glas, Kanten, Bäume",
+              "note": "Laut Pix4D örtlich ungenauer: spiegelnde Flächen, scharfe Kanten und Bäume."
+            },
+            {
+              "label": "3D Gaussian Splatting",
+              "value": "fotorealistische Szene aus Fotos",
+              "note": "Zum Zeigen, nicht zum Messen. Ob es zu Ihrem Projekt passt, klären wir vor dem Festpreis."
+            }
           ]
         },
         {
-          "title": "Drohne",
+          "title": "Das leistet die Drohne",
           "specs": [
-            { "label": "RTK Positionierung", "value": "1 cm + 1 ppm in der Lage", "note": "Herstellerangabe zur Position der Drohne, nicht zur Genauigkeit des Modells." }
+            {
+              "label": "Position",
+              "value": "Die Drohne speichert zu jedem Bild die genaue Position",
+              "note": "RTK, laut Hersteller 1 cm + 1 ppm. Das ist die Position der Drohne, nicht die Genauigkeit des Modells."
+            }
           ]
         }
       ],

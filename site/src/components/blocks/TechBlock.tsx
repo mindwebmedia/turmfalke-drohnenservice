@@ -2,12 +2,13 @@ import type { BlockOf } from '@/content/types';
 import { BlockHeader, Section } from '@/components/layout/Section';
 import { Inline } from '@/components/ui/Inline';
 import { Visual } from '@/components/ui/Visual';
-import { Bento, BentoTile, bentoSpans, mobileHalves } from './Bento';
+import { Bento, BentoTile, bentoSpans, isTextGroup, mobileHalves, textSpans } from './Bento';
 import { BlockCtas, BlockNote } from './shared';
 
 /**
  * Technik als Bühne (Apple Fassung): dunkler Abschnitt (PageView setzt den Ton), große zentrierte Überschrift, ein Satz,
- * großes Bild der Drohne, darunter die Werte als Kacheln im Bento Raster mit großen Zahlen und ihrer Bedeutung.
+ * großes Bild der Drohne, darunter die Kacheln im Bento Raster: entweder Zahlen mit ihrer Bedeutung oder, wenn alle Werte
+ * Aussagen in Worten sind (was die Drohne kann und für wen), zwei Spalten mit der Aussage in großer Schrift.
  * Gruppen bekommen eine kleine H3 über ihren Kacheln. Quelle der Werte als Hinweis darunter, dann ein Link „Zur Technik ›“.
  */
 export function TechBlock({ block }: { block: BlockOf<'tech'> }) {
@@ -19,8 +20,10 @@ export function TechBlock({ block }: { block: BlockOf<'tech'> }) {
       ) : null}
       <div className="flex flex-col gap-12 lg:gap-16">
         {block.groups.map((group, index) => {
-          const spans = bentoSpans(group.specs.length);
-          const halves = mobileHalves(group.specs.map((spec) => spec.value), spans);
+          const values = group.specs.map((spec) => spec.value);
+          const text = isTextGroup(values);
+          const spans = text ? textSpans(group.specs.length) : bentoSpans(group.specs.length);
+          const halves = mobileHalves(values, spans);
           return (
             <div key={index}>
               {group.title ? (
@@ -38,6 +41,7 @@ export function TechBlock({ block }: { block: BlockOf<'tech'> }) {
                     value={spec.value}
                     renderValue={<Inline text={spec.value} />}
                     note={spec.note ? <Inline text={spec.note} /> : undefined}
+                    text={text}
                   />
                 ))}
               </Bento>

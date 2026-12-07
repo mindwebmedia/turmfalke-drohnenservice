@@ -12,7 +12,7 @@
     "eyebrow": "Für Dachdecker und Zimmerer",
     "h1": "Drohne für Dachdecker und Zimmerer: Aufmaß vor dem Angebot",
     "sub": "Für Angebot und Aufmaß muss jemand aufs Dach, oft mit Leiter oder Gerüst. Mit der Drohne für Dachdecker liegen Maße und Zustand vor, bevor jemand eine Leiter anstellt.",
-    "bullets": ["Aufmaß und 3D Modell mit Messfunktion", "Zoomaufnahmen von First bis Traufe", "Im Saarland und in Rheinland-Pfalz"],
+    "bullets": ["Aufmaß und 3D Modell mit Messfunktion", "Detailaufnahmen von First bis Traufe", "Im Saarland und in Rheinland-Pfalz"],
     "primaryCta": { "label": "Preis berechnen", "href": "/anfrage", "intent": "calculator" },
     "secondaryCta": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" },
     "visual": "hero-branche-dachdecker",
@@ -37,7 +37,7 @@
       "title": "Typische Einsätze: Dachaufmaß, Inspektion und Wärmebild",
       "items": [
         { "icon": "ruler", "title": "Aufmaß für das Angebot", "text": "Dachflächen, First, Grat, Kehle und Dachaufbauten messen Sie im 3D Modell nach.", "href": "/leistungen/drohnenvermessung", "linkLabel": "Zur Drohnenvermessung" },
-        { "icon": "zoom", "title": "Zustand vor der Sanierung", "text": "Zoomaufnahmen zeigen Deckung, Anschlüsse, Kehlen und Kamin. Der Bericht ordnet die Befunde nach Priorität.", "href": "/leistungen/dachinspektion", "linkLabel": "Zur Dachinspektion" },
+        { "icon": "zoom", "title": "Zustand vor der Sanierung", "text": "Detailaufnahmen zeigen Deckung, Anschlüsse, Kehlen und Kamin. Der Bericht ordnet die Befunde nach Priorität.", "href": "/leistungen/dachinspektion", "linkLabel": "Zur Dachinspektion" },
         { "icon": "thermal", "title": "Wärmebild in der Heizperiode", "text": "Das Wärmebild zeigt, wo das Dach von außen auffällig ist. Sicher beurteilen lassen sich die meisten Dachflächen erst zusammen mit Aufnahmen von innen.", "href": "/leistungen/gebaeudethermografie", "linkLabel": "Zur Gebäudethermografie" },
         { "icon": "cube", "title": "3D Modell für den Kunden", "text": "Ihr Kunde sieht sein Dach im Online Viewer. Den Link schicken Sie mit dem Angebot.", "href": "/leistungen/3d-modell", "linkLabel": "Zum 3D Modell" }
       ],

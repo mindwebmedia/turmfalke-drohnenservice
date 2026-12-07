@@ -67,6 +67,7 @@ export function PageListBlock({ block, index }: { block: BlockOf<'pageList'>; in
                 visual={item.visual}
                 href={item.path}
                 title={item.label}
+                sub={block.source === 'services' ? item.benefit : undefined}
                 large={cell.large}
                 cols={cell.cols}
                 rows={cell.rows}
@@ -109,6 +110,7 @@ function PageCarousel({ block, items }: { block: BlockOf<'pageList'>; items: Pag
               visual={item.visual}
               href={item.path}
               title={plainText(item.label)}
+              sub={block.source === 'services' ? item.benefit : undefined}
               large
               sizes="(min-width: 768px) 44vw, 80vw"
               meta={price ? <PriceTag priceId={price} size="hero" showVat={false} from inline /> : <span className="line-clamp-2 max-w-[30rem]">{item.teaser}</span>}

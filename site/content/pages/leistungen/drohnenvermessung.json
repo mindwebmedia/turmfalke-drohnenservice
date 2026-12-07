@@ -25,7 +25,7 @@
       "items": [
         { "icon": "price", "label": "Festpreis vor dem Flug", "text": "Für den vereinbarten Umfang, schriftlich." },
         { "icon": "badge", "label": "EU Fernpilotenzeugnis A2", "text": "Haftpflichtversicherung für jeden Flug." },
-        { "icon": "satellite", "label": "RTK Positionierung", "text": "Laut Hersteller 1 cm + 1 ppm in der Lage." },
+        { "icon": "satellite", "label": "Messen am Bildschirm", "text": "Flächen, Strecken und Volumen im Online Viewer." },
         { "icon": "scale", "label": "Keine amtliche Vermessung", "text": "Das Kataster bleibt bei den Vermessungsstellen." }
       ]
     },
@@ -146,22 +146,42 @@
       "type": "tech",
       "id": "technik",
       "tone": "muted",
-      "title": "Genauigkeit und Technik der Drohnenvermessung in Kürze",
-      "intro": "Geflogen wird mit der DJI Matrice 5T, ausgewertet mit DJI Terra. Das Verfahren heißt Photogrammetrie: Die Software berechnet aus überlappenden Bildern Lage und Höhe.",
+      "title": "Genauigkeit der Drohnenvermessung in Kürze",
+      "intro": "Das Verfahren heißt Photogrammetrie: Die Software berechnet aus überlappenden Bildern Lage und Höhe.",
       "groups": [
         {
           "title": "Genauigkeit",
           "specs": [
-            { "label": "Bodenauflösung", "value": "Abstand zweier Bildpunkte am Boden", "note": "2 cm heißt: Ein Bildpunkt zeigt 2 cm. Je niedriger der Flug, desto feiner." },
-            { "label": "Faustregel Lage", "value": "1 bis 2 mal Bodenauflösung", "note": "Laut Softwarehersteller Pix4D, für ein genau verortetes Projekt." },
-            { "label": "Faustregel Höhe", "value": "1 bis 3 mal Bodenauflösung", "note": "Kontrollpunkte zeigen, was im Projekt erreicht wurde." }
+            {
+              "label": "Bodenauflösung",
+              "value": "Abstand zweier Bildpunkte am Boden",
+              "note": "2 cm heißt: Ein Bildpunkt zeigt 2 cm. Je niedriger der Flug, desto feiner."
+            },
+            {
+              "label": "Faustregel Lage",
+              "value": "1 bis 2 mal Bodenauflösung",
+              "note": "Laut Softwarehersteller Pix4D, für ein genau verortetes Projekt."
+            },
+            {
+              "label": "Faustregel Höhe",
+              "value": "1 bis 3 mal Bodenauflösung",
+              "note": "Kontrollpunkte zeigen, was im Projekt erreicht wurde."
+            }
           ]
         },
         {
-          "title": "Drohne",
+          "title": "Das leistet die Drohne",
           "specs": [
-            { "label": "RTK Positionierung", "value": "1 cm + 1 ppm in der Lage", "note": "Laut Hersteller. Gemeint ist die Position der Drohne, nicht die Genauigkeit des Modells." },
-            { "label": "Hinderniserkennung", "value": "LiDAR und Radar", "note": "Dient der Sicherheit im Flug. Es ist kein Vermessungs LiDAR." }
+            {
+              "label": "Position",
+              "value": "Die Drohne speichert zu jedem Bild die genaue Position",
+              "note": "RTK, laut Hersteller 1 cm + 1 ppm. Das ist die Position der Drohne, nicht die Genauigkeit des Modells."
+            },
+            {
+              "label": "Sicherheit im Flug",
+              "value": "Die Drohne erkennt Hindernisse selbst",
+              "note": "Mit LiDAR und Radar. Es ist kein Vermessungs LiDAR."
+            }
           ]
         }
       ],

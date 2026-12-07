@@ -23,7 +23,7 @@
     {
       "type": "pageList",
       "id": "orte",
-      "title": "Zwei Länder und acht Städte mit eigener Seite",
+      "title": "Länder und Städte im Einsatzgebiet",
       "intro": "Jede Seite nennt Strecke und Fahrzeit ab {ort}, die Anfahrtszone und die Besonderheiten des Luftraums am Ort: Flughäfen, Flugplätze, Wasserstraßen, Bahn und Schutzgebiete.",
       "source": "regions",
       "layout": "cards"
@@ -71,11 +71,11 @@
       "type": "benefits",
       "band": "einsatzgebiet-anfahrt",
       "tone": "muted",
-      "title": "Was an jedem Standort gleich bleibt",
+      "title": "Das gilt an jedem Standort",
       "items": [
         { "icon": "map", "title": "Standort und Luftraum geprüft", "text": "Vor jedem Einsatz prüfen wir, ob und unter welchen Auflagen am Standort geflogen werden darf." },
         { "icon": "price", "title": "Festpreis vor dem Flug", "text": "Sie erhalten den Festpreis schriftlich, bevor wir fliegen. Er gilt für den vereinbarten Umfang und nennt die Anfahrt." },
-        { "icon": "report", "title": "Bericht statt Bilderflut", "text": "Sie erhalten einen verständlichen Bericht mit Prioritätenliste, als PDF und im Online Viewer." }
+        { "icon": "report", "title": "Bericht mit Prioritäten", "text": "Sie erhalten einen verständlichen Bericht mit Prioritätenliste, als PDF und im Online Viewer." }
       ],
       "cta": { "label": "Preis berechnen", "href": "/anfrage", "intent": "calculator" }
     },

@@ -36,7 +36,7 @@
       "id": "einsaetze",
       "title": "Typische Einsätze: Sturmschaden am Dach, Hagel, Wildschaden",
       "items": [
-        { "icon": "roof", "title": "Sturm und Hagel am Dach", "text": "Zoomaufnahmen der ganzen Dachfläche mit Deckung, First, Anschlüssen und Rinnen, jede Aufnahme mit Datum und Position.", "href": "/leistungen/dachinspektion", "linkLabel": "Zur Dachinspektion" },
+        { "icon": "roof", "title": "Sturm und Hagel am Dach", "text": "Detailaufnahmen der ganzen Dachfläche mit Deckung, First, Anschlüssen und Rinnen, jede Aufnahme mit Datum und Position.", "href": "/leistungen/dachinspektion", "linkLabel": "Zur Dachinspektion" },
         { "icon": "factory", "title": "Schaden an Halle und Anlage", "text": "Übersicht und Details von Hallendach, Fassade und Anlagen, ohne dass jemand die Schadenstelle betritt.", "href": "/leistungen/industrieinspektion", "linkLabel": "Zur Industrieinspektion" },
         { "icon": "ruler", "title": "Maße und Flächen", "text": "Im Orthofoto und im 3D Modell messen Sie betroffene Flächen selbst nach.", "href": "/leistungen/drohnenvermessung", "linkLabel": "Zur Drohnenvermessung" },
         { "icon": "wheat", "title": "Wildschaden auf dem Feld", "text": "Die Schadfläche wird vermessen. Der Bildbericht dient dem Wildschadensschätzer als Unterlage.", "href": "/leistungen/wild-und-landwirtschaft", "linkLabel": "Zu Wild und Landwirtschaft" }

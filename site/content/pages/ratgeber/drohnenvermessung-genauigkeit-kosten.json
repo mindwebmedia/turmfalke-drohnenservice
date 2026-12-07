@@ -131,7 +131,7 @@
             },
             {
               "type": "p",
-              "text": "Die absolute Genauigkeit kann nie besser sein als die Verortung der Bilder oder der Passpunkte. Die RTK Positionierung der DJI Matrice 5T arbeitet laut Hersteller mit 1 cm + 1 ppm in der Lage. In der Höhe sind es 1,5 cm + 1 ppm. Das ist die Position der Drohne, nicht die Genauigkeit des fertigen Modells. Kontrollpunkte zeigen, welche Genauigkeit erreicht wurde."
+              "text": "Die absolute Genauigkeit kann nie besser sein als die Verortung der Bilder oder der Passpunkte. Die RTK Positionierung unserer Drohne arbeitet laut Hersteller mit 1 cm + 1 ppm in der Lage. In der Höhe sind es 1,5 cm + 1 ppm. Das ist die Position der Drohne, nicht die Genauigkeit des fertigen Modells. Kontrollpunkte zeigen, welche Genauigkeit erreicht wurde."
             },
             {
               "type": "h3",
@@ -303,7 +303,7 @@
               "type": "callout",
               "variant": "warning",
               "title": "Grenzen der Drohnenvermessung",
-              "text": "Die Kamera misst nur, was sie sieht. Unter dichtem Bewuchs erfasst sie den Boden nicht. Senkrechte Wände und dünne Leitungen lassen sich schwer modellieren. Das LiDAR der DJI Matrice 5T dient der Hinderniserkennung und ist kein Vermessungs LiDAR. Eine feste Genauigkeit für jedes Projekt lässt sich nicht zusagen. Kontrollpunkte zeigen, was erreicht wurde."
+              "text": "Die Kamera misst nur, was sie sieht. Unter dichtem Bewuchs erfasst sie den Boden nicht. Senkrechte Wände und dünne Leitungen lassen sich schwer modellieren. Das LiDAR unserer Drohne dient der Hinderniserkennung und ist kein Vermessungs LiDAR. Eine feste Genauigkeit für jedes Projekt lässt sich nicht zusagen. Kontrollpunkte zeigen, was erreicht wurde."
             }
           ]
         }
@@ -419,7 +419,7 @@
         },
         {
           "question": "Kann die Drohne durch Bäume hindurch den Boden vermessen?",
-          "answer": "Nein, durch dichte Bäume und Sträucher hindurch misst die Kamera den Boden nicht. Das Modell zeigt dort die Oberfläche des Bewuchses. Für solche Flächen braucht es eine Messung am Boden oder ein Vermessungs LiDAR. Das LiDAR der DJI Matrice 5T dient nur der Hinderniserkennung."
+          "answer": "Nein, durch dichte Bäume und Sträucher hindurch misst die Kamera den Boden nicht. Das Modell zeigt dort die Oberfläche des Bewuchses. Für solche Flächen braucht es eine Messung am Boden oder ein Vermessungs LiDAR. Das LiDAR unserer Drohne dient nur der Hinderniserkennung."
         }
       ],
       "cta": {

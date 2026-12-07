@@ -64,7 +64,7 @@
             },
             {
               "type": "p",
-              "text": "Inspektionen an Gebäuden brauchen Nähe zu bebauten Flächen. Dafür eignet sich die Unterkategorie A2 mit einer Drohne der Klasse C2. Bei {marke} gilt: Geflogen wird mit der DJI Matrice 5T (Klasse C2) und mit EU Fernpilotenzeugnis A2."
+              "text": "Inspektionen an Gebäuden brauchen Nähe zu bebauten Flächen. Dafür eignet sich die Unterkategorie A2 mit einer Drohne der Klasse C2. Bei {marke} gilt: Geflogen wird mit einer Drohne der Klasse C2 und mit EU Fernpilotenzeugnis A2."
             }
           ]
         },
@@ -238,7 +238,7 @@
       "items": [
         { "label": "Technik: Drohne, Sensoren, Sicherheit", "href": "/technik", "text": "Womit wir fliegen und messen." },
         { "label": "Alle Leistungen im Überblick", "href": "/leistungen", "text": "Zehn Leistungen mit Preis und Ergebnis." },
-        { "label": "Dachinspektion mit der Drohne", "href": "/leistungen/dachinspektion", "text": "Zoomaufnahmen von Dach und Fassade mit Flugbefund." },
+        { "label": "Dachinspektion mit der Drohne", "href": "/leistungen/dachinspektion", "text": "Detailaufnahmen von Dach und Fassade mit Flugbefund." },
         { "label": "Drohnenservice im Saarland", "href": "/drohnenservice-saarland", "text": "Einsatz und Anfahrt im Saarland." },
         { "label": "Drohnenservice in Rheinland-Pfalz", "href": "/drohnenservice-rheinland-pfalz", "text": "Einsatz und Anfahrt in Rheinland-Pfalz." }
       ]

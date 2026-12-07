@@ -202,7 +202,7 @@
           "content": [
             {
               "type": "p",
-              "text": "Vor jedem Einsatz prüfen wir, ob und unter welchen Auflagen am Standort geflogen werden darf. Geflogen wird mit der DJI Matrice 5T, einer Drohne der Klasse C2. Wir nehmen das beauftragte Objekt auf. Nachbargrundstücke überfliegen wir nur mit Zustimmung."
+              "text": "Vor jedem Einsatz prüfen wir, ob und unter welchen Auflagen am Standort geflogen werden darf. Geflogen wird mit einer Drohne der Klasse C2. Wir nehmen das beauftragte Objekt auf. Nachbargrundstücke überfliegen wir nur mit Zustimmung."
             },
             {
               "type": "callout",
@@ -362,7 +362,7 @@
         {
           "label": "Dachinspektion mit der Drohne",
           "href": "/leistungen/dachinspektion",
-          "text": "Zoomaufnahmen von Dach und Fassade mit Flugbefund."
+          "text": "Detailaufnahmen von Dach und Fassade mit Flugbefund."
         }
       ]
     },

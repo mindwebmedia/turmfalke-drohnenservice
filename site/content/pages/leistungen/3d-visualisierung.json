@@ -245,35 +245,35 @@
     },
     {
       "type": "tech",
-      "title": "Technik und Werkzeuge der 3D Visualisierung in Kürze",
-      "intro": "Vom Flug bis zum Bild bleiben alle Schritte in einem Haus.",
+      "title": "So entsteht die 3D Visualisierung: vom Flug zum Bild",
+      "intro": "Flug, 3D Modell und Bilder machen wir selbst.",
       "groups": [
         {
           "specs": [
             {
-              "label": "Drohne",
-              "value": "DJI Matrice 5T, 50 Megapixel",
-              "note": "Scharfe Luftbilder mit genauer Position als Grundlage für den Scan."
+              "label": "Flug",
+              "value": "Scharfe Luftbilder mit genauer Position",
+              "note": "Sie sind die Grundlage für den 3D Scan der Umgebung."
             },
             {
               "label": "Auswertung",
-              "value": "DJI Terra",
-              "note": "Berechnet aus den Luftbildern Punktwolke und 3D Modell."
+              "value": "Punktwolke und 3D Modell der Umgebung",
+              "note": "Die Software berechnet beides aus den Luftbildern."
             },
             {
               "label": "Modell und Bild",
-              "value": "Blender",
-              "note": "Freie 3D Software für Modell, Material, Licht und die Berechnung der Ansichten."
+              "value": "Ihr Bauvorhaben mit Material und Licht",
+              "note": "Gebaut und berechnet in Blender, einer freien 3D Software."
             },
             {
               "label": "KI Video",
-              "value": "nur für kurze Filme",
-              "note": "Für Stimmung im Marketing. Nicht für Maße, Befunde oder Entscheidungen."
+              "value": "Nur für kurze Filme im Marketing",
+              "note": "Nicht für Maße, Befunde oder Entscheidungen."
             }
           ]
         }
       ],
-      "note": "Angaben zur Drohne laut Hersteller. Mehr auf der Seite [Technik](/technik)."
+      "note": "Mehr zu Drohne und Kameras auf der Seite [Technik](/technik)."
     },
     {
       "type": "useCases",

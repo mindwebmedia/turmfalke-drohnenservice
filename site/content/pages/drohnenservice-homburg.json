@@ -35,7 +35,7 @@
       "items": [
         { "icon": "factory", "title": "Industrieinspektion", "text": "Befunde mit Bild und Lage für Hallendach, Schornstein oder Rohrbrücke, ohne Gerüst und Hubsteiger. Ab {preis:industrie-einsatz} je Einsatz.", "href": "/leistungen/industrieinspektion", "linkLabel": "Zur Industrieinspektion" },
         { "icon": "solar", "title": "PV Thermografie", "text": "Für Dachanlagen auf Werkshallen: Wärmebild, Sichtprüfung und eine Liste der Module, die zuerst geprüft werden sollten. Ab {preis:pv-check-privat} für Anlagen bis 30 kWp, {preis:pv-check-gewerbe} bis 100 kWp.", "href": "/leistungen/pv-thermografie", "linkLabel": "Zur PV Thermografie" },
-        { "icon": "roof", "title": "Dachinspektion", "text": "Für Wohnhäuser und Verwaltungsbauten: Dach und Fassade im Zoom. Ab {preis:dach-check} für Gebäude bis 500 m² Dachfläche.", "href": "/leistungen/dachinspektion", "linkLabel": "Zur Dachinspektion" }
+        { "icon": "roof", "title": "Dachinspektion", "text": "Für Wohnhäuser und Verwaltungsbauten: Dach und Fassade in Detailaufnahmen. Ab {preis:dach-check} für Gebäude bis 500 m² Dachfläche.", "href": "/leistungen/dachinspektion", "linkLabel": "Zur Dachinspektion" }
       ],
       "cta": { "label": "Preis berechnen", "href": "/anfrage?ort=Homburg", "intent": "calculator" },
       "secondaryCta": { "label": "Alle Preise ansehen", "href": "/preise", "intent": "link" }

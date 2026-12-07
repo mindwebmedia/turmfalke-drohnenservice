@@ -15,6 +15,8 @@ Auslöser: Joel will die Seite „geiler“, wie adriano-franz.de: mehr Animatio
 | Silbergrau | `#F5F5F7` | heller Kontrastabschnitt (Ton `muted`), höchstens ein Drittel der Seite |
 | Wärmebild Skala | `#171234` bis `#FFEBD3` | Verläufe, Glühen, Wärmebild Effekt im ersten Bildschirm |
 
+Werte und Kontraste stehen in `site/src/styles/tokens.css` (maßgeblich, `02_design/tokens.css` zeigt den Stand davor).
+
 Regeln: Auf Gelb steht nur Nachtviolett (12,6:1), nie Weiß. Weiß und Flieder nur auf Dunkel. Der Wechsel dunkel, Gelb, hell gibt den Rhythmus, `PageView` verteilt die Töne je Seite (Preise und Ergebnis hell, Abschluss gelb, alles andere dunkel).
 
 ## Schrift
@@ -34,11 +36,11 @@ H1 Startseite `clamp(3rem, 9vw, 8.5rem)`, H1 der anderen Seiten je nach Länge i
 
 | Nr. | Stück | Umsetzung |
 |---|---|---|
-| 1 | Scroll Szene Startseite | `page/Hero.tsx` (Variante `scene`), `page/Hud.tsx`. Bühne `sticky`, 250 svh. Foto im Sucher, HUD (REC mit Zeit, ALT, Koordinaten von Ottweiler, Akku, Modus), H1 davor. Beim Scrollen: Sucher öffnet sich zum Vollbild, Wärmebild wischt darüber (dasselbe Foto mit SVG Filter auf die Skala thermal-1 bis -5, kein neues Bild), Modus springt von SICHT auf THERMO, „TURMFALKE“ zieht durch. Text und Buttons liegen nicht in der angehefteten Ebene, sie scrollen weg (Regel kein dauerhafter CTA) |
+| 1 | Scroll Szene Startseite | `page/Hero.tsx` (Variante `scene`), `page/Hud.tsx`. Bühne `sticky`, 260 svh (Handy 230 svh, Sucher als Querformat mit Schwenk). Foto im Sucher, HUD (REC mit Zeit, ALT, Koordinaten von Ottweiler, Akku, Modus), H1 davor. Beim Scrollen: Sucher öffnet sich zum Vollbild, Wärmebild wischt darüber (dasselbe Foto, im Browser auf einem kleinen Canvas über seine Helligkeit auf die Skala thermal-1 bis -5 gelegt, kein neues Bild, berechnet beim ersten Scrollen), Modus springt von SICHT auf THERMO, „TURMFALKE“ zieht durch. Text und Buttons liegen nicht in der angehefteten Ebene, sie scrollen weg (Regel kein dauerhafter CTA) |
 | 2 | Gelber Abschnitt mit drei Riesenwörtern | Block `trust` mit `layout: "words"`: „fest.“, „klar.“, „versichert.“ füllen sich von Kontur zu Fläche, daneben Beleg und Satz aus den Inhalten, Trennlinien |
 | 3 | Karussell Leistungen | Block `pageList` mit `layout: "carousel"`, Insel `ui/Carousel.tsx`: scroll-snap, ziehbar, Pfeile, Pfeiltasten, Zähler „01 / 10“ |
 | 4 | Laufband | `ui/Marquee.tsx`: Leistungen als Links, langsam, hält bei Zeigen und Fokus |
-| 5 | Zahlen zählen hoch | `data-count` an Kennzahlen, Preisen und Fristen, nur vorhandene Zahlen |
+| 5 | Zahlen zählen hoch | `data-count` an Kennzahlen der Technik, Preisen der Preiskarten, Fristen im Ablauf und den Kilometern der Anfahrt. Nur Zahlen aus Inhalten und `site.config.ts` |
 | 6 | Einblendungen | `data-reveal` (Zeilenmaske, Bild, Staffel), Parallaxe an Bildbändern |
 | 7 | Buttons, Links, Cursor | Pillen mit Pfeil im Kreis (`ui/button.ts`), Unterstreichung wächst von links, Cursor Punkt nur mit Maus |
 | 8 | Kopfzeile | durchsichtig über dem ersten Bildschirm, danach dunkel mit Unschärfe, weg beim Runterscrollen, da beim Hochscrollen. Menü am Handy als Vollbild mit riesigen Punkten. Kein Button |

@@ -36,7 +36,7 @@
       "id": "einsaetze",
       "title": "Typische Einsätze: Dachinspektion, Wärmebild und PV Anlage",
       "items": [
-        { "icon": "roof", "title": "Zustand von Dach und Fassade", "text": "Zoomaufnahmen von Deckung, Anschlüssen, Kaminen und Fassade. Jeder Befund bekommt eine Priorität.", "href": "/leistungen/dachinspektion", "linkLabel": "Zur Dachinspektion" },
+        { "icon": "roof", "title": "Zustand von Dach und Fassade", "text": "Detailaufnahmen von Deckung, Anschlüssen, Kaminen und Fassade. Jeder Befund bekommt eine Priorität.", "href": "/leistungen/dachinspektion", "linkLabel": "Zur Dachinspektion" },
         { "icon": "thermal", "title": "Wärmebild der Gebäudehülle", "text": "In der Heizperiode zeigen Wärmebilder auffällige Stellen, zum Beispiel an Fensterrahmen und Balkonen.", "href": "/leistungen/gebaeudethermografie", "linkLabel": "Zur Gebäudethermografie" },
         { "icon": "solar", "title": "PV Anlage auf dem Dach", "text": "Wärmebild und Sichtprüfung der Module zwischen den Prüfterminen der Elektrofachkraft.", "href": "/leistungen/pv-thermografie", "linkLabel": "Zur PV Thermografie" },
         { "icon": "camera", "title": "Bilder für Exposé und Akte", "text": "Luftaufnahmen der Wohnanlage für Vermietung, Verkauf und die Unterlagen der Eigentümer.", "href": "/leistungen/luftaufnahmen", "linkLabel": "Zu den Luftaufnahmen" }

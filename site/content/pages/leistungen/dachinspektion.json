@@ -1,17 +1,17 @@
 {
   "_note": "Leistungsseite Dachinspektion, Copy Agent Leistungen A. Aufbau wie PV Thermografie, statt der Demo steht ein Textblock mit den Bauteilen, die aufgenommen werden (für die Dachinspektion gibt es keine passende Demo, Wunsch in SCHEMA_WUENSCHE-leistungen-a.md). Keine Preiszahl in Title und Description (Leitfaden 8.3). Quellen über die Faktenliste hinaus: Absturzsicherung ab mehr als 2 m Absturzhöhe (DGUV Vorschrift 38 § 9, https://vorschriften.bgn-branchenwissen.de/daten/dguv/101_038/9.htm). Prüfpunkte Steildach (https://www.dach-holzbau.de/download/599587/Checkliste_Steildachinspektion.pdf). DachCheck mit Begehung, Prüfung der Befestigung und Sofortreparatur (Zentralverband des Deutschen Dachdeckerhandwerks, https://www.dachdeckerinsachsen.de/media/modelfield_files/dokumente/dokument/datei/12_DachCheck_Wartung.pdf). Sturm ab Windstärke 8, melden und fotografieren (Verbraucherzentrale Hamburg, Stand 23.10.2025, https://www.vzhh.de/themen/versicherungen/sturmschaden-wer-zahlt). Vollständig in 03_content/research-leistungen-a.md Abschnitt 2. Annahmen in 03_content/FAKTEN_OFFEN-leistungen-a.md, vor allem: Wann der Zuschlag Wärmebild sinnvoll ist, und der Preis im Vergleich zum Markt. Schritt „Flug vor Ort“ ohne Dauer (Leitfaden Abschnitt 12). Ergänzt am 06.12.2026 (Fragen aus Foren): alle Bilder und Befund ohne Verkauf einer Reparatur (Vorgabe von Joel, Vertrauensproblem laut thecooldown.com, research-foren-2026-12.md), nähere Prüfung bei deutlichem Schaden (racv.com.au), Zustimmung der Nachbarn F36, Abstand F32.",
   "type": "service",
-  "teaser": "Zoomaufnahmen von Dach und Fassade aus der Luft. Der Bericht ordnet Schäden und Auffälligkeiten nach Priorität.",
+  "teaser": "Detailaufnahmen von Dach und Fassade aus der Luft. Der Bericht ordnet Schäden und Auffälligkeiten nach Priorität.",
   "seo": {
     "title": "Dachinspektion Drohne im Saarland | {marke}",
-    "description": "Dachinspektion mit Drohne im Saarland und in Rheinland-Pfalz: Zoomaufnahmen von Dach und Fassade, Bericht mit Prioritäten. Festpreis vor dem Flug.",
+    "description": "Dachinspektion mit Drohne im Saarland und in Rheinland-Pfalz: Detailaufnahmen von Dach und Fassade, Bericht mit Prioritäten. Festpreis vor dem Flug.",
     "primaryKeyword": "dachinspektion drohne",
     "secondaryKeywords": ["dachinspektion", "dachcheck", "dachinspektion kosten", "dachinspektion drohne kosten", "sturmschaden dach", "fassadeninspektion", "dachwartung"]
   },
   "hero": {
     "eyebrow": "Leistung",
     "h1": "Dachinspektion mit Drohne im Saarland und in Rheinland-Pfalz",
-    "sub": "Sie sehen den Zustand von Dach und Fassade in Zoomaufnahmen, ohne dass jemand hinaufsteigt. Der Bericht zur Dachinspektion mit Drohne sagt, was zuerst zu tun ist.",
+    "sub": "Sie sehen den Zustand von Dach und Fassade in Detailaufnahmen, ohne dass jemand hinaufsteigt. Der Bericht zur Dachinspektion mit Drohne sagt, was zuerst zu tun ist.",
     "bullets": ["Festpreis für Gebäude bis 500 m² Dachfläche", "Bericht mit Prioritätenliste in 3 Werktagen", "Kein Gerüst, keine Leiter, kein Hubsteiger"],
     "primaryCta": { "label": "Preis berechnen", "href": "/anfrage?leistung=dachinspektion", "intent": "calculator" },
     "secondaryCta": { "label": "Beispielbericht ansehen", "href": "/projekte#beispielbericht", "intent": "sample" },
@@ -25,7 +25,7 @@
       "items": [
         { "icon": "price", "label": "Festpreis vor dem Flug", "text": "Der Preis steht, bevor die Drohne startet." },
         { "icon": "badge", "label": "EU Fernpilotenzeugnis A2", "text": "Dazu Haftpflichtversicherung für jeden Flug." },
-        { "icon": "zoom", "label": "Zoom bis 176 fach", "text": "Laut Hersteller. Details aus sicherem Abstand." },
+        { "icon": "zoom", "label": "Kein Gerüst, keine Leiter", "text": "Die Drohne nimmt jedes Detail aus sicherem Abstand auf." },
         { "icon": "user", "label": "Auch für Privatkunden", "text": "Preise inklusive 19 % USt. über den Umschalter." }
       ]
     },
@@ -40,7 +40,7 @@
         { "icon": "wind", "title": "Nach dem Sturm drängt die Zeit", "text": "Der Schaden soll schnell gemeldet und vor dem Aufräumen mit Fotos belegt sein." },
         { "icon": "users", "title": "Eigentümer wollen eine Grundlage", "text": "Für den Beschluss über eine Erhaltungsmaßnahme zählen Bilder und Prioritäten, keine Vermutung." }
       ],
-      "conclusion": "Die Drohne nimmt jede Dachfläche und jeden Anschluss per Zoom auf. Sie sehen den Zustand, bevor jemand eine Leiter anstellt."
+      "conclusion": "Die Drohne nimmt jede Dachfläche und jeden Anschluss im Detail auf. Sie sehen den Zustand, bevor jemand eine Leiter anstellt."
     },
     {
       "type": "deliverables",
@@ -49,9 +49,9 @@
       "title": "Das bekommen Sie nach der Dachinspektion",
       "intro": "Unterlagen, die Sie an Dachdecker, Eigentümer oder Versicherung weitergeben.",
       "items": [
-        { "icon": "report", "title": "Flugbefund als PDF", "text": "Der Flugbefund ist Ihr Bericht: jeder Schaden und jede Auffälligkeit mit Zoomaufnahme, Lage am Dach und Priorität.", "format": "PDF" },
+        { "icon": "report", "title": "Flugbefund als PDF", "text": "Der Flugbefund ist Ihr Bericht: jeder Schaden und jede Auffälligkeit mit Detailaufnahme, Lage am Dach und Priorität.", "format": "PDF" },
         { "icon": "checklist", "title": "Prioritätenliste auf Seite 1", "text": "Zuerst prüfen, Beobachten, Unauffällig: Damit holen Sie gezielt Angebote ein." },
-        { "icon": "image", "title": "Zoomaufnahmen mit Datum", "text": "Jede Dachfläche und jeder Anschluss im Bild, als Beleg für den Zustand am Flugtag." },
+        { "icon": "image", "title": "Detailaufnahmen mit Datum", "text": "Jede Dachfläche und jeder Anschluss im Bild, als Beleg für den Zustand am Flugtag." },
         { "icon": "monitor", "title": "Online Viewer", "text": "Alle Befunde mit Bild im Browser. Den Link geben Sie an Ihren Dachdecker weiter.", "format": "Link" }
       ],
       "visual": "beispiel-dach-befund",
@@ -101,7 +101,7 @@
         { "title": "Preis berechnen", "text": "Sie nennen Dachfläche und Adresse. Der Rechner zeigt sofort den Richtpreis.", "duration": "1 Minute" },
         { "title": "Festpreis und Termin", "text": "Wir prüfen Standort und Luftraum. Sie erhalten den Festpreis schriftlich. Von Ihnen brauchen wir die Zustimmung des Eigentümers.", "duration": "am selben Werktag" },
         { "title": "Flug vor Ort", "text": "Geflogen wird bei trockenem Wetter und wenig Wind. Aufs Dach steigt niemand." },
-        { "title": "Flugbefund erhalten", "text": "Sie erhalten den Flugbefund mit allen Zoomaufnahmen und den Link zum Online Viewer.", "duration": "3 Werktage" }
+        { "title": "Flugbefund erhalten", "text": "Sie erhalten den Flugbefund mit allen Detailaufnahmen und den Link zum Online Viewer.", "duration": "3 Werktage" }
       ],
       "note": "Die Fristen gelten für Anfragen an Werktagen bis 15 Uhr."
     },
@@ -115,7 +115,7 @@
           "name": "Dach und Fassaden Check",
           "priceId": "dach-check",
           "description": "Für Gebäude bis 500 m² Dachfläche.",
-          "features": ["Zoomaufnahmen von Dach und Fassade", "Flugbefund mit Schäden und Auffälligkeiten", "Prioritätenliste in drei Stufen", "Befunde im Online Viewer", "Anfahrt bis 50 km ab {ort}"],
+          "features": ["Detailaufnahmen von Dach und Fassade", "Flugbefund mit Schäden und Auffälligkeiten", "Prioritätenliste in drei Stufen", "Befunde im Online Viewer", "Anfahrt bis 50 km ab {ort}"],
           "note": "Größere Dächer: {preis:dach-m2-zuschlag} je m² über 500 m² Dachfläche.",
           "highlight": true,
           "cta": { "label": "Preis berechnen", "href": "/anfrage?leistung=dachinspektion", "intent": "calculator" }
@@ -162,25 +162,41 @@
       "type": "tech",
       "id": "technik",
       "tone": "muted",
-      "title": "Technik und Regeln der Dachinspektion in Kürze",
-      "intro": "Geflogen wird mit der DJI Matrice 5T.",
+      "title": "Was die Drohne bei der Dachinspektion kann",
+      "intro": "Die Drohne ersetzt die erste Begehung. Für den Flug über Wohngrundstücken gelten klare Regeln.",
       "groups": [
         {
-          "title": "Kameras",
+          "title": "Das leistet die Drohne",
           "specs": [
-            { "label": "Zoomkameras", "value": "50 Megapixel, bis 176 fach", "note": "Details aus sicherem Abstand." },
-            { "label": "Wärmebildkamera", "value": "1280 × 1024 Pixel", "note": "Nur mit dem Zuschlag Wärmebild." }
+            {
+              "label": "Detailaufnahmen",
+              "value": "Jeder Ziegel und jeder Anschluss scharf im Bild",
+              "note": "Aus sicherem Abstand, ohne Gerüst, Leiter oder Hubsteiger."
+            },
+            {
+              "label": "Wärmebild",
+              "value": "Auffällig warme und kalte Stellen am Dach",
+              "note": "Nur mit dem Zuschlag Wärmebild."
+            }
           ]
         },
         {
           "title": "Regeln für den Flug",
           "specs": [
-            { "label": "Zustimmung", "value": "Eigentümer oder Nutzungsberechtigter", "note": "Ohne sie darf über Wohngrundstücken keine Kameradrohne fliegen." },
-            { "label": "Abstand zu Unbeteiligten", "value": "mindestens 30 m, im Langsamflug 5 m", "note": "Gilt für Drohnen der Klasse C2." }
+            {
+              "label": "Zustimmung",
+              "value": "Eigentümer oder Nutzungsberechtigter",
+              "note": "Ohne sie darf über Wohngrundstücken keine Kameradrohne fliegen."
+            },
+            {
+              "label": "Abstand zu Unbeteiligten",
+              "value": "mindestens 30 m, im Langsamflug 5 m",
+              "note": "Gilt für Drohnen der Klasse C2."
+            }
           ]
         }
       ],
-      "note": "Kameradaten: Herstellerangaben. Regeln: § 21h Luftverkehrs Ordnung und EU Verordnung 2019/947. Mehr auf der Seite [Technik](/technik)."
+      "note": "Regeln: § 21h Luftverkehrs Ordnung und EU Verordnung 2019/947. Technische Daten der Kameras stehen auf der Seite [Technik](/technik)."
     },
     {
       "type": "useCases",

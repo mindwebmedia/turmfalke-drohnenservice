@@ -2,17 +2,17 @@
   "_note": "Seite Über uns vom Lead Copywriter. Ehrlich: Gründungsphase, noch keine Drohnenprojekte. Offene Annahmen in FAKTEN_OFFEN.md: Aufgaben der Ansprechpartner (Z18), Joel ist Jäger (Z19), Serviceversprechen (Z07 bis Z09), Rechtsträger (Z02). Die Markengeschichte nennt den Namen Turmfalke wörtlich (einzige Ausnahme von der Regel, immer {marke} zu schreiben) und muss neu geschrieben werden, falls ein anderer Name gewählt wird. Fakten zum Vogel: NABU. Fotos der Personen nur als echte Aufnahmen.",
   "type": "about",
   "label": "Über uns",
-  "teaser": "Wer hinter {marke} steht: zwei Ansprechpartner aus Ottweiler, eine Agentur im Rücken und eine neue Sparte.",
+  "teaser": "Wer hinter {marke} steht: zwei Ansprechpartner aus Ottweiler und eine Agentur für Marketing, Film und Web.",
   "seo": {
     "title": "Über uns: Drohnenpilot Saarland | {marke}",
-    "description": "Wer hinter dem Drohnenservice aus Ottweiler steht: zwei Ansprechpartner, eine Agentur im Rücken und eine neue Sparte, die Befunde statt Bilderflut liefert.",
+    "description": "Wer hinter dem Drohnenservice aus Ottweiler steht: zwei Ansprechpartner und eine Agentur für Marketing, Film und Web. Festpreis und Bericht je Flug.",
     "primaryKeyword": "drohnenpilot saarland",
     "secondaryKeywords": ["drohnenpilot", "drohnen dienstleister"]
   },
   "hero": {
     "eyebrow": "Über uns",
     "h1": "Drohnenpilot im Saarland: Wer hinter {marke} steht",
-    "sub": "Zwei Ansprechpartner aus Ottweiler, eine Agentur im Rücken und ein klarer Anspruch: Aus einem Flug wird eine Entscheidung.",
+    "sub": "Zwei Ansprechpartner aus Ottweiler, dazu eine Agentur für Marketing, Film und Web. Unser Anspruch: Nach dem Flug wissen Sie, was zu tun ist.",
     "primaryCta": { "label": "Preis berechnen", "href": "/anfrage", "intent": "calculator" },
     "secondaryCta": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" },
     "visual": "hero-ueber-uns"
@@ -21,11 +21,11 @@
     {
       "type": "richText",
       "id": "neu",
-      "title": "Neu am Start: was Sie von uns erwarten können",
+      "title": "Neue Sparte: was Sie von uns erwarten können",
       "content": [
         { "type": "p", "text": "{kurzmarke} ist eine Marke der {firma}, einer Agentur für Marketing und Web aus {ort} im Landkreis Neunkirchen. Film, Foto und 3D Visualisierung entstehen bei uns im eigenen Haus." },
         { "type": "p", "text": "Die Sparte ist neu. Deshalb zeigen wir Beispielergebnisse statt Referenzen. Was Sie stattdessen bekommen: Preise, die auf der Website stehen, einen [Beispielbericht](/projekte#beispielbericht) zum Ansehen und einen Ablauf mit festen Fristen." },
-        { "type": "p", "text": "Unser Anspruch steht im Claim: Aus einem Flug wird eine Entscheidung. Nach dem Flug sollen Sie wissen, was zuerst zu tun ist, was warten kann und was in Ordnung ist." }
+        { "type": "p", "text": "Unser Anspruch: Nach dem Flug wissen Sie, was zuerst zu tun ist, was warten kann und was in Ordnung ist." }
       ]
     },
     {
@@ -55,12 +55,12 @@
       "band": "ueber-uns-ausruestung",
       "id": "grundsaetze",
       "tone": "muted",
-      "title": "Fünf Grundsätze, nach denen wir arbeiten",
+      "title": "So arbeiten wir",
       "items": [
-        { "icon": "thermal", "title": "Ein Flug, drei Sichten", "text": "Wärmebild, Zoom und 3D Vermessung lassen sich in einem Einsatz verbinden. Das spart einen zweiten Termin." },
-        { "icon": "report", "title": "Bericht statt Bilderflut", "text": "Sie erhalten einen verständlichen Bericht mit Prioritätenliste, als PDF und im Online Viewer." },
+        { "icon": "thermal", "title": "Mehrere Ergebnisse aus einem Flug", "text": "Wärmebild, Detailaufnahmen und 3D Vermessung lassen sich in einem Einsatz verbinden. Das spart einen zweiten Termin." },
+        { "icon": "report", "title": "Bericht mit Prioritäten", "text": "Sie erhalten einen verständlichen Bericht mit Prioritätenliste, als PDF und im Online Viewer." },
         { "icon": "price", "title": "Festpreise auf der Website", "text": "Alle Pakete stehen mit Preis auf der Seite. Der Rechner nennt in einer Minute einen Richtpreis." },
-        { "icon": "layers", "title": "Daten, die weiterarbeiten", "text": "Aus den Daten des Fluges entstehen auf Wunsch 3D Modell, Visualisierung, Animation und Material für Vertrieb und Marketing." },
+        { "icon": "layers", "title": "Mehr aus denselben Aufnahmen", "text": "Aus den Daten des Fluges entstehen auf Wunsch 3D Modell, Visualisierung, Animation und Material für Vertrieb und Marketing." },
         { "icon": "pin", "title": "Regional und schnell", "text": "Basis ist {ort} im Landkreis Neunkirchen. Wir fliegen im Saarland und in Rheinland-Pfalz." }
       ],
       "cta": { "label": "Preis berechnen", "href": "/anfrage", "intent": "calculator" }

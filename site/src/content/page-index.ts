@@ -68,6 +68,7 @@ export function summarize(page: Page): PageSummary {
     type: page.type,
     label: ref ? registryLabel(ref) : plainText(page.label ?? page.hero.h1),
     teaser: plainText(page.teaser ?? page.hero.sub ?? page.seo.description),
+    ...(service ? { benefit: service.benefit } : {}),
     ...(visual ? { visual } : {}),
     ...(priceFrom ? { priceFrom } : {}),
     ...(icon ? { icon } : {}),

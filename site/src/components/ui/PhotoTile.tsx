@@ -22,6 +22,8 @@ export interface PhotoTileProps {
   title: string;
   /** Kleine Zeile über dem Titel, zum Beispiel „Branche“ oder „Ratgeber“ in gemischten Listen. */
   kicker?: string;
+  /** Ergebnis für den Kunden in einer kurzen Zeile direkt unter dem Titel, zum Beispiel „Schäden am Dach sehen, ohne Gerüst“. */
+  sub?: string;
   /** Zeile unter dem Titel, zum Beispiel „ab 590 €“ oder ein Kurztext. */
   meta?: ReactNode;
   /** Link Zeile „Mehr erfahren ›“ unter dem Titel (für Kacheln mit Text statt Preis). */
@@ -39,7 +41,7 @@ export interface PhotoTileProps {
   as?: 'li' | 'div';
 }
 
-export function PhotoTile({ visual, href, title, kicker, meta, more, cols = 1, rows = 1, mobileCols = 1, mobileRows = 1, large = false, sizes, className, as = 'li' }: PhotoTileProps) {
+export function PhotoTile({ visual, href, title, kicker, sub, meta, more, cols = 1, rows = 1, mobileCols = 1, mobileRows = 1, large = false, sizes, className, as = 'li' }: PhotoTileProps) {
   const Tag = as;
   const tag = visual ? visualTag(visual) : undefined;
   const photo = visual ? hasVisualFile(visual) : false;
@@ -79,6 +81,7 @@ export function PhotoTile({ visual, href, title, kicker, meta, more, cols = 1, r
             <Inline text={title} hyphens />
           )}
         </h3>
+        {sub ? <p className="tf-ptile__sub">{sub}</p> : null}
         {meta ? <div className="tf-ptile__meta">{meta}</div> : null}
         {more && href ? (
           <p aria-hidden="true" className="tf-ptile__more">

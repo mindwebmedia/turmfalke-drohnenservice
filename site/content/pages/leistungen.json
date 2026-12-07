@@ -2,7 +2,7 @@
   "_note": "Übersicht der Leistungen vom Lead Copywriter. Kurznamen und Preise der Karten kommen aus site.config.ts, die Kurztexte aus den Leistungsseiten.",
   "type": "hub",
   "label": "Leistungen",
-  "teaser": "Zehn Leistungen mit Drohne, vom Wärmebild bis zum 3D Modell. Jede mit Preis, Ablauf und Ergebnis.",
+  "teaser": "Alle Leistungen mit Drohne, vom Wärmebild bis zum 3D Modell. Jede mit Ergebnis, Ablauf und Preis.",
   "seo": {
     "title": "Alle Drohnen Dienstleistungen | {marke}",
     "description": "Zehn Drohnen Dienstleistungen im Saarland und in Rheinland-Pfalz: Thermografie, Inspektion, Vermessung, 3D Modell und Luftaufnahmen. Jede mit Preis.",
@@ -12,8 +12,8 @@
   "hero": {
     "eyebrow": "Leistungen",
     "h1": "Drohnen Dienstleistungen mit Festpreis und Bericht",
-    "sub": "Zehn Leistungen, ein Ablauf: Sie sagen, was Sie wissen wollen. Wir fliegen, werten aus und liefern den Befund mit Prioritäten.",
-    "bullets": ["Wärmebild, Zoom und 3D in einem Einsatz", "Preis auf jeder Leistungsseite", "Saarland und Rheinland-Pfalz"],
+    "sub": "Sie sagen, was Sie wissen wollen. Wir fliegen, werten aus und liefern den Bericht mit Prioritäten. Jede Leistung hat einen festen Preis.",
+    "bullets": ["Wärmebild und 3D in einem Einsatz", "Preis auf jeder Leistungsseite", "Saarland und Rheinland-Pfalz"],
     "primaryCta": { "label": "Preis berechnen", "href": "/anfrage", "intent": "calculator" },
     "secondaryCta": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" },
     "visual": "hero-leistungen"
@@ -22,7 +22,7 @@
     {
       "type": "pageList",
       "id": "alle-leistungen",
-      "title": "Alle zehn Leistungen im Überblick",
+      "title": "Alle Leistungen",
       "intro": "Jede Leistung hat eine eigene Seite mit Ablauf, Ergebnis, Grenzen und Preis.",
       "source": "services",
       "showPrice": true
@@ -55,12 +55,12 @@
     {
       "type": "benefits",
       "band": "drei-sichten",
-      "title": "Was alle Leistungen gemeinsam haben",
+      "title": "Das gilt für jede Leistung",
       "items": [
         { "icon": "price", "title": "Festpreis vor dem Flug", "text": "Sie erhalten den Festpreis schriftlich, bevor wir fliegen. Er gilt für den vereinbarten Umfang." },
-        { "icon": "report", "title": "Bericht statt Bilderflut", "text": "Jede Inspektion endet mit dem Flugbefund: einem Bericht, der sagt, was zuerst zu tun ist." },
+        { "icon": "report", "title": "Bericht mit Prioritäten", "text": "Jede Inspektion endet mit dem Flugbefund: einem Bericht, der sagt, was zuerst zu tun ist." },
         { "icon": "monitor", "title": "Online Viewer", "text": "Sie sehen die Ergebnisse im Browser und geben den Link an Fachbetrieb oder Eigentümer weiter." },
-        { "icon": "layers", "title": "Ein Einsatz, mehrere Ergebnisse", "text": "Wärmebild, Zoom und 3D Vermessung lassen sich in einem Einsatz verbinden. Das spart einen zweiten Termin." }
+        { "icon": "layers", "title": "Mehrere Ergebnisse aus einem Flug", "text": "Wärmebild, Detailaufnahmen und 3D Vermessung lassen sich in einem Einsatz verbinden. Das spart einen zweiten Termin." }
       ],
       "cta": { "label": "Preis berechnen", "href": "/anfrage", "intent": "calculator" }
     },
@@ -68,8 +68,8 @@
       "type": "pageList",
       "id": "nach-branche",
       "tone": "muted",
-      "title": "Drohnenservice nach Branche: Ihr Einstieg",
-      "intro": "Sie suchen den Einstieg über Ihre Arbeit und nicht über die Technik? Hier steht, welche Leistungen zu Ihrem Betrieb passen.",
+      "title": "Branchen",
+      "intro": "Für wen wir fliegen. Hier steht, welche Leistungen zu Ihrem Betrieb passen.",
       "source": "industries",
       "layout": "cards"
     },

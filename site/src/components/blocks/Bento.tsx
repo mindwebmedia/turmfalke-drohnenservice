@@ -44,6 +44,19 @@ function valueSize(value: string, span: number): 'xl' | 'lg' | 'md' {
   return 'md';
 }
 
+/**
+ * Gruppe aus Aussagen statt Zahlen (zum Beispiel „Schäden am Dach sehen, ohne Gerüst“): jeder Wert ist ein kurzer Satz.
+ * Solche Gruppen stehen in zwei gleich breiten Spalten, die Aussage in großer Schrift (Größe txt), ohne Zählanimation.
+ */
+export function isTextGroup(values: readonly string[]): boolean {
+  return values.length > 0 && values.every((value) => plainText(value).length > 18);
+}
+
+/** Spalten für eine Gruppe aus Aussagen: je zwei von vier, eine einzelne letzte Kachel über die ganze Breite. */
+export function textSpans(count: number): number[] {
+  return Array.from({ length: count }, (_, index) => (count % 2 === 1 && index === count - 1 ? 4 : 2));
+}
+
 export function Bento({ children, className }: { children: ReactNode; className?: string }) {
   return (
     <dl data-reveal="stagger" className={cn('tf-bento', className)}>
@@ -63,14 +76,16 @@ interface TileProps {
   renderValue: ReactNode;
   note?: ReactNode;
   foot?: ReactNode;
+  /** true: der Wert ist eine Aussage in Worten (siehe isTextGroup). */
+  text?: boolean;
 }
 
-export function BentoTile({ span, half = false, label, labelBelow = false, value, renderValue, note, foot }: TileProps) {
-  const size = valueSize(value, span);
+export function BentoTile({ span, half = false, label, labelBelow = false, value, renderValue, note, foot, text = false }: TileProps) {
+  const size = text ? 'txt' : valueSize(value, span);
   return (
     <div className="tf-tile" data-span={span} data-size={size} data-mobile={half ? 'half' : 'full'} data-label-below={labelBelow || undefined}>
       <dt className="tf-tile__label">{label}</dt>
-      <dd className="tf-tile__value" data-count>
+      <dd className="tf-tile__value" data-count={text ? undefined : true}>
         {renderValue}
       </dd>
       {note ? <dd className="tf-tile__note">{note}</dd> : null}

@@ -25,7 +25,7 @@
       "items": [
         { "icon": "price", "label": "Festpreis vor dem Flug", "text": "Schriftlich, für den vereinbarten Umfang." },
         { "icon": "badge", "label": "EU Fernpilotenzeugnis A2", "text": "Jeder Flug ist haftpflichtversichert." },
-        { "icon": "thermal", "label": "Wärmebild mit 1280 × 1024 Pixeln", "text": "Herstellerangabe zur DJI Matrice 5T." },
+        { "icon": "thermal", "label": "Anlage bleibt in Betrieb", "text": "Wir prüfen aus der Luft, niemand steigt aufs Dach." },
         { "icon": "pin", "label": "Basis Ottweiler", "text": "Einsatz im Saarland und in Rheinland-Pfalz." }
       ]
     },
@@ -40,7 +40,7 @@
         { "icon": "eye", "title": "Die Sichtprüfung zeigt nur Sichtbares", "text": "Glasbruch und Schmutz erkennt das Auge. Eine überhitzte Zelle oder einen ausgefallenen Zellstrang erkennt es nicht." },
         { "icon": "clock", "title": "Die Handkamera braucht Zeit und Zugang", "text": "Wer Modul für Modul prüft, muss aufs Dach und braucht eine Absturzsicherung." }
       ],
-      "conclusion": "Die Drohne erfasst die ganze Anlage in einem Flug, mit Wärmebild und Zoom."
+      "conclusion": "Die Drohne erfasst die ganze Anlage in einem Flug, als Wärmebild und in Detailaufnahmen."
     },
     {
       "type": "deliverables",
@@ -155,26 +155,46 @@
       "type": "tech",
       "id": "technik",
       "tone": "muted",
-      "title": "Thermografie Drohne: Bedingungen und Technik in Kürze",
-      "intro": "Geflogen wird mit der DJI Matrice 5T. Ob das Wärmebild etwas aussagt, entscheidet das Wetter.",
+      "title": "Thermografie Drohne: Bedingungen für ein aussagekräftiges Wärmebild",
+      "intro": "Ob das Wärmebild etwas aussagt, entscheidet das Wetter. Deshalb legen wir den Termin nach der Sonne.",
       "groups": [
         {
           "title": "Bedingungen am Flugtag",
           "specs": [
-            { "label": "Einstrahlung", "value": "mindestens 600 W/m²", "note": "Laut Spezifikation IEC TS 62446-3. Bei weniger Sonne können Auffälligkeiten unentdeckt bleiben." },
-            { "label": "Wind", "value": "unter 28 km/h", "note": "Wind kühlt die Module und verwischt Unterschiede." },
-            { "label": "Bewölkung", "value": "wenig und stabil", "note": "Ein Modul braucht 5 bis 15 Minuten, bis sich seine Temperatur einstellt." }
+            {
+              "label": "Einstrahlung",
+              "value": "mindestens 600 W/m²",
+              "note": "Laut Spezifikation IEC TS 62446-3. Bei weniger Sonne können Auffälligkeiten unentdeckt bleiben."
+            },
+            {
+              "label": "Wind",
+              "value": "unter 28 km/h",
+              "note": "Wind kühlt die Module und verwischt Unterschiede."
+            },
+            {
+              "label": "Bewölkung",
+              "value": "wenig und stabil",
+              "note": "Ein Modul braucht 5 bis 15 Minuten, bis sich seine Temperatur einstellt."
+            }
           ]
         },
         {
-          "title": "Wärmebildkamera",
+          "title": "Das leistet die Wärmebildkamera",
           "specs": [
-            { "label": "Auflösung", "value": "1280 × 1024 Pixel", "note": "Viermal so viele Bildpunkte wie bei üblichen 640 × 512 Pixeln." },
-            { "label": "Thermische Empfindlichkeit", "value": "bis 50 mK", "note": "Kleine Temperaturunterschiede werden sichtbar." }
+            {
+              "label": "Auflösung",
+              "value": "Auffälligkeiten bis zum einzelnen Modul",
+              "note": "Die Kamera hat viermal so viele Bildpunkte wie übliche Wärmebildkameras mit 640 × 512 Pixeln."
+            },
+            {
+              "label": "Empfindlichkeit",
+              "value": "Auch kleine Temperaturunterschiede werden sichtbar",
+              "note": "Laut Hersteller bis 50 mK."
+            }
           ]
         }
       ],
-      "note": "Kameradaten: Herstellerangaben. Bedingungen: IEC TS 62446-3 und Internationale Energieagentur. Mehr auf der Seite [Technik](/technik)."
+      "note": "Bedingungen: IEC TS 62446-3 und Internationale Energieagentur. Kameradaten: Herstellerangaben, mehr auf der Seite [Technik](/technik)."
     },
     {
       "type": "useCases",
@@ -240,7 +260,7 @@
       "items": [
         { "label": "Ratgeber: PV Thermografie Kosten", "href": "/ratgeber/pv-thermografie-kosten", "text": "Was den Preis bestimmt." },
         { "label": "Ratgeber: PV Anlage prüfen, wann und wie oft", "href": "/ratgeber/pv-anlage-pruefen-wann-wie-oft", "text": "Inbetriebnahme, erstes Jahr, Wartung im Takt." },
-        { "label": "Dachinspektion im selben Einsatz", "href": "/leistungen/dachinspektion", "text": "Zoomaufnahmen vom Dach rund um die Anlage." },
+        { "label": "Dachinspektion im selben Einsatz", "href": "/leistungen/dachinspektion", "text": "Detailaufnahmen vom Dach rund um die Anlage." },
         { "label": "Partner Abo für Solarteure", "href": "/partner", "text": "Regelmäßige Einsätze zum festen Preis im Monat." }
       ]
     },

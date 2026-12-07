@@ -25,7 +25,7 @@
       "items": [
         { "icon": "price", "label": "Festpreis vor dem Flug", "text": "Schriftlich, bevor wir fliegen." },
         { "icon": "badge", "label": "EU Fernpilotenzeugnis A2", "text": "Jeder Flug mit Haftpflichtversicherung." },
-        { "icon": "thermal", "label": "Wärmebild mit 1280 × 1024 Pixeln", "text": "Laut Hersteller, Empfindlichkeit ≤ 50 mK." },
+        { "icon": "thermal", "label": "Dach und Fassade im Wärmebild", "text": "Auch Flächen, die vom Boden aus nicht zu sehen sind." },
         { "icon": "user", "label": "Auch für Privatkunden", "text": "Der Umschalter zeigt Preise inklusive 19 % USt." }
       ]
     },
@@ -106,7 +106,7 @@
           "name": "Dach und Fassaden Check",
           "priceId": "dach-check",
           "description": "Wenn Sie zusätzlich den Zustand von Dach und Fassade sehen wollen.",
-          "features": ["Zoomaufnahmen von Dach und Fassade", "Flugbefund mit Schäden und Auffälligkeiten", "Wärmebild für {preis:dach-waermebild} dazu"],
+          "features": ["Detailaufnahmen von Dach und Fassade", "Flugbefund mit Schäden und Auffälligkeiten", "Wärmebild für {preis:dach-waermebild} dazu"],
           "cta": { "label": "Preis berechnen", "href": "/anfrage?leistung=dachinspektion&optionen=waermebild", "intent": "calculator" }
         }
       ],
@@ -133,27 +133,51 @@
       "type": "tech",
       "id": "technik",
       "tone": "muted",
-      "title": "Bedingungen und Technik der Gebäudethermografie in Kürze",
-      "intro": "Geflogen wird mit der DJI Matrice 5T. Die Bedingungen entscheiden, ob das Wärmebild etwas aussagt.",
+      "title": "Gebäudethermografie: Bedingungen für ein aussagekräftiges Wärmebild",
+      "intro": "Die Bedingungen entscheiden, ob das Wärmebild etwas aussagt. Deshalb fliegen wir nur in der Heizperiode.",
       "groups": [
         {
           "title": "Bedingungen",
           "specs": [
-            { "label": "Temperaturunterschied", "value": "mindestens 10 Kelvin (10 Grad Unterschied)", "note": "Zwischen innen und außen, über mehrere Stunden. Besser sind 15 Kelvin." },
-            { "label": "Tageszeit", "value": "nachts oder früh vor Sonnenaufgang", "note": "Sonne auf den Flächen verfälscht das Bild." },
-            { "label": "Wetter", "value": "trocken, wenig Wind", "note": "Regen, Schnee und Nebel verfälschen das Bild." },
-            { "label": "Ihre Vorbereitung", "value": "24 Stunden gleichmäßig heizen", "note": "Nachtabsenkung aus, Fenster zu, Rollläden oben. So empfiehlt es Zukunft Altbau." }
+            {
+              "label": "Temperaturunterschied",
+              "value": "mindestens 10 Kelvin (10 Grad Unterschied)",
+              "note": "Zwischen innen und außen, über mehrere Stunden. Besser sind 15 Kelvin."
+            },
+            {
+              "label": "Tageszeit",
+              "value": "nachts oder früh vor Sonnenaufgang",
+              "note": "Sonne auf den Flächen verfälscht das Bild."
+            },
+            {
+              "label": "Wetter",
+              "value": "trocken, wenig Wind",
+              "note": "Regen, Schnee und Nebel verfälschen das Bild."
+            },
+            {
+              "label": "Ihre Vorbereitung",
+              "value": "24 Stunden gleichmäßig heizen",
+              "note": "Nachtabsenkung aus, Fenster zu, Rollläden oben. So empfiehlt es Zukunft Altbau."
+            }
           ]
         },
         {
-          "title": "Wärmebildkamera",
+          "title": "Das leistet die Wärmebildkamera",
           "specs": [
-            { "label": "Auflösung", "value": "1280 × 1024 Pixel", "note": "Das Vierfache der üblichen 640 × 512 Pixel." },
-            { "label": "Messgenauigkeit", "value": "±2 °C oder ±2 %", "note": "Unterschiede sind verlässlich, absolute Temperaturen Richtwerte." }
+            {
+              "label": "Auflösung",
+              "value": "Auch kleine Stellen an Dach und Fassade sichtbar",
+              "note": "Die Kamera hat viermal so viele Bildpunkte wie übliche Wärmebildkameras mit 640 × 512 Pixeln."
+            },
+            {
+              "label": "Messgenauigkeit",
+              "value": "Unterschiede sind verlässlich, Temperaturen Richtwerte",
+              "note": "Laut Hersteller ±2 °C oder ±2 %."
+            }
           ]
         }
       ],
-      "note": "Bedingungen laut Verbraucherzentrale Rheinland-Pfalz, Testo und Zukunft Altbau. Kameradaten: Herstellerangaben. Mehr auf der Seite [Technik](/technik)."
+      "note": "Bedingungen laut Verbraucherzentrale Rheinland-Pfalz, Testo und Zukunft Altbau. Kameradaten: Herstellerangaben, mehr auf der Seite [Technik](/technik)."
     },
     {
       "type": "useCases",
@@ -211,7 +235,7 @@
       "title": "Passend zur Gebäudethermografie: Branchen, Regionen, Ratgeber",
       "items": [
         { "label": "Ratgeber: Wärmebildkamera leihen oder beauftragen", "href": "/ratgeber/waermebildkamera-leihen-oder-beauftragen", "text": "Wann die eigene Kamera reicht und wann nicht." },
-        { "label": "Dachinspektion mit Zoom", "href": "/leistungen/dachinspektion", "text": "Zustand von Dach und Fassade in Detailaufnahmen." },
+        { "label": "Dachinspektion mit der Drohne", "href": "/leistungen/dachinspektion", "text": "Zustand von Dach und Fassade in Detailaufnahmen." },
         { "label": "PV Thermografie", "href": "/leistungen/pv-thermografie", "text": "Wärmebild der Solaranlage bei Sonne." }
       ]
     },

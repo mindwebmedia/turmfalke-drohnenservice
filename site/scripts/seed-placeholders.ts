@@ -88,7 +88,7 @@ const serviceSeeds: Record<Exclude<ServiceId, 'pv-thermografie'>, Seed> = {
   'industrieinspektion': {
     h1: 'Drohneninspektion für Anlagen, Hallen und Dächer',
     title: 'Drohneninspektion für Industrie und Gewerbe | {marke}',
-    description: 'Drohneninspektion in {gebiet}: Anlagen, Hallen und Dächer mit Zoom und Wärmebild prüfen. Je Einsatz ab {preis:industrie-einsatz}, mit Befundbericht.',
+    description: 'Drohneninspektion in {gebiet}: Anlagen, Hallen und Dächer in Bild und Wärmebild prüfen. Je Einsatz ab {preis:industrie-einsatz}, mit Befundbericht.',
     primaryKeyword: 'drohneninspektion',
     secondaryKeywords: ['inspektion drohne', 'brückeninspektion drohne'],
   },

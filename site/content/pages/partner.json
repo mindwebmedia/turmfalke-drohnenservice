@@ -12,7 +12,7 @@
   "hero": {
     "eyebrow": "Partnerprogramm",
     "h1": "Drohnenservice als Partner für Dachdecker, Solarteure und Verwalter",
-    "sub": "Sie brauchen regelmäßig Aufmaß, Zoomaufnahmen oder Wärmebilder? Im Partner Abo fliegen wir jeden Monat für Ihren Betrieb, zum festen Monatspreis.",
+    "sub": "Sie brauchen regelmäßig Aufmaß, Detailaufnahmen oder Wärmebilder? Im Partner Abo fliegen wir jeden Monat für Ihren Betrieb, zum festen Monatspreis.",
     "bullets": ["2 oder 4 Einsätze im Monat", "Bericht und kurzer Film je Einsatz", "Fester Monatspreis"],
     "primaryCta": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" },
     "secondaryCta": { "label": "Beispielbericht ansehen", "href": "/projekte#beispielbericht", "intent": "sample" },

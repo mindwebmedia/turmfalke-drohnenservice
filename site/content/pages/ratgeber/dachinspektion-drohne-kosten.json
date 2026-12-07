@@ -75,7 +75,7 @@
             },
             {
               "type": "p",
-              "text": "Enthalten sind Zoomaufnahmen von Dach und Fassade und der Flugbefund: ein Bericht mit Bild, Lage und Priorität je Befund. Die Anfahrt bis 50 km ab {ort} ist im Preis enthalten. Von 50 bis 100 km kommen {preis:anfahrt-zone-2} dazu, von 100 bis 150 km {preis:anfahrt-zone-3}."
+              "text": "Enthalten sind Detailaufnahmen von Dach und Fassade und der Flugbefund: ein Bericht mit Bild, Lage und Priorität je Befund. Die Anfahrt bis 50 km ab {ort} ist im Preis enthalten. Von 50 bis 100 km kommen {preis:anfahrt-zone-2} dazu, von 100 bis 150 km {preis:anfahrt-zone-3}."
             },
             {
               "type": "callout",
@@ -102,7 +102,7 @@
               "items": [
                 "Preis berechnen: Sie nennen Dachfläche und Ort und sehen den Richtpreis.",
                 "Festpreis und Termin: Wir prüfen Standort und Luftraum. Über Wohngrundstücken braucht es die Zustimmung des Eigentümers.",
-                "Flug vor Ort: Erst entsteht die Übersicht. Dann folgen Zoomaufnahmen von First, Kehlen, Anschlüssen, Durchdringungen und Rinnen.",
+                "Flug vor Ort: Erst entsteht die Übersicht. Dann folgen Detailaufnahmen von First, Kehlen, Anschlüssen, Durchdringungen und Rinnen.",
                 "Flugbefund erhalten: Jeder Befund steht mit Bild und Lage im Bericht, sortiert nach drei Stufen: Zuerst prüfen, Beobachten, Unauffällig."
               ]
             },

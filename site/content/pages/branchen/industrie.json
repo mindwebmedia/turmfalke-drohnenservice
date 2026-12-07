@@ -12,7 +12,7 @@
     "eyebrow": "Für Industrie und Gewerbe",
     "h1": "Drohne für Industrie und Gewerbe: Inspektion von Dach und Anlage",
     "sub": "Hallendächer, Rohrbrücken und Schornsteine sind schwer zugänglich. Die Drohne für die Industrie prüft sie ohne Gerüst und Hubsteiger und liefert Befunde mit Bild und Lage.",
-    "bullets": ["Befunde mit Bild, Lage und Priorität", "Wärmebild, Zoom und 3D in einem Einsatz", "Im Saarland und in Rheinland-Pfalz"],
+    "bullets": ["Befunde mit Bild, Lage und Priorität", "Wärmebild und 3D in einem Einsatz", "Im Saarland und in Rheinland-Pfalz"],
     "primaryCta": { "label": "Preis berechnen", "href": "/anfrage?leistung=industrieinspektion", "intent": "calculator" },
     "secondaryCta": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" },
     "visual": "hero-branche-industrie",
@@ -36,7 +36,7 @@
       "id": "einsaetze",
       "title": "Typische Einsätze: Drohneninspektion von Halle und Anlage",
       "items": [
-        { "icon": "factory", "title": "Anlagen und Bauwerke", "text": "Rohrbrücken, Schornsteine, Silos und Fassaden in Zoomaufnahmen, auf Wunsch mit Wärmebild.", "href": "/leistungen/industrieinspektion", "linkLabel": "Zur Industrieinspektion" },
+        { "icon": "factory", "title": "Anlagen und Bauwerke", "text": "Rohrbrücken, Schornsteine, Silos und Fassaden in Detailaufnahmen, auf Wunsch mit Wärmebild.", "href": "/leistungen/industrieinspektion", "linkLabel": "Zur Industrieinspektion" },
         { "icon": "warehouse", "title": "Hallendach", "text": "Abdichtung, Entwässerung, Lichtbänder und Aufbauten im Detail, ohne dass jemand das Dach betritt.", "href": "/leistungen/dachinspektion", "linkLabel": "Zur Dachinspektion" },
         { "icon": "thermal", "title": "PV Flächen", "text": "Wärmebild der laufenden Anlage: auffällige Module mit Bild und Lage, als Vorbereitung für die Elektrofachkraft.", "href": "/leistungen/pv-thermografie", "linkLabel": "Zur PV Thermografie" },
         { "icon": "ruler", "title": "Halden und Flächen", "text": "Schüttgut, Lagerflächen und Gelände als Volumen und Aufmaß aus dem 3D Modell.", "href": "/leistungen/drohnenvermessung", "linkLabel": "Zur Drohnenvermessung" }
@@ -88,7 +88,7 @@
         },
         {
           "question": "Fliegen Sie in explosionsgefährdeten Bereichen?",
-          "answer": "Nein, in explosionsgefährdeten Bereichen fliegen wir nicht. Dort gehören nur Geräte hin, die für die jeweilige Zone geeignet sind. Wir bleiben außerhalb und nehmen Details mit dem Zoom auf, laut Hersteller mit bis zu 252 mm Brennweite. Welche Bereiche das sind, sagen Sie uns vor dem Festpreis."
+          "answer": "Nein, in explosionsgefährdeten Bereichen fliegen wir nicht. Dort gehören nur Geräte hin, die für die jeweilige Zone geeignet sind. Wir bleiben außerhalb und nehmen Details mit dem Teleobjektiv aus sicherem Abstand auf. Welche Bereiche das sind, sagen Sie uns vor dem Festpreis."
         },
         {
           "question": "Was passiert mit den Aufnahmen aus unserem Werk?",

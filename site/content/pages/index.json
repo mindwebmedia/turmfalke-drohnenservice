@@ -1,11 +1,11 @@
 {
-  "_note": "Startseite vom Lead Copywriter, gekürzt nach Joels Rückmeldung (ruhiger, weniger Elemente): erster Bildschirm, Vertrauensleiste, Leistungen, Wärmebild Beispiel, Ergebnis, Ablauf, Preise in Kürze, Branchen, Einsatzgebiet, Fragen, Abschluss. Gestrichen: Block „Ein Flug, fünf Ergebnisse“ (doppelt zu „Das bekommen Sie“), Rechner (der Button unter den Preisen führt in die Anfrage), Team (steht auf /ueber-uns). Offene Annahmen stehen in 03_content/FAKTEN_OFFEN.md. UI Agent 04.12.2026 (Apple Fassung nach Joels Rückmeldung): Leistungen als Karten mit Bild, neuer Abschnitt „Geflogen wird mit der DJI Matrice 5T.“ (Block tech, Werte aus voice-guide.md 13.7 F61 bis F68, Satz zur Leasing Drohne nach 9.3) mit dem Symbolbild der eigenen neutralen Drohne.",
+  "_note": "Startseite vom Lead Copywriter, gekürzt nach Joels Rückmeldung (ruhiger, weniger Elemente): erster Bildschirm, Vertrauensleiste, Leistungen, Wärmebild Beispiel, Ergebnis, Ablauf, Preise in Kürze, Branchen, Einsatzgebiet, Fragen, Abschluss. Gestrichen: Block „Ein Flug, fünf Ergebnisse“ (doppelt zu „Das bekommen Sie“), Rechner (der Button unter den Preisen führt in die Anfrage), Team (steht auf /ueber-uns). Offene Annahmen stehen in 03_content/FAKTEN_OFFEN.md. UI Agent 04.12.2026 (Apple Fassung nach Joels Rückmeldung): Leistungen als Karten mit Bild, neuer Abschnitt „Geflogen wird mit der DJI Matrice 5T.“ (Block tech, Werte aus voice-guide.md 13.7 F61 bis F68, Satz zur Leasing Drohne nach 9.3) mit dem Symbolbild der eigenen neutralen Drohne. Textfassung 07.12.2026 nach Joels Rückmeldung: direkte Begriffe statt Bildsprache, Ergebnis statt Datenblatt. H1 ohne „Zoom“, Überschriften wie „Leistungen“ und „Branchen“, der Technik Abschnitt nennt kein Drohnenmodell mehr, sondern was die Drohne kann und für wen.",
   "type": "home",
   "label": "Startseite",
-  "teaser": "Drohnenservice mit Wärmebild, Zoom und 3D Vermessung. Bericht mit Prioritäten, Festpreis vor dem Flug.",
+  "teaser": "Drohnenservice mit Wärmebild und 3D Vermessung. Bericht mit Prioritäten, Festpreis vor dem Flug.",
   "seo": {
     "title": "{marke}: Saarland und Rheinland-Pfalz",
-    "description": "Drohnenservice im Saarland und in Rheinland-Pfalz: Wärmebild, Zoom und 3D Vermessung in einem Einsatz. Bericht mit Prioritäten, Festpreis vor dem Flug.",
+    "description": "Drohnenservice im Saarland und in Rheinland-Pfalz: Schäden an Dach und Solaranlage finden, Gebäude vermessen. Bericht mit Prioritäten und Festpreis.",
     "primaryKeyword": "drohnenservice",
     "secondaryKeywords": [
       "drohnen dienstleister",
@@ -15,8 +15,8 @@
   },
   "hero": {
     "eyebrow": "Saarland und Rheinland-Pfalz",
-    "h1": "Drohnenservice mit Wärmebild, Zoom und 3D Vermessung",
-    "sub": "Aus einem Flug wird eine Entscheidung: Ihr Bericht sagt, was zuerst zu tun ist, was warten kann und was in Ordnung ist. Den Preis kennen Sie vorher.",
+    "h1": "Drohnenservice mit Wärmebild und 3D Vermessung",
+    "sub": "Wir finden Schäden an Dach und Solaranlage, vermessen Gebäude und Gelände und dokumentieren Baustellen. Ihr Bericht sagt, was zuerst zu tun ist. Den Preis kennen Sie vorher.",
     "bullets": [
       "Festpreis vor dem Flug",
       "Bericht mit Prioritätenliste",
@@ -42,29 +42,29 @@
       "items": [
         {
           "icon": "price",
-          "word": "fest.",
+          "word": "festpreis.",
           "label": "Festpreis vor dem Flug",
           "text": "Sie kennen den Preis, bevor wir starten."
         },
         {
           "icon": "report",
-          "word": "klar.",
-          "label": "Bericht statt Bilderflut",
-          "text": "Jeder Befund mit Bild, Lage und Priorität."
+          "word": "bericht.",
+          "label": "Bericht mit Prioritäten",
+          "text": "Sie sehen sofort, was zuerst zu tun ist."
         },
         {
           "icon": "shield",
           "word": "versichert.",
           "label": "EU Fernpilotenzeugnis A2",
-          "text": "Geflogen wird mit Zeugnis und Haftpflichtversicherung."
+          "text": "Jeder Flug ist haftpflichtversichert."
         }
       ]
     },
     {
       "type": "pageList",
       "id": "leistungen",
-      "title": "Zehn Leistungen, jede mit Preis und eigenem Ergebnis",
-      "intro": "Jede Leistung hat eine eigene Seite mit Ablauf, Ergebnis, Grenzen und Preis.",
+      "title": "Leistungen",
+      "intro": "Wählen Sie, worum es geht. Jede Leistung hat eine eigene Seite mit Ergebnis, Ablauf und Preis.",
       "source": "services",
       "showPrice": true,
       "layout": "carousel"
@@ -72,58 +72,47 @@
     {
       "type": "tech",
       "id": "technik",
-      "title": "Geflogen wird mit der DJI Matrice 5T.",
-      "intro": "Die Maschine ist geleast und noch nicht im Einsatz. Die Werte unten sind Angaben des Herstellers.",
+      "title": "Was die Drohne kann",
+      "intro": "Wärmebild, Detailaufnahmen und Vermessung in einem Flug. Das haben Sie davon.",
       "groups": [
         {
           "specs": [
             {
               "label": "Wärmebild",
-              "value": "1280 × 1024 Pixel",
-              "note": "Mit Superauflösung 2560 × 2048 Pixel."
+              "value": "Auffällige Solarmodule und Wärmeverluste finden",
+              "note": "Für Betreiber von PV Anlagen, Hausbesitzer und Energieberater."
             },
             {
-              "label": "Messgenauigkeit",
-              "value": "±2 °C",
-              "note": "Oder ±2 %, der größere Wert gilt."
+              "label": "Detailaufnahmen",
+              "value": "Schäden am Dach sehen, ohne Gerüst",
+              "note": "Für Hausbesitzer, Dachdecker, Verwaltungen und Versicherungen."
             },
             {
-              "label": "Drei Kameras",
-              "value": "50 Megapixel",
-              "note": "Weitwinkel 23,5 mm, Tele 70 mm und Tele 252 mm."
+              "label": "Vermessung",
+              "value": "Dach, Grundstück und Baustelle aufmessen",
+              "note": "Für Dachdecker, Architekten und Bauunternehmen."
             },
             {
-              "label": "Hybridzoom",
-              "value": "bis 176 fach",
-              "note": "Details aus sicherem Abstand."
+              "label": "3D Modell",
+              "value": "Ihr Gebäude am Bildschirm drehen und nachmessen",
+              "note": "Für Planer, Bauherren und Handwerker. Der Link lässt sich teilen."
             },
             {
-              "label": "Laser Entfernungsmesser",
-              "value": "bis 3.000 m",
-              "note": "Entfernungen und Positionen im Bild."
+              "label": "Regelmäßige Flüge",
+              "value": "Baufortschritt jeden Monat belegen",
+              "note": "Für Bauleitung und Bauträger, immer auf derselben Route."
             },
             {
-              "label": "Flugzeit",
-              "value": "bis 59 Minuten",
-              "note": "Ohne Wind. Lange Flüge über großen Flächen."
-            },
-            {
-              "label": "Schutzart",
-              "value": "IP55",
-              "note": "Für gute Bilder fliegen wir trotzdem nur bei trockenem Wetter."
-            },
-            {
-              "label": "RTK Positionierung",
-              "value": "1 cm + 1 ppm",
-              "note": "In der Lage. Grundlage für maßhaltige Modelle."
+              "label": "Foto und Film",
+              "value": "Ihren Standort aus der Luft zeigen",
+              "note": "Für Website, Vertrieb und Stellenanzeigen."
             }
           ]
         }
       ],
       "visual": "drohne-hero-dunkel",
-      "note": "Herstellerangaben DJI, abgerufen am 03.12.2026.",
       "cta": {
-        "label": "Zur Technik",
+        "label": "Technik im Detail",
         "href": "/technik",
         "intent": "link"
       }
@@ -168,8 +157,8 @@
       "items": [
         {
           "icon": "report",
-          "title": "Flugbefund als PDF",
-          "text": "Der Flugbefund ist Ihr Bericht: jeder Befund mit Bild, Lage und Priorität, verständlich beschrieben.",
+          "title": "Bericht als PDF",
+          "text": "Jeder Befund mit Bild, Lage und Priorität, verständlich beschrieben. Bei uns heißt dieser Bericht Flugbefund.",
           "format": "PDF"
         },
         {
@@ -197,7 +186,7 @@
       "band": "ablauf-vorbereitung",
       "id": "ablauf",
       "tone": "default",
-      "title": "So läuft ein Einsatz ab: vier Schritte",
+      "title": "In vier Schritten zum Bericht",
       "steps": [
         {
           "title": "Preis berechnen",
@@ -214,8 +203,8 @@
           "text": "Wir fliegen das Objekt ab. Wetter und Tageszeit richten sich nach der Leistung: PV braucht Sonne, das Gebäude einen kalten Morgen."
         },
         {
-          "title": "Flugbefund erhalten",
-          "text": "Sie erhalten den Flugbefund als PDF und den Link zum Online Viewer.",
+          "title": "Bericht erhalten",
+          "text": "Sie erhalten Ihren Bericht (den Flugbefund) als PDF und den Link zum Online Viewer.",
           "duration": "3 Werktage"
         }
       ],
@@ -224,7 +213,7 @@
     {
       "type": "pricing",
       "id": "preise",
-      "title": "Preise in Kürze: drei häufig gefragte Pakete",
+      "title": "Die drei häufigsten Pakete",
       "intro": "Alle Pakete, Zuschläge und die Kosten der Anfahrt stehen auf der Seite [Preise](/preise).",
       "packages": [
         {
@@ -233,7 +222,7 @@
           "description": "Für PV Anlagen über 30 bis 100 kWp.",
           "features": [
             "Wärmebild und Sichtprüfung der Anlage",
-            "Flugbefund mit Prioritätenliste",
+            "Bericht mit Prioritätenliste",
             "Befunde im Online Viewer"
           ],
           "cta": {
@@ -247,8 +236,8 @@
           "priceId": "dach-check",
           "description": "Für Gebäude bis 500 m² Dachfläche.",
           "features": [
-            "Zoomaufnahmen von Dach und Fassade",
-            "Flugbefund mit Prioritätenliste",
+            "Detailaufnahmen von Dach und Fassade",
+            "Bericht mit Prioritätenliste",
             "Wärmebild für {preis:dach-waermebild} dazu"
           ],
           "cta": {
@@ -279,7 +268,8 @@
     {
       "type": "pageList",
       "id": "branchen",
-      "title": "Drohnenservice für Ihre Branche",
+      "title": "Branchen",
+      "intro": "Für wen wir fliegen. Jede Branche hat eine eigene Seite mit typischen Einsätzen und einem Rechenbeispiel.",
       "source": "industries",
       "layout": "cards"
     },
@@ -287,8 +277,8 @@
       "type": "serviceArea",
       "id": "einsatzgebiet",
       "tone": "default",
-      "title": "Einsatzgebiet: Saarland und Rheinland-Pfalz",
-      "intro": "Wir starten in {ort} im Landkreis Neunkirchen. Bis 50 km ist die Anfahrt im Preis enthalten.",
+      "title": "Einsatzgebiet",
+      "intro": "Wir fliegen im Saarland und in Rheinland-Pfalz. Start ist {ort} im Landkreis Neunkirchen, bis 50 km ist die Anfahrt im Preis enthalten.",
       "visual": "einsatzgebiet-karte",
       "showTravelCosts": false
     },
