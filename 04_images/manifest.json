@@ -1,6 +1,6 @@
 {
  "$meta": {
-  "stand": "2026-12-04",
+  "stand": "2026-12-07",
   "marke": "Turmfalke Drohnenservice",
   "erstellt_von": "Bild Agent (Übernahme nach Abbruch des Vorgängers)",
   "regeln": "02_design/art-direction.md (Daten aus Code, Orte aus der Kamera; 22 KI Fotos nach 1.9 und 1.10; eigene Drohne nach Abschnitt 2). Keine Wärmebilder, Karten, Berichte oder Bildschirmoberflächen aus KI.",
@@ -3250,6 +3250,1150 @@
    "versuche": [],
    "credits_gesamt": 2,
    "gesichtetAm": "2026-12-07"
+  },
+  {
+   "name": "problem-pv-thermografie",
+   "gruppe": "website",
+   "runde": 3,
+   "reihenfolge": 62,
+   "slots": [
+    "problem-pv-thermografie"
+   ],
+   "ratio": "4:5",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_36SwTHVvyrzmVIJjMJd8qst8D4O/hf_20261207_175609_3f7ce63e-9a40-42a7-95e6-12ad2e735893.png",
+   "jobId": "3f7ce63e-9a40-42a7-95e6-12ad2e735893",
+   "width": 1792,
+   "height": 2240,
+   "alt": "Monteur von hinten zwischen Modulreihen auf einem Hallendach mit einer Handwärmebildkamera",
+   "label": "Symbolbild, mit KI erzeugt",
+   "model": "gpt_image_2_6",
+   "settings": {
+    "aspect_ratio": "4:5",
+    "resolution": "2k",
+    "quality": "high"
+   },
+   "credits": 2,
+   "sichtung": "geprueft",
+   "gesichtetAm": "2026-12-07",
+   "hinweis": "Runde 3 (Go Live Design). In der Higgsfield Sandbox als Kontaktbogen gesichtet. Prompts: Stilbausteine wie Runde 2, Motiv aus 04_images/neue-slots-golive.json, ohne Drohne im Bild."
+  },
+  {
+   "name": "problem-dachinspektion",
+   "gruppe": "website",
+   "runde": 3,
+   "reihenfolge": 63,
+   "slots": [
+    "problem-dachinspektion"
+   ],
+   "ratio": "4:5",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_36SwTHVvyrzmVIJjMJd8qst8D4O/hf_20261207_175544_60b44a47-6b48-49ae-99d4-638508167fe9.png",
+   "jobId": "60b44a47-6b48-49ae-99d4-638508167fe9",
+   "width": 1792,
+   "height": 2240,
+   "alt": "Steiles Ziegeldach eines Wohnhauses mit einer an die Traufe gelehnten Leiter",
+   "label": "Symbolbild, mit KI erzeugt",
+   "model": "gpt_image_2_6",
+   "settings": {
+    "aspect_ratio": "4:5",
+    "resolution": "2k",
+    "quality": "high"
+   },
+   "credits": 2,
+   "sichtung": "geprueft",
+   "gesichtetAm": "2026-12-07",
+   "hinweis": "Runde 3 (Go Live Design). In der Higgsfield Sandbox als Kontaktbogen gesichtet. Prompts: Stilbausteine wie Runde 2, Motiv aus 04_images/neue-slots-golive.json, ohne Drohne im Bild."
+  },
+  {
+   "name": "problem-gebaeudethermografie",
+   "gruppe": "website",
+   "runde": 3,
+   "reihenfolge": 64,
+   "slots": [
+    "problem-gebaeudethermografie"
+   ],
+   "ratio": "4:5",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_36SwTHVvyrzmVIJjMJd8qst8D4O/hf_20261207_175630_eabfb57d-7aaf-4b92-9481-fd0a1a1b783d.png",
+   "jobId": "eabfb57d-7aaf-4b92-9481-fd0a1a1b783d",
+   "width": 1792,
+   "height": 2240,
+   "alt": "Wohnhaus in der kalten Morgendämmerung von der Straße aus, Raureif im Vorgarten",
+   "label": "Symbolbild, mit KI erzeugt",
+   "model": "gpt_image_2_6",
+   "settings": {
+    "aspect_ratio": "4:5",
+    "resolution": "2k",
+    "quality": "high"
+   },
+   "credits": 2,
+   "sichtung": "geprueft",
+   "gesichtetAm": "2026-12-07",
+   "hinweis": "Runde 3 (Go Live Design). In der Higgsfield Sandbox als Kontaktbogen gesichtet. Prompts: Stilbausteine wie Runde 2, Motiv aus 04_images/neue-slots-golive.json, ohne Drohne im Bild."
+  },
+  {
+   "name": "problem-drohnenvermessung",
+   "gruppe": "website",
+   "runde": 3,
+   "reihenfolge": 65,
+   "slots": [
+    "problem-drohnenvermessung"
+   ],
+   "ratio": "4:5",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_36SwTHVvyrzmVIJjMJd8qst8D4O/hf_20261207_175737_1b2d73a5-db2c-46d3-b741-c262e5bbf4c2.png",
+   "jobId": "1b2d73a5-db2c-46d3-b741-c262e5bbf4c2",
+   "width": 1792,
+   "height": 2240,
+   "alt": "Erdhaufen auf einer Baustelle, am Fuß ein Vermesser mit Stativ",
+   "label": "Symbolbild, mit KI erzeugt",
+   "model": "gpt_image_2_6",
+   "settings": {
+    "aspect_ratio": "4:5",
+    "resolution": "2k",
+    "quality": "high"
+   },
+   "credits": 2,
+   "sichtung": "geprueft",
+   "gesichtetAm": "2026-12-07",
+   "hinweis": "Runde 3 (Go Live Design). In der Higgsfield Sandbox als Kontaktbogen gesichtet. Prompts: Stilbausteine wie Runde 2, Motiv aus 04_images/neue-slots-golive.json, ohne Drohne im Bild."
+  },
+  {
+   "name": "problem-3d-modell",
+   "gruppe": "website",
+   "runde": 3,
+   "reihenfolge": 66,
+   "slots": [
+    "problem-3d-modell"
+   ],
+   "ratio": "4:5",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_36SwTHVvyrzmVIJjMJd8qst8D4O/hf_20261207_175543_9844e185-9440-410d-b3e3-cc85f0edb876.png",
+   "jobId": "9844e185-9440-410d-b3e3-cc85f0edb876",
+   "width": 1792,
+   "height": 2240,
+   "alt": "Ältere Backsteinhalle mit Sheddach und mehreren Anbauten schräg von oben",
+   "label": "Symbolbild, mit KI erzeugt",
+   "model": "gpt_image_2_6",
+   "settings": {
+    "aspect_ratio": "4:5",
+    "resolution": "2k",
+    "quality": "high"
+   },
+   "credits": 2,
+   "sichtung": "geprueft",
+   "gesichtetAm": "2026-12-07",
+   "hinweis": "Runde 3 (Go Live Design). In der Higgsfield Sandbox als Kontaktbogen gesichtet. Prompts: Stilbausteine wie Runde 2, Motiv aus 04_images/neue-slots-golive.json, ohne Drohne im Bild."
+  },
+  {
+   "name": "problem-baudokumentation",
+   "gruppe": "website",
+   "runde": 3,
+   "reihenfolge": 67,
+   "slots": [
+    "problem-baudokumentation"
+   ],
+   "ratio": "4:5",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_36SwTHVvyrzmVIJjMJd8qst8D4O/hf_20261207_175615_1116e61a-b66d-4144-9320-9d384a6b44d9.png",
+   "jobId": "1116e61a-b66d-4144-9320-9d384a6b44d9",
+   "width": 1792,
+   "height": 2240,
+   "alt": "Bauleiter mit Tablet am Rand einer Baugrube vor einem Rohbau",
+   "label": "Symbolbild, mit KI erzeugt",
+   "model": "gpt_image_2_6",
+   "settings": {
+    "aspect_ratio": "4:5",
+    "resolution": "2k",
+    "quality": "high"
+   },
+   "credits": 2,
+   "sichtung": "geprueft",
+   "gesichtetAm": "2026-12-07",
+   "hinweis": "Runde 3 (Go Live Design). In der Higgsfield Sandbox als Kontaktbogen gesichtet. Prompts: Stilbausteine wie Runde 2, Motiv aus 04_images/neue-slots-golive.json, ohne Drohne im Bild."
+  },
+  {
+   "name": "problem-3d-visualisierung",
+   "gruppe": "website",
+   "runde": 3,
+   "reihenfolge": 68,
+   "slots": [
+    "problem-3d-visualisierung"
+   ],
+   "ratio": "4:5",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_36SwTHVvyrzmVIJjMJd8qst8D4O/hf_20261207_175623_31e10ef9-b3a9-49d4-98d3-1e18e6ccd5e1.png",
+   "jobId": "31e10ef9-b3a9-49d4-98d3-1e18e6ccd5e1",
+   "width": 1792,
+   "height": 2240,
+   "alt": "Abgesteckte Baulücke zwischen zwei Wohnhäusern in einer Dorfstraße",
+   "label": "Symbolbild, mit KI erzeugt",
+   "model": "gpt_image_2_6",
+   "settings": {
+    "aspect_ratio": "4:5",
+    "resolution": "2k",
+    "quality": "high"
+   },
+   "credits": 2,
+   "sichtung": "geprueft",
+   "gesichtetAm": "2026-12-07",
+   "hinweis": "Runde 3 (Go Live Design). In der Higgsfield Sandbox als Kontaktbogen gesichtet. Prompts: Stilbausteine wie Runde 2, Motiv aus 04_images/neue-slots-golive.json, ohne Drohne im Bild."
+  },
+  {
+   "name": "problem-luftaufnahmen",
+   "gruppe": "website",
+   "runde": 3,
+   "reihenfolge": 69,
+   "slots": [
+    "problem-luftaufnahmen"
+   ],
+   "ratio": "4:5",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_36SwTHVvyrzmVIJjMJd8qst8D4O/hf_20261207_175619_c88ec059-c412-4f03-9265-c7154d336eda.png",
+   "jobId": "c88ec059-c412-4f03-9265-c7154d336eda",
+   "width": 1792,
+   "height": 2240,
+   "alt": "Gewerbehalle vom Parkplatz aus, Bäume verdecken einen Teil der Fassade",
+   "label": "Symbolbild, mit KI erzeugt",
+   "model": "gpt_image_2_6",
+   "settings": {
+    "aspect_ratio": "4:5",
+    "resolution": "2k",
+    "quality": "high"
+   },
+   "credits": 2,
+   "sichtung": "geprueft",
+   "gesichtetAm": "2026-12-07",
+   "hinweis": "Runde 3 (Go Live Design). In der Higgsfield Sandbox als Kontaktbogen gesichtet. Prompts: Stilbausteine wie Runde 2, Motiv aus 04_images/neue-slots-golive.json, ohne Drohne im Bild."
+  },
+  {
+   "name": "problem-industrieinspektion",
+   "gruppe": "website",
+   "runde": 3,
+   "reihenfolge": 70,
+   "slots": [
+    "problem-industrieinspektion"
+   ],
+   "ratio": "4:5",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_36SwTHVvyrzmVIJjMJd8qst8D4O/hf_20261207_175742_5265acbe-e81f-4269-af87-a34784385db5.png",
+   "jobId": "5265acbe-e81f-4269-af87-a34784385db5",
+   "width": 1792,
+   "height": 2240,
+   "alt": "Hubarbeitsbühne an der Dachkante einer hohen Industriehalle",
+   "label": "Symbolbild, mit KI erzeugt",
+   "model": "gpt_image_2_6",
+   "settings": {
+    "aspect_ratio": "4:5",
+    "resolution": "2k",
+    "quality": "high"
+   },
+   "credits": 2,
+   "sichtung": "geprueft",
+   "gesichtetAm": "2026-12-07",
+   "hinweis": "Runde 3 (Go Live Design). In der Higgsfield Sandbox als Kontaktbogen gesichtet. Prompts: Stilbausteine wie Runde 2, Motiv aus 04_images/neue-slots-golive.json, ohne Drohne im Bild."
+  },
+  {
+   "name": "problem-wild-und-landwirtschaft",
+   "gruppe": "website",
+   "runde": 3,
+   "reihenfolge": 71,
+   "slots": [
+    "problem-wild-und-landwirtschaft"
+   ],
+   "ratio": "4:5",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_36SwTHVvyrzmVIJjMJd8qst8D4O/hf_20261207_175551_08c4d784-c7ee-4840-96a4-1bcde7477a19.png",
+   "jobId": "08c4d784-c7ee-4840-96a4-1bcde7477a19",
+   "width": 1792,
+   "height": 2240,
+   "alt": "Hohe Wiese im Morgendunst vom Feldrand aus gesehen",
+   "label": "Symbolbild, mit KI erzeugt",
+   "model": "gpt_image_2_6",
+   "settings": {
+    "aspect_ratio": "4:5",
+    "resolution": "2k",
+    "quality": "high"
+   },
+   "credits": 2,
+   "sichtung": "geprueft",
+   "gesichtetAm": "2026-12-07",
+   "hinweis": "Runde 3 (Go Live Design). In der Higgsfield Sandbox als Kontaktbogen gesichtet. Prompts: Stilbausteine wie Runde 2, Motiv aus 04_images/neue-slots-golive.json, ohne Drohne im Bild."
+  },
+  {
+   "name": "ablauf-pv-thermografie",
+   "gruppe": "website",
+   "runde": 3,
+   "reihenfolge": 72,
+   "slots": [
+    "ablauf-pv-thermografie"
+   ],
+   "ratio": "3:2",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_36SwTHVvyrzmVIJjMJd8qst8D4O/hf_20261207_175542_912061b6-b71a-450d-9ea3-559fa40d72f5.png",
+   "jobId": "912061b6-b71a-450d-9ea3-559fa40d72f5",
+   "width": 2048,
+   "height": 1360,
+   "alt": "Pilot von hinten mit Fernsteuerung neben einer Halle mit Solardach",
+   "label": "Symbolbild, mit KI erzeugt",
+   "model": "gpt_image_2_6",
+   "settings": {
+    "aspect_ratio": "3:2",
+    "resolution": "2k",
+    "quality": "high"
+   },
+   "credits": 2,
+   "sichtung": "geprueft",
+   "gesichtetAm": "2026-12-07",
+   "hinweis": "Runde 3 (Go Live Design). In der Higgsfield Sandbox als Kontaktbogen gesichtet. Prompts: Stilbausteine wie Runde 2, Motiv aus 04_images/neue-slots-golive.json, ohne Drohne im Bild."
+  },
+  {
+   "name": "ablauf-dachinspektion",
+   "gruppe": "website",
+   "runde": 3,
+   "reihenfolge": 73,
+   "slots": [
+    "ablauf-dachinspektion"
+   ],
+   "ratio": "3:2",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_36SwTHVvyrzmVIJjMJd8qst8D4O/hf_20261207_175603_5337b915-fe4e-4731-bd13-a5b8361ff3a8.png",
+   "jobId": "5337b915-fe4e-4731-bd13-a5b8361ff3a8",
+   "width": 2048,
+   "height": 1360,
+   "alt": "Pilot von hinten im Vorgarten eines Wohnhauses mit Fernsteuerung, Blick zum Ziegeldach",
+   "label": "Symbolbild, mit KI erzeugt",
+   "model": "gpt_image_2_6",
+   "settings": {
+    "aspect_ratio": "3:2",
+    "resolution": "2k",
+    "quality": "high"
+   },
+   "credits": 2,
+   "sichtung": "geprueft",
+   "gesichtetAm": "2026-12-07",
+   "hinweis": "Runde 3 (Go Live Design). In der Higgsfield Sandbox als Kontaktbogen gesichtet. Prompts: Stilbausteine wie Runde 2, Motiv aus 04_images/neue-slots-golive.json, ohne Drohne im Bild."
+  },
+  {
+   "name": "ablauf-gebaeudethermografie",
+   "gruppe": "website",
+   "runde": 3,
+   "reihenfolge": 74,
+   "slots": [
+    "ablauf-gebaeudethermografie"
+   ],
+   "ratio": "3:2",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_36SwTHVvyrzmVIJjMJd8qst8D4O/hf_20261207_175735_6c2b294d-2e18-408e-8682-f137c65bdf02.png",
+   "jobId": "6c2b294d-2e18-408e-8682-f137c65bdf02",
+   "width": 2048,
+   "height": 1360,
+   "alt": "Pilot auf einer Wohnstraße in der kalten Morgendämmerung, Dächer mit Raureif",
+   "label": "Symbolbild, mit KI erzeugt",
+   "model": "gpt_image_2_6",
+   "settings": {
+    "aspect_ratio": "3:2",
+    "resolution": "2k",
+    "quality": "high"
+   },
+   "credits": 2,
+   "sichtung": "geprueft",
+   "gesichtetAm": "2026-12-07",
+   "hinweis": "Runde 3 (Go Live Design). In der Higgsfield Sandbox als Kontaktbogen gesichtet. Prompts: Stilbausteine wie Runde 2, Motiv aus 04_images/neue-slots-golive.json, ohne Drohne im Bild."
+  },
+  {
+   "name": "ablauf-drohnenvermessung",
+   "gruppe": "website",
+   "runde": 3,
+   "reihenfolge": 75,
+   "slots": [
+    "ablauf-drohnenvermessung"
+   ],
+   "ratio": "3:2",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_36SwTHVvyrzmVIJjMJd8qst8D4O/hf_20261207_175741_6f0b8974-3df9-4d7c-8588-364c0f5e8b5c.png",
+   "jobId": "6f0b8974-3df9-4d7c-8588-364c0f5e8b5c",
+   "width": 2048,
+   "height": 1360,
+   "alt": "Messmarke auf Schotter, dahinter ein Pilot am Rand einer Baugrube",
+   "label": "Symbolbild, mit KI erzeugt",
+   "model": "gpt_image_2_6",
+   "settings": {
+    "aspect_ratio": "3:2",
+    "resolution": "2k",
+    "quality": "high"
+   },
+   "credits": 2,
+   "sichtung": "geprueft",
+   "gesichtetAm": "2026-12-07",
+   "hinweis": "Runde 3 (Go Live Design). In der Higgsfield Sandbox als Kontaktbogen gesichtet. Prompts: Stilbausteine wie Runde 2, Motiv aus 04_images/neue-slots-golive.json, ohne Drohne im Bild."
+  },
+  {
+   "name": "ablauf-3d-modell",
+   "gruppe": "website",
+   "runde": 3,
+   "reihenfolge": 76,
+   "slots": [
+    "ablauf-3d-modell"
+   ],
+   "ratio": "3:2",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_36SwTHVvyrzmVIJjMJd8qst8D4O/hf_20261207_175739_7c68bd56-83f4-48d1-bb40-0a1225a25fce.png",
+   "jobId": "7c68bd56-83f4-48d1-bb40-0a1225a25fce",
+   "width": 2048,
+   "height": 1360,
+   "alt": "Pilot von hinten mit Fernsteuerung vor einem Hof mit langen Schieferdächern",
+   "label": "Symbolbild, mit KI erzeugt",
+   "model": "gpt_image_2_6",
+   "settings": {
+    "aspect_ratio": "3:2",
+    "resolution": "2k",
+    "quality": "high"
+   },
+   "credits": 2,
+   "sichtung": "geprueft",
+   "gesichtetAm": "2026-12-07",
+   "hinweis": "Runde 3 (Go Live Design). In der Higgsfield Sandbox als Kontaktbogen gesichtet. Prompts: Stilbausteine wie Runde 2, Motiv aus 04_images/neue-slots-golive.json, ohne Drohne im Bild."
+  },
+  {
+   "name": "ablauf-baudokumentation",
+   "gruppe": "website",
+   "runde": 3,
+   "reihenfolge": 77,
+   "slots": [
+    "ablauf-baudokumentation"
+   ],
+   "ratio": "3:2",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_36SwTHVvyrzmVIJjMJd8qst8D4O/hf_20261207_175736_795673ad-059c-439a-b51f-9aae184c7133.png",
+   "jobId": "795673ad-059c-439a-b51f-9aae184c7133",
+   "width": 2048,
+   "height": 1360,
+   "alt": "Baustelle von oben, am Bauzaun ein Pilot mit Fernsteuerung",
+   "label": "Symbolbild, mit KI erzeugt",
+   "model": "gpt_image_2_6",
+   "settings": {
+    "aspect_ratio": "3:2",
+    "resolution": "2k",
+    "quality": "high"
+   },
+   "credits": 2,
+   "sichtung": "geprueft",
+   "gesichtetAm": "2026-12-07",
+   "hinweis": "Runde 3 (Go Live Design). In der Higgsfield Sandbox als Kontaktbogen gesichtet. Prompts: Stilbausteine wie Runde 2, Motiv aus 04_images/neue-slots-golive.json, ohne Drohne im Bild."
+  },
+  {
+   "name": "ablauf-3d-visualisierung",
+   "gruppe": "website",
+   "runde": 3,
+   "reihenfolge": 78,
+   "slots": [
+    "ablauf-3d-visualisierung"
+   ],
+   "ratio": "3:2",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_36SwTHVvyrzmVIJjMJd8qst8D4O/hf_20261207_175733_1e0e6905-c351-4b52-a7f2-8ca278f635d0.png",
+   "jobId": "1e0e6905-c351-4b52-a7f2-8ca278f635d0",
+   "width": 2048,
+   "height": 1360,
+   "alt": "Pilot von hinten mit Fernsteuerung am Rand einer Baulücke in einer Dorfstraße am späten Nachmittag",
+   "label": "Symbolbild, mit KI erzeugt",
+   "model": "gpt_image_2_6",
+   "settings": {
+    "aspect_ratio": "3:2",
+    "resolution": "2k",
+    "quality": "high"
+   },
+   "credits": 2,
+   "sichtung": "geprueft",
+   "gesichtetAm": "2026-12-07",
+   "hinweis": "Runde 3 (Go Live Design). In der Higgsfield Sandbox als Kontaktbogen gesichtet. Prompts: Stilbausteine wie Runde 2, Motiv aus 04_images/neue-slots-golive.json, ohne Drohne im Bild."
+  },
+  {
+   "name": "ablauf-luftaufnahmen",
+   "gruppe": "website",
+   "runde": 3,
+   "reihenfolge": 79,
+   "slots": [
+    "ablauf-luftaufnahmen"
+   ],
+   "ratio": "3:2",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_36SwTHVvyrzmVIJjMJd8qst8D4O/hf_20261207_175736_995af2bd-62ed-4db1-a0ff-6287fc3e8d82.png",
+   "jobId": "995af2bd-62ed-4db1-a0ff-6287fc3e8d82",
+   "width": 2048,
+   "height": 1360,
+   "alt": "Pilot von hinten mit Fernsteuerung auf dem Hof eines Firmengeländes im Abendlicht",
+   "label": "Symbolbild, mit KI erzeugt",
+   "model": "gpt_image_2_6",
+   "settings": {
+    "aspect_ratio": "3:2",
+    "resolution": "2k",
+    "quality": "high"
+   },
+   "credits": 2,
+   "sichtung": "geprueft",
+   "gesichtetAm": "2026-12-07",
+   "hinweis": "Runde 3 (Go Live Design). In der Higgsfield Sandbox als Kontaktbogen gesichtet. Prompts: Stilbausteine wie Runde 2, Motiv aus 04_images/neue-slots-golive.json, ohne Drohne im Bild."
+  },
+  {
+   "name": "ablauf-industrieinspektion",
+   "gruppe": "website",
+   "runde": 3,
+   "reihenfolge": 80,
+   "slots": [
+    "ablauf-industrieinspektion"
+   ],
+   "ratio": "3:2",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_36SwTHVvyrzmVIJjMJd8qst8D4O/hf_20261207_175851_6c0ee17f-cb33-4d2d-a62f-a6ea8e74389b.png",
+   "jobId": "6c0ee17f-cb33-4d2d-a62f-a6ea8e74389b",
+   "width": 2048,
+   "height": 1360,
+   "alt": "Pilot und Sicherheitsposten von hinten mit Helm und Warnweste vor einer Industriehalle",
+   "label": "Symbolbild, mit KI erzeugt",
+   "model": "gpt_image_2_6",
+   "settings": {
+    "aspect_ratio": "3:2",
+    "resolution": "2k",
+    "quality": "high"
+   },
+   "credits": 2,
+   "sichtung": "geprueft",
+   "gesichtetAm": "2026-12-07",
+   "hinweis": "Runde 3 (Go Live Design). In der Higgsfield Sandbox als Kontaktbogen gesichtet. Prompts: Stilbausteine wie Runde 2, Motiv aus 04_images/neue-slots-golive.json, ohne Drohne im Bild."
+  },
+  {
+   "name": "ablauf-wild-und-landwirtschaft",
+   "gruppe": "website",
+   "runde": 3,
+   "reihenfolge": 81,
+   "slots": [
+    "ablauf-wild-und-landwirtschaft"
+   ],
+   "ratio": "3:2",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_36SwTHVvyrzmVIJjMJd8qst8D4O/hf_20261207_175851_34cc71ba-8df8-4be5-8658-2f211ee597d1.png",
+   "jobId": "34cc71ba-8df8-4be5-8658-2f211ee597d1",
+   "width": 2048,
+   "height": 1360,
+   "alt": "Pilot von hinten mit Fernsteuerung an einem Feldweg neben einer hohen Wiese im Morgendunst",
+   "label": "Symbolbild, mit KI erzeugt",
+   "model": "gpt_image_2_6",
+   "settings": {
+    "aspect_ratio": "3:2",
+    "resolution": "2k",
+    "quality": "high"
+   },
+   "credits": 2,
+   "sichtung": "geprueft",
+   "gesichtetAm": "2026-12-07",
+   "hinweis": "Runde 3 (Go Live Design). In der Higgsfield Sandbox als Kontaktbogen gesichtet. Prompts: Stilbausteine wie Runde 2, Motiv aus 04_images/neue-slots-golive.json, ohne Drohne im Bild."
+  },
+  {
+   "name": "problem-branche-solar",
+   "gruppe": "website",
+   "runde": 3,
+   "reihenfolge": 82,
+   "slots": [
+    "problem-branche-solar"
+   ],
+   "ratio": "4:5",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_36SwTHVvyrzmVIJjMJd8qst8D4O/hf_20261207_175854_e17936c4-a93c-4f23-9258-bc7553e8af38.png",
+   "jobId": "e17936c4-a93c-4f23-9258-bc7553e8af38",
+   "width": 1792,
+   "height": 2240,
+   "alt": "Solarteur mit Laptop zwischen Modulreihen auf einem Flachdach",
+   "label": "Symbolbild, mit KI erzeugt",
+   "model": "gpt_image_2_6",
+   "settings": {
+    "aspect_ratio": "4:5",
+    "resolution": "2k",
+    "quality": "high"
+   },
+   "credits": 2,
+   "sichtung": "geprueft",
+   "gesichtetAm": "2026-12-07",
+   "hinweis": "Runde 3 (Go Live Design). In der Higgsfield Sandbox als Kontaktbogen gesichtet. Prompts: Stilbausteine wie Runde 2, Motiv aus 04_images/neue-slots-golive.json, ohne Drohne im Bild."
+  },
+  {
+   "name": "problem-branche-dachdecker",
+   "gruppe": "website",
+   "runde": 3,
+   "reihenfolge": 83,
+   "slots": [
+    "problem-branche-dachdecker"
+   ],
+   "ratio": "4:5",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_36SwTHVvyrzmVIJjMJd8qst8D4O/hf_20261207_175854_c7800ea2-e088-40ca-a1a4-385e3bdf0ffe.png",
+   "jobId": "c7800ea2-e088-40ca-a1a4-385e3bdf0ffe",
+   "width": 1792,
+   "height": 2240,
+   "alt": "Dachdecker von hinten beim Aufmaß mit Meterstab auf einem Steildach",
+   "label": "Symbolbild, mit KI erzeugt",
+   "model": "gpt_image_2_6",
+   "settings": {
+    "aspect_ratio": "4:5",
+    "resolution": "2k",
+    "quality": "high"
+   },
+   "credits": 2,
+   "sichtung": "geprueft",
+   "gesichtetAm": "2026-12-07",
+   "hinweis": "Runde 3 (Go Live Design). In der Higgsfield Sandbox als Kontaktbogen gesichtet. Prompts: Stilbausteine wie Runde 2, Motiv aus 04_images/neue-slots-golive.json, ohne Drohne im Bild."
+  },
+  {
+   "name": "problem-branche-bauunternehmen",
+   "gruppe": "website",
+   "runde": 3,
+   "reihenfolge": 84,
+   "slots": [
+    "problem-branche-bauunternehmen"
+   ],
+   "ratio": "4:5",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_36SwTHVvyrzmVIJjMJd8qst8D4O/hf_20261207_175856_4e828045-0624-43f8-ba04-e0af0bf9ffda.png",
+   "jobId": "4e828045-0624-43f8-ba04-e0af0bf9ffda",
+   "width": 1792,
+   "height": 2240,
+   "alt": "Frisch betonierte Bodenplatte mit Schalung und Leerrohren auf einer Baustelle von schräg oben",
+   "label": "Symbolbild, mit KI erzeugt",
+   "model": "gpt_image_2_6",
+   "settings": {
+    "aspect_ratio": "4:5",
+    "resolution": "2k",
+    "quality": "high"
+   },
+   "credits": 2,
+   "sichtung": "geprueft",
+   "gesichtetAm": "2026-12-07",
+   "hinweis": "Runde 3 (Go Live Design). In der Higgsfield Sandbox als Kontaktbogen gesichtet. Prompts: Stilbausteine wie Runde 2, Motiv aus 04_images/neue-slots-golive.json, ohne Drohne im Bild."
+  },
+  {
+   "name": "problem-branche-architekten",
+   "gruppe": "website",
+   "runde": 3,
+   "reihenfolge": 85,
+   "slots": [
+    "problem-branche-architekten"
+   ],
+   "ratio": "4:5",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_36SwTHVvyrzmVIJjMJd8qst8D4O/hf_20261207_175858_91ccc61f-a3d6-4c41-88cf-2822eadf5961.png",
+   "jobId": "91ccc61f-a3d6-4c41-88cf-2822eadf5961",
+   "width": 1792,
+   "height": 2240,
+   "alt": "Alte Bestandspläne auf einem Tisch neben Maßband und Bleistift",
+   "label": "Symbolbild, mit KI erzeugt",
+   "model": "gpt_image_2_6",
+   "settings": {
+    "aspect_ratio": "4:5",
+    "resolution": "2k",
+    "quality": "high"
+   },
+   "credits": 2,
+   "sichtung": "geprueft",
+   "gesichtetAm": "2026-12-07",
+   "hinweis": "Runde 3 (Go Live Design). In der Higgsfield Sandbox als Kontaktbogen gesichtet. Prompts: Stilbausteine wie Runde 2, Motiv aus 04_images/neue-slots-golive.json, ohne Drohne im Bild."
+  },
+  {
+   "name": "problem-branche-hausverwaltung",
+   "gruppe": "website",
+   "runde": 3,
+   "reihenfolge": 86,
+   "slots": [
+    "problem-branche-hausverwaltung"
+   ],
+   "ratio": "4:5",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_36SwTHVvyrzmVIJjMJd8qst8D4O/hf_20261207_175850_bbab9561-0d9e-4a89-80d0-d65775105f82.png",
+   "jobId": "bbab9561-0d9e-4a89-80d0-d65775105f82",
+   "width": 1792,
+   "height": 2240,
+   "alt": "Mehrfamilienhaus mit hohem Satteldach und laubgefüllter Dachrinne",
+   "label": "Symbolbild, mit KI erzeugt",
+   "model": "gpt_image_2_6",
+   "settings": {
+    "aspect_ratio": "4:5",
+    "resolution": "2k",
+    "quality": "high"
+   },
+   "credits": 2,
+   "sichtung": "geprueft",
+   "gesichtetAm": "2026-12-07",
+   "hinweis": "Runde 3 (Go Live Design). In der Higgsfield Sandbox als Kontaktbogen gesichtet. Prompts: Stilbausteine wie Runde 2, Motiv aus 04_images/neue-slots-golive.json, ohne Drohne im Bild."
+  },
+  {
+   "name": "problem-branche-industrie",
+   "gruppe": "website",
+   "runde": 3,
+   "reihenfolge": 87,
+   "slots": [
+    "problem-branche-industrie"
+   ],
+   "ratio": "4:5",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_36SwTHVvyrzmVIJjMJd8qst8D4O/hf_20261207_175850_b4cf4c78-4757-46fc-9214-0d4c42625fde.png",
+   "jobId": "b4cf4c78-4757-46fc-9214-0d4c42625fde",
+   "width": 1792,
+   "height": 2240,
+   "alt": "Hallendach mit langen Lichtbändern und Seilsicherung am Rand",
+   "label": "Symbolbild, mit KI erzeugt",
+   "model": "gpt_image_2_6",
+   "settings": {
+    "aspect_ratio": "4:5",
+    "resolution": "2k",
+    "quality": "high"
+   },
+   "credits": 2,
+   "sichtung": "geprueft",
+   "gesichtetAm": "2026-12-07",
+   "hinweis": "Runde 3 (Go Live Design). In der Higgsfield Sandbox als Kontaktbogen gesichtet. Prompts: Stilbausteine wie Runde 2, Motiv aus 04_images/neue-slots-golive.json, ohne Drohne im Bild."
+  },
+  {
+   "name": "problem-branche-kommunen",
+   "gruppe": "website",
+   "runde": 3,
+   "reihenfolge": 88,
+   "slots": [
+    "problem-branche-kommunen"
+   ],
+   "ratio": "4:5",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_36SwTHVvyrzmVIJjMJd8qst8D4O/hf_20261207_180001_2350944d-95f7-41b6-af92-bc5c3b4882b9.png",
+   "jobId": "2350944d-95f7-41b6-af92-bc5c3b4882b9",
+   "width": 1792,
+   "height": 2240,
+   "alt": "Turnhalle mit Flachdach und Pfützen neben einem Schulhof",
+   "label": "Symbolbild, mit KI erzeugt",
+   "model": "gpt_image_2_6",
+   "settings": {
+    "aspect_ratio": "4:5",
+    "resolution": "2k",
+    "quality": "high"
+   },
+   "credits": 2,
+   "sichtung": "geprueft",
+   "gesichtetAm": "2026-12-07",
+   "hinweis": "Runde 3 (Go Live Design). In der Higgsfield Sandbox als Kontaktbogen gesichtet. Prompts: Stilbausteine wie Runde 2, Motiv aus 04_images/neue-slots-golive.json, ohne Drohne im Bild."
+  },
+  {
+   "name": "problem-branche-landwirtschaft-jagd",
+   "gruppe": "website",
+   "runde": 3,
+   "reihenfolge": 89,
+   "slots": [
+    "problem-branche-landwirtschaft-jagd"
+   ],
+   "ratio": "4:5",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_36SwTHVvyrzmVIJjMJd8qst8D4O/hf_20261207_180019_b20ecc8a-16ab-4823-888f-dd9981af614c.png",
+   "jobId": "b20ecc8a-16ab-4823-888f-dd9981af614c",
+   "width": 1792,
+   "height": 2240,
+   "alt": "Maisfeld vom Feldrand mit umgeknickten Pflanzen in der ersten Reihe",
+   "label": "Symbolbild, mit KI erzeugt",
+   "model": "gpt_image_2_6",
+   "settings": {
+    "aspect_ratio": "4:5",
+    "resolution": "2k",
+    "quality": "high"
+   },
+   "credits": 2,
+   "sichtung": "geprueft",
+   "gesichtetAm": "2026-12-07",
+   "hinweis": "Runde 3 (Go Live Design). In der Higgsfield Sandbox als Kontaktbogen gesichtet. Prompts: Stilbausteine wie Runde 2, Motiv aus 04_images/neue-slots-golive.json, ohne Drohne im Bild."
+  },
+  {
+   "name": "problem-branche-versicherungen",
+   "gruppe": "website",
+   "runde": 3,
+   "reihenfolge": 90,
+   "slots": [
+    "problem-branche-versicherungen"
+   ],
+   "ratio": "4:5",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_36SwTHVvyrzmVIJjMJd8qst8D4O/hf_20261207_180021_0cd648cb-8834-4ab3-9130-0c4df9b32648.png",
+   "jobId": "0cd648cb-8834-4ab3-9130-0c4df9b32648",
+   "width": 1792,
+   "height": 2240,
+   "alt": "Ziegeldach mit grauer Plane als Notabdichtung und angelehnter Leiter",
+   "label": "Symbolbild, mit KI erzeugt",
+   "model": "gpt_image_2_6",
+   "settings": {
+    "aspect_ratio": "4:5",
+    "resolution": "2k",
+    "quality": "high"
+   },
+   "credits": 2,
+   "sichtung": "geprueft",
+   "gesichtetAm": "2026-12-07",
+   "hinweis": "Runde 3 (Go Live Design). In der Higgsfield Sandbox als Kontaktbogen gesichtet. Prompts: Stilbausteine wie Runde 2, Motiv aus 04_images/neue-slots-golive.json, ohne Drohne im Bild."
+  },
+  {
+   "name": "problem-branche-energieberater",
+   "gruppe": "website",
+   "runde": 3,
+   "reihenfolge": 91,
+   "slots": [
+    "problem-branche-energieberater"
+   ],
+   "ratio": "4:5",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_36SwTHVvyrzmVIJjMJd8qst8D4O/hf_20261207_180017_53d575b6-5fd0-497f-92dd-b0baea412e38.png",
+   "jobId": "53d575b6-5fd0-497f-92dd-b0baea412e38",
+   "width": 1792,
+   "height": 2240,
+   "alt": "Energieberater mit Handwärmebildkamera vor einem Wohnhaus in der Dämmerung",
+   "label": "Symbolbild, mit KI erzeugt",
+   "model": "gpt_image_2_6",
+   "settings": {
+    "aspect_ratio": "4:5",
+    "resolution": "2k",
+    "quality": "high"
+   },
+   "credits": 2,
+   "sichtung": "geprueft",
+   "gesichtetAm": "2026-12-07",
+   "hinweis": "Runde 3 (Go Live Design). In der Higgsfield Sandbox als Kontaktbogen gesichtet. Prompts: Stilbausteine wie Runde 2, Motiv aus 04_images/neue-slots-golive.json, ohne Drohne im Bild."
+  },
+  {
+   "name": "band-ratgeber-pv-thermografie-kosten",
+   "gruppe": "website",
+   "runde": 3,
+   "reihenfolge": 92,
+   "slots": [
+    "band-ratgeber-pv-thermografie-kosten"
+   ],
+   "ratio": "3:2",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_36SwTHVvyrzmVIJjMJd8qst8D4O/hf_20261207_180004_f571d76b-0777-4cff-9ca5-4991b464d65b.png",
+   "jobId": "f571d76b-0777-4cff-9ca5-4991b464d65b",
+   "width": 2048,
+   "height": 1360,
+   "alt": "Solaranlage auf dem Dach eines Einfamilienhauses senkrecht von oben",
+   "label": "Symbolbild, mit KI erzeugt",
+   "model": "gpt_image_2_6",
+   "settings": {
+    "aspect_ratio": "3:2",
+    "resolution": "2k",
+    "quality": "high"
+   },
+   "credits": 2,
+   "sichtung": "geprueft",
+   "gesichtetAm": "2026-12-07",
+   "hinweis": "Runde 3 (Go Live Design). In der Higgsfield Sandbox als Kontaktbogen gesichtet. Prompts: Stilbausteine wie Runde 2, Motiv aus 04_images/neue-slots-golive.json, ohne Drohne im Bild."
+  },
+  {
+   "name": "band-ratgeber-dachinspektion-drohne-kosten",
+   "gruppe": "website",
+   "runde": 3,
+   "reihenfolge": 93,
+   "slots": [
+    "band-ratgeber-dachinspektion-drohne-kosten"
+   ],
+   "ratio": "3:2",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_36SwTHVvyrzmVIJjMJd8qst8D4O/hf_20261207_180008_b6944ae7-68ae-4d86-b8d9-18cc8e7a884b.png",
+   "jobId": "b6944ae7-68ae-4d86-b8d9-18cc8e7a884b",
+   "width": 2048,
+   "height": 1360,
+   "alt": "Dächer einer Wohnstraße aus Ziegel und Schiefer senkrecht von oben",
+   "label": "Symbolbild, mit KI erzeugt",
+   "model": "gpt_image_2_6",
+   "settings": {
+    "aspect_ratio": "3:2",
+    "resolution": "2k",
+    "quality": "high"
+   },
+   "credits": 2,
+   "sichtung": "geprueft",
+   "gesichtetAm": "2026-12-07",
+   "hinweis": "Runde 3 (Go Live Design). In der Higgsfield Sandbox als Kontaktbogen gesichtet. Prompts: Stilbausteine wie Runde 2, Motiv aus 04_images/neue-slots-golive.json, ohne Drohne im Bild."
+  },
+  {
+   "name": "band-ratgeber-drohnenvermessung-genauigkeit-kosten",
+   "gruppe": "website",
+   "runde": 3,
+   "reihenfolge": 94,
+   "slots": [
+    "band-ratgeber-drohnenvermessung-genauigkeit-kosten"
+   ],
+   "ratio": "3:2",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_36SwTHVvyrzmVIJjMJd8qst8D4O/hf_20261207_180006_e0a72c84-0233-4108-a750-f70e40ecdda0.png",
+   "jobId": "e0a72c84-0233-4108-a750-f70e40ecdda0",
+   "width": 2048,
+   "height": 1360,
+   "alt": "Baustelle mit Fundament, Erdhaufen, Bagger und Fahrspuren senkrecht von oben",
+   "label": "Symbolbild, mit KI erzeugt",
+   "model": "gpt_image_2_6",
+   "settings": {
+    "aspect_ratio": "3:2",
+    "resolution": "2k",
+    "quality": "high"
+   },
+   "credits": 2,
+   "sichtung": "geprueft",
+   "gesichtetAm": "2026-12-07",
+   "hinweis": "Runde 3 (Go Live Design). In der Higgsfield Sandbox als Kontaktbogen gesichtet. Prompts: Stilbausteine wie Runde 2, Motiv aus 04_images/neue-slots-golive.json, ohne Drohne im Bild."
+  },
+  {
+   "name": "band-ratgeber-waermebildkamera-leihen-oder-beauftragen",
+   "gruppe": "website",
+   "runde": 3,
+   "reihenfolge": 95,
+   "slots": [
+    "band-ratgeber-waermebildkamera-leihen-oder-beauftragen"
+   ],
+   "ratio": "3:2",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_36SwTHVvyrzmVIJjMJd8qst8D4O/hf_20261207_180002_1e83b8df-bd7e-4037-81f3-1229d3ee5928.png",
+   "jobId": "1e83b8df-bd7e-4037-81f3-1229d3ee5928",
+   "width": 2048,
+   "height": 1360,
+   "alt": "Fernsteuerung in der Hand, dahinter unscharf ein Hausdach in der Dämmerung",
+   "label": "Symbolbild, mit KI erzeugt",
+   "model": "gpt_image_2_6",
+   "settings": {
+    "aspect_ratio": "3:2",
+    "resolution": "2k",
+    "quality": "high"
+   },
+   "credits": 2,
+   "sichtung": "geprueft",
+   "gesichtetAm": "2026-12-07",
+   "hinweis": "Runde 3 (Go Live Design). In der Higgsfield Sandbox als Kontaktbogen gesichtet. Prompts: Stilbausteine wie Runde 2, Motiv aus 04_images/neue-slots-golive.json, ohne Drohne im Bild."
+  },
+  {
+   "name": "band-ratgeber-drohnenflug-regeln-saarland-rheinland-pfalz",
+   "gruppe": "website",
+   "runde": 3,
+   "reihenfolge": 96,
+   "slots": [
+    "band-ratgeber-drohnenflug-regeln-saarland-rheinland-pfalz"
+   ],
+   "ratio": "3:2",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_36SwTHVvyrzmVIJjMJd8qst8D4O/hf_20261207_180131_c317ce71-4fc1-4312-a9d1-36da195a57eb.png",
+   "jobId": "c317ce71-4fc1-4312-a9d1-36da195a57eb",
+   "width": 2048,
+   "height": 1360,
+   "alt": "Hügelland mit Dorf, Windrädern und einer Hochspannungsleitung aus der Luft",
+   "label": "Symbolbild, mit KI erzeugt",
+   "model": "gpt_image_2_6",
+   "settings": {
+    "aspect_ratio": "3:2",
+    "resolution": "2k",
+    "quality": "high"
+   },
+   "credits": 2,
+   "sichtung": "geprueft",
+   "gesichtetAm": "2026-12-07",
+   "hinweis": "Runde 3 (Go Live Design). In der Higgsfield Sandbox als Kontaktbogen gesichtet. Prompts: Stilbausteine wie Runde 2, Motiv aus 04_images/neue-slots-golive.json, ohne Drohne im Bild."
+  },
+  {
+   "name": "band-ratgeber-kitzrettung-drohne-ablauf",
+   "gruppe": "website",
+   "runde": 3,
+   "reihenfolge": 97,
+   "slots": [
+    "band-ratgeber-kitzrettung-drohne-ablauf"
+   ],
+   "ratio": "3:2",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_36SwTHVvyrzmVIJjMJd8qst8D4O/hf_20261207_180120_e9a4e258-2fd3-40eb-87e3-ae77d2a37b4b.png",
+   "jobId": "e9a4e258-2fd3-40eb-87e3-ae77d2a37b4b",
+   "width": 2048,
+   "height": 1360,
+   "alt": "Helfer von hinten in Warnjacke am Rand einer hohen Wiese im ersten Morgenlicht",
+   "label": "Symbolbild, mit KI erzeugt",
+   "model": "gpt_image_2_6",
+   "settings": {
+    "aspect_ratio": "3:2",
+    "resolution": "2k",
+    "quality": "high"
+   },
+   "credits": 2,
+   "sichtung": "geprueft",
+   "gesichtetAm": "2026-12-07",
+   "hinweis": "Runde 3 (Go Live Design). In der Higgsfield Sandbox als Kontaktbogen gesichtet. Prompts: Stilbausteine wie Runde 2, Motiv aus 04_images/neue-slots-golive.json, ohne Drohne im Bild."
+  },
+  {
+   "name": "band-ratgeber-pv-anlage-pruefen-wann-wie-oft",
+   "gruppe": "website",
+   "runde": 3,
+   "reihenfolge": 98,
+   "slots": [
+    "band-ratgeber-pv-anlage-pruefen-wann-wie-oft"
+   ],
+   "ratio": "3:2",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_36SwTHVvyrzmVIJjMJd8qst8D4O/hf_20261207_180124_ac319d1b-4f86-41b6-b751-b949d1bf80f7.png",
+   "jobId": "ac319d1b-4f86-41b6-b751-b949d1bf80f7",
+   "width": 2048,
+   "height": 1360,
+   "alt": "Solaranlage auf dem Flachdach einer Gewerbehalle von schräg oben in der Vormittagssonne",
+   "label": "Symbolbild, mit KI erzeugt",
+   "model": "gpt_image_2_6",
+   "settings": {
+    "aspect_ratio": "3:2",
+    "resolution": "2k",
+    "quality": "high"
+   },
+   "credits": 2,
+   "sichtung": "geprueft",
+   "gesichtetAm": "2026-12-07",
+   "hinweis": "Runde 3 (Go Live Design). In der Higgsfield Sandbox als Kontaktbogen gesichtet. Prompts: Stilbausteine wie Runde 2, Motiv aus 04_images/neue-slots-golive.json, ohne Drohne im Bild."
+  },
+  {
+   "name": "band-ratgeber-drohne-wohngebiet-datenschutz",
+   "gruppe": "website",
+   "runde": 3,
+   "reihenfolge": 99,
+   "slots": [
+    "band-ratgeber-drohne-wohngebiet-datenschutz"
+   ],
+   "ratio": "3:2",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_36SwTHVvyrzmVIJjMJd8qst8D4O/hf_20261207_180127_837b7dd5-287d-4fea-8b41-7197ec588b41.png",
+   "jobId": "837b7dd5-287d-4fea-8b41-7197ec588b41",
+   "width": 2048,
+   "height": 1360,
+   "alt": "Gärten mit Hecken und Zäunen hinter einer Reihe von Reihenhäusern aus der Luft",
+   "label": "Symbolbild, mit KI erzeugt",
+   "model": "gpt_image_2_6",
+   "settings": {
+    "aspect_ratio": "3:2",
+    "resolution": "2k",
+    "quality": "high"
+   },
+   "credits": 2,
+   "sichtung": "geprueft",
+   "gesichtetAm": "2026-12-07",
+   "hinweis": "Runde 3 (Go Live Design). In der Higgsfield Sandbox als Kontaktbogen gesichtet. Prompts: Stilbausteine wie Runde 2, Motiv aus 04_images/neue-slots-golive.json, ohne Drohne im Bild."
+  },
+  {
+   "name": "band-ratgeber-gebaeudethermografie-innen-oder-aussen",
+   "gruppe": "website",
+   "runde": 3,
+   "reihenfolge": 100,
+   "slots": [
+    "band-ratgeber-gebaeudethermografie-innen-oder-aussen"
+   ],
+   "ratio": "3:2",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_36SwTHVvyrzmVIJjMJd8qst8D4O/hf_20261207_180133_8b337df3-563c-4ad0-a13e-9048dbee855a.png",
+   "jobId": "8b337df3-563c-4ad0-a13e-9048dbee855a",
+   "width": 2048,
+   "height": 1360,
+   "alt": "Blick aus einem Fenster auf einen bereiften Garten und Dächer in der Morgendämmerung",
+   "label": "Symbolbild, mit KI erzeugt",
+   "model": "gpt_image_2_6",
+   "settings": {
+    "aspect_ratio": "3:2",
+    "resolution": "2k",
+    "quality": "high"
+   },
+   "credits": 2,
+   "sichtung": "geprueft",
+   "gesichtetAm": "2026-12-07",
+   "hinweis": "Runde 3 (Go Live Design). In der Higgsfield Sandbox als Kontaktbogen gesichtet. Prompts: Stilbausteine wie Runde 2, Motiv aus 04_images/neue-slots-golive.json, ohne Drohne im Bild."
+  },
+  {
+   "name": "band-preise-objekte",
+   "gruppe": "website",
+   "runde": 3,
+   "reihenfolge": 101,
+   "slots": [
+    "band-preise-objekte"
+   ],
+   "ratio": "3:2",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_36SwTHVvyrzmVIJjMJd8qst8D4O/hf_20261207_180123_d2d518ca-38c4-4ec6-aff5-64d481bc66d1.png",
+   "jobId": "d2d518ca-38c4-4ec6-aff5-64d481bc66d1",
+   "width": 2048,
+   "height": 1360,
+   "alt": "Ortsrand mit Wohnhäusern, Gewerbehallen und Feldern aus der Luft",
+   "label": "Symbolbild, mit KI erzeugt",
+   "model": "gpt_image_2_6",
+   "settings": {
+    "aspect_ratio": "3:2",
+    "resolution": "2k",
+    "quality": "high"
+   },
+   "credits": 2,
+   "sichtung": "geprueft",
+   "gesichtetAm": "2026-12-07",
+   "hinweis": "Runde 3 (Go Live Design). In der Higgsfield Sandbox als Kontaktbogen gesichtet. Prompts: Stilbausteine wie Runde 2, Motiv aus 04_images/neue-slots-golive.json, ohne Drohne im Bild."
+  },
+  {
+   "name": "band-technik-wetter",
+   "gruppe": "website",
+   "runde": 3,
+   "reihenfolge": 102,
+   "slots": [
+    "band-technik-wetter"
+   ],
+   "ratio": "3:2",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_36SwTHVvyrzmVIJjMJd8qst8D4O/hf_20261207_180127_72891ced-0dc2-4af9-9e8e-b8ca1bee579b.png",
+   "jobId": "72891ced-0dc2-4af9-9e8e-b8ca1bee579b",
+   "width": 2048,
+   "height": 1360,
+   "alt": "Dorf mit Wiesen im Morgennebel an einem kalten, klaren Tag aus der Luft",
+   "label": "Symbolbild, mit KI erzeugt",
+   "model": "gpt_image_2_6",
+   "settings": {
+    "aspect_ratio": "3:2",
+    "resolution": "2k",
+    "quality": "high"
+   },
+   "credits": 2,
+   "sichtung": "geprueft",
+   "gesichtetAm": "2026-12-07",
+   "hinweis": "Runde 3 (Go Live Design). In der Higgsfield Sandbox als Kontaktbogen gesichtet. Prompts: Stilbausteine wie Runde 2, Motiv aus 04_images/neue-slots-golive.json, ohne Drohne im Bild."
+  },
+  {
+   "name": "hero-ratgeber-drohne-wohngebiet-datenschutz",
+   "gruppe": "website",
+   "runde": 3,
+   "reihenfolge": 103,
+   "slots": [
+    "hero-ratgeber-drohne-wohngebiet-datenschutz"
+   ],
+   "ratio": "3:2",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_36SwTHVvyrzmVIJjMJd8qst8D4O/hf_20261207_180125_3aa07736-25a7-4473-afc3-b28e748e709c.png",
+   "jobId": "3aa07736-25a7-4473-afc3-b28e748e709c",
+   "width": 2048,
+   "height": 1360,
+   "alt": "Wohnstraße mit Einfamilienhäusern, Gärten und Ziegeldächern aus der Luft, auf einem Dach eine Solaranlage",
+   "label": "Symbolbild, mit KI erzeugt",
+   "model": "gpt_image_2_6",
+   "settings": {
+    "aspect_ratio": "3:2",
+    "resolution": "2k",
+    "quality": "high"
+   },
+   "credits": 2,
+   "sichtung": "geprueft",
+   "gesichtetAm": "2026-12-07",
+   "hinweis": "Runde 3 (Go Live Design). In der Higgsfield Sandbox als Kontaktbogen gesichtet. Prompts: Stilbausteine wie Runde 2, Motiv aus 04_images/neue-slots-golive.json, ohne Drohne im Bild."
+  },
+  {
+   "name": "hero-ratgeber-gebaeudethermografie-innen-oder-aussen",
+   "gruppe": "website",
+   "runde": 3,
+   "reihenfolge": 104,
+   "slots": [
+    "hero-ratgeber-gebaeudethermografie-innen-oder-aussen"
+   ],
+   "ratio": "3:2",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_36SwTHVvyrzmVIJjMJd8qst8D4O/hf_20261207_180228_c32088db-b812-4494-9ff2-bd96c97f9e91.png",
+   "jobId": "c32088db-b812-4494-9ff2-bd96c97f9e91",
+   "width": 2048,
+   "height": 1360,
+   "alt": "Wohnhäuser an einem frostigen Morgen aus der Luft, auf einigen Dächern ist der Raureif getaut",
+   "label": "Symbolbild, mit KI erzeugt",
+   "model": "gpt_image_2_6",
+   "settings": {
+    "aspect_ratio": "3:2",
+    "resolution": "2k",
+    "quality": "high"
+   },
+   "credits": 2,
+   "sichtung": "geprueft",
+   "gesichtetAm": "2026-12-07",
+   "hinweis": "Runde 3 (Go Live Design). In der Higgsfield Sandbox als Kontaktbogen gesichtet. Prompts: Stilbausteine wie Runde 2, Motiv aus 04_images/neue-slots-golive.json, ohne Drohne im Bild."
+  },
+  {
+   "name": "hero-ratgeber-pv-anlage-pruefen-wann-wie-oft",
+   "gruppe": "website",
+   "runde": 3,
+   "reihenfolge": 105,
+   "slots": [
+    "hero-ratgeber-pv-anlage-pruefen-wann-wie-oft"
+   ],
+   "ratio": "3:2",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_36SwTHVvyrzmVIJjMJd8qst8D4O/hf_20261207_180227_8ab989db-3245-4d2b-a7ed-19859a0ff19a.png",
+   "jobId": "8ab989db-3245-4d2b-a7ed-19859a0ff19a",
+   "width": 2048,
+   "height": 1360,
+   "alt": "Gewerbehalle mit großer Solaranlage auf dem Flachdach aus der Luft, im Hof stehen Transporter",
+   "label": "Symbolbild, mit KI erzeugt",
+   "model": "gpt_image_2_6",
+   "settings": {
+    "aspect_ratio": "3:2",
+    "resolution": "2k",
+    "quality": "high"
+   },
+   "credits": 2,
+   "sichtung": "geprueft",
+   "gesichtetAm": "2026-12-07",
+   "hinweis": "Runde 3 (Go Live Design). In der Higgsfield Sandbox als Kontaktbogen gesichtet. Prompts: Stilbausteine wie Runde 2, Motiv aus 04_images/neue-slots-golive.json, ohne Drohne im Bild."
   }
  ]
 }
