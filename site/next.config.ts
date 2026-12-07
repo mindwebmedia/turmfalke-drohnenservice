@@ -9,6 +9,8 @@ const nextConfig: NextConfig = {
   images: {
     // Nur die Next Hülle liefert AVIF und WebP über den Bildoptimierer. Die Vorschau nutzt die Dateien direkt.
     formats: ['image/avif', 'image/webp'],
+    // Erzeugte Größen eine Woche im Zwischenspeicher halten (wie /images/* in vercel.json). Spart Umrechnungen bei Vercel.
+    minimumCacheTTL: 604800,
   },
   async headers() {
     // Vor dem Livegang zusätzlich zum Meta Tag: noindex per Kopfzeile für jede Antwort.

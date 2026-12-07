@@ -146,7 +146,7 @@ Beispiel für den Webhook (Felder je nach Formular):
 |---|---|
 | `npm run validate`, `npm run check`, `npm run seo`, `npm run seo:launch` | 0 Fehler |
 | `npm run qa` (Vorschau, Next, Livegang mit CSP und Versand Ende zu Ende) | 0 Fehler |
-| Lighthouse | siehe `03_content/SEO_AUDIT.md`, Abschnitt 7 |
+| Lighthouse (fünf Seiten, Build mit Schalter LAUNCH) | Handy 97 bis 100, Handy streng 90 bis 99, Desktop 100. SEO, Barrierefreiheit und Best Practices je 100, CLS 0 (Details: `03_content/SEO_AUDIT.md`, Abschnitt 7) |
 | Vorschaubilder beim Teilen | 53 Karten 1200 × 630 PNG, beim Build erzeugt |
 | Strukturierte Daten | Organization, ProfessionalService (ohne Straße, ohne Bewertungen), WebSite, WebPage, Service mit Angeboten, Article, FAQPage nur bei sichtbaren Fragen, BreadcrumbList. Gegen schema.org 29.4 geprüft |
 
