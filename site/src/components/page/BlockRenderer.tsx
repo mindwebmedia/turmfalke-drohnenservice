@@ -58,7 +58,7 @@ export function BlockRenderer({ block, page, index, last, collapsed = false }: B
     case 'compare':
       return <CompareBlock block={block} />;
     case 'useCases':
-      return <UseCasesBlock block={block} />;
+      return <UseCasesBlock block={block} index={index} />;
     case 'tech':
       return <TechBlock block={block} />;
     case 'faq':

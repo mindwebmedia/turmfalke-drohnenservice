@@ -22,6 +22,7 @@
   "sections": [
     {
       "type": "problem",
+      "visual": "problem-branche-solar",
       "title": "Was Betreiber und Solarteure bei der Wartung aufhält",
       "items": [
         { "icon": "trending-down", "title": "Minderertrag ohne Ort", "text": "Das Monitoring meldet, dass Ertrag fehlt. Welches Modul auf dem Dach dahintersteckt, sagt die Zahl am Wechselrichter nicht." },

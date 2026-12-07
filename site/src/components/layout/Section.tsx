@@ -8,8 +8,8 @@ interface SectionProps {
   id?: string;
   /** Hintergrund des Blocks. Setzt data-tone, die Farben wechseln über tokens.css. */
   tone?: Tone;
-  /** page = volle Inhaltsbreite, narrow = Lesebreite. */
-  width?: 'page' | 'narrow';
+  /** page = volle Inhaltsbreite, narrow = Lesebreite, wide = Fotoraster und Bühnen bis 1360 px (Go Live). */
+  width?: 'page' | 'narrow' | 'wide';
   /** Weniger Abstand oben und unten. */
   compact?: boolean;
   /** Name des Blocks, zum Beispiel "faq". Für Tests und Gestaltung (data-block). */
@@ -37,7 +37,7 @@ export function Section({ id, tone = 'default', width = 'page', compact = false,
       aria-label={labelledBy ? undefined : label}
       className={cn('bg-bg text-ink', compact ? 'py-section-sm' : 'py-section', className)}
     >
-      <div className={cn('mx-auto w-full px-gutter', width === 'narrow' ? 'max-w-narrow' : 'max-w-page')}>{children}</div>
+      <div className={cn('mx-auto w-full px-gutter', width === 'narrow' ? 'max-w-narrow' : width === 'wide' ? 'max-w-wide' : 'max-w-page')}>{children}</div>
     </section>
   );
 }
@@ -59,7 +59,7 @@ interface BlockHeaderProps {
 export function BlockHeader({ eyebrow, title, intro, center = false, className }: BlockHeaderProps) {
   if (!eyebrow && !title && !intro) return null;
   return (
-    <header data-reveal className={cn('mb-head', center ? 'mx-auto max-w-[46rem] text-center' : 'max-w-[42rem]', className)}>
+    <header data-reveal className={cn('mb-head', center ? 'tf-chapter' : 'max-w-[44rem]', className)}>
       {eyebrow ? (
         <p className="mb-3 text-base font-semibold text-brand">
           <Inline text={eyebrow} />
@@ -71,7 +71,7 @@ export function BlockHeader({ eyebrow, title, intro, center = false, className }
         </h2>
       ) : null}
       {intro ? (
-        <p className={cn('mt-4 text-lead text-ink-muted lg:mt-5', center && 'mx-auto max-w-[40rem]')}>
+        <p className={cn('mt-4 text-lead text-ink-muted lg:mt-6', center && 'mx-auto max-w-[42rem]')}>
           <Inline text={intro} />
         </p>
       ) : null}

@@ -40,6 +40,7 @@
     },
     {
       "type": "richText",
+      "band": "band-preise-objekte",
       "id": "preisregeln",
       "tone": "muted",
       "title": "So setzen sich die Preise zusammen",
@@ -62,6 +63,7 @@
     },
     {
       "type": "richText",
+      "band": "ablauf-auswertung",
       "id": "inklusive",
       "title": "Das ist in jedem Festpreis enthalten",
       "content": [

@@ -31,6 +31,7 @@
     },
     {
       "type": "problem",
+      "visual": "problem-drohnenvermessung",
       "id": "ausgangslage",
       "title": "Woran Aufmaß und Vermessung in der Praxis scheitern",
       "intro": "Für Angebot, Planung und Abrechnung braucht es Maße. Sie zu holen kostet Zeit vor Ort.",
@@ -77,6 +78,7 @@
     },
     {
       "type": "process",
+      "band": "ablauf-drohnenvermessung",
       "id": "ablauf",
       "tone": "muted",
       "title": "So läuft die Drohnenvermessung ab: vier Schritte",

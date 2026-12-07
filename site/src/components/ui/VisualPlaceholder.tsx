@@ -12,15 +12,16 @@ import { VISUAL_SLOTS, type PlanHead } from './visual-slots';
 
 const cache = new Map<string, SvgNode>();
 
-function svgFor(name: string): SvgNode {
-  const hit = cache.get(name);
+function svgFor(name: string, tone?: 'hell' | 'nacht'): SvgNode {
+  const key = tone ? `${name}|${tone}` : name;
+  const hit = cache.get(key);
   if (hit) return hit;
   const slot = VISUAL_SLOTS[name];
-  const opts: VisualOptions = { seed: name, ...(slot?.opts ?? {}) };
+  const opts: VisualOptions = { seed: name, ...(slot?.opts ?? {}), ...(tone ? { tone } : {}) };
   const make = slot?.fn ? VISUAL_FUNCTIONS[slot.fn] : undefined;
-  const svg = make ? make(opts) : hoehenlinien({ seed: name, labels: false });
+  const svg = make ? make(opts) : hoehenlinien({ seed: name, labels: false, ...(tone ? { tone } : {}) });
   const tree = parseSvg(svg);
-  cache.set(name, tree);
+  cache.set(key, tree);
   return tree;
 }
 
@@ -42,10 +43,12 @@ interface VisualPlaceholderProps {
   label?: string;
   /** true: reiner Schmuck, für Vorleseprogramme verborgen (Abschlussblock). */
   decorative?: boolean;
+  /** Ton erzwingen, zum Beispiel nacht auf Fotokacheln (Text auf dunklem Grund). Standard: Ton des Bildplatzes. */
+  tone?: 'hell' | 'nacht';
   className?: string;
 }
 
-export function VisualPlaceholder({ name, label, decorative = false, className }: VisualPlaceholderProps) {
+export function VisualPlaceholder({ name, label, decorative = false, tone, className }: VisualPlaceholderProps) {
   const initials = initialsFor(name);
   if (initials) {
     return (
@@ -68,5 +71,5 @@ export function VisualPlaceholder({ name, label, decorative = false, className }
     props['aria-label'] = label ?? `${head.art}: ${head.motiv}`;
   }
   // Inhalt als fertiger SVG Text (renderSvgStatic): weniger Seitendaten und weniger Arbeit beim Hydrieren am Handy.
-  return renderSvgStatic(svgFor(name), `v-${name}-`, props);
+  return renderSvgStatic(svgFor(name, tone), `v-${name}${tone ? `-${tone}` : ''}-`, props);
 }

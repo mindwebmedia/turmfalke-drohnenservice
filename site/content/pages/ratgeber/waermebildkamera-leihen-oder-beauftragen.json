@@ -304,6 +304,7 @@
     },
     {
       "type": "faq",
+      "band": "band-ratgeber-waermebildkamera-leihen-oder-beauftragen",
       "id": "faq",
       "title": "Häufige Fragen zum Leihen und Beauftragen",
       "items": [

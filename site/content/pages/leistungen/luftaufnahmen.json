@@ -63,6 +63,7 @@
     },
     {
       "type": "problem",
+      "visual": "problem-luftaufnahmen",
       "title": "Woran Luftaufnahmen für Unternehmen oft scheitern",
       "items": [
         {
@@ -126,6 +127,7 @@
     },
     {
       "type": "process",
+      "band": "ablauf-luftaufnahmen",
       "id": "ablauf",
       "title": "So laufen Luftaufnahmen mit der Drohne ab: vier Schritte",
       "steps": [

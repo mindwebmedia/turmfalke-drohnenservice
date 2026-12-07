@@ -31,6 +31,7 @@
     },
     {
       "type": "problem",
+      "visual": "problem-dachinspektion",
       "id": "ausgangslage",
       "title": "Woran die Dachinspektion in der Praxis scheitert",
       "intro": "Für den Zustand eines Dachs zählen Details: First, Kehlen, Anschlüsse. Vom Boden aus sind sie kaum zu sehen.",
@@ -92,6 +93,7 @@
     },
     {
       "type": "process",
+      "band": "ablauf-dachinspektion",
       "id": "ablauf",
       "tone": "muted",
       "title": "So läuft die Inspektion Ihres Dachs ab: vier Schritte",

@@ -60,6 +60,7 @@
     },
     {
       "type": "problem",
+      "visual": "problem-3d-visualisierung",
       "title": "Warum Pläne und freie Renderings oft nicht überzeugen",
       "intro": "Wer ein Bauvorhaben erklären muss, wird nach der Wirkung am Ort gefragt.",
       "items": [
@@ -139,6 +140,7 @@
     },
     {
       "type": "process",
+      "band": "ablauf-3d-visualisierung",
       "id": "ablauf",
       "tone": "muted",
       "title": "So läuft die 3D Visualisierung ab: vier Schritte",

@@ -290,6 +290,7 @@
     },
     {
       "type": "faq",
+      "band": "band-ratgeber-dachinspektion-drohne-kosten",
       "id": "faq",
       "title": "Häufige Fragen zur Dachinspektion mit Drohne",
       "items": [

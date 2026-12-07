@@ -70,19 +70,22 @@
     color: var(--ds-color-ink-subtle);
   }
 
+  /* Kennzeichnung im Bild (Go Live): kleines Glasschild oben links, Weiß auf Nachtviolett mit 62 % (über Weiß 5,0:1). */
   .tf-tag {
     position: absolute;
-    left: 0.625rem;
-    bottom: 0.625rem;
+    left: 0.75rem;
+    bottom: 0.75rem;
     z-index: 1;
-    max-width: calc(100% - 1.25rem);
-    padding: 0.125rem 0.4375rem;
-    border-radius: var(--ds-radius-sm);
-    background: var(--ds-viz-white);
-    color: var(--ds-viz-ink);
+    max-width: calc(100% - 1.5rem);
+    padding: 0.125rem 0.5rem;
+    border-radius: var(--ds-radius-pill);
+    background: var(--ds-glass);
+    color: var(--ds-on-photo);
     font-size: var(--ds-text-xs);
     font-weight: var(--ds-font-weight-medium);
     line-height: 1.35;
+    -webkit-backdrop-filter: blur(12px) saturate(1.4);
+    backdrop-filter: blur(12px) saturate(1.4);
   }
 
   /* Unter 26rem Bildbreite würde Schrift im Bild kleiner als 9 px: Beschriftung und Sicht fallen weg. */
@@ -396,7 +399,8 @@
   /* Rhythmus (8.22): Folgen zwei Blöcke im selben Ton aufeinander, trägt nur der obere seinen Abstand nach unten.
      Sonst stünden 208 px Leerraum zwischen zwei weißen Blöcken. */
   [data-tone='default'] + [data-tone='default'],
-  [data-tone='muted'] + [data-tone='muted'] {
+  [data-tone='muted'] + [data-tone='muted'],
+  [data-tone='contrast'] + [data-tone='contrast'] {
     padding-top: 0 !important;
   }
 
@@ -491,7 +495,7 @@
 }
 
 @layer components {
-  /* Kennzeichnung auf dunklen Bildern (Punktwolke): helle deckende Fläche */
+  /* Kennzeichnung auf dunklen Bildern (Punktwolke): helles Schild */
   .tf-tag--light {
     background: var(--ds-viz-white);
     color: var(--ds-viz-ink);
@@ -727,9 +731,26 @@
     order: 3;
   }
 
-  /* Karten mit Bild (Leistungen): Bild mit großen Ecken, darunter Titel und Preis, ohne Fläche. */
+  /* Kennzeichnung eines Bildplatzes (Visual): oben links, wie auf den Fotokacheln. */
+  .tf-frame__media > [data-visual-label] {
+    top: 0.75rem;
+    bottom: auto;
+  }
+
+  /* Karten mit Bild: Bild mit großen Ecken, darunter Titel und Text, ohne Fläche (Go Live: 28 px). */
   .tf-card .tf-frame__media {
-    border-radius: var(--ds-radius-lg);
+    border-radius: var(--ds-radius-xl);
+  }
+
+  /* Bild einer Karte zoomt beim Zeigen ganz leicht (Antwort auf eine Handlung, aus bei reduzierter Bewegung). */
+  @media (prefers-reduced-motion: no-preference) {
+    .tf-zoom .tf-frame__media > * {
+      transition: scale 700ms var(--ds-ease);
+    }
+
+    .tf-card:hover .tf-zoom .tf-frame__media > * {
+      scale: 1.03;
+    }
   }
 
   /* Karten nebeneinander zum Wischen bis 64rem (Leistungen auf der Startseite). */
@@ -806,5 +827,326 @@
     from {
       translate: 0 1.5rem;
     }
+  }
+}
+
+/* =====================================================================================================================
+ * Go Live (07.12.2026, Joel: „mehr Apple like, viele schöne Bilder“).
+ * Bilder tragen die Seite: Bühnenbild im ersten Bildschirm bis 1360 px, Fotokacheln im Bento Raster mit Text auf dem Bild,
+ * Fotostreifen für Querverweise. Weiß und Silbergrau im Wechsel, Nachtviolett als Bühne für Technik und Wärmebild.
+ * Keine Rahmen, keine Schatten, keine Icon Raster. Text auf Fotos nur auf dem Schutzverlauf (--ds-scrim-*).
+ * ===================================================================================================================== */
+@layer components {
+  /* ---------- Bühnenbild im ersten Bildschirm: Handy randlos und quadratisch, Tablet 3 zu 2, Desktop 16 zu 9 ---------- */
+  .tf-stage > .tf-frame__media {
+    border-radius: var(--ds-radius-2xl);
+  }
+
+  /* Quadrat nur für Fotos. Produktbilder der Drohne und Marken Visuals behalten 3 zu 2, damit nichts abgeschnitten wird. */
+  [data-hero] .tf-stage > .tf-frame__media {
+    aspect-ratio: 3 / 2 !important;
+  }
+
+  [data-hero] .tf-stage[data-file='true']:not([data-visual^='drohne']) > .tf-frame__media {
+    aspect-ratio: 1 / 1 !important;
+  }
+
+  @media (min-width: 40rem) {
+    [data-hero] .tf-stage > .tf-frame__media,
+    [data-hero] .tf-stage[data-file='true']:not([data-visual^='drohne']) > .tf-frame__media {
+      aspect-ratio: 3 / 2 !important;
+    }
+  }
+
+  @media (min-width: 64rem) {
+    [data-hero] .tf-stage > .tf-frame__media,
+    [data-hero] .tf-stage[data-file='true']:not([data-visual^='drohne']) > .tf-frame__media {
+      aspect-ratio: 16 / 9 !important;
+    }
+  }
+
+  @media (max-width: 63.99rem) {
+    .tf-frame.tf-bleed > .tf-frame__media,
+    .tf-frame.tf-bleed.tf-stage > .tf-frame__media {
+      border-radius: 0;
+    }
+  }
+
+  /* Bildband: große Ecken wie die Bühne (am Handy randlos und eckig, siehe tf-bleed) */
+  @media (min-width: 64rem) {
+    .tf-frame.tf-band > .tf-frame__media {
+      border-radius: var(--ds-radius-2xl);
+    }
+  }
+
+  /* ---------- Fotoraster: Desktop vier Spalten, Handy zwei, Lage je Kachel über data-cols/rows (PhotoTile.tsx) ---------- */
+  .tf-pgrid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-auto-rows: clamp(10.5rem, 44vw, 15rem);
+    grid-auto-flow: row dense;
+    gap: 0.625rem;
+  }
+
+  .tf-pgrid > [data-mcols='2'] {
+    grid-column: span 2;
+  }
+
+  .tf-pgrid > [data-mrows='2'] {
+    grid-row: span 2;
+  }
+
+  @media (min-width: 64rem) {
+    .tf-pgrid {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      grid-auto-rows: clamp(14rem, 19vw, 19.5rem);
+      gap: 1rem;
+    }
+
+    .tf-pgrid > [data-cols] {
+      grid-column: span 1;
+      grid-row: span 1;
+    }
+
+    .tf-pgrid > [data-cols='2'] {
+      grid-column: span 2;
+    }
+
+    .tf-pgrid > [data-cols='4'] {
+      grid-column: span 4;
+    }
+
+    .tf-pgrid > [data-rows='2'] {
+      grid-row: span 2;
+    }
+  }
+
+  /* Fotostreifen (Querverweise, Anwendungsfälle mit vielen Einträgen): am Handy zum Wischen, am Desktop vier Spalten. */
+  .tf-pstrip {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.625rem;
+  }
+
+  .tf-pstrip > .tf-ptile {
+    aspect-ratio: 4 / 5;
+  }
+
+  @media (max-width: 47.99rem) {
+    .tf-pstrip {
+      display: flex;
+      margin-inline: calc(var(--ds-space-gutter) * -1);
+      padding-inline: var(--ds-space-gutter);
+      padding-bottom: 0.25rem;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      scroll-padding-inline: var(--ds-space-gutter);
+      scrollbar-width: none;
+    }
+
+    .tf-pstrip > .tf-ptile {
+      flex: 0 0 min(72%, 17rem);
+      scroll-snap-align: start;
+    }
+  }
+
+  @media (min-width: 48rem) {
+    .tf-pstrip {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1rem;
+    }
+  }
+
+  @media (min-width: 64rem) {
+    .tf-pstrip {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+    .tf-pstrip[data-count='3'] {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .tf-pstrip[data-count='2'] {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .tf-pstrip[data-count='2'] > .tf-ptile,
+    .tf-pstrip[data-count='3'] > .tf-ptile {
+      aspect-ratio: 4 / 3;
+    }
+  }
+
+  /* ---------- Fotokachel ---------- */
+  .tf-ptile {
+    position: relative;
+    isolation: isolate;
+    min-width: 0;
+    min-height: 0;
+    overflow: hidden;
+    border-radius: var(--ds-radius-xl);
+    background: var(--ds-viz-night);
+    color: var(--ds-on-photo);
+  }
+
+  .tf-ptile__media {
+    position: absolute;
+    inset: 0;
+  }
+
+  .tf-ptile__media > .tf-frame__media {
+    height: 100%;
+    border-radius: 0;
+  }
+
+  /* Ohne Bild: ruhiger Verlauf in Nachtviolett und Ultraviolett statt leerer Fläche. */
+  .tf-ptile__fill {
+    background:
+      radial-gradient(120% 90% at 85% 10%, color-mix(in oklab, var(--ds-viz-accent) 55%, transparent), transparent 60%),
+      linear-gradient(160deg, var(--ds-viz-night-strong), var(--ds-viz-night));
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .tf-ptile .tf-frame__media > * {
+      transition: scale 700ms var(--ds-ease);
+    }
+
+    .tf-ptile:hover .tf-frame__media > * {
+      scale: 1.035;
+    }
+  }
+
+  .tf-ptile__tag {
+    position: absolute;
+    z-index: 2;
+    top: 0.75rem;
+    left: 0.75rem;
+    max-width: calc(100% - 1.5rem);
+    padding: 0.125rem 0.5rem;
+    border-radius: var(--ds-radius-pill);
+    background: var(--ds-glass);
+    color: var(--ds-on-photo);
+    font-size: var(--ds-text-xs);
+    font-weight: var(--ds-font-weight-medium);
+    line-height: 1.35;
+    -webkit-backdrop-filter: blur(12px) saturate(1.4);
+    backdrop-filter: blur(12px) saturate(1.4);
+  }
+
+  .tf-ptile__body {
+    position: absolute;
+    z-index: 1;
+    inset-inline: 0;
+    bottom: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    padding: 4.5rem 1rem 1rem;
+    background: linear-gradient(to top, var(--ds-scrim-strong) 0%, var(--ds-scrim-text) calc(100% - 4.5rem), var(--ds-scrim-soft) calc(100% - 2.25rem), var(--ds-scrim-clear) 100%);
+    color: var(--ds-on-photo);
+  }
+
+  @media (min-width: 64rem) {
+    .tf-ptile__body {
+      padding: 6rem 1.5rem 1.375rem;
+      background: linear-gradient(to top, var(--ds-scrim-strong) 0%, var(--ds-scrim-text) calc(100% - 6rem), var(--ds-scrim-soft) calc(100% - 3rem), var(--ds-scrim-clear) 100%);
+    }
+
+    .tf-ptile[data-large] .tf-ptile__body {
+      padding: 8rem 2.25rem 2rem;
+      background: linear-gradient(to top, var(--ds-scrim-strong) 0%, var(--ds-scrim-text) calc(100% - 8rem), var(--ds-scrim-soft) calc(100% - 4rem), var(--ds-scrim-clear) 100%);
+    }
+
+    .tf-ptile__tag {
+      top: 1rem;
+      left: 1rem;
+    }
+  }
+
+  .tf-ptile__kicker {
+    font-size: var(--ds-text-sm);
+    font-weight: var(--ds-font-weight-semibold);
+    line-height: 1.3;
+    color: var(--ds-on-photo-muted);
+  }
+
+  .tf-ptile__title {
+    color: var(--ds-on-photo);
+    letter-spacing: var(--ds-tracking-heading);
+    text-wrap: balance;
+  }
+
+  .tf-ptile__title .tf-cardlink {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  .tf-ptile__meta,
+  .tf-ptile__more {
+    font-size: var(--ds-text-sm);
+    line-height: 1.4;
+    color: var(--ds-on-photo-muted);
+  }
+
+  .tf-ptile[data-large] .tf-ptile__meta {
+    font-size: var(--ds-text-base);
+  }
+
+  /* Preise auf Fotos: Betrag in Weiß, „ab“ und Einheit gedämpft (Price.tsx setzt ink Klassen). */
+  .tf-ptile__meta [data-price-tag] {
+    color: var(--ds-on-photo) !important;
+  }
+
+  .tf-ptile__meta [data-price-tag] .text-ink-muted,
+  .tf-ptile__meta [data-price-tag] .text-ink-subtle,
+  .tf-ptile__meta [data-price-tag] .text-ink {
+    color: var(--ds-on-photo-muted) !important;
+  }
+
+  .tf-ptile__more {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.125rem;
+    margin-top: 0.25rem;
+    font-weight: var(--ds-font-weight-medium);
+    color: var(--ds-on-photo);
+  }
+
+  .tf-ptile:hover .tf-ptile__more span {
+    text-decoration: underline;
+    text-underline-offset: 0.22em;
+  }
+
+  /* Fokus: Ring außen um die ganze Kachel (tf-card), auch auf dunklen Flächen gut sichtbar. */
+  .tf-ptile.tf-card:has(.tf-cardlink:focus-visible) {
+    outline-offset: 3px;
+  }
+
+  /* ---------- Kopf eines Kapitels: zentriert, große H2, kurze graue Unterzeile ---------- */
+  .tf-chapter {
+    margin-inline: auto;
+    max-width: 52rem;
+    text-align: center;
+  }
+
+  /* ---------- Ablauf: große Ziffern statt Punkte und Linien ---------- */
+  .tf-stepnum {
+    font-family: var(--ds-font-display);
+    font-weight: var(--ds-font-weight-bold);
+    font-size: clamp(2.75rem, 2rem + 2.4vw, 4rem);
+    line-height: 0.9;
+    letter-spacing: var(--ds-tracking-display);
+    color: var(--ds-color-brand);
+    font-variant-numeric: lining-nums;
+  }
+}
+
+@layer components {
+  /* Fläche innerhalb einer ruhigen Fläche (tf-soft): kehrt den Ton um (Richtpreis in der Anfragestrecke, Hinweis im Rechner). */
+  .tf-soft .tf-inset {
+    background: var(--ds-color-surface);
+  }
+
+  [data-tone='muted'] .tf-soft .tf-inset {
+    background: var(--ds-color-surface-muted);
   }
 }

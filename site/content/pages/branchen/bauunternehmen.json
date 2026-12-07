@@ -22,6 +22,7 @@
   "sections": [
     {
       "type": "problem",
+      "visual": "problem-branche-bauunternehmen",
       "title": "Wo Bauleitung und Bauträgern die Belege fehlen",
       "items": [
         { "icon": "calendar", "title": "Bautenstand am Stichtag", "text": "Bauträger dürfen Raten erst nach erreichtem Bautenstand annehmen, etwa nach Beginn der Erdarbeiten oder nach dem Rohbau. Handyfotos zeigen dazu Ausschnitte, nicht den ganzen Stand." },

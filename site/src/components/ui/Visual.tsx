@@ -31,6 +31,8 @@ interface VisualProps {
   frame?: VisualFrame;
   /** Text der Kennzeichnung im Bild (frame tag). Standard: Art des Bildes. Blöcke setzen hier ihr Feld badge. */
   tag?: string;
+  /** Ton des Marken Visuals, solange die Datei fehlt (Fotokacheln: nacht, damit weiße Schrift auf dunklem Grund steht). */
+  placeholderTone?: 'hell' | 'nacht';
 }
 
 /** Kurzer Satz, was ein Bild ist. Beispielwerte und Grafiken bekommen ein Wort, Fotos ihre Kennzeichnung aus visuals.json. */
@@ -53,11 +55,42 @@ export function PlanHeadRow({ head, text, className }: { head: PlanHead; text?: 
 }
 
 /**
+ * Kennzeichnung eines Bildplatzes als kurzer Text für ein Schild im Bild (Fotokacheln, frame tag): die Kennzeichnung aus
+ * visuals.json (zum Beispiel „Symbolbild, 3D Rendering“) oder bei Marken Visuals „Beispiel“. Reine Grafiken ohne Zahlen
+ * bekommen kein Schild (undefined), Porträts mit Initialen auch nicht.
+ */
+export function visualTag(name: string): string | undefined {
+  const entry = visualManifest[name];
+  const hasFile = entry?.src !== undefined && entry.width !== undefined && entry.height !== undefined;
+  if (!hasFile && initialsFor(name) !== undefined) return undefined;
+  const slot = VISUAL_SLOTS[name];
+  const head: PlanHead = hasFile ? (slot?.foto ?? { art: entry.label ?? 'Foto', motiv: entry.alt ?? '', sicht: 'Luftbild' }) : brandPlanHead(name);
+  return head.art === 'Grafik' ? undefined : head.art;
+}
+
+/**
+ * Kurze Kennzeichnung für kleine Flächen (Fotokacheln): eine Zeile, gleiche Aussage.
+ *   „Symbolbild, mit KI erzeugt“ → „KI Symbolbild“, „Symbolbild, 3D Rendering“ → „3D Rendering“. Alles andere bleibt.
+ * Die ausführliche Fassung steht unter großen Bildern (Bildzeile).
+ */
+export function shortTag(label: string): string {
+  if (/\bKI\b/.test(label)) return 'KI Symbolbild';
+  if (/3D Rendering/.test(label)) return '3D Rendering';
+  return label;
+}
+
+/** true, wenn für den Bildplatz eine Bilddatei vorliegt (sonst steht das Marken Visual). */
+export function hasVisualFile(name: string): boolean {
+  const entry = visualManifest[name];
+  return entry?.src !== undefined && entry.width !== undefined && entry.height !== undefined;
+}
+
+/**
  * Bildplatz. Zeigt public/images/<name>.webp, wenn die Datei in der Bildliste steht (erzeugt von `npm run gen`).
  * Sonst erscheint das Marken Visual aus Code. Es gibt nie eine Anfrage nach einer fehlenden Datei.
  * Fotos tragen ihre Kennzeichnung aus content/visuals.json (label, zum Beispiel „Symbolbild, mit KI erzeugt“).
  */
-export function Visual({ name, ratio, sizes = '(min-width: 1024px) 50vw, 100vw', priority = false, className, alt, frame = 'tag', tag }: VisualProps) {
+export function Visual({ name, ratio, sizes = '(min-width: 1024px) 50vw, 100vw', priority = false, className, alt, frame = 'tag', tag, placeholderTone }: VisualProps) {
   const entry = visualManifest[name];
   const hasFile = entry?.src !== undefined && entry.width !== undefined && entry.height !== undefined;
   const slot = VISUAL_SLOTS[name];
@@ -70,7 +103,7 @@ export function Visual({ name, ratio, sizes = '(min-width: 1024px) 50vw, 100vw',
   // Mit Bildunterschrift ist der Rahmen ein figure (Bild und Zeile gehören zusammen), sonst ein div.
   const Frame = frame === 'plankopf' && !initials ? 'figure' : 'div';
   return (
-    <Frame className={cn('tf-frame', frame === 'bare' && 'tf-frame--bare', className)} data-visual={name}>
+    <Frame className={cn('tf-frame', frame === 'bare' && 'tf-frame--bare', className)} data-visual={name} data-file={hasFile ? 'true' : 'false'}>
       <div className="tf-frame__media" style={{ aspectRatio: ratio ?? entry?.ratio ?? '3 / 2' }}>
         {hasFile ? (
           <ShellImage
@@ -83,11 +116,11 @@ export function Visual({ name, ratio, sizes = '(min-width: 1024px) 50vw, 100vw',
             className="tf-photo absolute inset-0 size-full object-cover"
           />
         ) : (
-          <VisualPlaceholder name={name} label={brandLabel} />
+          <VisualPlaceholder name={name} label={brandLabel} tone={placeholderTone} />
         )}
         {frame === 'tag' && !initials && (tag || head.art !== 'Grafik') ? (
-          <span data-visual-label className="tf-tag">
-            {tag ?? head.art}
+          <span data-visual-label className="tf-tag" title={tag ?? head.art}>
+            {shortTag(tag ?? head.art)}
           </span>
         ) : null}
       </div>

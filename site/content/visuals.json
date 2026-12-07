@@ -835,6 +835,375 @@
       "note": "Symbolbild als 3D Rendering (Render Agent, übernommen am 06.12.2026). Eigene vereinfachte Drohne, kein Nachbau der DJI Matrice 5T.",
       "use": "/einsatzgebiet, nach serviceArea",
       "label": "Symbolbild, 3D Rendering"
+    },
+    "problem-pv-thermografie": {
+      "ratio": "4:5",
+      "group": "Go Live",
+      "idea": "Monteur in schlichter Arbeitskleidung von hinten zwischen langen Modulreihen auf einem Hallendach, hält eine Handwärmebildkamera, Steilblick, Vormittagssonne",
+      "alt": "Monteur von hinten zwischen Modulreihen auf einem Hallendach mit einer Handwärmebildkamera",
+      "note": "Neuer Bildplatz Go Live Design (07.12.2026). Hochformat neben dem Text. Bis die Datei kommt, steht das Marken Visual. Keine Schrift, keine Logos, Menschen nur klein und von hinten.",
+      "use": "/leistungen/pv-thermografie, problem",
+      "label": "Symbolbild, mit KI erzeugt"
+    },
+    "problem-dachinspektion": {
+      "ratio": "4:5",
+      "group": "Go Live",
+      "idea": "Steiles Ziegeldach eines Wohnhauses, eine Leiter lehnt an der Traufe, niemand auf dem Dach, Steilblick, bedecktes Licht",
+      "alt": "Steiles Ziegeldach eines Wohnhauses mit einer an die Traufe gelehnten Leiter",
+      "note": "Neuer Bildplatz Go Live Design (07.12.2026). Hochformat neben dem Text. Bis die Datei kommt, steht das Marken Visual. Keine Schrift, keine Logos, Menschen nur klein und von hinten.",
+      "use": "/leistungen/dachinspektion, problem",
+      "label": "Symbolbild, mit KI erzeugt"
+    },
+    "problem-gebaeudethermografie": {
+      "ratio": "4:5",
+      "group": "Go Live",
+      "idea": "Wohnhaus mit Satteldach in der kalten Morgendämmerung von der Straße aus, das Dach ist von unten kaum zu sehen, Raureif im Vorgarten, Bodennähe",
+      "alt": "Wohnhaus in der kalten Morgendämmerung von der Straße aus, Raureif im Vorgarten",
+      "note": "Neuer Bildplatz Go Live Design (07.12.2026). Hochformat neben dem Text. Bis die Datei kommt, steht das Marken Visual. Keine Schrift, keine Logos, Menschen nur klein und von hinten.",
+      "use": "/leistungen/gebaeudethermografie, problem",
+      "label": "Symbolbild, mit KI erzeugt"
+    },
+    "problem-drohnenvermessung": {
+      "ratio": "4:5",
+      "group": "Go Live",
+      "idea": "Große Halde aus Erdmaterial auf einer Baustelle, am Fuß klein ein Vermesser mit Stativ von hinten, Steilblick, bedeckt",
+      "alt": "Erdhaufen auf einer Baustelle, am Fuß ein Vermesser mit Stativ",
+      "note": "Neuer Bildplatz Go Live Design (07.12.2026). Hochformat neben dem Text. Bis die Datei kommt, steht das Marken Visual. Keine Schrift, keine Logos, Menschen nur klein und von hinten.",
+      "use": "/leistungen/drohnenvermessung, problem",
+      "label": "Symbolbild, mit KI erzeugt"
+    },
+    "problem-3d-modell": {
+      "ratio": "4:5",
+      "group": "Go Live",
+      "idea": "Ältere Gewerbehalle aus Backstein mit Sheddach und mehreren Anbauten, für die es keinen Plan gibt, schräg von oben, bedeckt",
+      "alt": "Ältere Backsteinhalle mit Sheddach und mehreren Anbauten schräg von oben",
+      "note": "Neuer Bildplatz Go Live Design (07.12.2026). Hochformat neben dem Text. Bis die Datei kommt, steht das Marken Visual. Keine Schrift, keine Logos, Menschen nur klein und von hinten.",
+      "use": "/leistungen/3d-modell, problem",
+      "label": "Symbolbild, mit KI erzeugt"
+    },
+    "problem-baudokumentation": {
+      "ratio": "4:5",
+      "group": "Go Live",
+      "idea": "Bauleiter von hinten mit Tablet am Rand einer Baugrube, dahinter ein Rohbau, Steilblick, bedeckt, Tablet ohne lesbaren Bildschirm",
+      "alt": "Bauleiter mit Tablet am Rand einer Baugrube vor einem Rohbau",
+      "note": "Neuer Bildplatz Go Live Design (07.12.2026). Hochformat neben dem Text. Bis die Datei kommt, steht das Marken Visual. Keine Schrift, keine Logos, Menschen nur klein und von hinten.",
+      "use": "/leistungen/baudokumentation, problem",
+      "label": "Symbolbild, mit KI erzeugt"
+    },
+    "problem-3d-visualisierung": {
+      "ratio": "4:5",
+      "group": "Go Live",
+      "idea": "Abgesteckte Baulücke mit Pflöcken und Schnur in einer Dorfstraße, Wohnhäuser links und rechts, Steilblick, bedeckt",
+      "alt": "Abgesteckte Baulücke zwischen zwei Wohnhäusern in einer Dorfstraße",
+      "note": "Neuer Bildplatz Go Live Design (07.12.2026). Hochformat neben dem Text. Bis die Datei kommt, steht das Marken Visual. Keine Schrift, keine Logos, Menschen nur klein und von hinten.",
+      "use": "/leistungen/3d-visualisierung, problem",
+      "label": "Symbolbild, mit KI erzeugt"
+    },
+    "problem-luftaufnahmen": {
+      "ratio": "4:5",
+      "group": "Go Live",
+      "idea": "Gewerbehalle mit Hof vom Parkplatz aus in Augenhöhe, Bäume verdecken einen Teil der Fassade, das Gelände ist nicht zu überblicken, bedeckt",
+      "alt": "Gewerbehalle vom Parkplatz aus, Bäume verdecken einen Teil der Fassade",
+      "note": "Neuer Bildplatz Go Live Design (07.12.2026). Hochformat neben dem Text. Bis die Datei kommt, steht das Marken Visual. Keine Schrift, keine Logos, Menschen nur klein und von hinten.",
+      "use": "/leistungen/luftaufnahmen, problem",
+      "label": "Symbolbild, mit KI erzeugt"
+    },
+    "problem-industrieinspektion": {
+      "ratio": "4:5",
+      "group": "Go Live",
+      "idea": "Hubarbeitsbühne in Grau oder Weiß an der Dachkante einer hohen Industriehalle, Korb oben, Steilblick, bedeckt, kein Gelb",
+      "alt": "Hubarbeitsbühne an der Dachkante einer hohen Industriehalle",
+      "note": "Neuer Bildplatz Go Live Design (07.12.2026). Hochformat neben dem Text. Bis die Datei kommt, steht das Marken Visual. Keine Schrift, keine Logos, Menschen nur klein und von hinten.",
+      "use": "/leistungen/industrieinspektion, problem",
+      "label": "Symbolbild, mit KI erzeugt"
+    },
+    "problem-wild-und-landwirtschaft": {
+      "ratio": "4:5",
+      "group": "Go Live",
+      "idea": "Hohe Wiese vom Feldrand aus in Bodennähe im Morgendunst, das Gras verdeckt alles dahinter, Waldrand in der Ferne",
+      "alt": "Hohe Wiese im Morgendunst vom Feldrand aus gesehen",
+      "note": "Neuer Bildplatz Go Live Design (07.12.2026). Hochformat neben dem Text. Bis die Datei kommt, steht das Marken Visual. Keine Schrift, keine Logos, Menschen nur klein und von hinten.",
+      "use": "/leistungen/wild-und-landwirtschaft, problem",
+      "label": "Symbolbild, mit KI erzeugt"
+    },
+    "ablauf-pv-thermografie": {
+      "ratio": "3:2",
+      "group": "Go Live",
+      "idea": "Startplatz neben einer Gewerbehalle mit Solardach: Pilot von hinten mit Fernsteuerung, offener Koffer, die eigene Drohne klein über dem Dach, Vormittagssonne. Drohne nur als eigene neutrale Form (art-direction.md 2), höchstens 5 % der Bildbreite.",
+      "alt": "Pilot von hinten mit Fernsteuerung neben einer Halle mit Solardach",
+      "note": "Neuer Bildplatz Go Live Design (07.12.2026). Bildband: Desktop 21:9, Handy 4:3, Motiv mittig. Bis die Datei kommt, steht das Marken Visual. Keine Schrift, keine Logos, Menschen nur klein und von hinten.",
+      "use": "/leistungen/pv-thermografie, process",
+      "label": "Symbolbild, mit KI erzeugt"
+    },
+    "ablauf-dachinspektion": {
+      "ratio": "3:2",
+      "group": "Go Live",
+      "idea": "Pilot von hinten im Vorgarten eines Wohnhauses, Blick zum Ziegeldach, die eigene Drohne klein über dem First, Morgenlicht. Drohne nur als eigene neutrale Form (art-direction.md 2), höchstens 5 % der Bildbreite.",
+      "alt": "Pilot im Vorgarten eines Wohnhauses steuert die Drohne über dem Ziegeldach",
+      "note": "Neuer Bildplatz Go Live Design (07.12.2026). Bildband: Desktop 21:9, Handy 4:3, Motiv mittig. Bis die Datei kommt, steht das Marken Visual. Keine Schrift, keine Logos, Menschen nur klein und von hinten.",
+      "use": "/leistungen/dachinspektion, process",
+      "label": "Symbolbild, mit KI erzeugt"
+    },
+    "ablauf-gebaeudethermografie": {
+      "ratio": "3:2",
+      "group": "Go Live",
+      "idea": "Kalte Morgendämmerung, Pilot von hinten auf einer Wohnstraße mit Fernsteuerung, Dächer mit Raureif, Straßenlaternen noch an. Drohne nur als eigene neutrale Form (art-direction.md 2), höchstens 5 % der Bildbreite.",
+      "alt": "Pilot auf einer Wohnstraße in der kalten Morgendämmerung, Dächer mit Raureif",
+      "note": "Neuer Bildplatz Go Live Design (07.12.2026). Bildband: Desktop 21:9, Handy 4:3, Motiv mittig. Bis die Datei kommt, steht das Marken Visual. Keine Schrift, keine Logos, Menschen nur klein und von hinten.",
+      "use": "/leistungen/gebaeudethermografie, process",
+      "label": "Symbolbild, mit KI erzeugt"
+    },
+    "ablauf-drohnenvermessung": {
+      "ratio": "3:2",
+      "group": "Go Live",
+      "idea": "Messmarke mit Schachmuster auf Schotter im Vordergrund, dahinter unscharf ein Pilot von hinten am Rand einer Baugrube. Drohne nur als eigene neutrale Form (art-direction.md 2), höchstens 5 % der Bildbreite.",
+      "alt": "Messmarke auf Schotter, dahinter ein Pilot am Rand einer Baugrube",
+      "note": "Neuer Bildplatz Go Live Design (07.12.2026). Bildband: Desktop 21:9, Handy 4:3, Motiv mittig. Bis die Datei kommt, steht das Marken Visual. Keine Schrift, keine Logos, Menschen nur klein und von hinten.",
+      "use": "/leistungen/drohnenvermessung, process",
+      "label": "Symbolbild, mit KI erzeugt"
+    },
+    "ablauf-3d-modell": {
+      "ratio": "3:2",
+      "group": "Go Live",
+      "idea": "Pilot von hinten vor einem Hof mit langen Schieferdächern, die eigene Drohne klein darüber, bedeckt. Drohne nur als eigene neutrale Form (art-direction.md 2), höchstens 5 % der Bildbreite.",
+      "alt": "Pilot vor einem Hof mit Schieferdächern, die Drohne klein darüber",
+      "note": "Neuer Bildplatz Go Live Design (07.12.2026). Bildband: Desktop 21:9, Handy 4:3, Motiv mittig. Bis die Datei kommt, steht das Marken Visual. Keine Schrift, keine Logos, Menschen nur klein und von hinten.",
+      "use": "/leistungen/3d-modell, process",
+      "label": "Symbolbild, mit KI erzeugt"
+    },
+    "ablauf-baudokumentation": {
+      "ratio": "3:2",
+      "group": "Go Live",
+      "idea": "Baustelle schräg von oben mit Kran und Rohbau, am Bauzaun steht klein ein Pilot mit Fernsteuerung, bedeckt. Drohne nur als eigene neutrale Form (art-direction.md 2), höchstens 5 % der Bildbreite.",
+      "alt": "Baustelle von oben, am Bauzaun ein Pilot mit Fernsteuerung",
+      "note": "Neuer Bildplatz Go Live Design (07.12.2026). Bildband: Desktop 21:9, Handy 4:3, Motiv mittig. Bis die Datei kommt, steht das Marken Visual. Keine Schrift, keine Logos, Menschen nur klein und von hinten.",
+      "use": "/leistungen/baudokumentation, process",
+      "label": "Symbolbild, mit KI erzeugt"
+    },
+    "ablauf-3d-visualisierung": {
+      "ratio": "3:2",
+      "group": "Go Live",
+      "idea": "Pilot von hinten am Rand einer Baulücke in einer Dorfstraße, die eigene Drohne klein darüber, später Nachmittag. Drohne nur als eigene neutrale Form (art-direction.md 2), höchstens 5 % der Bildbreite.",
+      "alt": "Pilot am Rand einer Baulücke in einer Dorfstraße, die Drohne klein darüber",
+      "note": "Neuer Bildplatz Go Live Design (07.12.2026). Bildband: Desktop 21:9, Handy 4:3, Motiv mittig. Bis die Datei kommt, steht das Marken Visual. Keine Schrift, keine Logos, Menschen nur klein und von hinten.",
+      "use": "/leistungen/3d-visualisierung, process",
+      "label": "Symbolbild, mit KI erzeugt"
+    },
+    "ablauf-luftaufnahmen": {
+      "ratio": "3:2",
+      "group": "Go Live",
+      "idea": "Firmengelände im Abendlicht, Pilot von hinten auf dem Hof, die eigene Drohne klein über der Halle, kein Firmenschild. Drohne nur als eigene neutrale Form (art-direction.md 2), höchstens 5 % der Bildbreite.",
+      "alt": "Pilot auf dem Hof eines Firmengeländes im Abendlicht, die Drohne über der Halle",
+      "note": "Neuer Bildplatz Go Live Design (07.12.2026). Bildband: Desktop 21:9, Handy 4:3, Motiv mittig. Bis die Datei kommt, steht das Marken Visual. Keine Schrift, keine Logos, Menschen nur klein und von hinten.",
+      "use": "/leistungen/luftaufnahmen, process",
+      "label": "Symbolbild, mit KI erzeugt"
+    },
+    "ablauf-industrieinspektion": {
+      "ratio": "3:2",
+      "group": "Go Live",
+      "idea": "Pilot und Sicherheitsposten von hinten mit Helm vor einer Industriehalle mit Dachaufbauten, Westen in Orange oder Grau, kein Gelb, bedeckt. Drohne nur als eigene neutrale Form (art-direction.md 2), höchstens 5 % der Bildbreite.",
+      "alt": "Pilot und Sicherheitsposten mit Helm vor einer Industriehalle",
+      "note": "Neuer Bildplatz Go Live Design (07.12.2026). Bildband: Desktop 21:9, Handy 4:3, Motiv mittig. Bis die Datei kommt, steht das Marken Visual. Keine Schrift, keine Logos, Menschen nur klein und von hinten.",
+      "use": "/leistungen/industrieinspektion, process",
+      "label": "Symbolbild, mit KI erzeugt"
+    },
+    "ablauf-wild-und-landwirtschaft": {
+      "ratio": "3:2",
+      "group": "Go Live",
+      "idea": "Feldweg am frühen Morgen, Pilot von hinten mit Fernsteuerung, hohe Wiese und Waldrand, die eigene Drohne klein über der Wiese. Drohne nur als eigene neutrale Form (art-direction.md 2), höchstens 5 % der Bildbreite.",
+      "alt": "Pilot am Feldweg im Morgendunst, die Drohne klein über der Wiese",
+      "note": "Neuer Bildplatz Go Live Design (07.12.2026). Bildband: Desktop 21:9, Handy 4:3, Motiv mittig. Bis die Datei kommt, steht das Marken Visual. Keine Schrift, keine Logos, Menschen nur klein und von hinten.",
+      "use": "/leistungen/wild-und-landwirtschaft, process",
+      "label": "Symbolbild, mit KI erzeugt"
+    },
+    "problem-branche-solar": {
+      "ratio": "4:5",
+      "group": "Go Live",
+      "idea": "Solarteur von hinten mit Laptop zwischen Modulreihen auf einem Flachdach, Steilblick, Vormittagssonne, Bildschirm nicht lesbar",
+      "alt": "Solarteur mit Laptop zwischen Modulreihen auf einem Flachdach",
+      "note": "Neuer Bildplatz Go Live Design (07.12.2026). Hochformat neben dem Text. Bis die Datei kommt, steht das Marken Visual. Keine Schrift, keine Logos, Menschen nur klein und von hinten.",
+      "use": "/branchen/solar, problem",
+      "label": "Symbolbild, mit KI erzeugt"
+    },
+    "problem-branche-dachdecker": {
+      "ratio": "4:5",
+      "group": "Go Live",
+      "idea": "Dachdecker von hinten beim Aufmaß mit Meterstab auf einem Steildach, gesichert, Steilblick, bedeckt",
+      "alt": "Dachdecker von hinten beim Aufmaß mit Meterstab auf einem Steildach",
+      "note": "Neuer Bildplatz Go Live Design (07.12.2026). Hochformat neben dem Text. Bis die Datei kommt, steht das Marken Visual. Keine Schrift, keine Logos, Menschen nur klein und von hinten.",
+      "use": "/branchen/dachdecker, problem",
+      "label": "Symbolbild, mit KI erzeugt"
+    },
+    "problem-branche-bauunternehmen": {
+      "ratio": "4:5",
+      "group": "Go Live",
+      "idea": "Frisch betonierte Bodenplatte mit Schalung und Leerrohren auf einer Baustelle, bevor die nächste Schicht kommt, Aufsicht, bedeckt",
+      "alt": "Frisch betonierte Bodenplatte mit Schalung und Leerrohren senkrecht von oben",
+      "note": "Neuer Bildplatz Go Live Design (07.12.2026). Hochformat neben dem Text. Bis die Datei kommt, steht das Marken Visual. Keine Schrift, keine Logos, Menschen nur klein und von hinten.",
+      "use": "/branchen/bauunternehmen, problem",
+      "label": "Symbolbild, mit KI erzeugt"
+    },
+    "problem-branche-architekten": {
+      "ratio": "4:5",
+      "group": "Go Live",
+      "idea": "Alte Bestandspläne aus Papier auf einem Tisch neben Maßband und Bleistift, von oben, Fensterlicht, keine lesbare Schrift",
+      "alt": "Alte Bestandspläne auf einem Tisch neben Maßband und Bleistift",
+      "note": "Neuer Bildplatz Go Live Design (07.12.2026). Hochformat neben dem Text. Bis die Datei kommt, steht das Marken Visual. Keine Schrift, keine Logos, Menschen nur klein und von hinten.",
+      "use": "/branchen/architekten, problem",
+      "label": "Symbolbild, mit KI erzeugt"
+    },
+    "problem-branche-hausverwaltung": {
+      "ratio": "4:5",
+      "group": "Go Live",
+      "idea": "Mehrfamilienhaus mit hohem Satteldach, Dachrinne voller Laub, schräg von oben, bedeckt",
+      "alt": "Mehrfamilienhaus mit hohem Satteldach und laubgefüllter Dachrinne",
+      "note": "Neuer Bildplatz Go Live Design (07.12.2026). Hochformat neben dem Text. Bis die Datei kommt, steht das Marken Visual. Keine Schrift, keine Logos, Menschen nur klein und von hinten.",
+      "use": "/branchen/hausverwaltung, problem",
+      "label": "Symbolbild, mit KI erzeugt"
+    },
+    "problem-branche-industrie": {
+      "ratio": "4:5",
+      "group": "Go Live",
+      "idea": "Hallendach mit langen Lichtbändern und Seilsicherung am Rand, Steilblick, bedeckt",
+      "alt": "Hallendach mit langen Lichtbändern und Seilsicherung am Rand",
+      "note": "Neuer Bildplatz Go Live Design (07.12.2026). Hochformat neben dem Text. Bis die Datei kommt, steht das Marken Visual. Keine Schrift, keine Logos, Menschen nur klein und von hinten.",
+      "use": "/branchen/industrie, problem",
+      "label": "Symbolbild, mit KI erzeugt"
+    },
+    "problem-branche-kommunen": {
+      "ratio": "4:5",
+      "group": "Go Live",
+      "idea": "Turnhalle mit Flachdach und Pfützen neben einem leeren Schulhof, Steilblick, bedeckt, kein bestimmter Ort",
+      "alt": "Turnhalle mit Flachdach und Pfützen neben einem Schulhof",
+      "note": "Neuer Bildplatz Go Live Design (07.12.2026). Hochformat neben dem Text. Bis die Datei kommt, steht das Marken Visual. Keine Schrift, keine Logos, Menschen nur klein und von hinten.",
+      "use": "/branchen/kommunen, problem",
+      "label": "Symbolbild, mit KI erzeugt"
+    },
+    "problem-branche-landwirtschaft-jagd": {
+      "ratio": "4:5",
+      "group": "Go Live",
+      "idea": "Maisfeld vom Feldrand aus in Bodennähe, umgeknickte Pflanzen in der ersten Reihe, dahinter ist nichts zu sehen, Morgenlicht",
+      "alt": "Maisfeld vom Feldrand mit umgeknickten Pflanzen in der ersten Reihe",
+      "note": "Neuer Bildplatz Go Live Design (07.12.2026). Hochformat neben dem Text. Bis die Datei kommt, steht das Marken Visual. Keine Schrift, keine Logos, Menschen nur klein und von hinten.",
+      "use": "/branchen/landwirtschaft-jagd, problem",
+      "label": "Symbolbild, mit KI erzeugt"
+    },
+    "problem-branche-versicherungen": {
+      "ratio": "4:5",
+      "group": "Go Live",
+      "idea": "Ziegeldach mit grauer Plane als Notabdichtung, mit Latten beschwert, eine Leiter lehnt an der Traufe, Steilblick, bedeckt",
+      "alt": "Ziegeldach mit grauer Plane als Notabdichtung und angelehnter Leiter",
+      "note": "Neuer Bildplatz Go Live Design (07.12.2026). Hochformat neben dem Text. Bis die Datei kommt, steht das Marken Visual. Keine Schrift, keine Logos, Menschen nur klein und von hinten.",
+      "use": "/branchen/versicherungen, problem",
+      "label": "Symbolbild, mit KI erzeugt"
+    },
+    "problem-branche-energieberater": {
+      "ratio": "4:5",
+      "group": "Go Live",
+      "idea": "Energieberater von hinten mit Handwärmebildkamera vor einem dreigeschossigen Wohnhaus, das Dach ist von unten nicht zu sehen, Dämmerung, Bildschirm nicht sichtbar",
+      "alt": "Energieberater mit Handwärmebildkamera vor einem Wohnhaus in der Dämmerung",
+      "note": "Neuer Bildplatz Go Live Design (07.12.2026). Hochformat neben dem Text. Bis die Datei kommt, steht das Marken Visual. Keine Schrift, keine Logos, Menschen nur klein und von hinten.",
+      "use": "/branchen/energieberater, problem",
+      "label": "Symbolbild, mit KI erzeugt"
+    },
+    "band-ratgeber-pv-thermografie-kosten": {
+      "ratio": "3:2",
+      "group": "Go Live",
+      "idea": "Solaranlage auf dem Dach eines Einfamilienhauses senkrecht von oben, Vormittagssonne",
+      "alt": "Solaranlage auf dem Dach eines Einfamilienhauses senkrecht von oben",
+      "note": "Neuer Bildplatz Go Live Design (07.12.2026). Bildband: Desktop 21:9, Handy 4:3, Motiv mittig. Bis die Datei kommt, steht das Marken Visual. Keine Schrift, keine Logos, Menschen nur klein und von hinten.",
+      "use": "/ratgeber/pv-thermografie-kosten, faq",
+      "label": "Symbolbild, mit KI erzeugt"
+    },
+    "band-ratgeber-dachinspektion-drohne-kosten": {
+      "ratio": "3:2",
+      "group": "Go Live",
+      "idea": "Dachlandschaft einer Wohnstraße mit Ziegel und Schiefer, Steilblick, bedeckt",
+      "alt": "Dächer einer Wohnstraße aus Ziegel und Schiefer schräg von oben",
+      "note": "Neuer Bildplatz Go Live Design (07.12.2026). Bildband: Desktop 21:9, Handy 4:3, Motiv mittig. Bis die Datei kommt, steht das Marken Visual. Keine Schrift, keine Logos, Menschen nur klein und von hinten.",
+      "use": "/ratgeber/dachinspektion-drohne-kosten, faq",
+      "label": "Symbolbild, mit KI erzeugt"
+    },
+    "band-ratgeber-drohnenvermessung-genauigkeit-kosten": {
+      "ratio": "3:2",
+      "group": "Go Live",
+      "idea": "Baustelle mit Erdhaufen und Fahrspuren senkrecht von oben wie ein Orthofoto, bedeckt",
+      "alt": "Baustelle mit Erdhaufen und Fahrspuren senkrecht von oben",
+      "note": "Neuer Bildplatz Go Live Design (07.12.2026). Bildband: Desktop 21:9, Handy 4:3, Motiv mittig. Bis die Datei kommt, steht das Marken Visual. Keine Schrift, keine Logos, Menschen nur klein und von hinten.",
+      "use": "/ratgeber/drohnenvermessung-genauigkeit-kosten, faq",
+      "label": "Symbolbild, mit KI erzeugt"
+    },
+    "band-ratgeber-waermebildkamera-leihen-oder-beauftragen": {
+      "ratio": "3:2",
+      "group": "Go Live",
+      "idea": "Hand mit Fernsteuerung im Vordergrund, dahinter unscharf ein Hausdach in der kalten Dämmerung, Bildschirm nicht lesbar",
+      "alt": "Fernsteuerung in der Hand, dahinter unscharf ein Hausdach in der Dämmerung",
+      "note": "Neuer Bildplatz Go Live Design (07.12.2026). Bildband: Desktop 21:9, Handy 4:3, Motiv mittig. Bis die Datei kommt, steht das Marken Visual. Keine Schrift, keine Logos, Menschen nur klein und von hinten.",
+      "use": "/ratgeber/waermebildkamera-leihen-oder-beauftragen, faq",
+      "label": "Symbolbild, mit KI erzeugt"
+    },
+    "band-ratgeber-drohnenflug-regeln-saarland-rheinland-pfalz": {
+      "ratio": "3:2",
+      "group": "Go Live",
+      "idea": "Hügelland mit Dorf, Windrädern und einer Hochspannungsleitung, Schrägblick ohne Horizont, Morgenlicht, kein bestimmter Ort",
+      "alt": "Hügelland mit Dorf, Windrädern und einer Hochspannungsleitung aus der Luft",
+      "note": "Neuer Bildplatz Go Live Design (07.12.2026). Bildband: Desktop 21:9, Handy 4:3, Motiv mittig. Bis die Datei kommt, steht das Marken Visual. Keine Schrift, keine Logos, Menschen nur klein und von hinten.",
+      "use": "/ratgeber/drohnenflug-regeln-saarland-rheinland-pfalz, faq",
+      "label": "Symbolbild, mit KI erzeugt"
+    },
+    "band-ratgeber-kitzrettung-drohne-ablauf": {
+      "ratio": "3:2",
+      "group": "Go Live",
+      "idea": "Helfer von hinten am Feldrand einer hohen Wiese im ersten Morgenlicht, Tau im Gras",
+      "alt": "Helfer am Feldrand einer hohen Wiese im ersten Morgenlicht",
+      "note": "Neuer Bildplatz Go Live Design (07.12.2026). Bildband: Desktop 21:9, Handy 4:3, Motiv mittig. Bis die Datei kommt, steht das Marken Visual. Keine Schrift, keine Logos, Menschen nur klein und von hinten.",
+      "use": "/ratgeber/kitzrettung-drohne-ablauf, faq",
+      "label": "Symbolbild, mit KI erzeugt"
+    },
+    "band-ratgeber-pv-anlage-pruefen-wann-wie-oft": {
+      "ratio": "3:2",
+      "group": "Go Live",
+      "idea": "Neu montierte Solaranlage mit Kabelkanälen auf einem Hallendach, Steilblick, Vormittagssonne",
+      "alt": "Neu montierte Solaranlage mit Kabelkanälen auf einem Hallendach",
+      "note": "Neuer Bildplatz Go Live Design (07.12.2026). Bildband: Desktop 21:9, Handy 4:3, Motiv mittig. Bis die Datei kommt, steht das Marken Visual. Keine Schrift, keine Logos, Menschen nur klein und von hinten.",
+      "use": "/ratgeber/pv-anlage-pruefen-wann-wie-oft, faq",
+      "label": "Symbolbild, mit KI erzeugt"
+    },
+    "band-ratgeber-drohne-wohngebiet-datenschutz": {
+      "ratio": "3:2",
+      "group": "Go Live",
+      "idea": "Gärten mit Hecken und Zäunen hinter Reihenhäusern, schräg von oben, keine Personen, bedeckt",
+      "alt": "Gärten mit Hecken und Zäunen hinter Reihenhäusern schräg von oben",
+      "note": "Neuer Bildplatz Go Live Design (07.12.2026). Bildband: Desktop 21:9, Handy 4:3, Motiv mittig. Bis die Datei kommt, steht das Marken Visual. Keine Schrift, keine Logos, Menschen nur klein und von hinten.",
+      "use": "/ratgeber/drohne-wohngebiet-datenschutz, faq",
+      "label": "Symbolbild, mit KI erzeugt"
+    },
+    "band-ratgeber-gebaeudethermografie-innen-oder-aussen": {
+      "ratio": "3:2",
+      "group": "Go Live",
+      "idea": "Blick aus einem Fenster von innen auf einen bereiften Garten in der Morgendämmerung, Fensterrahmen im Bild",
+      "alt": "Blick aus einem Fenster auf einen bereiften Garten in der Morgendämmerung",
+      "note": "Neuer Bildplatz Go Live Design (07.12.2026). Bildband: Desktop 21:9, Handy 4:3, Motiv mittig. Bis die Datei kommt, steht das Marken Visual. Keine Schrift, keine Logos, Menschen nur klein und von hinten.",
+      "use": "/ratgeber/gebaeudethermografie-innen-oder-aussen, faq",
+      "label": "Symbolbild, mit KI erzeugt"
+    },
+    "band-preise-objekte": {
+      "ratio": "3:2",
+      "group": "Go Live",
+      "idea": "Ortsrand mit Wohnhäusern, zwei Gewerbehallen und Feldern in einem Bild: verschiedene Objekte, verschiedene Preise. Schrägblick ohne Horizont, bedeckt, kein bestimmter Ort",
+      "alt": "Ortsrand mit Wohnhäusern, Gewerbehallen und Feldern aus der Luft",
+      "note": "Neuer Bildplatz Go Live Design (07.12.2026). Bildband: Desktop 21:9, Handy 4:3, Motiv mittig. Bis die Datei kommt, steht das Marken Visual. Keine Schrift, keine Logos, Menschen nur klein und von hinten.",
+      "use": "/preise, richText#preisregeln",
+      "label": "Symbolbild, mit KI erzeugt"
+    },
+    "band-technik-wetter": {
+      "ratio": "3:2",
+      "group": "Go Live",
+      "idea": "Dorf mit Wiesen und Dächern im Morgennebel an einem kalten, klaren Tag, Schrägblick ohne Horizont, kein bestimmter Ort",
+      "alt": "Dorf mit Wiesen im Morgennebel an einem kalten, klaren Tag aus der Luft",
+      "note": "Neuer Bildplatz Go Live Design (07.12.2026). Bildband: Desktop 21:9, Handy 4:3, Motiv mittig. Bis die Datei kommt, steht das Marken Visual. Keine Schrift, keine Logos, Menschen nur klein und von hinten.",
+      "use": "/technik, richText#bedingungen",
+      "label": "Symbolbild, mit KI erzeugt"
     }
   }
 }

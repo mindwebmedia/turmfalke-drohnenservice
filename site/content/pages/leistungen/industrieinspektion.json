@@ -57,6 +57,7 @@
     },
     {
       "type": "problem",
+      "visual": "problem-industrieinspektion",
       "title": "Was die Inspektion von Hallen und Anlagen schwer macht",
       "items": [
         {
@@ -131,6 +132,7 @@
     },
     {
       "type": "process",
+      "band": "ablauf-industrieinspektion",
       "id": "ablauf",
       "title": "So läuft die Drohneninspektion ab: vier Schritte",
       "steps": [

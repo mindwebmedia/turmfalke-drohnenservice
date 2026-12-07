@@ -364,6 +364,7 @@
     },
     {
       "type": "faq",
+      "band": "band-ratgeber-kitzrettung-drohne-ablauf",
       "id": "faq",
       "title": "Häufige Fragen zur Kitzrettung mit der Drohne",
       "items": [

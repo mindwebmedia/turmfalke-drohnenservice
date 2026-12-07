@@ -100,6 +100,29 @@ export function pick(index: PageIndex, paths: readonly string[]): PageSummary[] 
   return paths.map((path) => index[pathToSlug(path)]).filter((item): item is PageSummary => item !== undefined);
 }
 
+/** Zusammenfassung der Seite hinter einem internen Linkziel (ohne Anker und Parameter). Für Bilder in Karten mit Link. */
+export function summaryForHref(index: PageIndex, href: string): PageSummary | undefined {
+  if (!href.startsWith('/')) return undefined;
+  const path = href.split(/[?#]/)[0] ?? '';
+  return index[pathToSlug(path)];
+}
+
+/** Kurzes Wort für die Art einer Seite in gemischten Kartenlisten („Leistung“, „Branche“, „Ratgeber“, „Region“). */
+export function kindLabel(item: Pick<PageSummary, 'type'>): string | undefined {
+  switch (item.type) {
+    case 'service':
+      return 'Leistung';
+    case 'industry':
+      return 'Branche';
+    case 'article':
+      return 'Ratgeber';
+    case 'region':
+      return 'Region';
+    default:
+      return undefined;
+  }
+}
+
 export function listPages(index: PageIndex, source: ListSource): PageSummary[] {
   return pick(index, listPaths(source));
 }

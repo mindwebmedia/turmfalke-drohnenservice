@@ -341,6 +341,7 @@
     },
     {
       "type": "faq",
+      "band": "band-ratgeber-pv-anlage-pruefen-wann-wie-oft",
       "id": "faq",
       "title": "Häufige Fragen zu Prüfung und Wartung der PV Anlage",
       "items": [

@@ -63,6 +63,7 @@
     },
     {
       "type": "problem",
+      "visual": "problem-wild-und-landwirtschaft",
       "title": "Wo auf Wiese und Acker die Zeit drängt",
       "items": [
         {
@@ -161,6 +162,7 @@
     },
     {
       "type": "process",
+      "band": "ablauf-wild-und-landwirtschaft",
       "id": "ablauf",
       "tone": "muted",
       "title": "So läuft die Wildschaden Doku ab: vier Schritte",

@@ -35,7 +35,7 @@ function hasMainAction(block: Block): boolean {
 }
 
 /**
- * Höchstens drei gelbe Buttons je Seite: erster Bildschirm, EIN Block in der Seitenmitte, Abschlussblock.
+ * Höchstens drei Hauptbuttons (Pillen) je Seite: erster Bildschirm, EIN Block in der Seitenmitte, Abschlussblock.
  * Für die Mitte zählt zuerst ein Preisblock (dort fällt die Entscheidung), sonst der Block mit Hauptaktion,
  * der der Mitte der Seite am nächsten steht. Nie der Block direkt unter dem ersten Bildschirm.
  */
@@ -57,8 +57,10 @@ const DARK_BLOCKS: ReadonlySet<Block['type']> = new Set(['tech', 'stats', 'viewe
  * hintereinander: der zweite wird Papierviolett. Alle anderen Blöcke mit contrast werden Papierviolett,
  * auch der Abschlussblock (hell, zentriert).
  */
-function toneFor(block: Block, previous: Tone | undefined): Tone | undefined {
+function toneFor(block: Block, previous: Tone | undefined, previousBlock?: Block): Tone | undefined {
   const dark = block.type === 'tech' || (block.tone === 'contrast' && DARK_BLOCKS.has(block.type));
+  // Go Live: Technik und direkt danach eine dunkle Demo (Wärmebild) bilden ein gemeinsames dunkles Kapitel.
+  if (dark && previous === 'contrast' && previousBlock?.type === 'tech' && block.type === 'viewer') return 'contrast';
   if (dark) return previous === 'contrast' ? 'muted' : 'contrast';
   if (block.tone === 'contrast') return 'muted';
   return block.tone;
@@ -80,7 +82,7 @@ export function PageView({ page, index }: { page: Page; index: PageIndex }) {
   sections.forEach((block, position) => {
     const previous = sections[position - 1];
     // Ein Rechner direkt nach dem Preisblock teilt dessen Fläche.
-    tones.push(block.type === 'calculator' && previous?.type === 'pricing' ? tones[position - 1] : toneFor(block, tones[position - 1]));
+    tones.push(block.type === 'calculator' && previous?.type === 'pricing' ? tones[position - 1] : toneFor(block, tones[position - 1], previous));
   });
   return (
     <div data-page-type={page.type} data-page-slug={page.slug === '' ? 'index' : page.slug}>
@@ -129,7 +131,7 @@ export function PageView({ page, index }: { page: Page; index: PageIndex }) {
 
 function MobileCrumbs({ crumbs }: { crumbs: readonly Crumb[] }) {
   return (
-    <div data-tone="default" className="bg-bg lg:hidden">
+    <div data-crumbs className="bg-bg lg:hidden">
       <div className="mx-auto max-w-page px-gutter py-4">
         <Breadcrumbs crumbs={crumbs} />
       </div>

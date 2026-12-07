@@ -22,6 +22,7 @@
   "sections": [
     {
       "type": "problem",
+      "visual": "problem-branche-landwirtschaft-jagd",
       "title": "Was bei Wildschaden und Mahd drängt",
       "items": [
         { "icon": "clock", "title": "Kurze Meldefrist", "text": "Wildschaden ist bei der Gemeinde anzumelden, je nach Land binnen 1 oder 2 Wochen ab Kenntnis. Danach erlischt der Anspruch." },
