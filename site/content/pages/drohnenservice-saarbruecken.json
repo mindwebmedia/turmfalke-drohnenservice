@@ -50,7 +50,7 @@
         {
           "type": "ul",
           "items": [
-            "**Flughafen:** In der Kontrollzone um den Flughafen in Ensheim gelten seit dem 06.08.2026 vier Zonen mit abgestuften Höhengrenzen. Nahe am Platz braucht jeder Flug eine Einzelfreigabe.",
+            "**Flughafen:** In der Kontrollzone um den Flughafen in Ensheim gelten seit dem 06.08.2026 vier Zonen mit abgestuften Höhengrenzen. Nahe am Platz: nur mit Einzelfreigabe und in der Kategorie speziell.",
             "**Rettungshubschrauber:** Am Klinikum auf dem Winterberg ist Christoph 16 stationiert. Nahe Kliniken und Landeplätzen braucht es die Zustimmung des Betreibers.",
             "**Saar und A 620:** Der Fluss ist Bundeswasserstraße, die Stadtautobahn führt am Ufer entlang. Im Abstand von 100 m ist ein Flug nur unter Bedingungen zulässig.",
             "**Landtag und Ministerien:** Im Abstand von 100 m zu Landtag und Ministerien braucht es deren Zustimmung.",
@@ -107,7 +107,7 @@
         },
         {
           "question": "Darf in Saarbrücken trotz Flughafen geflogen werden?",
-          "answer": "Das hängt von der Lage des Objekts ab. In der Kontrollzone gelten je nach Zone feste Höhengrenzen, nahe am Flughafen braucht jeder Flug eine Einzelfreigabe der Deutschen Flugsicherung. Dafür nennt die Flugsicherung etwa 14 Tage Bearbeitungszeit. Wir klären das, bevor wir Festpreis und Termin nennen."
+          "answer": "Das hängt von der Lage des Objekts ab. In der Kontrollzone gelten je nach Zone feste Höhengrenzen, nahe am Flughafen braucht jeder Flug eine Einzelfreigabe der Deutschen Flugsicherung. Dafür nennt die Flugsicherung etwa 14 Tage Bearbeitungszeit. Im Abstand von 1 km zum Flughafen und in den Sektoren für Anflug und Abflug ist ein Flug außerdem nur in der Kategorie speziell zulässig. Wir klären das, bevor wir Festpreis und Termin nennen."
         },
         {
           "question": "Fliegen Sie auch direkt am Ufer der Saar?",

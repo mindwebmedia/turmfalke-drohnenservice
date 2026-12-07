@@ -73,7 +73,7 @@
         "thermalLabel": "Wärmebild",
         "findings": [
           { "x": 32, "y": 41, "label": "Einzelne Zelle deutlich wärmer", "text": "Mögliche Ursache: Verschattung oder defekte Zelle. Stufe: Zuerst prüfen.", "severity": "critical" },
-          { "x": 68, "y": 63, "label": "Modulreihe gleichmäßig wärmer", "text": "Mögliche Ursache: Die Module liefern keinen Strom. Stufe: Zuerst prüfen.", "severity": "notice" }
+          { "x": 68, "y": 63, "label": "Modulreihe gleichmäßig wärmer", "text": "Mögliche Ursache: Die Module liefern keinen Strom. Stufe: Zuerst prüfen.", "severity": "critical" }
         ]
       }
     },
@@ -238,7 +238,7 @@
       "items": [
         { "label": "Ratgeber: PV Thermografie Kosten", "href": "/ratgeber/pv-thermografie-kosten", "text": "Was den Preis bestimmt." },
         { "label": "Ratgeber: PV Anlage prüfen, wann und wie oft", "href": "/ratgeber/pv-anlage-pruefen-wann-wie-oft", "text": "Inbetriebnahme, erstes Jahr, Wartung im Takt." },
-        { "label": "Dachinspektion im selben Einsatz", "href": "/leistungen/dachinspektion", "text": "Zoomaufnahmen vom Dach unter der Anlage." },
+        { "label": "Dachinspektion im selben Einsatz", "href": "/leistungen/dachinspektion", "text": "Zoomaufnahmen vom Dach rund um die Anlage." },
         { "label": "Partner Abo für Solarteure", "href": "/partner", "text": "Regelmäßige Einsätze zum festen Preis im Monat." }
       ]
     },

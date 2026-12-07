@@ -13,13 +13,13 @@
     "eyebrow": "Ratgeber",
     "h1": "Drohnenflug Regeln im Saarland und in Rheinland-Pfalz",
     "sub": "Was gewerbliche Auftraggeber wissen müssen: EU Regeln, Kategorien, geografische Gebiete, zuständige Behörden in beiden Ländern, Versicherung und Datenschutz.",
-    "bullets": ["Behörden beider Länder mit Quelle", "Gebiete und Abstände in einer Tabelle", "Keine Rechtsberatung, Stand 03.12.2026"],
+    "bullets": ["Behörden beider Länder mit Quelle", "Gebiete und Abstände in einer Tabelle", "Keine Rechtsberatung, Stand 07.12.2026"],
     "primaryCta": { "label": "Preis berechnen", "href": "/anfrage", "intent": "calculator" },
     "secondaryCta": { "label": "Rückruf anfordern", "href": "/kontakt#rueckruf", "intent": "callback" },
     "visual": "hero-ratgeber-drohnenflug-regeln-saarland-rheinland-pfalz",
     "note": "Richtpreis in einer Minute. Kontaktdaten erst am Ende."
   },
-  "meta": { "publishedAt": "2026-12-03", "readingMinutes": 7 },
+  "meta": { "publishedAt": "2026-12-03", "updatedAt": "2026-12-07", "readingMinutes": 7 },
   "sections": [
     {
       "type": "articleBody",
@@ -99,7 +99,8 @@
                 ["Wohngrundstücke", "Nur mit ausdrücklicher Zustimmung von Eigentümer oder Nutzungsberechtigtem, enge Ausnahmen"],
                 ["Industrieanlagen, Krankenhäuser, Polizei, oberste und obere Behörden von Bund und Ländern", "100 m Abstand, sonst nur mit ausdrücklicher Zustimmung des Betreibers oder der Stelle"],
                 ["Bundesfernstraßen, Bundeswasserstraßen, Bahnanlagen", "100 m Abstand. Ausnahme: Zustimmung, oder Flughöhe stets kleiner als der seitliche Abstand über 10 m"],
-                ["Flugplätze und Flughäfen", "1,5 km um Flugplätze, sonst mit Zustimmung der Flugleitung. 1 km um Flughäfen und Anflugsektoren"],
+                ["Flugplätze", "1,5 km Abstand, sonst nur mit Zustimmung der Flugleitung"],
+                ["Flughäfen", "1 km Abstand und Sektoren für Anflug und Abflug: nur in der Kategorie speziell"],
                 ["Kontrollzonen", "Nur mit Freigabe der Flugverkehrskontrolle"],
                 ["Naturschutzgebiete und Nationalparks", "Nur mit Zustimmung der Naturschutzbehörde oder unter engen Bedingungen"],
                 ["Unfallorte und Einsatzorte", "100 m Abstand, sonst Zustimmung der Einsatzleitung"]

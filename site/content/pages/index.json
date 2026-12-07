@@ -151,7 +151,7 @@
             "y": 63,
             "label": "Modulreihe gleichmäßig wärmer",
             "text": "Mögliche Ursache: Der Strang liefert keinen Strom. Stufe im Bericht: Zuerst prüfen.",
-            "severity": "notice"
+            "severity": "critical"
           }
         ]
       }

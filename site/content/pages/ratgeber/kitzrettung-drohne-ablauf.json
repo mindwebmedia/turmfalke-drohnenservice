@@ -22,7 +22,7 @@
     "bullets": [
       "Zahlen aus Zensus und Forschung",
       "Aufgaben in einer Tabelle",
-      "Quellenliste, Stand 06.12.2026"
+      "Quellenliste, Stand 07.12.2026"
     ],
     "primaryCta": {
       "label": "Kitzrettung anfragen",
@@ -40,7 +40,7 @@
   "meta": {
     "publishedAt": "2026-12-03",
     "readingMinutes": 7,
-    "updatedAt": "2026-12-06"
+    "updatedAt": "2026-12-07"
   },
   "sections": [
     {
@@ -248,11 +248,11 @@
           "content": [
             {
               "type": "p",
-              "text": "2026 förderte der Bund Drohnen mit Wärmebildtechnik mit einem Festbetrag von 3.000 Euro je Drohne. Das Bundesministerium für Landwirtschaft, Ernährung und Heimat stellte dafür 2,1 Millionen Euro bereit. Antragsberechtigt waren eingetragene Kreisjagdvereine, Jägervereinigungen und regionale Kitzrettungsvereine, mit einer Drohne je Team."
+              "text": "2026 förderte der Bund Drohnen mit Wärmebildtechnik mit einem Festbetrag von 3.000 Euro je Drohne. Das Bundesministerium für Landwirtschaft, Ernährung und Heimat stellte dafür 2,1 Millionen Euro bereit. Antragsberechtigt waren eingetragene Kreisjagdvereine, Jägervereinigungen und regionale Kitzrettungsvereine, mit einer Drohne je Antragsteller."
             },
             {
               "type": "p",
-              "text": "Die Anträge liefen bis zum 30.06.2026 über die Bundesanstalt für Landwirtschaft und Ernährung. Ob es 2027 wieder Mittel gibt, war am 03.12.2026 nicht belegt. Einzelne Landwirte und Unternehmen nennt die Meldung nicht als Antragsteller."
+              "text": "Die Anträge liefen bis zum 30.06.2026 über die Bundesanstalt für Landwirtschaft und Ernährung. Ob es 2027 wieder Mittel gibt, war am 07.12.2026 nicht belegt. Einzelne Landwirte, Unternehmen und Jagdgenossenschaften waren nicht antragsberechtigt."
             },
             {
               "type": "p",
@@ -323,6 +323,12 @@
           "url": "https://deutsche-wildtierrettung.de/rehkitzrettung-wird-weiter-gestaerkt-foerderung-fuer-drohnen-mit-waermebildtechnik/",
           "publisher": "Deutsche Wildtierrettung, 25.02.2026",
           "accessed": "2026-12-03"
+        },
+        {
+          "label": "Fragen und Antworten zur Förderung von Drohnen zur Rehkitzrettung 2026",
+          "url": "https://www.lksh.de/fileadmin/PDF_Downloadcenter/Flyer_Broschueren/Umwelt/Drohnen_Kitzrettung_2026_FAQ_2026.pdf",
+          "publisher": "Bundesanstalt für Landwirtschaft und Ernährung",
+          "accessed": "2026-12-07"
         },
         {
           "label": "Kitzrettungsteam finden: Karte der Teams nach Bundesland",
