@@ -109,9 +109,9 @@
   --ds-text-h3: clamp(1.5rem, 1.25rem + 1vw, 2.125rem); /* 24 bis 34 px */
   --ds-text-h2: clamp(2.4rem, 6vw, 5.5rem); /* Kapitel: 38 bis 88 px */
   --ds-text-h1: clamp(3.125rem, 13.6vw, 4.75rem); /* Startseite am Handy: 50 bis 76 px, ab 48rem siehe unten */
-  --ds-text-h1-lg: clamp(2.875rem, 7.4vw, 7rem); /* kurze H1 der anderen Seiten */
-  --ds-text-h1-md: clamp(2.625rem, 6vw, 5.75rem); /* mittlere H1 */
-  --ds-text-h1-sm: clamp(2.375rem, 4.9vw, 4.75rem); /* lange H1 (über 58 Zeichen) */
+  --ds-text-h1-lg: clamp(3.125rem, 8.4vw, 8rem); /* kurze H1 der anderen Seiten (bis 30 Zeichen) */
+  --ds-text-h1-md: clamp(2.75rem, 6.6vw, 6.5rem); /* mittlere H1 (bis 58 Zeichen) */
+  --ds-text-h1-sm: clamp(2.5rem, 5.7vw, 5.5rem); /* lange H1 */
   --ds-text-giant: clamp(4rem, 17vw, 15rem); /* Riesenwörter */
   --ds-text-stat: clamp(2.5rem, 1.7rem + 3.4vw, 4.75rem); /* große Zahl in einer Kachel */
   --ds-text-tile: clamp(1.625rem, 1.25rem + 1.5vw, 2.5rem); /* Titel auf einer Fotokachel */

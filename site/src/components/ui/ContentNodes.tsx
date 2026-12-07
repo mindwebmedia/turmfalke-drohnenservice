@@ -69,7 +69,7 @@ export function SimpleTable({
     <div className="tf-tablewrap">
       <table
         className={cn(
-          "w-full border-collapse text-left text-base",
+          "w-full border-collapse text-left text-base lg:text-lg",
           stack && "tf-table--stack",
         )}
       >
@@ -93,7 +93,7 @@ export function SimpleTable({
                 className={cn(
                   "px-3 py-3 align-bottom text-sm leading-snug font-semibold text-ink-subtle first:pl-0",
                   highlight === index &&
-                    "bg-brand-soft text-brand",
+                    "rounded-t-md bg-action text-on-action",
                 )}
               >
                 <Inline text={cell} />
@@ -126,7 +126,7 @@ export function SimpleTable({
                     className={cn(
                       "px-3 py-3.5 leading-snug text-ink-muted first:pl-0",
                       highlight === index &&
-                        "bg-brand-soft font-medium text-ink",
+                        "tf-hl font-semibold text-ink",
                     )}
                   >
                     <Inline
@@ -182,7 +182,7 @@ export function ContentNodes({
                   <li key={itemIndex} className="flex gap-3">
                     <span
                       aria-hidden="true"
-                      className="mt-[0.7em] size-1.5 shrink-0 rounded-pill bg-brand"
+                      className="mt-[0.62em] size-2 shrink-0 rounded-pill bg-signal"
                     />
                     <span>
                       <Inline text={item} vat={itemIndex === vatAt} />
@@ -197,7 +197,7 @@ export function ContentNodes({
             return (
               <ol
                 key={index}
-                className="flex list-decimal flex-col gap-2 pl-6 marker:font-display marker:font-bold marker:text-brand"
+                className="flex list-decimal flex-col gap-2 pl-6 marker:font-display marker:font-heading marker:text-signal"
               >
                 {node.items.map((item, itemIndex) => (
                   <li key={itemIndex}>

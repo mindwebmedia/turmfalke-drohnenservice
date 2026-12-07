@@ -31,7 +31,7 @@ interface VisualProps {
   frame?: VisualFrame;
   /** Text der Kennzeichnung im Bild (frame tag). Standard: Art des Bildes. Blöcke setzen hier ihr Feld badge. */
   tag?: string;
-  /** Ton des Marken Visuals, solange die Datei fehlt (Fotokacheln: nacht, damit weiße Schrift auf dunklem Grund steht). */
+  /** Ton des Marken Visuals, solange die Datei fehlt. Standard seit der Fassung Flugmodus: nacht (die Seite ist dunkel). */
   placeholderTone?: 'hell' | 'nacht';
   /** true: das Bild öffnet sich beim Scrollen (data-reveal img, nur mit Skript und ohne reduzierte Bewegung). */
   reveal?: boolean;
@@ -118,7 +118,7 @@ export function Visual({ name, ratio, sizes = '(min-width: 1024px) 50vw, 100vw',
             className="tf-photo absolute inset-0 size-full object-cover"
           />
         ) : (
-          <VisualPlaceholder name={name} label={brandLabel} tone={placeholderTone} />
+          <VisualPlaceholder name={name} label={brandLabel} tone={placeholderTone ?? 'nacht'} />
         )}
         {frame === 'tag' && !initials && (tag || head.art !== 'Grafik') ? (
           <span data-visual-label className="tf-tag" title={tag ?? head.art}>

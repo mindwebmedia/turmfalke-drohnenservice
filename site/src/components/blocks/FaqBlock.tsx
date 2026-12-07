@@ -14,7 +14,7 @@ export function FaqBlock({ block }: { block: BlockOf<'faq'> }) {
   return (
     <Section id={block.id} heading={block.title} tone={block.tone} block="faq">
       <div className="grid gap-x-16 lg:grid-cols-[minmax(0,5fr)_minmax(0,8fr)]">
-        <BlockHeader eyebrow={block.eyebrow} label="Fragen" title={block.title} intro={block.intro} />
+        <BlockHeader eyebrow={block.eyebrow} label="Fragen" title={block.title} intro={block.intro} className="lg:sticky lg:top-28 lg:self-start" />
         <div className="tf-faq flex flex-col">
           {block.items.map((item, index) => (
             <details key={index} open={index === 0} className="group">

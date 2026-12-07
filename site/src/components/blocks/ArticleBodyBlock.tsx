@@ -8,15 +8,15 @@ import { formatDate } from './shared';
 
 /**
  * Ratgeber: Kurzantwort am Anfang, Inhaltsverzeichnis, Abschnitte, Quellenliste.
- * Am Desktop steht das Inhaltsverzeichnis rechts neben dem Text und läuft mit. Text in Lesebreite.
+ * Am Desktop steht das Inhaltsverzeichnis links neben dem Text und läuft mit. Text in Lesebreite.
  */
 export function ArticleBodyBlock({ block }: { block: BlockOf<'articleBody'> }) {
   const sections = block.sections.map((section, index) => ({ ...section, anchor: section.id ?? `abschnitt-${index + 1}` }));
   const toc = block.toc !== false && sections.length > 1;
   return (
     <Section id={block.id} tone={block.tone} block="articleBody" compact label="Ratgeber">
-      <div className="grid gap-10 lg:grid-cols-[minmax(0,40rem)_minmax(0,16rem)] lg:justify-between lg:gap-16">
-        <article className="flex min-w-0 flex-col gap-10 lg:row-start-1">
+      <div className="grid gap-10 lg:grid-cols-[minmax(0,17rem)_minmax(0,46rem)] lg:justify-center lg:gap-x-24">
+        <article className="flex min-w-0 flex-col gap-12 lg:col-start-2 lg:row-start-1">
           <aside aria-label={plainText(block.summary.title ?? 'Kurz gesagt')} className="tf-callout p-6 sm:p-9">
             <p className="mb-2.5 flex items-center gap-2.5 text-sm font-semibold text-ink">
               <span aria-hidden="true" className="tf-label__dot" />
@@ -65,7 +65,7 @@ export function ArticleBodyBlock({ block }: { block: BlockOf<'articleBody'> }) {
           ) : null}
         </article>
         {toc ? (
-          <nav aria-label="Inhalt des Artikels" className="hidden lg:sticky lg:top-[calc(var(--ds-header-h)+2rem)] lg:row-start-1 lg:block">
+          <nav aria-label="Inhalt des Artikels" className="hidden lg:sticky lg:top-[calc(var(--ds-header-h)+2rem)] lg:col-start-1 lg:row-start-1 lg:block lg:self-start">
             <p className="mb-1 text-sm font-semibold text-ink-subtle">Inhalt</p>
             <TocList sections={sections} />
           </nav>

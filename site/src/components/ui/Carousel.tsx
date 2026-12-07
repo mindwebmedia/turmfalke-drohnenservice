@@ -134,10 +134,10 @@ export function Carousel({ label, count, children }: CarouselProps) {
         <span className="tf-carousel__line" aria-hidden="true">
           <span style={{ '--done': String((index + 1) / count) } as CSSProperties} />
         </span>
-        <button type="button" className="tf-carousel__arrow" aria-label={`${label}: zurück`} disabled={index === 0} onClick={() => go(-1)}>
+        <button type="button" className="tf-carousel__arrow" aria-label="Vorherige Karte" disabled={index === 0} onClick={() => go(-1)}>
           <Icon name="arrow-right" size={24} stroke={2.25} className="rotate-180" />
         </button>
-        <button type="button" className="tf-carousel__arrow" aria-label={`${label}: weiter`} disabled={end} onClick={() => go(1)}>
+        <button type="button" className="tf-carousel__arrow" aria-label="Nächste Karte" disabled={end} onClick={() => go(1)}>
           <Icon name="arrow-right" size={24} stroke={2.25} />
         </button>
       </div>

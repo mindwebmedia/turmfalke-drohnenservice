@@ -92,7 +92,7 @@
     }
 
     .tf-head--wide h2 {
-      max-width: 17ch;
+      max-width: 20ch;
     }
 
     .tf-head__intro {
@@ -364,7 +364,7 @@
   .tf-hero__shade {
     position: absolute;
     inset: 0;
-    background: linear-gradient(to top, var(--ds-scrim-text), var(--ds-scrim-clear) 38%), linear-gradient(to bottom, var(--ds-scrim-soft), var(--ds-scrim-clear) 26%);
+    background: linear-gradient(to top, var(--ds-scrim-text), var(--ds-scrim-clear) 38%), linear-gradient(to bottom, var(--ds-scrim-text), var(--ds-scrim-clear) 24%);
     pointer-events: none;
   }
 
@@ -416,7 +416,7 @@
     }
 
     .tf-hero[data-variant='stage'] .tf-hero__text {
-      max-width: min(54%, 46rem);
+      max-width: min(60%, 52rem);
     }
 
     .tf-hero[data-variant='stage'] .tf-hero__pin {
@@ -435,7 +435,8 @@
     .tf-hero[data-variant='stage'] .tf-hero__shade {
       background:
         linear-gradient(to right, var(--ds-scrim-strong) 12%, var(--ds-scrim-text) 28%, var(--ds-scrim-soft) 50%, var(--ds-scrim-clear) 76%),
-        linear-gradient(to top, var(--ds-scrim-text), var(--ds-scrim-clear) 30%);
+        linear-gradient(to top, var(--ds-scrim-text), var(--ds-scrim-clear) 30%),
+        linear-gradient(to bottom, var(--ds-scrim-text), var(--ds-scrim-clear) 22%);
     }
   }
 
@@ -992,10 +993,7 @@
   transition-delay: 350ms;
 }
 
-/* Zahlen, die hochzählen: Tabellenziffern, damit nichts springt */
-[data-count] {
-  font-variant-numeric: tabular-nums lining-nums;
-}
+/* Zahlen, die hochzählen (data-count): Motion.tsx füllt mit Leerzeichen in Ziffernbreite auf, damit nichts springt. */
 
 /* =====================================================================================================================
  * Cursor Punkt (nur Maus, Motion.tsx). Liegt über allem, fängt keine Klicks.
@@ -1629,6 +1627,10 @@
     color: var(--ds-color-ink);
   }
 
+  .tf-tile[data-label-below][data-size='lg'] .tf-tile__value {
+    font-size: clamp(2rem, 1.3rem + 2.3vw, 3.375rem);
+  }
+
   .tf-tile[data-label-below] .tf-tile__label::before {
     display: none;
   }
@@ -1696,6 +1698,11 @@
 
   .tf-callout > * {
     position: relative;
+  }
+
+  /* Tabelle: hervorgehobene Spalte (Vergleich) in der Signalfarbe */
+  .tf-hl {
+    background: color-mix(in oklab, var(--ds-color-action) 26%, transparent);
   }
 
   /* Zeilen mit feiner Linie (Ausgangslage, Ergebnis): Titel groß, Text daneben */

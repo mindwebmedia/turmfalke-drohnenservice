@@ -13,7 +13,7 @@ import { Calculator } from '@/features/calculator';
 export function CalculatorBlock({ block, collapsed = false }: { block: BlockOf<'calculator'>; collapsed?: boolean }) {
   if (collapsed) {
     return (
-      <Section id={block.id} heading={block.title} tone={block.tone} block="calculator">
+      <Section id={block.id} heading={block.title} tone={block.tone} block="calculator" compact>
         <details className="tf-disclosure group border-y border-line-strong">
           <summary className="flex min-h-16 cursor-pointer list-none items-center justify-between gap-4 py-4 [&::-webkit-details-marker]:hidden">
             <span className="flex min-w-0 flex-col gap-1">

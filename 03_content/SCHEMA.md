@@ -1,6 +1,6 @@
 # Inhaltsschema der Website (SCHEMA.md)
 
-Stand: 06.12.2026. Diese Datei wird erzeugt: `cd /home/claude/company/site && npm run docs`. Nicht von Hand ändern.
+Stand: 07.12.2026. Diese Datei wird erzeugt: `cd /home/claude/company/site && npm run docs`. Nicht von Hand ändern.
 Quelle der Wahrheit: `site/src/content/schema.ts` (zod), `site/site.config.ts`, `site/content/examples/`.
 
 Copy Agenten schreiben ausschließlich die JSON Dateien unter `site/content/pages/`. Dieses Dokument sagt, wie.
@@ -18,26 +18,26 @@ Das Dokument ist lang. Lesen Sie Abschnitt 1 bis 5 ganz, dann gezielt den Block 
 | 5. Texte: Auszeichnung, Platzhalter, Links | 230 bis 274 |
 | 6. Daten aus site.config.ts | 277 bis 361 |
 | 7. Icons | 364 bis 380 |
-| 8. Blöcke | 383 bis 990 |
-| 9. Inhaltsknoten | 993 bis 1056 |
-| 10. Bildplätze | 1059 bis 1067 |
-| 11. Validator | 1070 bis 1115 |
-| 12.1 Beispiel home (Startseite) | 1118 bis 1338 |
-| 12.2 Beispiel hub (Übersichtsseite) | 1341 bis 1403 |
-| 12.3 Beispiel service (Leistungsseite) | 1406 bis 1665 |
-| 12.4 Beispiel industry (Branchenseite) | 1668 bis 1781 |
-| 12.5 Beispiel region (Regionsseite) | 1784 bis 1892 |
-| 12.6 Beispiel pricing (Preisseite) | 1895 bis 1998 |
-| 12.7 Beispiel funnel (Anfragestrecke) | 2001 bis 2041 |
-| 12.8 Beispiel thanks (Danke Seite) | 2044 bis 2086 |
-| 12.9 Beispiel projects (Projekte) | 2089 bis 2194 |
-| 12.10 Beispiel tech (Technik) | 2197 bis 2322 |
-| 12.11 Beispiel article (Ratgeber) | 2325 bis 2486 |
-| 12.12 Beispiel about (Über uns) | 2489 bis 2571 |
-| 12.13 Beispiel partner (Partnerprogramm) | 2574 bis 2664 |
-| 12.14 Beispiel contact (Kontakt) | 2667 bis 2704 |
-| 12.15 Beispiel legal (Rechtstext) | 2707 bis 2754 |
-| 12.16 Beispiel notFound (Fehlerseite) | 2757 bis 2792 |
+| 8. Blöcke | 383 bis 992 |
+| 9. Inhaltsknoten | 995 bis 1058 |
+| 10. Bildplätze | 1061 bis 1069 |
+| 11. Validator | 1072 bis 1117 |
+| 12.1 Beispiel home (Startseite) | 1120 bis 1340 |
+| 12.2 Beispiel hub (Übersichtsseite) | 1343 bis 1405 |
+| 12.3 Beispiel service (Leistungsseite) | 1408 bis 1667 |
+| 12.4 Beispiel industry (Branchenseite) | 1670 bis 1783 |
+| 12.5 Beispiel region (Regionsseite) | 1786 bis 1894 |
+| 12.6 Beispiel pricing (Preisseite) | 1897 bis 2000 |
+| 12.7 Beispiel funnel (Anfragestrecke) | 2003 bis 2043 |
+| 12.8 Beispiel thanks (Danke Seite) | 2046 bis 2088 |
+| 12.9 Beispiel projects (Projekte) | 2091 bis 2196 |
+| 12.10 Beispiel tech (Technik) | 2199 bis 2324 |
+| 12.11 Beispiel article (Ratgeber) | 2327 bis 2488 |
+| 12.12 Beispiel about (Über uns) | 2491 bis 2573 |
+| 12.13 Beispiel partner (Partnerprogramm) | 2576 bis 2666 |
+| 12.14 Beispiel contact (Kontakt) | 2669 bis 2706 |
+| 12.15 Beispiel legal (Rechtstext) | 2709 bis 2756 |
+| 12.16 Beispiel notFound (Fehlerseite) | 2759 bis 2794 |
 
 <!-- anchor:arbeiten -->
 ## 1. So arbeiten Copy Agenten
@@ -431,8 +431,10 @@ Vertrauensleiste: 2 bis 6 kurze, ehrliche Belege direkt unter dem ersten Bildsch
 | `tone` | Auswahl: `default`, `muted`, `contrast` | optional |  |  | Hintergrund des Blocks: default, muted oder contrast. Ohne Angabe entscheidet das Design. contrast steht nur im Abschlussblock, sonst wird daraus muted. |
 | `band` | Bildplatz (Abschnitt 10) | optional | höchstens 60 Zeichen | höchstens zwei je Seite, nie direkt über einem Block mit eigenem Bild | Bildband: breites Bild über dem Block, als ruhige Pause zwischen zwei Abschnitten. Bildname aus content/visuals.json. Ohne Datei steht das Marken Visual. |
 | `title` | Text | optional | 1 bis 140 Zeichen | 30 bis 70 Zeichen | Überschrift H2 des Blocks. |
+| `layout` | Auswahl: `strip`, `words` | optional |  |  | strip (Standard): eine Zeile mit kurzen Belegen. words: vollflächiger Abschnitt in Signalgelb, je Beleg ein Riesenwort (Feld word), daneben Beleg und Ergänzung. Nur für die Startseite. |
 | `items` | Liste | Pflicht | 2 bis 6 Einträge |  | Belege ohne erfundene Zahlen, Siegel oder Bewertungen. |
 | `items[].icon` | Icon Name (Abschnitt 7) | optional |  |  | Icon Name aus der Icon Liste in SCHEMA.md. |
+| `items[].word` | Text | optional | 1 bis 14 Zeichen | bis 11 Zeichen | Schlagwort für layout words: ein Wort in Kleinbuchstaben mit Punkt, zum Beispiel „fest.“. Schmuck, keine neue Behauptung. |
 | `items[].label` | Text | Pflicht | 1 bis 80 Zeichen | bis 32 Zeichen | Kurzer Beleg, zum Beispiel „Festpreis vor dem Flug“. |
 | `items[].text` | Text | optional | 1 bis 200 Zeichen | bis 80 Zeichen | Ergänzung in einem Halbsatz. |
 
@@ -914,7 +916,7 @@ Automatische Liste aller Leistungen, Branchen, Regionen oder Ratgeber. Für Übe
 | `title` | Text | optional | 1 bis 140 Zeichen | 30 bis 70 Zeichen | Überschrift H2 des Blocks. |
 | `intro` | Text | optional | 1 bis 600 Zeichen | bis 240 Zeichen | Einleitung unter der Überschrift. |
 | `source` | Auswahl: `services`, `industries`, `regions`, `articles` | Pflicht |  |  | Welche Seiten gelistet werden. Titel und Kurztext kommen aus label und teaser der Zielseiten. |
-| `layout` | Auswahl: `cards`, `list` | optional |  |  | cards oder list. Standard: cards. |
+| `layout` | Auswahl: `cards`, `list`, `carousel` | optional |  |  | cards (Fotoraster), list oder carousel (waagerechtes Karussell mit großen Fotokarten, Pfeilen und Zähler). Standard: cards. |
 | `showPrice` | true oder false | optional |  |  | „ab“ Preis der Leistung zeigen (nur bei source services). Standard: true. |
 | `cta` | CTA Objekt (Abschnitt 4) | optional |  |  | Button am Ende des Blocks. Für die Wiederholung der Hauptaktion nach Nutzen, Ablauf und Preis. |
 | `secondaryCta` | CTA Objekt (Abschnitt 4) | optional |  |  | Zweite, leichtere Aktion neben dem Button. |
